@@ -1,0 +1,2031 @@
+{
+ "groups": [
+  {
+   "group": "硯友社",
+   "kind": "結社",
+   "from": "1885-02",
+   "to": "1903-10",
+   "url": "https://kotobank.jp/word/硯友社-61122",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「硯友社」",
+   "note": "1885年2月創立。1903年10月の紅葉の死で結束が解体（ニッポニカ）。",
+   "members": [
+    {
+     "name": "尾崎紅葉",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1885-02",
+     "to": "1903-10-30",
+     "url": "https://kotobank.jp/word/硯友社-61122",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「硯友社」／コトバンク 日本大百科全書(ニッポニカ)「尾崎紅葉」",
+     "unverified": false,
+     "note": "創立者・中心。終わりは紅葉の死（1903年10月30日、ニッポニカ「尾崎紅葉」）"
+    },
+    {
+     "name": "泉鏡花",
+     "in_list": false,
+     "role": "同人",
+     "from": "1891",
+     "to": "1903-10",
+     "url": "https://kotobank.jp/word/尾崎紅葉-17754",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「尾崎紅葉」",
+     "unverified": true,
+     "note": "紅葉に入門（1891年3月の横寺町転居の後、年月の記載なし）。開始年は未確認"
+    }
+   ]
+  },
+  {
+   "group": "根岸短歌会（子規庵歌会）",
+   "kind": "会",
+   "from": "1899-03-14",
+   "to": null,
+   "url": "https://kotobank.jp/word/根岸短歌会-111171",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「根岸短歌会」",
+   "note": "1899年3月14日が第1回。子規の没後は『馬酔木』『アララギ』に継承（ニッポニカ・世界大百科）。終了の記載なし",
+   "members": [
+    {
+     "name": "正岡子規",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1899-03-14",
+     "to": "1902-09-19",
+     "url": "https://kotobank.jp/word/根岸短歌会-111171",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「根岸短歌会」",
+     "unverified": false,
+     "note": "終わりは子規の死（1902年9月19日、ニッポニカ「正岡子規」 https://kotobank.jp/word/正岡子規-16699）"
+    },
+    {
+     "name": "伊藤左千夫",
+     "in_list": false,
+     "role": "会員",
+     "from": "1900",
+     "to": null,
+     "url": "https://kotobank.jp/word/根岸短歌会-111171",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「根岸短歌会」",
+     "unverified": false,
+     "note": "1900年参加。終了の記載なし"
+    }
+   ]
+  },
+  {
+   "group": "『文学界』（明治）",
+   "kind": "同人誌",
+   "from": "1893-01",
+   "to": "1898-01",
+   "url": "https://kotobank.jp/word/文学界-128322",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「文学界」",
+   "note": "1893年1月〜1898年1月、全58冊",
+   "members": [
+    {
+     "name": "島崎藤村",
+     "in_list": true,
+     "role": "同人",
+     "from": "1893-01",
+     "to": "1898-01",
+     "url": "https://kotobank.jp/word/島崎藤村-18449",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「島崎藤村」",
+     "unverified": false,
+     "note": "1893年1月の創刊に同人として参加（年譜）。終わりは終刊"
+    },
+    {
+     "name": "樋口一葉",
+     "in_list": true,
+     "role": "常連",
+     "from": "1893",
+     "to": "1896-11-23",
+     "url": "https://kotobank.jp/word/樋口一葉-14865",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「樋口一葉」／コトバンク 日本大百科全書(ニッポニカ)「文学界」",
+     "unverified": false,
+     "note": "同人ではなく客員格の寄稿者（ニッポニカ「文学界」）。1893年から同人と親交（ニッポニカ「樋口一葉」）。終わりは一葉の死（1896年11月23日、ニッポニカ「樋口一葉」）。『たけくらべ』を1895年1月から連載"
+    },
+    {
+     "name": "田山花袋",
+     "in_list": true,
+     "role": "同人",
+     "from": "1894",
+     "to": "1898-01",
+     "url": "https://kotobank.jp/word/田山花袋-18832",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「田山花袋」／コトバンク 精選版 日本国語大辞典「文学界」",
+     "unverified": false,
+     "note": "世界大百科「94年《文学界》の同人となり，島崎藤村と交わる」。精選版「文学界」は客員とする。ニッポニカ「田山花袋」は「1894年『文学界』に近づき」。終わりは誌の終刊（1898-01）で、個人の終わりの記載なし",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "国木田独歩",
+     "in_list": true,
+     "role": "常連",
+     "from": null,
+     "to": "1898-01",
+     "url": "https://kotobank.jp/word/文学界-128322",
+     "source_title": "コトバンク 精選版 日本国語大辞典「文学界」",
+     "unverified": true,
+     "note": "精選版「樋口一葉、田山花袋、国木田独歩、柳田国男らを客員に」。客員の記述はこの1つの事典のみで、他の事典・NDL「近代日本人の肖像」に記載なし。開始年は未確認、終わりは誌の終刊",
+     "audit": "2026-12-21 追加"
+    }
+   ]
+  },
+  {
+   "group": "龍土会",
+   "kind": "会",
+   "from": "1902-01",
+   "to": "1907",
+   "url": "https://kotobank.jp/word/竜土会-1215993",
+   "source_title": "コトバンク 改訂新版 世界大百科事典「竜土会」",
+   "note": "柳田国男邸の集まりが始まり。1902年1月の快楽亭の会合から会場を外に移し、1904年11月から竜土軒が例会場。1907年のイプセン会発足で事実上終わる",
+   "members": [
+    {
+     "name": "田山花袋",
+     "in_list": true,
+     "role": "常連",
+     "from": "1902-01",
+     "to": "1907",
+     "url": "https://kotobank.jp/word/竜土会-1215993",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「竜土会」",
+     "unverified": false,
+     "note": "始まりの柳田邸の集まりから参加"
+    },
+    {
+     "name": "国木田独歩",
+     "in_list": true,
+     "role": "常連",
+     "from": "1902-01",
+     "to": "1907",
+     "url": "https://kotobank.jp/word/竜土会-1215993",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「竜土会」",
+     "unverified": false,
+     "note": "始まりの柳田邸の集まりから参加（柳田邸の集まりは1900年代初頭で年は記載なし）"
+    },
+    {
+     "name": "島崎藤村",
+     "in_list": true,
+     "role": "常連",
+     "from": "1902-01",
+     "to": "1907",
+     "url": "https://kotobank.jp/word/竜土会-1215993",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「竜土会」",
+     "unverified": true,
+     "note": "交流した若い世代として名がある。参加開始の年月は記載なし（会の期間で代用）／監査：世界大百科「竜土会」本文に「蒲原有明，島崎藤村，小栗風葉，柳川春葉ら若い文学世代の交流」とあり参加は確認。藤村は1905年4月まで小諸にいたため、参加の開始年は未確認のまま",
+     "audit": "2026-12-21 修正：note（参加は確認、期間は未確認）"
+    },
+    {
+     "name": "柳田国男",
+     "in_list": false,
+     "role": "常連",
+     "from": "1902-01",
+     "to": "1907",
+     "url": "https://kotobank.jp/word/竜土会-1215993",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「竜土会」",
+     "unverified": false,
+     "note": "会の始まりは柳田邸"
+    }
+   ]
+  },
+  {
+   "group": "新詩社（東京新詩社）・『明星』",
+   "kind": "結社",
+   "from": "1899-11",
+   "to": "1908-11",
+   "url": "https://kotobank.jp/word/新詩社-81847",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「新詩社」",
+   "note": "1899年11月創設。機関誌『明星』は1900年4月創刊、1908年11月100号で廃刊（ニッポニカ「明星」）。廃刊で一応解体（世界大百科）",
+   "members": [
+    {
+     "name": "与謝野鉄幹",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1899-11",
+     "to": "1908-11",
+     "url": "https://kotobank.jp/word/新詩社-81847",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「新詩社」",
+     "unverified": false,
+     "note": "創設者"
+    },
+    {
+     "name": "北原白秋",
+     "in_list": true,
+     "role": "同人",
+     "from": "1906",
+     "to": "1908",
+     "url": "https://kotobank.jp/word/北原白秋-16169",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「北原白秋」／国立国会図書館「近代日本人の肖像」北原白秋",
+     "unverified": false,
+     "note": "1906年に与謝野寛の誘いで参加、1908年に脱退（近代日本人の肖像 https://www.ndl.go.jp/portrait/datas/6081/）"
+    },
+    {
+     "name": "石川啄木",
+     "in_list": true,
+     "role": "同人",
+     "from": "1902",
+     "to": "1908-11",
+     "url": "https://www.ndl.go.jp/portrait/datas/6251/",
+     "source_title": "国立国会図書館「近代日本人の肖像」石川啄木／コトバンク 日本大百科全書(ニッポニカ)「石川啄木」",
+     "unverified": false,
+     "note": "1902年に与謝野鉄幹の知遇を得て同人に（近代日本人の肖像・ニッポニカ）。入社の月は記載なし。終わりは『明星』廃刊（1908年11月）による新詩社の一応の解体（世界大百科「新詩社」）"
+    },
+    {
+     "name": "萩原朔太郎",
+     "in_list": true,
+     "role": "会員",
+     "from": null,
+     "to": null,
+     "url": "https://kotobank.jp/word/萩原朔太郎-113582",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「萩原朔太郎」",
+     "unverified": true,
+     "note": "世界大百科「中学3年時より短歌を作り，新詩社社友となった」。社友（会員）の年は出典に記載なし（中学3年時とのみ）。終了の記載なし",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "金田一京助",
+     "in_list": true,
+     "role": "同人",
+     "from": "1900",
+     "to": null,
+     "url": "https://www.library.pref.iwate.jp/kids/kids_kyoudo/kyoudo_01.pdf",
+     "source_title": "岩手県立図書館 子ども向け郷土資料 vol.1『金田一京助』（年表・本文。参考資料に『金田一京助先生年譜』三省堂 1972、『金田一京助全集』三省堂 1993 ほか）",
+     "unverified": false,
+     "note": "年表「明治33（1900）与謝野鉄幹主宰の「明星」の同人となる。「明星」に花明の名で短歌が掲載される」。国立国会図書館「近代日本人の肖像」も「中学時に与謝野鉄幹主催の『明星』の同人となる」と書く（盛岡中学校の在学は1896-04〜1901-03）。同資料の本文は、1901年に金田一が「東京新詩社」のメンバーと知った啄木が『明星』を借りに来たと書く。入社の月は記載なし。終了の記載なし（『明星』の廃刊は1908-11）",
+     "extra_sources": [
+      {
+       "url": "https://www.ndl.go.jp/portrait/datas/4345/",
+       "source_title": "国立国会図書館「近代日本人の肖像」金田一京助",
+       "quote": "中学時に与謝野鉄幹主催の『明星』の同人となる。"
+      }
+     ],
+     "audit": "2026-12-22 人物追加：金田一京助"
+    }
+   ]
+  },
+  {
+   "group": "観潮楼歌会",
+   "kind": "会",
+   "from": "1907-03",
+   "to": "1910-04",
+   "url": "https://kotobank.jp/word/観潮楼歌会-1520817",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「観潮楼歌会」",
+   "note": "鷗外が自宅で主催。1907年3月〜1910年4月に開催記録26回（ニッポニカ）。文京区の報道発表は約30回、延べ21人",
+   "members": [
+    {
+     "name": "森鷗外",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1907-03",
+     "to": "1910-04",
+     "url": "https://kotobank.jp/word/観潮楼歌会-1520817",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「観潮楼歌会」",
+     "unverified": false,
+     "note": ""
+    },
+    {
+     "name": "石川啄木",
+     "in_list": true,
+     "role": "会員",
+     "from": "1908",
+     "to": "1910-04",
+     "url": "https://kotobank.jp/word/観潮楼歌会-1520817",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「観潮楼歌会」／文京区 報道発表（https://www.city.bunkyo.lg.jp/b003/p008281.html）",
+     "unverified": false,
+     "note": "のちに加わった（ニッポニカ）。参加開始の年は手がかりの値（1908）で未確認｜参加は出典で確かめた。始まりの時期のみ置き値（2026-12-20、パンの会と同じ扱いにそろえた）",
+     "period_assumed": true
+    },
+    {
+     "name": "北原白秋",
+     "in_list": true,
+     "role": "会員",
+     "from": "1907",
+     "to": "1910-04",
+     "url": "https://www.city.bunkyo.lg.jp/b003/p008281.html",
+     "source_title": "文京区 報道発表「文京区立森鷗外記念館 特別展『観潮楼歌会―鷗外の歌壇観測』〈事前PR〉」",
+     "unverified": false,
+     "note": "出席者として名がある。参加開始の年月は未確認（会の開始年で代用）｜参加は出典で確かめた。始まりの時期のみ置き値（2026-12-20、パンの会と同じ扱いにそろえた）",
+     "period_assumed": true
+    },
+    {
+     "name": "与謝野鉄幹",
+     "in_list": false,
+     "role": "会員",
+     "from": "1907-03",
+     "to": "1910-04",
+     "url": "https://kotobank.jp/word/観潮楼歌会-1520817",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「観潮楼歌会」",
+     "unverified": false,
+     "note": "最初の4人の1人"
+    },
+    {
+     "name": "伊藤左千夫",
+     "in_list": false,
+     "role": "会員",
+     "from": "1907-03",
+     "to": "1910-04",
+     "url": "https://kotobank.jp/word/観潮楼歌会-1520817",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「観潮楼歌会」",
+     "unverified": false,
+     "note": "最初の4人の1人"
+    }
+   ]
+  },
+  {
+   "group": "『三田文学』（荷風主幹期）",
+   "kind": "同人誌",
+   "from": "1910-05",
+   "to": null,
+   "url": "https://kotobank.jp/word/三田文学-138774",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「三田文学」",
+   "note": "1910年5月、慶応義塾文科の機関誌として創刊。荷風主幹時代は1915年まで（ニッポニカ）。雑誌は1925年3月終刊・1926年4月復刊",
+   "members": [
+    {
+     "name": "永井荷風",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1910-05",
+     "to": "1915",
+     "url": "https://kotobank.jp/word/三田文学-138774",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「三田文学」",
+     "unverified": false,
+     "note": "主幹。主幹時代は1915年まで（ニッポニカ）"
+    },
+    {
+     "name": "森鷗外",
+     "in_list": true,
+     "role": "常連",
+     "from": "1910-05",
+     "to": null,
+     "url": "https://kotobank.jp/word/三田文学-138774",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「三田文学」",
+     "unverified": false,
+     "note": "顧問。『花子』『沈黙の塔』『妄想』を寄稿。顧問の終わりは記載なし"
+    },
+    {
+     "name": "北原白秋",
+     "in_list": true,
+     "role": "常連",
+     "from": "1910",
+     "to": "1915",
+     "url": "https://kotobank.jp/word/三田文学-138774",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「三田文学」／ブリタニカ国際大百科事典 小項目事典「三田文学」",
+     "unverified": false,
+     "note": "ニッポニカは荷風主幹時代（1910-05〜1915）の執筆者に白秋を挙げ、ブリタニカは「第1期は木下杢太郎，吉井勇，北原白秋ら『スバル』派…も加えて発展」とする。期間は荷風主幹期の範囲で、個人の初出年月は未確認。F-2 に「観相の秋」（1917-03）もある",
+     "audit": "2026-12-21 追加"
+    }
+   ]
+  },
+  {
+   "group": "第3次『新思潮』",
+   "kind": "同人誌",
+   "from": "1914-02",
+   "to": "1914-09",
+   "url": "https://kotobank.jp/word/新思潮-81854",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「新思潮」",
+   "note": "1914年2月創刊、9月まで全8冊。同人10名",
+   "members": [
+    {
+     "name": "芥川龍之介",
+     "in_list": true,
+     "role": "同人",
+     "from": "1914-02",
+     "to": "1914-09",
+     "url": "https://kotobank.jp/word/新思潮-81854",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「新思潮」",
+     "unverified": false,
+     "note": ""
+    },
+    {
+     "name": "菊池寛",
+     "in_list": true,
+     "role": "同人",
+     "from": "1914-02",
+     "to": "1914-09",
+     "url": "https://kotobank.jp/word/菊池寛-16070",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「菊池寛」",
+     "unverified": false,
+     "note": "在学中の1914年に参加"
+    }
+   ]
+  },
+  {
+   "group": "第4次『新思潮』",
+   "kind": "同人誌",
+   "from": "1916-02",
+   "to": "1917-03",
+   "url": "https://kotobank.jp/word/新思潮-81854",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「新思潮」",
+   "note": "1916年2月創刊、翌年3月まで全11冊。同人5名",
+   "members": [
+    {
+     "name": "芥川龍之介",
+     "in_list": true,
+     "role": "同人",
+     "from": "1916-02",
+     "to": "1917-03",
+     "url": "https://kotobank.jp/word/新思潮-81854",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「新思潮」",
+     "unverified": false,
+     "note": ""
+    },
+    {
+     "name": "菊池寛",
+     "in_list": true,
+     "role": "同人",
+     "from": "1916-02",
+     "to": "1917-03",
+     "url": "https://kotobank.jp/word/新思潮-81854",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「新思潮」",
+     "unverified": false,
+     "note": ""
+    },
+    {
+     "name": "久米正雄",
+     "in_list": false,
+     "role": "同人",
+     "from": "1916-02",
+     "to": "1917-03",
+     "url": "https://kotobank.jp/word/新思潮-81854",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「新思潮」",
+     "unverified": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "group": "『朱欒』",
+   "kind": "同人誌",
+   "from": "1911-11",
+   "to": "1913-05",
+   "url": "https://kotobank.jp/word/朱欒-511899",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「朱欒」",
+   "note": "北原白秋編集、東雲堂書店発行。全19冊",
+   "members": [
+    {
+     "name": "北原白秋",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1911-11",
+     "to": "1913-05",
+     "url": "https://kotobank.jp/word/朱欒-511899",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「朱欒」",
+     "unverified": false,
+     "note": "編集"
+    },
+    {
+     "name": "室生犀星",
+     "in_list": true,
+     "role": "常連",
+     "from": "1913-01",
+     "to": "1913-05",
+     "url": "https://kotobank.jp/word/室生犀星-17059",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「室生犀星」",
+     "unverified": false,
+     "note": "1913年1月から5月の廃刊まで毎号掲載"
+    }
+   ]
+  },
+  {
+   "group": "人魚詩社",
+   "kind": "結社",
+   "from": "1914",
+   "to": "1915",
+   "url": "https://kotobank.jp/word/萩原朔太郎-113582",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「萩原朔太郎」",
+   "note": "1914年に朔太郎・犀星・山村暮鳥の3人で創立。機関誌『卓上噴水』を1915年に3号まで。終了の記載なし／監査：機関誌『卓上噴水』を1915年に3号まで出した（ニッポニカ「萩原朔太郎」）。第3号は1915-05（NDLサーチ https://ndlsearch.ndl.go.jp/books/R100000136-I1390009224672833024 ）。会そのものの終わりの記載なし",
+   "members": [
+    {
+     "name": "萩原朔太郎",
+     "in_list": true,
+     "role": "同人",
+     "from": "1914",
+     "to": "1915",
+     "url": "https://kotobank.jp/word/萩原朔太郎-113582",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「萩原朔太郎」",
+     "unverified": false,
+     "note": "創立者の1人。終了の記載なし／監査：『卓上噴水』（1915）を犀星・朔太郎・暮鳥で創刊（20世紀日本人名事典「萩原朔太郎」「室生犀星」、ブリタニカ「室生犀星」）",
+     "audit": "2026-12-21 修正：to を1915に"
+    },
+    {
+     "name": "室生犀星",
+     "in_list": true,
+     "role": "同人",
+     "from": "1914",
+     "to": "1915",
+     "url": "https://kotobank.jp/word/萩原朔太郎-113582",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「萩原朔太郎」",
+     "unverified": false,
+     "note": "創立者の1人。終了の記載なし／監査：『卓上噴水』（1915）を犀星・朔太郎・暮鳥で創刊（20世紀日本人名事典「萩原朔太郎」「室生犀星」、ブリタニカ「室生犀星」）",
+     "audit": "2026-12-21 修正：to を1915に"
+    },
+    {
+     "name": "山村暮鳥",
+     "in_list": false,
+     "role": "同人",
+     "from": "1914",
+     "to": null,
+     "url": "https://kotobank.jp/word/萩原朔太郎-113582",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「萩原朔太郎」",
+     "unverified": false,
+     "note": "創立者の1人"
+    }
+   ],
+   "audit": "2026-12-21 修正：to を機関誌の終わり（1915）に"
+  },
+  {
+   "group": "『感情』（感情詩社）",
+   "kind": "同人誌",
+   "from": "1916",
+   "to": "1919-11",
+   "url": "https://kotobank.jp/word/萩原朔太郎-113582",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「萩原朔太郎」",
+   "note": "1916年に朔太郎と犀星が創刊、1919年11月まで。創刊月は手がかりでは6月だが出典で未確認",
+   "members": [
+    {
+     "name": "萩原朔太郎",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1916",
+     "to": "1919-11",
+     "url": "https://kotobank.jp/word/萩原朔太郎-113582",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「萩原朔太郎」",
+     "unverified": false,
+     "note": "犀星と共同創刊"
+    },
+    {
+     "name": "室生犀星",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1916",
+     "to": "1919-11",
+     "url": "https://kotobank.jp/word/室生犀星-17059",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「室生犀星」",
+     "unverified": false,
+     "note": "朔太郎・山村暮鳥と創刊"
+    }
+   ]
+  },
+  {
+   "group": "『ホトトギス』",
+   "kind": "同人誌",
+   "from": "1897",
+   "to": null,
+   "url": "https://www.ndl.go.jp/imagebank/theme/hototogisu",
+   "source_title": "国立国会図書館 NDLイメージバンク「雑誌『ホトトギス』の表紙と挿絵」",
+   "note": "1897年に子規を中心に柳原極堂が松山で創刊、のち東京に移り高浜虚子が経営（NDL）。俳誌で、結社ホトトギス派の拠点。終了の記載なし",
+   "members": [
+    {
+     "name": "正岡子規",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1897",
+     "to": "1902-09-19",
+     "url": "https://www.ndl.go.jp/imagebank/theme/hototogisu",
+     "source_title": "国立国会図書館 NDLイメージバンク「雑誌『ホトトギス』の表紙と挿絵」／コトバンク 日本大百科全書(ニッポニカ)「正岡子規」",
+     "unverified": false,
+     "note": "子規を中心として創刊（NDL）。主な発表の場（ニッポニカ）。終わりは子規の死（1902年9月19日、ニッポニカ「正岡子規」）"
+    },
+    {
+     "name": "夏目漱石",
+     "in_list": true,
+     "role": "常連",
+     "from": "1905-01",
+     "to": "1906-08",
+     "url": "https://kotobank.jp/word/夏目漱石-17193",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「夏目漱石」（年譜）／国立国会図書館 NDLイメージバンク",
+     "unverified": false,
+     "note": "『吾輩は猫である』を1905年1月〜1906年8月に連載。それ以前の寄稿は未確認"
+    },
+    {
+     "name": "高浜虚子",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1898",
+     "to": null,
+     "url": "https://www.city.shinjuku.lg.jp/kanko/file03_01_00029.html",
+     "source_title": "新宿区「文士達」",
+     "unverified": false,
+     "note": "松山創刊の『ホトトギス』に参加し翌年引き継いで東京に移転（新宿区）"
+    }
+   ]
+  },
+  {
+   "group": "木曜会（漱石山房）",
+   "kind": "会",
+   "from": "1906",
+   "to": null,
+   "url": "https://kotobank.jp/word/木曜会-1427441",
+   "source_title": "コトバンク 世界大百科事典（旧版）内「夏目漱石」の言及",
+   "note": "漱石が門下生のため木曜日を面会日とした会。1906年に始まり漱石の死の直前まで続いた",
+   "members": [
+    {
+     "name": "夏目漱石",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1906",
+     "to": "1916-12-09",
+     "url": "https://kotobank.jp/word/木曜会-1427441",
+     "source_title": "コトバンク 世界大百科事典（旧版）内「夏目漱石」の言及／コトバンク 日本大百科全書(ニッポニカ)「夏目漱石」",
+     "unverified": false,
+     "note": "終わりは漱石の死（1916年12月9日、ニッポニカ）"
+    },
+    {
+     "name": "芥川龍之介",
+     "in_list": true,
+     "role": "会員",
+     "from": "1915-12",
+     "to": "1916-12-09",
+     "url": "https://kotobank.jp/word/芥川龍之介-14504",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「芥川龍之介」／コトバンク 世界大百科事典（旧版）内「夏目漱石」の言及",
+     "unverified": false,
+     "note": "1915年末から漱石に師事（ニッポニカ）。晩年の木曜会に芥川・久米正雄・松岡譲が加わった（世界大百科旧版）。開始月は「末」を12月とした｜参加は出典で確かめた。始まりの時期のみ置き値（2026-12-20、パンの会と同じ扱いにそろえた）",
+     "period_assumed": true
+    },
+    {
+     "name": "菊池寛",
+     "in_list": true,
+     "role": "会員",
+     "from": "1916",
+     "to": "1916-12-09",
+     "url": "",
+     "source_title": "",
+     "unverified": true,
+     "note": "手がかり（以前の調査、出典はWikipedia）の値。木曜会への出席を出典で確かめられず／監査：世界大百科（旧版）「夏目漱石」の言及は晩年の参加者を芥川竜之介・久米正雄・松岡譲とし、菊池寛の名はない。コトバンク「菊池寛」各事典・NDL「近代日本人の肖像」にも記載なし。確かめられないまま",
+     "audit": "2026-12-21 修正：note（再確認でも未確認）"
+    },
+    {
+     "name": "小宮豊隆",
+     "in_list": false,
+     "role": "会員",
+     "from": "1905",
+     "to": null,
+     "url": "https://www.city.shinjuku.lg.jp/kanko/file03_01_00029.html",
+     "source_title": "新宿区「文士達」",
+     "unverified": true,
+     "note": "大学時代に漱石の門人となり木曜会に参加（新宿区）。年は未確認"
+    }
+   ]
+  },
+  {
+   "group": "パンの会",
+   "kind": "会",
+   "from": "1908-12",
+   "to": "1912",
+   "url": "https://kotobank.jp/word/%E3%81%B1%E3%82%93%E3%81%AE%E4%BC%9A-118567",
+   "source_title": "コトバンク「パンの会」（百科事典マイペディア、改訂新版 世界大百科事典、日本大百科全書、ブリタニカ国際大百科事典 小項目事典）",
+   "note": "1908年12月に第1回（日本大百科全書・マイペディア・ブリタニカ）。終わりは事典で食い違う：マイペディア「1912年ごろ終わった」、日本大百科全書「明治末年まで続き」、世界大百科事典「明治が終わるとともに消滅」、ブリタニカ「11年2月のつどいを最後に終焉」。3件が一致する1912年を採った",
+   "members": [
+    {
+     "name": "北原白秋",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1908-12",
+     "to": null,
+     "url": "https://kotobank.jp/word/北原白秋-16169",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「北原白秋」／国立国会図書館「近代日本人の肖像」北原白秋",
+     "unverified": false,
+     "note": "興した1人（近代日本人の肖像）。終了の記載なし"
+    },
+    {
+     "name": "木下杢太郎",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1908-12",
+     "to": null,
+     "url": "https://www.ndl.go.jp/kaleido/39/2",
+     "source_title": "国立国会図書館 電子展示会「カフェー」2-1",
+     "unverified": false,
+     "note": "設立したうちの1人"
+    },
+    {
+     "name": "永井荷風",
+     "in_list": true,
+     "role": "常連",
+     "from": "1908-12",
+     "to": null,
+     "url": "https://kotobank.jp/word/%E3%81%B1%E3%82%93%E3%81%AE%E4%BC%9A-118567",
+     "source_title": "コトバンク「パンの会」百科事典マイペディア／改訂新版 世界大百科事典／ブリタニカ国際大百科事典 小項目事典",
+     "unverified": false,
+     "note": "マイペディア「永井荷風…など…が参加し」、世界大百科事典「上田敏，永井荷風らの先達もときに参会し」、ブリタニカ「永井荷風や上田敏らも出席し」。参加した時期の記載が事典にないため、期間は会の期間（1908年12月〜1912年）を置いた置き値",
+     "period_assumed": true
+    },
+    {
+     "name": "石川啄木",
+     "in_list": true,
+     "role": "会員",
+     "from": "1908-12",
+     "to": null,
+     "url": "https://kotobank.jp/word/%E3%81%B1%E3%82%93%E3%81%AE%E4%BC%9A-118567",
+     "source_title": "コトバンク「パンの会」ブリタニカ国際大百科事典 小項目事典",
+     "unverified": false,
+     "period_assumed": true,
+     "note": "ブリタニカ「『スバル (昴)』系の木下杢太郎，北原白秋，吉井勇，石川啄木らの詩歌人…が参加し」。啄木の名前を挙げる事典はブリタニカのみ（ほかの5事典には記載なし）。参加した時期の記載が事典にないため、期間は会の期間（1908年12月〜1912年）を置いた置き値"
+    }
+   ]
+  },
+  {
+   "group": "『スバル』",
+   "kind": "同人誌",
+   "from": "1909-01",
+   "to": "1913-12",
+   "url": "https://kotobank.jp/word/スバル-84610",
+   "source_title": "コトバンク 改訂新版 世界大百科事典「スバル」",
+   "note": "1909年1月〜1913年12月、全60冊。『明星』廃刊直後に新詩社系の青年詩人が中心同人となり発刊、指導者に森鷗外",
+   "members": [
+    {
+     "name": "森鷗外",
+     "in_list": true,
+     "role": "常連",
+     "from": "1909-01",
+     "to": "1913-12",
+     "url": "https://kotobank.jp/word/スバル-84610",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「スバル」",
+     "unverified": false,
+     "note": "指導者。『ヰタ・セクスアリス』『青年』『雁』などを発表"
+    },
+    {
+     "name": "北原白秋",
+     "in_list": true,
+     "role": "同人",
+     "from": "1909-01",
+     "to": "1913-12",
+     "url": "https://kotobank.jp/word/スバル-84610",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「スバル」",
+     "unverified": false,
+     "note": "中心同人"
+    },
+    {
+     "name": "石川啄木",
+     "in_list": true,
+     "role": "同人",
+     "from": "1909-01",
+     "to": "1912-04-13",
+     "url": "https://kotobank.jp/word/スバル-84610",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「スバル」／コトバンク 日本大百科全書(ニッポニカ)「石川啄木」",
+     "unverified": false,
+     "note": "中心同人。終わりは啄木の死（1912年4月13日、ニッポニカ）"
+    },
+    {
+     "name": "永井荷風",
+     "in_list": true,
+     "role": "常連",
+     "from": "1909-01",
+     "to": "1913-12",
+     "url": "https://kotobank.jp/word/スバル-84610",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「スバル」",
+     "unverified": true,
+     "note": "協力者として名がある（同人ではない）。期間は誌の刊行期間で代用／監査：世界大百科「スバル」は荷風を「協力を得た」各分野の推進者に、マイペディアは作品を載せた作家に挙げる。同人ではなく協力者。期間は未確認のまま",
+     "audit": "2026-12-21 修正：note（協力者として2つの事典で確認）"
+    },
+    {
+     "name": "室生犀星",
+     "in_list": true,
+     "role": "常連",
+     "from": "1912",
+     "to": null,
+     "url": "https://kotobank.jp/word/スバル-84610",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「スバル」",
+     "unverified": true,
+     "note": "誌面から台頭した新人として名がある。掲載の時期・回数は未確認／監査：20世紀日本人名事典「室生犀星」に「明治45年『スバル』に詩3篇を発表して注目され」、世界大百科「スバル」に「室生犀星，佐藤春夫，堀口大学らの新人が台頭」。掲載は1912年の1回の可能性が高く、常連とは確かめられない",
+     "audit": "2026-12-21 修正：from を1909-01から1912に、to を null に、note"
+    },
+    {
+     "name": "吉井勇",
+     "in_list": false,
+     "role": "同人",
+     "from": "1909-01",
+     "to": "1913-12",
+     "url": "https://kotobank.jp/word/スバル-84610",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「スバル」",
+     "unverified": false,
+     "note": "中心同人"
+    }
+   ]
+  },
+  {
+   "group": "『早稲田文学』（第1次）",
+   "kind": "同人誌",
+   "from": "1891-10",
+   "to": "1898-10",
+   "url": "https://kotobank.jp/word/早稲田文学-154113",
+   "source_title": "コトバンク 改訂新版 世界大百科事典「早稲田文学」",
+   "note": "東京専門学校文学科の機関誌的な雑誌。第1次は1891年10月〜1898年10月。第2次は1906年1月に島村抱月が再刊",
+   "members": [
+    {
+     "name": "坪内逍遥",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1891-10",
+     "to": "1898-10",
+     "url": "https://kotobank.jp/word/早稲田文学-154113",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「早稲田文学」",
+     "unverified": false,
+     "note": "編集者"
+    }
+   ]
+  },
+  {
+   "group": "文芸協会",
+   "kind": "会",
+   "from": "1906-02",
+   "to": "1913",
+   "url": "https://kotobank.jp/word/文芸協会-128408",
+   "source_title": "コトバンク 改訂新版 世界大百科事典「文芸協会」／コトバンク デジタル大辞泉「文芸協会」",
+   "note": "1906年2月発足、1909年に逍遥の演劇研究所、1911年に新劇団として改組、1913年解散（大辞泉）",
+   "members": [
+    {
+     "name": "坪内逍遥",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1906-02",
+     "to": "1913",
+     "url": "https://kotobank.jp/word/文芸協会-128408",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「文芸協会」／コトバンク 日本大百科全書(ニッポニカ)「文芸協会」",
+     "unverified": false,
+     "note": "当初は発起人の1人、1909年から実質的な指導者、1911年会長。解散まで"
+    },
+    {
+     "name": "島村抱月",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1906-02",
+     "to": null,
+     "url": "https://kotobank.jp/word/文芸協会-128408",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「文芸協会」",
+     "unverified": true,
+     "note": "発足の中心。逍遥との対立で離れた時期は未確認"
+    }
+   ]
+  },
+  {
+   "group": "『しがらみ草紙』（新声社）",
+   "kind": "同人誌",
+   "from": "1889-10",
+   "to": "1894-08",
+   "url": "https://kotobank.jp/word/しがらみ草紙-72490",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「しがらみ草紙」",
+   "note": "1889年10月〜1894年8月、全59冊。初め新声社、のちしがらみ社発行",
+   "members": [
+    {
+     "name": "森鷗外",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1889-10",
+     "to": "1894-08",
+     "url": "https://kotobank.jp/word/しがらみ草紙-72490",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「しがらみ草紙」",
+     "unverified": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "group": "萩の舎（中島歌子の歌塾）",
+   "kind": "会",
+   "from": "1886",
+   "to": null,
+   "url": "https://kotobank.jp/word/樋口一葉-14865",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「樋口一葉」",
+   "note": "中島歌子の歌塾。終了の記載なし",
+   "members": [
+    {
+     "name": "樋口一葉",
+     "in_list": true,
+     "role": "会員",
+     "from": "1886",
+     "to": null,
+     "url": "https://kotobank.jp/word/樋口一葉-14865",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「樋口一葉」",
+     "unverified": false,
+     "note": "1886年入門。終了の記載なし"
+    }
+   ]
+  },
+  {
+   "group": "『文藝春秋』（文藝春秋社）",
+   "kind": "同人誌",
+   "from": "1923-01",
+   "to": null,
+   "url": "https://kotobank.jp/word/文芸春秋-623106",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「文芸春秋」",
+   "note": "1923年1月、菊池寛が自宅に文芸春秋社を設けて創刊。当初は川端康成・横光利一らを編集同人とし、翌年同人制を解消（ニッポニカ）",
+   "members": [
+    {
+     "name": "菊池寛",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1923-01",
+     "to": null,
+     "url": "https://kotobank.jp/word/文芸春秋-623106",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「文芸春秋」",
+     "unverified": false,
+     "note": "創刊者。終了の記載なし"
+    },
+    {
+     "name": "芥川龍之介",
+     "in_list": true,
+     "role": "常連",
+     "from": "1923-01",
+     "to": "1925",
+     "url": "https://kotobank.jp/word/侏儒の言葉-689002",
+     "source_title": "コトバンク デジタル大辞泉「侏儒の言葉」／コトバンク 改訂新版 世界大百科事典「文芸春秋」",
+     "unverified": false,
+     "note": "『侏儒の言葉』を第1号から39回連載（世界大百科）。1923〜1925年に連載（大辞泉）"
+    },
+    {
+     "name": "川端康成",
+     "in_list": false,
+     "role": "同人",
+     "from": "1923-01",
+     "to": "1924",
+     "url": "https://kotobank.jp/word/文芸春秋-623106",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「文芸春秋」",
+     "unverified": false,
+     "note": "編集同人。翌年同人制解消"
+    }
+   ]
+  },
+  {
+   "group": "日本浪曼派",
+   "kind": "同人誌",
+   "from": "1935-03",
+   "to": "1938-08",
+   "url": "https://kotobank.jp/word/日本浪曼派-110338",
+   "source_title": "コトバンク 改訂新版 世界大百科事典「日本浪曼派」／コトバンク 日本大百科全書(ニッポニカ)「日本浪曼派」",
+   "note": "1935年3月創刊。終刊はニッポニカが1938年3月、世界大百科とデジタル大辞泉が1938年8月で食い違う。全29冊",
+   "members": [
+    {
+     "name": "太宰治",
+     "in_list": true,
+     "role": "同人",
+     "from": "1935",
+     "to": null,
+     "url": "https://kotobank.jp/word/日本浪曼派-110338",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「日本浪曼派」",
+     "unverified": false,
+     "note": "創刊後に加わった同人。『道化の華』（1935）を発表。参加月と離脱は記載なし"
+    },
+    {
+     "name": "保田与重郎",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1935-03",
+     "to": "1938-08",
+     "url": "https://kotobank.jp/word/日本浪曼派-110338",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「日本浪曼派」",
+     "unverified": false,
+     "note": "創刊同人"
+    }
+   ]
+  },
+  {
+   "group": "『青い花』",
+   "kind": "同人誌",
+   "from": "1934",
+   "to": null,
+   "url": "https://www.plib.pref.aomori.lg.jp/bungakukan/uploads/5dbd01775f931.docx",
+   "source_title": "青森県近代文学館「太宰治（だざい・おさむ）☆常設展示作家」",
+   "note": "1934年に太宰・檀一雄らが創刊、のち『日本浪曼派』に合流（年譜）。創刊月・終刊は未確認",
+   "members": [
+    {
+     "name": "太宰治",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1934",
+     "to": null,
+     "url": "https://www.plib.pref.aomori.lg.jp/bungakukan/uploads/5dbd01775f931.docx",
+     "source_title": "青森県近代文学館「太宰治（だざい・おさむ）☆常設展示作家」",
+     "unverified": false,
+     "note": "檀一雄らと創刊。合流の時期は記載なし"
+    },
+    {
+     "name": "檀一雄",
+     "in_list": false,
+     "role": "同人",
+     "from": "1934",
+     "to": null,
+     "url": "https://www.plib.pref.aomori.lg.jp/bungakukan/uploads/5dbd01775f931.docx",
+     "source_title": "青森県近代文学館「太宰治（だざい・おさむ）☆常設展示作家」",
+     "unverified": false,
+     "note": "創刊に参加"
+    }
+   ]
+  },
+  {
+   "group": "『海豹』",
+   "kind": "同人誌",
+   "from": "1933",
+   "to": null,
+   "url": "https://www.plib.pref.aomori.lg.jp/bungakukan/uploads/5dbd01775f931.docx",
+   "source_title": "青森県近代文学館「太宰治（だざい・おさむ）☆常設展示作家」",
+   "note": "同人誌。創刊・終刊の年月は未確認",
+   "members": [
+    {
+     "name": "太宰治",
+     "in_list": true,
+     "role": "同人",
+     "from": "1933",
+     "to": null,
+     "url": "https://www.plib.pref.aomori.lg.jp/bungakukan/uploads/5dbd01775f931.docx",
+     "source_title": "青森県近代文学館「太宰治（だざい・おさむ）☆常設展示作家」",
+     "unverified": false,
+     "note": "1933年に参加、2月「海豹通信」に初めて太宰治の筆名で発表（年譜）。終了の記載なし"
+    }
+   ]
+  },
+  {
+   "group": "楯の会",
+   "kind": "結社",
+   "from": "1968",
+   "to": null,
+   "url": "https://kotobank.jp/word/三島由紀夫-138534",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「三島由紀夫」",
+   "note": "1968年に三島が結成（世界大百科旧版の言及も同じ）。1970年11月25日の事件で三島が死去",
+   "members": [
+    {
+     "name": "三島由紀夫",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1968",
+     "to": "1970-11-25",
+     "url": "https://kotobank.jp/word/三島由紀夫-138534",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「三島由紀夫」／コトバンク 世界大百科事典（旧版）内の言及（https://kotobank.jp/word/楯の会-1362071）",
+     "unverified": false,
+     "note": "結成年は世界大百科旧版の言及。終わりは三島の死（1970年11月25日、ニッポニカ）"
+    }
+   ]
+  },
+  {
+   "group": "『文芸文化』",
+   "kind": "同人誌",
+   "from": "1938-07",
+   "to": "1944-08",
+   "url": "https://kotobank.jp/word/文芸文化-1588697",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「文芸文化」",
+   "note": "1938年7月〜1944年8月、全70冊。蓮田善明ら国文学者4人の同人誌",
+   "members": [
+    {
+     "name": "三島由紀夫",
+     "in_list": true,
+     "role": "常連",
+     "from": "1941-09",
+     "to": null,
+     "url": "https://kotobank.jp/word/文芸文化-1588697",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「文芸文化」",
+     "unverified": true,
+     "note": "同人ではなく寄稿者。『花ざかりの森』（1941）が載った。連載（複数号）であることはこのページでは未確認／監査：三島由紀夫文学館「三島由紀夫について」に「学習院の師・清水文雄の紹介により、雑誌『文芸文化』（1941年9月～12月）に４回にわたって掲載」（https://www.mishimayukio.jp/person/ ）。1作の連載で、他の作品の掲載は確かめられず未確認のまま",
+     "audit": "2026-12-21 修正：from を1941-09に、note"
+    },
+    {
+     "name": "蓮田善明",
+     "in_list": false,
+     "role": "同人",
+     "from": "1938-07",
+     "to": "1944-08",
+     "url": "https://kotobank.jp/word/文芸文化-1588697",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「文芸文化」",
+     "unverified": false,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "group": "『アザリア』",
+   "kind": "同人誌",
+   "from": "1917-07-01",
+   "to": "1918-06-26",
+   "url": "https://meisei.repo.nii.ac.jp/record/2997/files/edu-gNo08-a03.pdf",
+   "source_title": "平澤信一「宮沢賢治に関わるアザリア同人の作品・書簡・日記等における言及」『明星大学大学院教育学研究科年報』第8号（2023）",
+   "note": "盛岡高等農林学校の謄写版の文芸同人誌。第1号1917年7月1日〜第6号1918年6月26日（推定）、全6冊",
+   "members": [
+    {
+     "name": "宮沢賢治",
+     "in_list": true,
+     "role": "同人",
+     "from": "1917-07-01",
+     "to": "1918-06-26",
+     "url": "https://meisei.repo.nii.ac.jp/record/2997/files/edu-gNo08-a03.pdf",
+     "source_title": "平澤信一「宮沢賢治に関わるアザリア同人の作品・書簡・日記等における言及」『明星大学大学院教育学研究科年報』第8号（2023）",
+     "unverified": false,
+     "note": "中心の4人の1人。終わりは第6号（発行日は推定）"
+    },
+    {
+     "name": "保阪嘉内",
+     "in_list": false,
+     "role": "同人",
+     "from": "1917-07-01",
+     "to": "1918-03-13",
+     "url": "https://meisei.repo.nii.ac.jp/record/2997/files/edu-gNo08-a03.pdf",
+     "source_title": "平澤信一「宮沢賢治に関わるアザリア同人の作品・書簡・日記等における言及」『明星大学大学院教育学研究科年報』第8号（2023）",
+     "unverified": false,
+     "note": "1918年3月13日に同校を除名"
+    }
+   ]
+  },
+  {
+   "group": "羅須地人協会",
+   "kind": "会",
+   "from": "1926",
+   "to": null,
+   "url": "https://kotobank.jp/word/宮沢賢治-139569",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「宮沢賢治」",
+   "note": "1926年3月の農学校退職後に賢治がつくった。官憲の目と病気で挫折（ニッポニカ）。設立月・終了年は記載なし",
+   "members": [
+    {
+     "name": "宮沢賢治",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1926",
+     "to": null,
+     "url": "https://kotobank.jp/word/宮沢賢治-139569",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「宮沢賢治」",
+     "unverified": false,
+     "note": "終了の記載なし"
+    }
+   ]
+  },
+  {
+   "group": "国柱会",
+   "kind": "会",
+   "from": "1920",
+   "to": null,
+   "url": "https://kotobank.jp/word/宮沢賢治-139569",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「宮沢賢治」",
+   "note": "田中智学の宗教団体（法華系）。文学結社ではない",
+   "members": [
+    {
+     "name": "宮沢賢治",
+     "in_list": true,
+     "role": "会員",
+     "from": "1920",
+     "to": null,
+     "url": "https://kotobank.jp/word/宮沢賢治-139569",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「宮沢賢治」",
+     "unverified": false,
+     "note": "1920年入会。終了の記載なし"
+    }
+   ]
+  },
+  {
+   "group": "『赤い鳥』",
+   "kind": "同人誌",
+   "from": "1918-07",
+   "to": "1936-08",
+   "url": "https://kotobank.jp/word/赤い鳥-24233",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「赤い鳥」",
+   "note": "鈴木三重吉主宰の童話雑誌（同人誌ではない）。1918年7月創刊、1936年8月まで196冊",
+   "members": [
+    {
+     "name": "北原白秋",
+     "in_list": true,
+     "role": "常連",
+     "from": "1918",
+     "to": null,
+     "url": "https://www.ndl.go.jp/portrait/datas/6081/",
+     "source_title": "国立国会図書館「近代日本人の肖像」北原白秋",
+     "unverified": false,
+     "note": "1918年に童謡部門を担当。終了の記載なし"
+    },
+    {
+     "name": "芥川龍之介",
+     "in_list": true,
+     "role": "常連",
+     "from": "1918-07",
+     "to": "1921-01",
+     "url": "https://kotobank.jp/word/赤い鳥-24233",
+     "source_title": "コトバンク「赤い鳥」ブリタニカ国際大百科事典 小項目事典・改訂新版 世界大百科事典・百科事典マイペディア／青空文庫「蜘蛛の糸」（図書カードNo.92）「アグニの神」（No.15）",
+     "unverified": false,
+     "note": "ブリタニカは芥川の『蜘蛛の糸』『杜子春』を、世界大百科・マイペディアは芥川を執筆者に挙げる。F-2 では『赤い鳥』に1918-07（蜘蛛の糸）から1921-01（アグニの神）まで6作。終わりは確認できた最後の掲載",
+     "audit": "2026-12-21 修正：unverified を外し、from・to を掲載作品の年月に"
+    },
+    {
+     "name": "鈴木三重吉",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1918-07",
+     "to": "1936-08",
+     "url": "https://kotobank.jp/word/赤い鳥-24233",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「赤い鳥」",
+     "unverified": false,
+     "note": ""
+    },
+    {
+     "name": "島崎藤村",
+     "in_list": true,
+     "role": "常連",
+     "from": "1918-07",
+     "to": null,
+     "url": "https://kotobank.jp/word/赤い鳥-24233",
+     "source_title": "コトバンク「赤い鳥」改訂新版 世界大百科事典・山川 日本史小辞典・旺文社日本史事典・百科事典マイペディア",
+     "unverified": true,
+     "note": "世界大百科「島崎藤村…ら当時，文壇で活躍していた人たちを執筆に動員」、旺文社「北原白秋・島崎藤村・小川未明らの寄稿を得て」。同人ではなく創刊時からの執筆者。寄稿の回数・期間は未確認",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "森鷗外",
+     "in_list": true,
+     "role": "常連",
+     "from": "1918-07",
+     "to": null,
+     "url": "https://kotobank.jp/word/赤い鳥-24233",
+     "source_title": "コトバンク「赤い鳥」百科事典マイペディア・ブリタニカ国際大百科事典 小項目事典",
+     "unverified": true,
+     "note": "マイペディア「執筆者に森鴎外，島崎藤村，芥川龍之介らを得」、ブリタニカ「森鴎外，島崎藤村，芥川龍之介らの支持を受けた」。創刊時の賛同者。寄稿の回数・期間は未確認",
+     "audit": "2026-12-21 追加"
+    }
+   ]
+  },
+  {
+   "group": "『地上巡礼』『ARS』（白秋主宰）",
+   "kind": "同人誌",
+   "from": "1914",
+   "to": "1915",
+   "url": "https://kotobank.jp/word/北原白秋-16169",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「北原白秋」",
+   "note": "白秋が創刊した雑誌。犀星・朔太郎・山村暮鳥・大手拓次が活躍（ニッポニカ）。刊行年月はニッポニカの文脈（1914年前後）からで、出典の明記なし／監査：『地上巡禮』創刊号は1914年巡禮詩社（NDLサーチ https://ndlsearch.ndl.go.jp/books/R100000001-I43111128024547 ）、『ARS』は1915年創刊（マイペディア「北原白秋」）。",
+   "members": [
+    {
+     "name": "北原白秋",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1914",
+     "to": "1915",
+     "url": "https://kotobank.jp/word/北原白秋-16169",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「北原白秋」",
+     "unverified": false,
+     "note": "創刊の年月は未確認／監査：ニッポニカ「北原白秋」に「白秋が創刊した雑誌『地上巡礼』や『ARS(アルス)』では室生犀星、萩原朔太郎、山村暮鳥、大手拓次らが活躍した」。年は2誌の刊行年（1914・1915）で、個人の初出年月は未確認",
+     "audit": "2026-12-21 修正：unverified を外し、to を1915に"
+    },
+    {
+     "name": "室生犀星",
+     "in_list": true,
+     "role": "常連",
+     "from": "1914",
+     "to": "1915",
+     "url": "https://kotobank.jp/word/北原白秋-16169",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「北原白秋」",
+     "unverified": false,
+     "note": "活躍した詩人として名がある。期間は未確認／監査：ニッポニカ「北原白秋」に「白秋が創刊した雑誌『地上巡礼』や『ARS(アルス)』では室生犀星、萩原朔太郎、山村暮鳥、大手拓次らが活躍した」。年は2誌の刊行年（1914・1915）で、個人の初出年月は未確認",
+     "audit": "2026-12-21 修正：unverified を外し、to を1915に"
+    },
+    {
+     "name": "萩原朔太郎",
+     "in_list": true,
+     "role": "常連",
+     "from": "1914",
+     "to": "1915",
+     "url": "https://kotobank.jp/word/北原白秋-16169",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「北原白秋」",
+     "unverified": false,
+     "note": "活躍した詩人として名がある。期間は未確認／監査：ニッポニカ「北原白秋」に「白秋が創刊した雑誌『地上巡礼』や『ARS(アルス)』では室生犀星、萩原朔太郎、山村暮鳥、大手拓次らが活躍した」。年は2誌の刊行年（1914・1915）で、個人の初出年月は未確認",
+     "audit": "2026-12-21 修正：unverified を外し、to を1915に"
+    }
+   ],
+   "audit": "2026-12-21 修正：to を1915に、note"
+  },
+  {
+   "group": "『四季』（第2次）",
+   "kind": "同人誌",
+   "from": "1934-10",
+   "to": "1944-06",
+   "url": "https://kotobank.jp/word/四季-72528",
+   "source_title": "コトバンク「四季」精選版 日本国語大辞典・日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典・ブリタニカ国際大百科事典 小項目事典",
+   "note": "精選版「第二次は、月刊。同九年一〇月から同一九年六月まで発刊…三好達治・丸山薫・堀辰雄編集」",
+   "members": [
+    {
+     "name": "萩原朔太郎",
+     "in_list": true,
+     "role": "同人",
+     "from": "1935",
+     "to": "1942-05-11",
+     "url": "https://kotobank.jp/word/四季-72528",
+     "source_title": "コトバンク「四季」日本大百科全書(ニッポニカ)・百科事典マイペディア／コトバンク「萩原朔太郎」ブリタニカ国際大百科事典 小項目事典",
+     "unverified": false,
+     "note": "ニッポニカ・マイペディアが同人に挙げる。ブリタニカ「『氷島』(34)発表の翌年『四季』の指導的存在に迎えられ」で開始は1935年。終わりは朔太郎の没日（関係の終わりの記載なし）。F-2 に1934-12の掲載もある",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "室生犀星",
+     "in_list": true,
+     "role": "同人",
+     "from": null,
+     "to": "1944-06",
+     "url": "https://kotobank.jp/word/四季-72528",
+     "source_title": "コトバンク「四季」改訂新版 世界大百科事典・精選版 日本国語大辞典・デジタル大辞泉",
+     "unverified": true,
+     "note": "世界大百科「のち萩原朔太郎，室生犀星のほか…参加」、精選版「萩原朔太郎・室生犀星・中原中也ら…が参加執筆」。事典の語は「参加」で、参加の年は未確認。終わりは誌の終刊",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "堀辰雄",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1934-10",
+     "to": "1944-06",
+     "url": "https://kotobank.jp/word/四季-72528",
+     "source_title": "コトバンク「四季」精選版 日本国語大辞典",
+     "unverified": false,
+     "note": "三好達治・丸山薫と編集",
+     "audit": "2026-12-21 追加"
+    }
+   ],
+   "audit": "2026-12-21 追加"
+  },
+  {
+   "group": "詩話会",
+   "kind": "会",
+   "from": "1917-11",
+   "to": "1926-10",
+   "url": "https://kotobank.jp/word/詩話会-1342655",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「詩話会」",
+   "note": "ニッポニカ「1917年（大正6）11月から26年10月まで続いた」。機関誌『日本詩人』（1921-10〜1926-11）",
+   "members": [
+    {
+     "name": "萩原朔太郎",
+     "in_list": true,
+     "role": "会員",
+     "from": "1917-11",
+     "to": "1926-10",
+     "url": "https://kotobank.jp/word/詩話会-1342655",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「詩話会」「日本詩人」",
+     "unverified": false,
+     "note": "ニッポニカ「詩話会」は『感情』（萩原朔太郎、室生犀星発行）などに属する詩人たちが参加したとし、ニッポニカ「日本詩人」は機関誌の編集担当者に朔太郎を挙げる。終わりは会の終わり",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "室生犀星",
+     "in_list": true,
+     "role": "会員",
+     "from": "1917-11",
+     "to": null,
+     "url": "https://kotobank.jp/word/詩話会-1342655",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「詩話会」",
+     "unverified": false,
+     "note": "『感情』に属する詩人として結成時に参加（ニッポニカ）。終了の記載なし",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "北原白秋",
+     "in_list": true,
+     "role": "会員",
+     "from": null,
+     "to": "1921-03",
+     "url": "https://kotobank.jp/word/詩話会-1342655",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「詩話会」／コトバンク 改訂新版 世界大百科事典「日本詩人」",
+     "unverified": true,
+     "note": "1921年3月に三木露風・日夏耿之介らと脱退（世界大百科「日本詩人」、ニッポニカ「詩話会」は21年）。入会の年月は出典に記載なし",
+     "audit": "2026-12-21 追加"
+    }
+   ],
+   "audit": "2026-12-21 追加"
+  },
+  {
+   "group": "『めさまし草』",
+   "kind": "同人誌",
+   "from": "1896-01",
+   "to": "1902-02",
+   "url": "https://kotobank.jp/word/めさまし草-141306",
+   "source_title": "コトバンク「めさまし草」改訂新版 世界大百科事典・ブリタニカ国際大百科事典 小項目事典",
+   "note": "『しがらみ草紙』の後身。鷗外の小倉転任で終刊",
+   "members": [
+    {
+     "name": "森鷗外",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1896-01",
+     "to": "1902-02",
+     "url": "https://kotobank.jp/word/めさまし草-141306",
+     "source_title": "コトバンク「めさまし草」ブリタニカ国際大百科事典 小項目事典・改訂新版 世界大百科事典",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "尾崎紅葉",
+     "in_list": true,
+     "role": "常連",
+     "from": null,
+     "to": null,
+     "url": "https://kotobank.jp/word/めさまし草-141306",
+     "source_title": "コトバンク「めさまし草」改訂新版 世界大百科事典・ブリタニカ国際大百科事典 小項目事典",
+     "unverified": true,
+     "note": "世界大百科「三人冗語」に「依田学海，饗庭篁村，尾崎紅葉が加わった〈雲中語〉」、ブリタニカは紅葉を集まった一流の文学者に挙げる。合評への参加の期間は未確認",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "正岡子規",
+     "in_list": true,
+     "role": "常連",
+     "from": null,
+     "to": null,
+     "url": "https://kotobank.jp/word/めさまし草-141306",
+     "source_title": "コトバンク「めさまし草」改訂新版 世界大百科事典",
+     "unverified": true,
+     "note": "世界大百科「竹柏園系の短歌，正岡子規一門の俳句…など韻文にも力を傾け」。子規一門の俳句欄があったことのみで、期間は未確認",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "幸田露伴",
+     "in_list": false,
+     "role": "常連",
+     "from": "1896-03",
+     "to": null,
+     "url": "https://kotobank.jp/word/めさまし草-141306",
+     "source_title": "コトバンク「めさまし草」改訂新版 世界大百科事典",
+     "unverified": false,
+     "note": "「三人冗語」（第3〜7号、1896年3月〜7月）の合評者",
+     "audit": "2026-12-21 追加"
+    }
+   ],
+   "audit": "2026-12-21 追加"
+  },
+  {
+   "group": "『帝国文学』（帝国文学会）",
+   "kind": "同人誌",
+   "from": "1895-01",
+   "to": "1920-01",
+   "url": "https://kotobank.jp/word/帝国文学-100043",
+   "source_title": "コトバンク「帝国文学」改訂新版 世界大百科事典・ブリタニカ国際大百科事典 小項目事典",
+   "note": "東京帝国大学文科の帝国文学会の機関誌",
+   "members": [
+    {
+     "name": "芥川龍之介",
+     "in_list": true,
+     "role": "同人",
+     "from": "1915-04",
+     "to": "1917-10",
+     "url": "https://kotobank.jp/word/帝国文学-100043",
+     "source_title": "コトバンク「帝国文学」ブリタニカ国際大百科事典 小項目事典・百科事典マイペディア／青空文庫「ひょっとこ」（No.54）「女体」（No.114）",
+     "unverified": false,
+     "note": "ブリタニカ「…久米正雄，芥川龍之介らが漸次参加していった」。期間は F-2 で確かめた掲載（1915-04『ひょっとこ』、1915-11『羅生門』、1917-10『女体』）の範囲",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "夏目漱石",
+     "in_list": true,
+     "role": "常連",
+     "from": "1905-01",
+     "to": null,
+     "url": "https://kotobank.jp/word/帝国文学-100043",
+     "source_title": "コトバンク「帝国文学」日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典・精選版 日本国語大辞典",
+     "unverified": true,
+     "note": "ニッポニカ「夏目漱石『倫敦塔』その他の小説」、精選版は執筆者に漱石を挙げる。『倫敦塔』は1905-01（F-1）。2作目以降の年月は未確認",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "森鷗外",
+     "in_list": true,
+     "role": "常連",
+     "from": null,
+     "to": null,
+     "url": "https://kotobank.jp/word/帝国文学-100043",
+     "source_title": "コトバンク「帝国文学」改訂新版 世界大百科事典・日本大百科全書(ニッポニカ)・精選版 日本国語大辞典",
+     "unverified": true,
+     "note": "世界大百科は鷗外『北条霞亭』を、ニッポニカは末期（復刊〜終刊）の『観潮楼閑話』を挙げる。年月は未確認",
+     "audit": "2026-12-21 追加"
+    }
+   ],
+   "audit": "2026-12-21 追加"
+  },
+  {
+   "group": "『早稲田文学』（第2次）",
+   "kind": "同人誌",
+   "from": "1906-01",
+   "to": "1927-12",
+   "url": "https://kotobank.jp/word/早稲田文学-154113",
+   "source_title": "コトバンク「早稲田文学」ブリタニカ国際大百科事典 小項目事典",
+   "note": "ブリタニカ「第2次 (1906.1.～27.12.全 263冊)」。島村抱月が主宰し自然主義文学運動の拠点",
+   "members": [
+    {
+     "name": "田山花袋",
+     "in_list": true,
+     "role": "常連",
+     "from": null,
+     "to": null,
+     "url": "https://kotobank.jp/word/早稲田文学-154113",
+     "source_title": "コトバンク「早稲田文学」精選版 日本国語大辞典・ブリタニカ国際大百科事典 小項目事典・日本大百科全書(ニッポニカ)",
+     "unverified": true,
+     "note": "精選版「外部から田山花袋・岩野泡鳴・島崎藤村・徳田秋声らの参加を得て自然主義の牙城となった」。同人ではなく外部からの参加。F-1 に『一兵卒』（1908-01）。期間は未確認",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "島崎藤村",
+     "in_list": true,
+     "role": "常連",
+     "from": null,
+     "to": null,
+     "url": "https://kotobank.jp/word/早稲田文学-154113",
+     "source_title": "コトバンク「早稲田文学」精選版 日本国語大辞典",
+     "unverified": true,
+     "note": "精選版の「外部から…島崎藤村…の参加」のみ。期間は未確認",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "島村抱月",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1906-01",
+     "to": null,
+     "url": "https://kotobank.jp/word/早稲田文学-154113",
+     "source_title": "コトバンク「早稲田文学」ブリタニカ国際大百科事典 小項目事典",
+     "unverified": false,
+     "note": "終了の記載なし",
+     "audit": "2026-12-21 追加"
+    }
+   ],
+   "audit": "2026-12-21 追加"
+  },
+  {
+   "group": "『文章世界』",
+   "kind": "同人誌",
+   "from": "1906-03",
+   "to": "1920-12",
+   "url": "https://kotobank.jp/word/文章世界-128528",
+   "source_title": "コトバンク「文章世界」改訂新版 世界大百科事典・百科事典マイペディア",
+   "note": "博文館発行の投書雑誌。のち自然主義の拠点。同人誌ではなく商業誌で、kind は既存の区分に合わせた",
+   "members": [
+    {
+     "name": "田山花袋",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1906-03",
+     "to": null,
+     "url": "https://kotobank.jp/word/文章世界-128528",
+     "source_title": "コトバンク「文章世界」ブリタニカ国際大百科事典 小項目事典・改訂新版 世界大百科事典／国立国会図書館「近代日本人の肖像」田山花袋（https://www.ndl.go.jp/portrait/datas/6059/ ）",
+     "unverified": false,
+     "note": "ブリタニカ「創刊号から田山花袋が編集にあたり」、NDL「39年(1906)『文章世界』の主筆となり」。主筆を退いた年の記載なし（NDL は1912年に博文館退社とする）。終了の記載なし",
+     "audit": "2026-12-21 追加"
+    }
+   ],
+   "audit": "2026-12-21 追加"
+  },
+  {
+   "group": "『驢馬』",
+   "kind": "同人誌",
+   "from": "1926-04",
+   "to": "1928-05",
+   "url": "https://kotobank.jp/word/驢馬-663858",
+   "source_title": "コトバンク「驢馬」日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典・百科事典マイペディア",
+   "note": "室生犀星のもとに集まった中野重治・堀辰雄らの同人誌",
+   "members": [
+    {
+     "name": "室生犀星",
+     "in_list": true,
+     "role": "常連",
+     "from": null,
+     "to": null,
+     "url": "https://kotobank.jp/word/驢馬-663858",
+     "source_title": "コトバンク「驢馬」百科事典マイペディア・改訂新版 世界大百科事典",
+     "unverified": true,
+     "note": "マイペディア「室生犀星のもとに集まった…」、世界大百科「そのほか犀星，芥川竜之介ら多数が寄稿」。同人ではなく指導者格・寄稿者。期間は未確認",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "芥川龍之介",
+     "in_list": true,
+     "role": "常連",
+     "from": "1926-05",
+     "to": "1927-02",
+     "url": "https://kotobank.jp/word/驢馬-663858",
+     "source_title": "コトバンク「驢馬」日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典／青空文庫「横須賀小景」（No.1135）「僕は」（No.2368）",
+     "unverified": false,
+     "note": "ニッポニカ「犀星を介して芥川、萩原朔太郎、佐藤春夫ほかも寄稿」。期間は F-2 の2作の掲載年月",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "中野重治",
+     "in_list": false,
+     "role": "同人",
+     "from": "1926-04",
+     "to": "1928-05",
+     "url": "https://kotobank.jp/word/驢馬-663858",
+     "source_title": "コトバンク「驢馬」日本大百科全書(ニッポニカ)",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "堀辰雄",
+     "in_list": false,
+     "role": "同人",
+     "from": "1926-04",
+     "to": "1928-05",
+     "url": "https://kotobank.jp/word/驢馬-663858",
+     "source_title": "コトバンク「驢馬」日本大百科全書(ニッポニカ)",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-21 追加"
+    }
+   ],
+   "audit": "2026-12-21 追加"
+  },
+  {
+   "group": "『屋上庭園』",
+   "kind": "同人誌",
+   "from": "1909-10",
+   "to": "1910-02",
+   "url": "https://kotobank.jp/word/屋上庭園-39986",
+   "source_title": "コトバンク「屋上庭園」日本大百科全書(ニッポニカ)・精選版 日本国語大辞典",
+   "note": "全2冊。第2号の白秋の詩で発禁、廃刊",
+   "members": [
+    {
+     "name": "北原白秋",
+     "in_list": true,
+     "role": "同人",
+     "from": "1909-10",
+     "to": "1910-02",
+     "url": "https://kotobank.jp/word/屋上庭園-39986",
+     "source_title": "コトバンク「屋上庭園」日本大百科全書(ニッポニカ)・精選版 日本国語大辞典・デジタル大辞泉",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "永井荷風",
+     "in_list": true,
+     "role": "常連",
+     "from": null,
+     "to": null,
+     "url": "https://kotobank.jp/word/屋上庭園-39986",
+     "source_title": "コトバンク「屋上庭園」日本大百科全書(ニッポニカ)",
+     "unverified": true,
+     "note": "ニッポニカ「永井荷風、蒲原有明らも寄稿した」。全2冊のうち何号に寄稿したかは未確認（1回のみの可能性あり）",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "木下杢太郎",
+     "in_list": false,
+     "role": "同人",
+     "from": "1909-10",
+     "to": "1910-02",
+     "url": "https://kotobank.jp/word/屋上庭園-39986",
+     "source_title": "コトバンク「屋上庭園」日本大百科全書(ニッポニカ)",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-21 追加"
+    }
+   ],
+   "audit": "2026-12-21 追加"
+  },
+  {
+   "group": "民友社",
+   "kind": "結社",
+   "from": "1887",
+   "to": null,
+   "url": "https://kotobank.jp/word/民友社-140183",
+   "source_title": "コトバンク「民友社」日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典",
+   "note": "徳富蘇峰が1887年に創立した思想結社・出版社（世界大百科）。勤務先としては D の国民新聞社と重なる",
+   "members": [
+    {
+     "name": "国木田独歩",
+     "in_list": true,
+     "role": "同人",
+     "from": "1894",
+     "to": null,
+     "url": "https://kotobank.jp/word/民友社-140183",
+     "source_title": "コトバンク「民友社」日本大百科全書(ニッポニカ)・百科事典マイペディア／コトバンク「国木田独歩」20世紀日本人名事典",
+     "unverified": false,
+     "note": "ニッポニカ「蘇峰のもとに集まった同人には…遅れて国木田独歩が加わった」。20世紀日本人名事典「27年上京し、民友社に入社」。終了の記載なし",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "徳富蘇峰",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1887",
+     "to": null,
+     "url": "https://kotobank.jp/word/民友社-140183",
+     "source_title": "コトバンク「民友社」改訂新版 世界大百科事典",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-21 追加"
+    }
+   ],
+   "audit": "2026-12-21 追加"
+  },
+  {
+   "group": "『銅鑼』",
+   "kind": "同人誌",
+   "from": "1925-04",
+   "to": "1928-06",
+   "url": "https://kotobank.jp/word/銅鑼-106090",
+   "source_title": "コトバンク「銅鑼」改訂新版 世界大百科事典・デジタル大辞泉",
+   "note": "草野心平が広州で創刊",
+   "members": [
+    {
+     "name": "宮沢賢治",
+     "in_list": true,
+     "role": "同人",
+     "from": null,
+     "to": "1928-06",
+     "url": "https://kotobank.jp/word/銅鑼-106090",
+     "source_title": "コトバンク「銅鑼」改訂新版 世界大百科事典・デジタル大辞泉",
+     "unverified": true,
+     "note": "世界大百科がおもな同人に宮沢賢治を挙げ、大辞泉は「宮沢賢治・八木重吉らの作品を紹介」。参加の年月は未確認。終わりは誌の終刊",
+     "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "草野心平",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1925-04",
+     "to": "1928-06",
+     "url": "https://kotobank.jp/word/銅鑼-106090",
+     "source_title": "コトバンク「銅鑼」改訂新版 世界大百科事典",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-21 追加"
+    }
+   ],
+   "audit": "2026-12-21 追加"
+  },
+  {
+   "group": "『細胞文芸』",
+   "kind": "同人誌",
+   "from": "1928",
+   "to": null,
+   "url": "https://www.plib.pref.aomori.lg.jp/bungakukan/uploads/5dbd01775f931.docx",
+   "source_title": "青森県近代文学館「太宰治（だざい・おさむ）☆常設展示作家」",
+   "note": "弘前高校時代に太宰が主宰。井伏鱒二が第4号（昭和3）に寄稿",
+   "members": [
+    {
+     "name": "太宰治",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1928",
+     "to": null,
+     "url": "https://www.plib.pref.aomori.lg.jp/bungakukan/uploads/5dbd01775f931.docx",
+     "source_title": "青森県近代文学館「太宰治（だざい・おさむ）☆常設展示作家」",
+     "unverified": false,
+     "note": "「創作面では『細胞文芸』の主宰」。年は第4号（昭和3）の記述による。終了の記載なし。ニッポニカ「太宰治」にも「中学時代から同人雑誌を刊行」",
+     "audit": "2026-12-21 追加"
+    }
+   ],
+   "audit": "2026-12-21 追加"
+  },
+  {
+   "group": "『蜃気楼』",
+   "kind": "同人誌",
+   "from": "1925-11",
+   "to": null,
+   "url": "https://www.plib.pref.aomori.lg.jp/bungakukan/uploads/5dbd01775f931.docx",
+   "source_title": "青森県近代文学館「太宰治（だざい・おさむ）☆常設展示作家」",
+   "note": "青森中学時代に太宰が編集発行",
+   "members": [
+    {
+     "name": "太宰治",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1925-11",
+     "to": null,
+     "url": "https://www.plib.pref.aomori.lg.jp/bungakukan/uploads/5dbd01775f931.docx",
+     "source_title": "青森県近代文学館「太宰治（だざい・おさむ）☆常設展示作家」",
+     "unverified": false,
+     "note": "「８月同人雑誌『星座』に参加、11月『蜃気楼』を編集発行、翌15年『青んぼ』創刊」。終了の記載なし",
+     "audit": "2026-12-21 追加"
+    }
+   ],
+   "audit": "2026-12-21 追加"
+  },
+  {
+   "group": "『クラルテ』",
+   "kind": "同人誌",
+   "from": "1924-04",
+   "to": "1926-03",
+   "url": "https://barrel.repo.nii.ac.jp/record/1576/files/RLA_89_51-87.pdf",
+   "source_title": "倉田稔「小林多喜二と拓銀就職」小樽商科大学『人文研究』第89輯／市立小樽文学館「小林多喜二資料（令和５年３月）」https://www.city.otaru.lg.jp/docs/2020093000181/file_contents/takiji202303.pdf",
+   "note": "小樽の同人誌。1924年（大正13）4月に第1集、1924年に第1〜3輯、1925年に第4輯、1926年に第5輯で終刊（倉田稔、嶋田正策の回想による）。小樽文学館の目録「1924年4月クラルテ社。小林多喜二が北海道拓殖銀行に勤めはじめた月に創刊した同人誌」「1926年3月までに５冊発行された」。題はバルビュスの小説から多喜二が付けた。ニッポニカ・20世紀日本人名事典も多喜二の創刊と書く。19人のうち他の同人はいない（同人：蒔田栄一・嶋田正策・片岡亮一・斎藤次郎・新宮正辰・戸塚新太郎・平沢哲夫・宇野長作、第2集から武田逞。手塚英孝『小林多喜二』中国語訳 第5章）",
+   "audit": "2026-12-22 人物追加：小林多喜二",
+   "members": [
+    {
+     "name": "小林多喜二",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1924-04",
+     "to": "1926-03",
+     "url": "https://barrel.repo.nii.ac.jp/record/1576/files/RLA_89_51-87.pdf",
+     "source_title": "倉田稔「小林多喜二と拓銀就職」小樽商科大学『人文研究』第89輯／コトバンク「小林多喜二」 日本大百科全書(ニッポニカ)・20世紀日本人名事典",
+     "unverified": false,
+     "note": "倉田「多喜二が主宰した」。終わりは終刊（1926年3月までに第5輯、小樽文学館の目録）",
+     "audit": "2026-12-22 人物追加：小林多喜二"
+    }
+   ]
+  },
+  {
+   "group": "労農芸術家連盟（労芸）",
+   "kind": "会",
+   "from": "1927-06",
+   "to": "1932-05",
+   "url": "https://kotobank.jp/word/%E5%8A%B4%E8%BE%B2%E8%8A%B8%E8%A1%93%E5%AE%B6%E9%80%A3%E7%9B%9F",
+   "source_title": "コトバンク 世界大百科事典（旧版）「労農芸術家連盟」（プロレタリア音楽・文芸戦線の項）",
+   "note": "1927年6月に日本プロレタリア芸術連盟から分裂、1932年5月解散。機関誌『文芸戦線』。1927年11月に分裂して前衛芸術家同盟（前芸）ができる",
+   "audit": "2026-12-22 人物追加：小林多喜二",
+   "members": [
+    {
+     "name": "小林多喜二",
+     "in_list": true,
+     "role": "会員",
+     "from": "1927-08",
+     "to": "1927-11",
+     "url": "https://kotobank.jp/word/%E5%B0%8F%E6%9E%97%E5%A4%9A%E5%96%9C%E4%BA%8C-65803",
+     "source_title": "コトバンク「小林多喜二」 日本大百科全書(ニッポニカ)「1927年（昭和2）労農芸術家連盟（分裂後は前衛芸術家同盟）に加入」",
+     "unverified": false,
+     "note": "加入の月（8月）は手塚英孝『小林多喜二』中国語訳 第7章（https://www.marxists.org/chinese/reference-books/xiaolin-bio/07.htm）。終わりは労芸の分裂（1927年11月）で前衛芸術家同盟へ移ったため（ニッポニカの「分裂後は前衛芸術家同盟」、手塚 第7・8章）。",
+     "audit": "2026-12-22 人物追加：小林多喜二"
+    }
+   ]
+  },
+  {
+   "group": "前衛芸術家同盟（前芸）",
+   "kind": "会",
+   "from": "1927-11",
+   "to": "1928-03",
+   "url": "https://kotobank.jp/word/%E5%B0%8F%E6%9E%97%E5%A4%9A%E5%96%9C%E4%BA%8C-65803",
+   "source_title": "コトバンク「小林多喜二」 日本大百科全書(ニッポニカ)",
+   "note": "労芸から1927年11月に分裂。1928年3月にプロ芸と合同して全日本無産者芸術連盟（ナップ）となる（コトバンク「ナップ」世界大百科事典（旧版）「1928年3月。プロレタリア芸術連盟と前衛芸術家同盟が合同」）",
+   "audit": "2026-12-22 人物追加：小林多喜二",
+   "members": [
+    {
+     "name": "小林多喜二",
+     "in_list": true,
+     "role": "会員",
+     "from": "1927-11",
+     "to": "1928-03",
+     "url": "https://kotobank.jp/word/%E5%B0%8F%E6%9E%97%E5%A4%9A%E5%96%9C%E4%BA%8C-65803",
+     "source_title": "コトバンク「小林多喜二」 日本大百科全書(ニッポニカ)／手塚英孝『小林多喜二』（新日本出版社、1963年改訂版）の中国語訳『小林多喜二传』（卞立强訳、1983年）marxists.org 掲載 第8章",
+     "unverified": false,
+     "note": "1928年1〜2月の総選挙で多喜二は前芸を代表して山本懸蔵の選挙運動に加わった（手塚 第8章、https://www.marxists.org/chinese/reference-books/xiaolin-bio/08.htm）。終わりはナップへの合同",
+     "audit": "2026-12-22 人物追加：小林多喜二"
+    }
+   ]
+  },
+  {
+   "group": "全日本無産者芸術連盟・全日本無産者芸術団体協議会（ナップ）",
+   "kind": "会",
+   "from": "1928-03-25",
+   "to": "1931-11",
+   "url": "https://kotobank.jp/word/%E3%81%AA%E3%81%A4%E3%81%B7-3161932",
+   "source_title": "コトバンク「ナップ」（ブリタニカ国際大百科事典 小項目事典：1928年3月25日結成、改訂新版 世界大百科事典：1928年12月改組、1931年11月コップに発展解消）",
+   "note": "1928年12月に全日本無産者芸術団体協議会に改組（ニッポニカは1929年）。機関誌『戦旗』（1928年5月〜1931年12月）、続いて『ナップ』（1930年9月〜1931年11月）",
+   "audit": "2026-12-22 人物追加：小林多喜二",
+   "members": [
+    {
+     "name": "小林多喜二",
+     "in_list": true,
+     "role": "会員",
+     "from": "1928-03",
+     "to": "1931-11",
+     "url": "https://kotobank.jp/word/%E5%B0%8F%E6%9E%97%E5%A4%9A%E5%96%9C%E4%BA%8C-65803",
+     "source_title": "コトバンク「小林多喜二」 改訂新版 世界大百科事典（ナップ成立と《戦旗》への発表）／手塚英孝『小林多喜二』（新日本出版社、1963年改訂版）の中国語訳『小林多喜二传』（卞立强訳、1983年）marxists.org 掲載 第8章",
+     "unverified": false,
+     "note": "小樽支部の書記として『戦旗』を配った（手塚 第8章、https://www.marxists.org/chinese/reference-books/xiaolin-bio/08.htm）。加入の月は手塚による（小樽支部はナップ成立後に結成。4月28日の成立大会に祝電）。終わりはナップのコップへの発展解消（1931年11月）",
+     "audit": "2026-12-22 人物追加：小林多喜二"
+    }
+   ]
+  },
+  {
+   "group": "『戦旗』（戦旗社）",
+   "kind": "同人誌",
+   "from": "1928-05",
+   "to": "1931-12",
+   "url": "https://kotobank.jp/word/%E6%88%A6%E6%97%97-88076",
+   "source_title": "コトバンク「戦旗」（デジタル大辞泉・改訂新版 世界大百科事典・日本大百科全書(ニッポニカ)ほか）",
+   "note": "ナップの機関誌。1928年5月創刊、1931年12月廃刊（全41冊、ニッポニカは43冊）。",
+   "audit": "2026-12-22 人物追加：小林多喜二",
+   "members": [
+    {
+     "name": "小林多喜二",
+     "in_list": true,
+     "role": "同人",
+     "from": "1928-11",
+     "to": "1931-09",
+     "url": "https://www.aozora.gr.jp/cards/000156/card49394.html",
+     "source_title": "青空文庫 図書カード「一九二八年三月十五日」初出欄／コトバンク「戦旗」（各事典が小林多喜二を主要な執筆者に挙げる）／市立小樽文学館「小林多喜二資料（令和５年３月）」（『戦旗』1928年11・12月号、1929年5・6・12月号）",
+     "unverified": false,
+     "note": "ナップの会員としての寄稿（複数回）。from は『一九二八年三月十五日』（1928年11月号）、to は青空文庫で確かめた最後の掲載『争われない事実』（1931年9月号）。終わりは廃刊（1931-12）とも読めるが、掲載で確かめた範囲を書く",
+     "audit": "2026-12-22 人物追加：小林多喜二"
+    }
+   ]
+  },
+  {
+   "group": "日本プロレタリア作家同盟（作家同盟・ナルプ）",
+   "kind": "会",
+   "from": "1929-02",
+   "to": "1934-02",
+   "url": "https://kotobank.jp/word/%E6%97%A5%E6%9C%AC%E3%81%B7%E3%82%8D%E3%82%8C%E3%81%9F%E3%82%8A%E3%81%82%E4%BD%9C%E5%AE%B6%E5%90%8C%E7%9B%9F-3162434",
+   "source_title": "コトバンク「日本プロレタリア作家同盟」日本大百科全書(ニッポニカ)（1929年2月創立、1934年2月解散）",
+   "note": "世界大百科事典は1928年12月結成・1934年3月解散、ブリタニカは1928年成立・1929年再組織と書き、食い違う。機関誌『ナップ』、のち『プロレタリア文学』（1932.1〜1933.10）",
+   "audit": "2026-12-22 人物追加：小林多喜二",
+   "members": [
+    {
+     "name": "小林多喜二",
+     "in_list": true,
+     "role": "書記長",
+     "from": "1929-02-10",
+     "to": "1933-02-20",
+     "url": "https://kotobank.jp/word/%E6%97%A5%E6%9C%AC%E3%81%B7%E3%82%8D%E3%82%8C%E3%81%9F%E3%82%8A%E3%81%82%E4%BD%9C%E5%AE%B6%E5%90%8C%E7%9B%9F-3162434",
+     "source_title": "コトバンク「日本プロレタリア作家同盟」（ニッポニカ・世界大百科事典・精選版・ブリタニカが小林多喜二を挙げる）／コトバンク「小林多喜二」（ブリタニカ・20世紀日本人名事典・ニッポニカ：書記長）",
+     "unverified": false,
+     "note": "創立大会（1929年2月10日、浅草・信愛会館）で中央委員に選ばれ、1931年7月11日の第1回中央委員会で書記長（手塚英孝『小林多喜二』中国語訳 第9章・第11章、https://www.marxists.org/chinese/reference-books/xiaolin-bio/09.htm・11.htm）。書記長の時期は事典で食い違う：ブリタニカは1930年入獄の文脈、20世紀日本人名事典は「6年保釈後」（1931年）。to は没日（1933年2月20日、各事典）",
+     "audit": "2026-12-22 人物追加：小林多喜二",
+     "roles": [
+      {
+       "role": "中央委員",
+       "from": "1929-02-10"
+      },
+      {
+       "role": "書記長",
+       "from": "1931-07-11"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "日本プロレタリア文化連盟（コップ）",
+   "kind": "会",
+   "from": "1931-11",
+   "to": "1934",
+   "url": "https://kotobank.jp/word/%E5%B0%8F%E6%9E%97%E5%A4%9A%E5%96%9C%E4%BA%8C-65803",
+   "source_title": "コトバンク「小林多喜二」 日本大百科全書(ニッポニカ)・百科事典マイペディア",
+   "note": "ナップが1931年11月に発展解消してできた（コトバンク「ナップ」改訂新版 世界大百科事典）。1934年に弾圧で壊滅（コトバンク「全日本無産者芸術連盟」旺文社日本史事典）",
+   "audit": "2026-12-22 人物追加：小林多喜二",
+   "members": [
+    {
+     "name": "小林多喜二",
+     "in_list": true,
+     "role": "会員",
+     "from": "1931-11",
+     "to": "1933-02-20",
+     "url": "https://kotobank.jp/word/%E5%B0%8F%E6%9E%97%E5%A4%9A%E5%96%9C%E4%BA%8C-65803",
+     "source_title": "コトバンク「小林多喜二」 ニッポニカ「日本プロレタリア文化連盟の結成に尽力」、マイペディア「コップなどで活動し」",
+     "unverified": false,
+     "note": "作家同盟を通じた加盟。文化連盟の成立は1931年10月末前後（手塚 第12章）。to は没日",
+     "audit": "2026-12-22 人物追加：小林多喜二"
+    }
+   ]
+  },
+  {
+   "group": "『白樺』",
+   "kind": "同人誌",
+   "from": "1910-04",
+   "to": "1923-08",
+   "url": "https://kotobank.jp/word/白樺-80784",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典・デジタル大辞泉「白樺」",
+   "note": "1923年8月号で終刊（関東大震災のため。ニッポニカ）。既存の A.json に項なし（19人で同人は志賀のみ）。",
+   "audit": "2026-12-22 人物追加：志賀直哉",
+   "members": [
+    {
+     "name": "志賀直哉",
+     "role": "同人",
+     "from": "1910-04",
+     "to": "1923-08",
+     "url": "https://kotobank.jp/word/白樺-80784",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「白樺」／デジタル大辞泉「白樺」（同人に志賀直哉を挙げる）／ニッポニカ「志賀直哉」年譜（1910年4月 武者小路らと同人雑誌『白樺』を創刊）",
+     "note": "終わりは終刊（1923年8月）。創刊の同人（回覧雑誌『望野』からの合流）",
+     "in_list": true,
+     "unverified": false,
+     "audit": "2026-12-22 人物追加：志賀直哉"
+    }
+   ]
+  },
+  {
+   "group": "回覧雑誌『暴矢』『望野』",
+   "kind": "同人誌",
+   "from": "1908",
+   "to": "1910-04",
+   "url": "https://kotobank.jp/word/白樺-80784",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典「白樺」",
+   "note": "学習院出身の武者小路実篤・志賀直哉・木下利玄・正親町公和らの回覧雑誌。『暴矢』を数号で『望野』と改名、末期は『白樺』と改題し、公刊『白樺』に合流（ニッポニカ）。開始は志賀の年譜（ニッポニカ「志賀直哉」：1908年 武者小路らと回覧雑誌を始め）。19人で属したのは志賀のみ。",
+   "audit": "2026-12-22 人物追加：志賀直哉",
+   "members": [
+    {
+     "name": "志賀直哉",
+     "role": "同人",
+     "from": "1908",
+     "to": "1910-04",
+     "url": "https://kotobank.jp/word/志賀直哉-18253",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「志賀直哉」（1908年武者小路らと回覧雑誌を始め）／20世紀日本人名事典（41年…回覧雑誌「望野」を始める）",
+     "note": "終わりは公刊『白樺』への合流（1910年4月）",
+     "in_list": true,
+     "unverified": false,
+     "audit": "2026-12-22 人物追加：志賀直哉"
+    }
+   ]
+  }
+ ],
+ "coverage": {
+  "坪内逍遥": "あり（早稲田文学・文芸協会。いずれも19人のうち他の人はいない）／監査：『早稲田文学』第1次・文芸協会のほか新しい結社はなし。没理想論争は C の担当",
+  "森鷗外": "あり（観潮楼歌会・スバル・三田文学で白秋・啄木・荷風と重なる。しがらみ草紙）／監査：『めさまし草』（紅葉・子規と重なる）、『帝国文学』（漱石・芥川と重なる）、『赤い鳥』（創刊時の執筆者、未確認つき）を追加",
+  "夏目漱石": "あり（ホトトギスで子規と重なる、木曜会で芥川と重なる）。松山の句会（松風会）への参加は出典で確かめられず入れていない／監査：『帝国文学』（倫敦塔ほか、芥川・鷗外と重なる）を追加。松風会は再調査でも確かめられず",
+  "正岡子規": "あり（根岸短歌会、ホトトギスで漱石と重なる）／監査：『めさまし草』（子規一門の俳句欄、未確認つき）を追加",
+  "尾崎紅葉": "あり（硯友社。19人のうち他の人はいない）／監査：『めさまし草』の合評〈雲中語〉と『しがらみ草紙』の執筆者として鷗外と重なる（いずれも期間未確認）。『しがらみ草紙』への紅葉の追加は執筆回数を確かめられず見送り",
+  "国木田独歩": "あり（龍土会で花袋・藤村と重なる）。民友社・国民新聞社は勤務先なのでDの担当とし入れていない／監査：民友社（同人、1894）と『文学界』の客員（精選版のみ、未確認つき）を追加",
+  "田山花袋": "あり（龍土会）。紅葉会（松浦萩坪の歌塾）は19人の他の人と重ならないため入れていない／監査：『文学界』同人（1894〜、藤村・一葉と重なる）、『早稲田文学』第2次（藤村と重なる、未確認つき）、『文章世界』主筆（1906〜）を追加",
+  "島崎藤村": "あり（文学界で一葉と重なる、龍土会は参加時期が未確認）／監査：龍土会の参加は事典本文で確認（期間は未確認）。『早稲田文学』第2次・『赤い鳥』を追加（未確認つき）",
+  "樋口一葉": "あり（文学界は客員格の常連、萩の舎）／監査：新しい結社はなし",
+  "永井荷風": "あり（三田文学）。パンの会とスバルは未確認／監査：『スバル』は協力者として確認（期間未確認）。『屋上庭園』（白秋と重なる、寄稿回数未確認）を追加",
+  "北原白秋": "あり（新詩社、観潮楼歌会、パンの会、スバル、朱欒、地上巡礼・ARS、赤い鳥）／監査：『三田文学』荷風主幹期の執筆者、『屋上庭園』、詩話会（1921脱退、朔太郎・犀星と重なる）を追加。地上巡礼・ARS の犀星・朔太郎は確認済みに",
+  "石川啄木": "あり（新詩社、観潮楼歌会、スバル）／監査：新しい結社はなし（新詩社・観潮楼歌会・スバル・パンの会）",
+  "萩原朔太郎": "あり（人魚詩社、感情で犀星と重なる）。朱欒は1回の掲載のみのため入れていない。日本浪曼派の同人であることは確かめられず入れていない／監査：『四季』第2次（1935〜、犀星と重なる）、詩話会（1917-11〜1926-10）、新詩社の社友（年未確認）を追加。地上巡礼・ARS を確認済みに。日本浪曼派の同人は事典の同人一覧に名がなく今回も追加しない。『驢馬』への寄稿は1回（F-2）のため入れない",
+  "菊池寛": "あり（第3次・第4次新思潮、文藝春秋で芥川と重なる）。木曜会は未確認／監査：木曜会は再調査でも未確認。『赤い鳥』に2作（F-2）あるが事典が執筆者に挙げていないため入れない。文芸家協会は職能団体で対象外とした",
+  "室生犀星": "あり（朱欒、人魚詩社、感情。スバル・地上巡礼は未確認）／監査：『四季』第2次（参加、年未確認）、詩話会、『驢馬』（指導者格）を追加。『スバル』は1912年の1回のみの可能性が高い（from を修正）",
+  "芥川龍之介": "あり（第3次・第4次新思潮、木曜会、文藝春秋。赤い鳥は未確認）／監査：『赤い鳥』（1918-07〜1921-01）を確認済みに。『帝国文学』（1915-04〜1917-10）、『驢馬』（1926-05〜1927-02）を追加",
+  "宮沢賢治": "あり（アザリア、羅須地人協会、国柱会。19人のうち他の人と重なる結社はない）。草野心平の『銅鑼』は同人だったことを確かめられず入れていない／監査：『銅鑼』の同人（世界大百科）を追加（参加年は未確認）。『歴程』は没後の遺作掲載のため入れない",
+  "太宰治": "あり（海豹、青い花、日本浪曼派。19人のうち他の人と重なる結社はない）／監査：『細胞文芸』（1928、主宰）、『蜃気楼』（1925-11、編集発行）を追加（青森県近代文学館）",
+  "三島由紀夫": "あり（楯の会、文芸文化は寄稿者として未確認）。学習院の同人誌『赤絵』は出典で確かめられず入れていない／監査：『文芸文化』は三島由紀夫文学館で1941年9〜12月の連載を確認（他の掲載は未確認）。鉢の木会は全集29巻に同題の文章があることのみで、会員・期間を出典で確かめられず追加しない",
+  "金田一京助": "あり（新詩社・『明星』 同人 1900〜、終了の記載なし）。盛岡中学校の生徒が作った回覧雑誌は岩手県立図書館の資料に誌名がなく入れない。ほかの結社・同人誌・会への所属は、コトバンクの各事典・国立国会図書館「近代日本人の肖像」・岩手県立図書館の資料に記述なし"
+ }
+}
