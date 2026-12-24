@@ -10,7 +10,7 @@
 
 ```mermaid
 flowchart LR
-  P["人物 22人<br>relations/people.txt"] --> R["居住地<br>bungo-residences-v2.json<br>v2/人物名.json"]
+  P["人物 22人<br>relations/people.txt"] --> R["居住地<br>bungo-residences-v2.json<br>v2/人物名.json（21人）"]
   P --> S["関係（セッションの定義）"]
   S --> A["A 結社・同人誌・会"]
   S --> B["B 師弟関係"]
@@ -23,7 +23,7 @@ flowchart LR
 
 | ファイル | 内容 | 件数 |
 |---|---|---:|
-| `bungo-residences-v2.json` | 22人の居住地・滞在（1859〜1971年）。人物ごとの元ファイルは `v2/` | 492件 |
+| `bungo-residences-v2.json` | 22人の居住地・滞在（1859〜1971年）。太宰治を除く21人の人物ごとの元ファイルは `v2/` にある。太宰治の16件は、第1版の居住データ（このリポジトリには含めていない）から統合したため人物別のファイルが無く、このファイルからのみ取得できる | 492件 |
 | `v2-additions/residence-fill-2026-12-22.json` | 住所が分からなかった期間を調べて埋めた記録（上のファイルには未統合） | 43件 |
 | `relations/A.json` | 結社・同人誌・会への所属 | 52の集まり・94件 |
 | `relations/B.json` | 師弟関係 | 27件 |
