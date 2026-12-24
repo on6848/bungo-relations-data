@@ -54,6 +54,8 @@ flowchart LR
 cd relations && python3 relations.py
 ```
 
+`relations/test_relations.py` は、形式の誤った日付（例「1907頃」）で検査が例外を出さず、不合格として記録し、その記録を図のデータから除くことを確かめる（`cd relations && python3 test_relations.py`）。
+
 人物を追加するときの調査の手順は `relations/ADD_PERSON.md` に書いた（手順書が参照する作業用のファイルと図のプログラムは、このリポジトリに含めていない）。
 
 ## 既知の課題
