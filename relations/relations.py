@@ -18,16 +18,19 @@ def yr(d, end=False):
     if len(p) == 2: return p[0] + (p[1] - (0 if end else 1)) / 12
     return p[0] + (p[1] - 1) / 12 + (p[2] - 1) / 365
 
+def dated(r):   # from・to が無いか、形式が正しい。形式の誤った日付は yr() に渡さない
+    return all(r.get(f) is None or DATE.match(str(r[f])) for f in ('from', 'to'))
+
 def check(k, where, r, names):
     for n in names:
         if n not in PEOPLE: errors.append(f'{k} {where}：一覧にない名前「{n}」（in_list: false が必要）')
     for f in ('from', 'to'):
         if r.get(f) is not None and not DATE.match(str(r[f])): errors.append(f'{k} {where}：{f} の形式「{r[f]}」')
-    if r.get('from') and r.get('to') and yr(r['to'], True) < yr(r['from']): errors.append(f'{k} {where}：to が from より前')
+    if dated(r) and r.get('from') and r.get('to') and yr(r['to'], True) < yr(r['from']): errors.append(f'{k} {where}：to が from より前')
     if not r.get('unverified') and not (r.get('url') or r.get('source_title')): errors.append(f'{k} {where}：出典なし')
 
-def usable(r):   # 図に使う条件：開始の日付があり、出典で確かめてある
-    return bool(r.get('from')) and not r.get('unverified') and bool(r.get('url') or r.get('source_title'))
+def usable(r):   # 図に使う条件：開始の日付があり、日付の形式が正しく、出典で確かめてある
+    return bool(r.get('from')) and dated(r) and not r.get('unverified') and bool(r.get('url') or r.get('source_title'))
 
 def load(k):
     f = f'{HERE}/{k}.json'
