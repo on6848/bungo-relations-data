@@ -36,8 +36,9 @@ flowchart LR
 <!-- ファイル：sources.py が書く -->
 | ファイル | 内容 | 件数 |
 |---|---|---:|
-| `bungo-residences-v2.json` | 居住地・滞在（1859〜2023年）。人物ごとの元ファイルは `v2/` | 1,242件 |
+| `bungo-residences-v2.json` | 居住地・滞在（1859〜2023年）。人物ごとの元ファイルは `v2/` | 1,262件 |
 | `v2-additions/residence-fill-2026-12-22.json` | 住所が分からなかった期間を調べて埋めた記録（上のファイルに統合済み） | 42件 |
+| `v2-additions/residence-fill-2026-12-25.json` | 住所が分からなかった期間を調べて埋めた記録（上のファイルに統合済み） | 21件 |
 | `relations/A.json` | 結社・同人誌・会への所属 | 129の集まり・301件 |
 | `relations/B.json` | 師弟関係 | 67件 |
 | `relations/C.json` | 記録に残る交流（対面・書簡・誌上） | 457件 |
