@@ -130,7 +130,7 @@ REL['E'] = {'name': 'E. 文学思潮（人物）', 'desc': '事典が人物を�
 
 # F. 同じ雑誌・新聞への発表、G. 作品ごとの思潮：作品の一覧（F-1.json・F-2.json）から作る。
 # 1 つの作品の発表（連載なら開始〜終了、それ以外は発表の年）が 1 件の所属
-works = [w for k in sorted(os.path.basename(f)[:-5] for f in __import__('glob').glob(f'{HERE}/F-*.json')) for w in (load(k) or {}).get('works', [])]
+works = [w for k in sorted(os.path.basename(f)[:-5] for f in __import__('glob').glob(f'{HERE}/F-*.json')) for w in (load(k) or {}).get('works', []) if w['author'] in PEOPLE]   # 調査が先に済んだ、まだ一覧にない人の作品は読まない
 used = usedg = 0; venue, school = {}, {}
 for w in works:
     check('F', f"{w['author']}『{w['title']}』", w, [w['author']])

@@ -6312,10 +6312,10 @@
   {
    "people": [
     "小林秀雄",
-    "井伏鱒二"
+    "井伏鱒二",
+    "堀辰雄"
    ],
    "others": [
-    "堀辰雄",
     "永井龍男",
     "牧野信一",
     "小野松二"
@@ -6956,10 +6956,10 @@
   {
    "people": [
     "小林秀雄",
-    "大岡昇平"
+    "大岡昇平",
+    "中原中也"
    ],
    "others": [
-    "中原中也",
     "横光利一",
     "草野心平",
     "河上徹太郎",
@@ -7869,10 +7869,10 @@
     "久米正雄",
     "菊池寛",
     "佐藤春夫",
-    "室生犀星"
+    "室生犀星",
+    "堀辰雄"
    ],
    "others": [
-    "堀辰雄",
     "久保田万太郎",
     "佐佐木茂索",
     "小島政二郎",
@@ -9007,11 +9007,10 @@
   {
    "people": [
     "室生犀星",
-    "三好達治"
-   ],
-   "others": [
+    "三好達治",
     "梶井基次郎"
    ],
+   "others": [],
    "from": "1927-03",
    "to": "1927-03",
    "kind": "書簡",
@@ -9027,10 +9026,10 @@
   {
    "people": [
     "萩原朔太郎",
-    "三好達治"
+    "三好達治",
+    "梶井基次郎"
    ],
    "others": [
-    "梶井基次郎",
     "広津和郎",
     "尾崎士郎",
     "宇野千代",
@@ -9072,11 +9071,10 @@
   {
    "people": [
     "萩原朔太郎",
-    "三好達治"
-   ],
-   "others": [
+    "三好達治",
     "梶井基次郎"
    ],
+   "others": [],
    "from": "1928-02",
    "to": "1928-02",
    "kind": "訪問",
@@ -9116,10 +9114,10 @@
   {
    "people": [
     "三好達治",
-    "小林秀雄"
+    "小林秀雄",
+    "堀辰雄"
    ],
    "others": [
-    "堀辰雄",
     "丸山薫"
    ],
    "from": "1934-01-20",
@@ -9224,10 +9222,10 @@
   {
    "people": [
     "小林秀雄",
-    "三好達治"
+    "三好達治",
+    "堀辰雄"
    ],
    "others": [
-    "堀辰雄",
     "岸田國士"
    ],
    "from": "1940",
@@ -9334,11 +9332,10 @@
   {
    "people": [
     "室生犀星",
-    "三好達治"
-   ],
-   "others": [
+    "三好達治",
     "堀辰雄"
    ],
+   "others": [],
    "from": null,
    "to": null,
    "kind": "会合",
@@ -9785,6 +9782,1393 @@
    "direction": "幸田露伴→徳富蘇峰",
    "first_letter": null,
    "last_letter": null
+  },
+  {
+   "people": [
+    "三好達治",
+    "梶井基次郎"
+   ],
+   "others": [],
+   "from": "1927-01",
+   "to": "1927-01",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "『青空』1927年1月号を、梶井と三好の組で編集する",
+   "url": "https://www.aozora.gr.jp/cards/000074/card43698.html",
+   "source_title": "梶井基次郎「編輯後記（昭和二年一月號）」（青空文庫）（パートナーの三好を多々煩はした）",
+   "unverified": false,
+   "note": "日付は掲載号。編集の作業の日は未確認",
+   "audit": "2026-12-25 人物追加：三好達治"
+  },
+  {
+   "people": [
+    "三好達治",
+    "梶井基次郎"
+   ],
+   "others": [
+    "淀野隆三"
+   ],
+   "from": "1931",
+   "to": "1931",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "三好と淀野隆三の尽力で、梶井の創作集『檸檬』が刊行される",
+   "url": "https://www.city.osaka.lg.jp/keizaisenryaku/cmsfiles/contents/0000058/58306/4_kajiimotojirou.pdf",
+   "source_title": "大阪市「梶井基次郎文学碑」",
+   "unverified": false,
+   "note": "刊行の年。打ち合わせの日は未確認",
+   "audit": "2026-12-25 人物追加：三好達治"
+  },
+  {
+   "people": [
+    "梶井基次郎",
+    "武者小路実篤"
+   ],
+   "others": [
+    "中谷孝雄"
+   ],
+   "from": "1922-11-01",
+   "to": "1922-11-01",
+   "kind": "会合",
+   "in_person": true,
+   "place": "京都 岡崎の公会堂",
+   "detail": "「新しき村」の公演会を、梶井と中谷孝雄が後援して手伝う。武者小路は「二十八歳の耶蘇」に出演する。これより前に、2人は京都に来た武者小路に会いに行った",
+   "url": "https://dl.ndl.go.jp/pid/14184981",
+   "source_title": "鈴木貞美編著『梶井基次郎全集 別巻』（筑摩書房、2000年） コマ238（梶井と中谷が武者小路に会いに行く。11月1日に公演会）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/14184981／大谷晃一『評伝梶井基次郎』（河出書房新社、1978年） コマ62（武者小路が、村の資金を集める素人芝居のため京都へ来る）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/12462684／淀野隆三・中谷孝雄編『梶井基次郎全集 第3巻』（筑摩書房、1959年） コマ50（1923年初めの書簡「去年の十一月一日」に武者小路の芝居を後援して働いた）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/1664436",
+   "unverified": false,
+   "note": "最初に会いに行った日付は未確認",
+   "audit": "2026-12-25 人物追加：梶井基次郎"
+  },
+  {
+   "people": [
+    "梶井基次郎",
+    "武者小路実篤"
+   ],
+   "others": [
+    "中谷孝雄",
+    "外村繁"
+   ],
+   "from": "1925-06",
+   "to": "1925-06",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京",
+   "detail": "上京中の武者小路を中谷孝雄・外村繁と訪ね、『青空』の創刊号からの各号を贈る",
+   "url": "https://dl.ndl.go.jp/pid/14184981",
+   "source_title": "鈴木貞美編著『梶井基次郎全集 別巻』（筑摩書房、2000年） コマ243（「このころ、上京中の武者小路実篤を中谷、外村と訪ね」）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/14184981／大谷晃一『評伝梶井基次郎』（河出書房新社、1978年） コマ84（新聞で上京を知り、訪問を言い出す）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/12462684",
+   "unverified": false,
+   "note": "年譜は6月7日と16日の記事の間に「このころ」と書く。年月は、直後の「泥濘」の完成（『青空』1925年7月号に掲載）から定めた",
+   "audit": "2026-12-25 人物追加：梶井基次郎"
+  },
+  {
+   "people": [
+    "梶井基次郎",
+    "島崎藤村"
+   ],
+   "others": [
+    "外村繁"
+   ],
+   "from": "1926-04-29",
+   "to": "1926-04-29",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 麻布区飯倉片町",
+   "detail": "外村繁と藤村の家を訪ね、『青空』5月号を贈る",
+   "url": "https://dl.ndl.go.jp/pid/14184981",
+   "source_title": "鈴木貞美編著『梶井基次郎全集 別巻』（筑摩書房、2000年） コマ244（29日、外村と飯倉片町の島崎藤村宅を訪ねる）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/14184981／鈴木貞美編著『梶井基次郎全集 別巻』（筑摩書房、2000年） コマ45（外村繁の回想。『青空』を郵送せずに持って行く）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/14184981／淀野隆三・中谷孝雄編『梶井基次郎全集 第3巻』（筑摩書房、1959年） コマ90（書簡「一昨日、外村と藤村の家へ行きました」）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/1664436／淀野隆三・中谷孝雄編『梶井基次郎全集 第3巻』（筑摩書房、1959年） コマ296（4月、外村と共に島崎藤村を訪う）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/1664436",
+   "unverified": false,
+   "note": "梶井は1925年5月31日から藤村の家の近くに下宿していた",
+   "audit": "2026-12-25 人物追加：梶井基次郎"
+  },
+  {
+   "people": [
+    "梶井基次郎",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1926-12-31",
+   "to": "1926-12-31",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "伊豆 湯ヶ島 湯本館",
+   "detail": "梶井が川端を初めて訪ねる。川端の紹介で、翌日から湯川屋に滞在する",
+   "url": "https://dl.ndl.go.jp/pid/14184981",
+   "source_title": "鈴木貞美編著『梶井基次郎全集 別巻』（筑摩書房、2000年） コマ50・51（川端の回想「昭和元年の大晦日」、安藤公夫の回想「その時が初対面」）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/14184981／鈴木貞美編著『梶井基次郎全集 別巻』（筑摩書房、2000年） コマ245（湯本館に川端を訪ねる）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/14184981／淀野隆三・中谷孝雄編『梶井基次郎全集 第3巻』（筑摩書房、1959年） コマ104（書簡。除夜の夜に湯本館の川端を訪ねる）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/1664436／大阪市「梶井基次郎文学碑」 https://www.city.osaka.lg.jp/keizaisenryaku/cmsfiles/contents/0000058/58306/4_kajiimotojirou.pdf",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：梶井基次郎"
+  },
+  {
+   "people": [
+    "梶井基次郎",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1927-01",
+   "to": "1927-04-05",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "伊豆 湯ヶ島",
+   "detail": "梶井が湯本館の川端をしばしば訪ねる。『伊豆の踊子』に「十六歳の日記」を入れるように勧め、囲碁を教わる",
+   "url": "https://dl.ndl.go.jp/pid/14184981",
+   "source_title": "鈴木貞美編著『梶井基次郎全集 別巻』（筑摩書房、2000年） コマ246（しばしば湯本館に川端を訪ねる。4月5日に川端が湯ヶ島を去る）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/14184981／淀野隆三・中谷孝雄編『梶井基次郎全集 第3巻』（筑摩書房、1959年） コマ113（書簡。川端のいる湯本館へ5日に1度位遊びに行く）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/1664436／淀野隆三・中谷孝雄編『梶井基次郎全集 第3巻』（筑摩書房、1959年） コマ129（書簡。川端に碁を教わる）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/1664436",
+   "unverified": false,
+   "note": "to は川端が湯ヶ島を去った日",
+   "audit": "2026-12-25 人物追加：梶井基次郎"
+  },
+  {
+   "people": [
+    "梶井基次郎",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1927-04-29",
+   "to": "1927-04-29",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "伊豆 湯ヶ島 → 東京市外 杉並町馬橋",
+   "detail": "梶井が川端に手紙を送る",
+   "url": "https://dl.ndl.go.jp/pid/1664436",
+   "source_title": "淀野隆三・中谷孝雄編『梶井基次郎全集 第3巻』（筑摩書房、1959年） コマ137（4月29日夜、湯川屋より杉並町馬橋226番地の川端康成宛（封書））（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/1664436",
+   "unverified": false,
+   "note": "サライの記事は同じ頃の手紙「山の便り」を4月30日付とする",
+   "audit": "2026-12-25 人物追加：梶井基次郎"
+  },
+  {
+   "people": [
+    "梶井基次郎",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1927-10-31",
+   "to": "1927-10-31",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "伊豆 湯ヶ島 → 東京市外 杉並町馬橋",
+   "detail": "梶井が川端に手紙を送る",
+   "url": "https://dl.ndl.go.jp/pid/1664436",
+   "source_title": "淀野隆三・中谷孝雄編『梶井基次郎全集 第3巻』（筑摩書房、1959年） コマ144（10月31日、湯川屋より杉並町馬橋226番地の川端康成宛（封書））（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/1664436",
+   "unverified": false,
+   "note": "年は、書簡の番号の順と、川端の馬橋の住所から定めた",
+   "audit": "2026-12-25 人物追加：梶井基次郎"
+  },
+  {
+   "people": [
+    "梶井基次郎",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1928-01-03",
+   "to": "1928-01-08",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "熱海",
+   "detail": "梶井が熱海の貸別荘の川端を訪ね、8日頃まで世話になる",
+   "url": "https://dl.ndl.go.jp/pid/12462684",
+   "source_title": "大谷晃一『評伝梶井基次郎』（河出書房新社、1978年） コマ119・179（1月3日に川端を訪ね、8日ごろまで滞在（年譜））（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/12462684",
+   "unverified": false,
+   "note": "訪ねた日は、同じ本の本文（コマ119）が2日、年譜（コマ179）が3日とする。年譜に従った。to は「8日ごろ」",
+   "audit": "2026-12-25 人物追加：梶井基次郎"
+  },
+  {
+   "people": [
+    "梶井基次郎",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1928-02-17",
+   "to": "1928-03",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "熱海",
+   "detail": "梶井が誕生日に熱海の川端を訪ね、しばらく滞在する",
+   "url": "https://dl.ndl.go.jp/pid/14184981",
+   "source_title": "鈴木貞美編著『梶井基次郎全集 別巻』（筑摩書房、2000年） コマ247（17日、誕生日。熱海の川端を訪ね、しばらく過ごす）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/14184981／大谷晃一『評伝梶井基次郎』（河出書房新社、1978年） コマ121・122（誕生日に川端を訪い、長く世話になる。3月の初めに熱海から上京）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/12462684",
+   "unverified": false,
+   "note": "滞在を終えた時期は、別巻が2月下旬、評伝が3月の初めとする。評伝に従った",
+   "audit": "2026-12-25 人物追加：梶井基次郎"
+  },
+  {
+   "people": [
+    "梶井基次郎",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1928-03-17",
+   "to": "1928-03-17",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "伊豆 湯ヶ島",
+   "detail": "梶井が川端に手紙を送る",
+   "url": "https://dl.ndl.go.jp/pid/1664436",
+   "source_title": "淀野隆三・中谷孝雄編『梶井基次郎全集 第3巻』（筑摩書房、1959年） コマ171（3月17日 川端康成様 基次郎）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/1664436",
+   "unverified": false,
+   "note": "年は書簡の番号の順から定めた",
+   "audit": "2026-12-25 人物追加：梶井基次郎"
+  },
+  {
+   "people": [
+    "梶井基次郎",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1930-07",
+   "to": "1930-07",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "川端が「梶井基次郎氏の「愛撫」」を『作品』に発表する",
+   "url": "https://dl.ndl.go.jp/pid/14184981",
+   "source_title": "鈴木貞美編著『梶井基次郎全集 別巻』（筑摩書房、2000年） コマ5・136（川端の批評。『詩・現實』第1号の「愛撫」を読んで以前の意見を改める）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/14184981／サライ「梶井基次郎」の記事（『作品』1930年7月） https://serai.jp/hobby/1293405",
+   "unverified": false,
+   "note": "川端から梶井への批評で、一方向。掲載誌と月はサライの記事による",
+   "audit": "2026-12-25 人物追加：梶井基次郎"
+  },
+  {
+   "people": [
+    "梶井基次郎",
+    "萩原朔太郎"
+   ],
+   "others": [
+    "尾崎士郎"
+   ],
+   "from": "1927-12",
+   "to": "1927-12",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "伊豆 湯ヶ島 → 東京",
+   "detail": "梶井が「筧の話」と「器楽的幻覚」の原稿を萩原と尾崎士郎に宛てて送り、北原白秋の主宰する『近代風景』への掲載を頼む",
+   "url": "https://dl.ndl.go.jp/pid/14184981",
+   "source_title": "鈴木貞美編著『梶井基次郎全集 別巻』（筑摩書房、2000年） コマ247（萩原朔太郎と尾崎士郎に宛てて送る）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/14184981／淀野隆三・中谷孝雄編『梶井基次郎全集 第3巻』（筑摩書房、1959年） コマ297（『近代風景』に掲載方を依頼）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/1664436",
+   "unverified": false,
+   "note": "月は年譜の順序から定めた",
+   "audit": "2026-12-25 人物追加：梶井基次郎"
+  },
+  {
+   "people": [
+    "梶井基次郎",
+    "井伏鱒二"
+   ],
+   "others": [
+    "舟橋聖一",
+    "蔵原伸二郎",
+    "浅見淵",
+    "今日出海"
+   ],
+   "from": "1928",
+   "to": "1928",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京",
+   "detail": "『文芸都市』の同人の会合で、井伏が梶井に初めて会う。井伏は「ある崖上の感情」を先に読んでいた",
+   "url": "https://dl.ndl.go.jp/pid/12462684",
+   "source_title": "大谷晃一『評伝梶井基次郎』（河出書房新社、1978年） コマ128・129（同人の集まりに井伏が来る。「初めて会い」）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/12462684／鈴木貞美編著『梶井基次郎全集 別巻』（筑摩書房、2000年） コマ195（井伏鱒二「一度の面識」）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/14184981／『井伏鱒二対談集』（新潮社、1993年） コマ86（梶井に「一回しか会っ」）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/13450063",
+   "unverified": false,
+   "note": "作品が載る7月号の頃（1928年6〜7月頃）と読めるが、月日は未確認。井伏が梶井に会ったのは、この1回のみである",
+   "audit": "2026-12-25 人物追加：梶井基次郎"
+  },
+  {
+   "people": [
+    "梶井基次郎",
+    "井伏鱒二"
+   ],
+   "others": [],
+   "from": "1928",
+   "to": "1928",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "井伏が「或ひは失言？」を『薔薇派』第7号に発表し、梶井の「ある崖上の感情」を批評する",
+   "url": "https://dl.ndl.go.jp/pid/14184981",
+   "source_title": "鈴木貞美編著『梶井基次郎全集 別巻』（筑摩書房、2000年） コマ5・132・295（『文藝都市』7月号に載った梶井の小説への批評）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/14184981",
+   "unverified": false,
+   "note": "井伏から梶井への批評で、一方向。月は文字認識で読めない（第6号が8月）",
+   "audit": "2026-12-25 人物追加：梶井基次郎"
+  },
+  {
+   "people": [
+    "梶井基次郎",
+    "井伏鱒二"
+   ],
+   "others": [],
+   "from": "1931-03",
+   "to": "1931-03",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "井伏が『作品』の「二月の作品・一人一作評」で、梶井の「交尾」を批評する",
+   "url": "https://dl.ndl.go.jp/pid/14184981",
+   "source_title": "鈴木貞美編著『梶井基次郎全集 別巻』（筑摩書房、2000年） コマ136（昭和6年の項。『作品』1月号の「交尾」への批評）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/14184981／大谷晃一『評伝梶井基次郎』（河出書房新社、1978年） コマ149・187（「交尾」への評価。参考文献の一覧に「二月の作品・一人一作評」（『作品』昭6・3））（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/12462684",
+   "unverified": false,
+   "note": "井伏から梶井への批評で、一方向。2件の記述が同じ文を指すと判断した",
+   "audit": "2026-12-25 人物追加：梶井基次郎"
+  },
+  {
+   "people": [
+    "梶井基次郎",
+    "正宗白鳥"
+   ],
+   "others": [],
+   "from": "1931-12-28",
+   "to": "1931-12-28",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "白鳥が『東京朝日新聞』の文芸時評で梶井の「のんきな患者」を取り上げる",
+   "url": "https://dl.ndl.go.jp/pid/14184981",
+   "source_title": "鈴木貞美編著『梶井基次郎全集 別巻』（筑摩書房、2000年） コマ145・252（28日、正宗白鳥が『東京朝日新聞』の文芸時評で取り上げる。「はじめて名を聞く作者」）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/14184981",
+   "unverified": false,
+   "note": "白鳥から梶井への批評で、一方向",
+   "audit": "2026-12-25 人物追加：梶井基次郎"
+  },
+  {
+   "people": [
+    "梶井基次郎",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1932-02",
+   "to": "1932-02",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "小林が「梶井基次郎と嘉村礒多」を『中央公論』に発表する",
+   "url": "https://dl.ndl.go.jp/pid/14184981",
+   "source_title": "鈴木貞美編著『梶井基次郎全集 別巻』（筑摩書房、2000年） コマ5・146（文藝時評―梶井基次郎と嘉村礒多）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/14184981／淀野隆三・中谷孝雄編『梶井基次郎全集 第3巻』（筑摩書房、1959年） コマ283（梶井の書簡に「中央公論二月號の小林秀雄君」）（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/1664436／コトバンク「梶井基次郎」 20世紀日本人名事典（小林秀雄に評価された） https://kotobank.jp/word/梶井基次郎-16162",
+   "unverified": false,
+   "note": "小林から梶井への批評で、一方向",
+   "audit": "2026-12-25 人物追加：梶井基次郎"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1923-05",
+   "to": "1923-05",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京・田端",
+   "detail": "堀が母と共に、田端の犀星の家を初めて訪ねる",
+   "url": "https://karuizawa-kankokyokai.jp/information/91427/",
+   "source_title": "軽井沢観光協会「芥川龍之介から堀辰雄への書簡」／室生犀星『我が愛する詩人の伝記』「堀辰雄」の章（青空文庫） https://www.aozora.gr.jp/cards/001579/card55531.html",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1923-08",
+   "to": "1923-08",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "軽井沢",
+   "detail": "犀星に誘われた堀が、初めて軽井沢に滞在する",
+   "url": "https://www.town.karuizawa.lg.jp/page/2227.html",
+   "source_title": "軽井沢町「堀辰雄文学記念館だより 令和6(2024)年度」／ネットミュージアム兵庫文学館（兵庫県立美術館）「堀辰雄」略年譜（保存版） https://web.archive.org/web/2024/https://www.artm.pref.hyogo.jp/bungaku/jousetsu/authors/a118/",
+   "unverified": false,
+   "note": "犀星は後年の回想で、大正13年8月と書いている。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1923-09",
+   "to": "1923-09",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京・田端",
+   "detail": "関東大震災で母を亡くした堀が、犀星を訪ねる",
+   "url": "https://toyo.repo.nii.ac.jp/record/12408/files/toyogakukenkyu_57_107-126.pdf",
+   "source_title": "竹内清己「信濃路にみる〈恋─愛〉のメモリ」（『東洋学研究』57。谷田昌平「訂補年譜」による年譜）（室生犀星「日録」『改造』1923年10月号を引く）",
+   "unverified": false,
+   "note": "日録の日付は7日である。月は掲載号から9月とした。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "芥川龍之介",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1923-10",
+   "to": "1923-10",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京・田端",
+   "detail": "犀星の紹介で、堀が田端の芥川を初めて訪ねる",
+   "url": "https://karuizawa-kankokyokai.jp/information/91427/",
+   "source_title": "軽井沢観光協会「芥川龍之介から堀辰雄への書簡」／ネットミュージアム兵庫文学館（兵庫県立美術館）「堀辰雄」略年譜（保存版） https://web.archive.org/web/2024/https://www.artm.pref.hyogo.jp/bungaku/jousetsu/authors/a118/",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1923-10-19",
+   "to": "1923-10-19",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "金沢に移った犀星が、学業を続けるよう勧め、金沢へ来るよう誘う手紙を堀に送る",
+   "url": "https://toyo.repo.nii.ac.jp/record/12408/files/toyogakukenkyu_57_107-126.pdf",
+   "source_title": "竹内清己「信濃路にみる〈恋─愛〉のメモリ」（『東洋学研究』57。谷田昌平「訂補年譜」による年譜）（『室生犀星全集』の書簡を引く）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "芥川龍之介"
+   ],
+   "others": [],
+   "from": "1923-11-18",
+   "to": "1923-11-18",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "芥川が堀の詩二篇を評し、蔵書を使うよう勧める手紙を送る",
+   "url": "https://karuizawa-kankokyokai.jp/information/91427/",
+   "source_title": "軽井沢観光協会「芥川龍之介から堀辰雄への書簡」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1923",
+   "to": "1923",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "金沢",
+   "detail": "堀が冬の休暇に金沢の犀星を訪ね、一週間ほど滞在する",
+   "url": "https://www.aozora.gr.jp/cards/001030/card47933.html",
+   "source_title": "堀辰雄「本のこと」（青空文庫）（『本』1933年2月）",
+   "unverified": false,
+   "note": "本文には「十年前」の冬とあり、震災で犀星が帰郷していた時期から1923年とした。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1924",
+   "to": "1924",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "金沢",
+   "detail": "堀が夏に金沢の犀星の家に長く滞在する",
+   "url": "https://www.aozora.gr.jp/cards/001030/card47908.html",
+   "source_title": "堀辰雄「高原にて」（青空文庫）（1934年）",
+   "unverified": false,
+   "note": "月は未確認。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "芥川龍之介"
+   ],
+   "others": [],
+   "from": "1924",
+   "to": "1924",
+   "kind": "会合",
+   "in_person": true,
+   "place": "軽井沢",
+   "detail": "金沢からの帰りに軽井沢に寄った堀が、滞在中の芥川に会う",
+   "url": "https://www.aozora.gr.jp/cards/001030/card47908.html",
+   "source_title": "堀辰雄「高原にて」（青空文庫）（1934年）",
+   "unverified": false,
+   "note": "月は未確認。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "萩原朔太郎",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1925",
+   "to": "1925",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・田端",
+   "detail": "田端に転居した朔太郎が、犀星を通して堀と中野重治を知る",
+   "url": "https://www.maebashibungakukan.jp/sakutaro",
+   "source_title": "前橋文学館「萩原朔太郎」年譜",
+   "unverified": false,
+   "note": "転居は4月である。堀と知り合った月は未確認。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "芥川龍之介"
+   ],
+   "others": [
+    "小穴隆一"
+   ],
+   "from": "1925-07",
+   "to": "1925",
+   "kind": "会合",
+   "in_person": true,
+   "place": "軽井沢・追分",
+   "detail": "軽井沢に滞在した堀が、芥川と毎日のように会い、追分にも出かける",
+   "url": "https://www.aozora.gr.jp/cards/001030/card47908.html",
+   "source_title": "堀辰雄「高原にて」（青空文庫）（1934年）／軽井沢町「堀辰雄文学記念館だより 令和6(2024)年度」 https://www.town.karuizawa.lg.jp/page/2227.html／ネットミュージアム兵庫文学館（兵庫県立美術館）「堀辰雄」略年譜（保存版） https://web.archive.org/web/2024/https://www.artm.pref.hyogo.jp/bungaku/jousetsu/authors/a118/／小穴隆一『二つの絵』（青空文庫） https://www.aozora.gr.jp/cards/001908/card58142.html",
+   "unverified": false,
+   "note": "小穴隆一も軽井沢に滞在していた。帰京の日は未確認。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "芥川龍之介"
+   ],
+   "others": [],
+   "from": "1927-05",
+   "to": "1927-05",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "芥川が「僕の友だち二三人」で堀の詩と小説を高く評価する",
+   "url": "https://www.aozora.gr.jp/cards/000879/card3796.html",
+   "source_title": "芥川龍之介「僕の友だち二三人」（青空文庫）",
+   "unverified": false,
+   "note": "日付は本文の末尾にある執筆の月である。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1930-03",
+   "to": "1930-03",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "堀が「室生さんへの手紙」を『新潮』に発表する",
+   "url": "https://www.aozora.gr.jp/cards/001030/card47938.html",
+   "source_title": "堀辰雄「室生さんへの手紙」（青空文庫）",
+   "unverified": false,
+   "note": "発表時の題は「室生犀星の小説と詩」である。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "川端康成"
+   ],
+   "others": [
+    "武田麟太郎",
+    "新田潤"
+   ],
+   "from": "1930",
+   "to": "1931",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・浅草",
+   "detail": "堀が川端の浅草通いに同行する",
+   "url": "https://www.kawabata-kinenkai.org/nenpyo.html",
+   "source_title": "川端康成記念会「川端康成年譜」／李聖傑の川端康成論（早稲田大学 博士論文）の年譜（堀が最も頻繁に同行したのは1931年） https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+   "unverified": false,
+   "note": "武田麟太郎、新田潤らも同行した。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1931-01",
+   "to": "1931-01",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "堀が「川端康成」を『新潮』に発表する",
+   "url": "https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+   "source_title": "李聖傑の川端康成論（早稲田大学 博士論文）（先行研究の節）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1932-02",
+   "to": "1932-02",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "小林が「堀辰雄の『聖家族』」を発表する",
+   "url": "https://www.shinchosha.co.jp/zenshu/kobayashi/nenpu2.html",
+   "source_title": "新潮社「小林秀雄全集」収録作品年譜",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1934-01-01",
+   "to": "1934-01-01",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "堀が「手紙」で小林の「オフェリヤ遺文」を取り上げる",
+   "url": "https://www.aozora.gr.jp/cards/001030/card48369.html",
+   "source_title": "堀辰雄「手紙」（青空文庫）（『ヴアリエテ』第4号）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "小林秀雄"
+   ],
+   "others": [
+    "丸山薫",
+    "津村信夫",
+    "深田久弥",
+    "永井龍男",
+    "今日出海"
+   ],
+   "from": "1934-06-06",
+   "to": "1934-06-06",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・レインボーグリル",
+   "detail": "第2次『四季』の創刊に向けた同人会で、堀と小林が同席する",
+   "url": "https://ypir.lib.yamaguchi-u.ac.jp/bg/1398/files/136731",
+   "source_title": "加藤邦彦「第二次「四季」創刊前後の中原中也」（『日本文学研究』44号、2009年）（津村信夫の日記を引く）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "萩原朔太郎"
+   ],
+   "others": [],
+   "from": "1934-06-12",
+   "to": "1934-06-12",
+   "kind": "訪問",
+   "in_person": false,
+   "place": "東京・世田谷",
+   "detail": "堀が刊行直後の『美しい村』を届けに朔太郎を訪ねる。朔太郎は外出中で会えない",
+   "url": "https://www.town.karuizawa.lg.jp/page/1835.html",
+   "source_title": "軽井沢町「堀辰雄文学記念館だより 令和4(2022)年度」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "萩原朔太郎"
+   ],
+   "others": [],
+   "from": "1934-06-13",
+   "to": "1934-06-13",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "朔太郎が『美しい村』の礼を述べ、詩集『氷島』を送ると知らせる",
+   "url": "https://www.town.karuizawa.lg.jp/page/1835.html",
+   "source_title": "軽井沢町「堀辰雄文学記念館だより 令和4(2022)年度」／加藤邦彦「第二次「四季」創刊前後の中原中也」（『日本文学研究』44号、2009年） https://ypir.lib.yamaguchi-u.ac.jp/bg/1398/files/136731",
+   "unverified": false,
+   "note": "『四季』への寄稿を承諾する内容も含む。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "萩原朔太郎"
+   ],
+   "others": [],
+   "from": "1934-06-25",
+   "to": "1934-06-25",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "朔太郎が『美しい村』の感想を堀に送る",
+   "url": "https://www.town.karuizawa.lg.jp/page/1835.html",
+   "source_title": "軽井沢町「堀辰雄文学記念館だより 令和4(2022)年度」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1934-07",
+   "to": "1934-07",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "堀が犀星の随筆集『文芸林泉』の感想を『文学界』に発表する",
+   "url": "https://www.aozora.gr.jp/cards/001030/card48304.html",
+   "source_title": "堀辰雄「「文芸林泉」読後」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1934-07",
+   "to": "1934-07",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "堀が「小説のことなど」に、自作『聖家族』への小林の評言を記す",
+   "url": "https://www.aozora.gr.jp/cards/001030/card47915.html",
+   "source_title": "堀辰雄「小説のことなど」（青空文庫）（『新潮』）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1935-04",
+   "to": "1935-04",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "堀が犀星の仕事ぶりを論じた文章を『文芸通信』に発表する",
+   "url": "https://www.aozora.gr.jp/cards/001030/card48299.html",
+   "source_title": "堀辰雄「「神々のへど」」（青空文庫）",
+   "unverified": false,
+   "note": "発表時の題は「室生さんに就いての雑談」である。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "萩原朔太郎"
+   ],
+   "others": [],
+   "from": "1936",
+   "to": "1936",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京",
+   "detail": "街で会った朔太郎が堀に『定本青猫』を贈り、二人でビヤホールで話す",
+   "url": "https://www.aozora.gr.jp/cards/001030/card47894.html",
+   "source_title": "堀辰雄「「青猫」について」（青空文庫）／軽井沢町「堀辰雄文学記念館だより 令和4(2022)年度」 https://www.town.karuizawa.lg.jp/page/1835.html",
+   "unverified": false,
+   "note": "堀は1935年の春先と書くが、『定本青猫』の刊行は1936年である。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1937-11-18",
+   "to": "1937-11-18",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "軽井沢",
+   "detail": "堀が軽井沢の川端の別荘に泊まる",
+   "url": "https://kanazawa-u.repo.nii.ac.jp/record/40218/files/AN0004423X-33-2-274-233.pdf",
+   "source_title": "上野英雄「堀辰雄管見（その2）」（『金沢大学教養部論集 人文科学篇』33巻2号、1996年）（1937年11月22日付の書簡を引く）／竹内清己「信濃路にみる〈恋─愛〉のメモリ」（『東洋学研究』57。谷田昌平「訂補年譜」による年譜） https://toyo.repo.nii.ac.jp/record/12408/files/toyogakukenkyu_57_107-126.pdf",
+   "unverified": false,
+   "note": "翌日、堀が滞在していた追分の油屋旅館が火災で焼けた。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "川端康成"
+   ],
+   "others": [
+    "野村英夫"
+   ],
+   "from": "1937-11-26",
+   "to": "1938",
+   "kind": "訪問",
+   "in_person": false,
+   "place": "軽井沢",
+   "detail": "堀が川端の別荘を借りて冬を過ごし、「死のかげの谷」を書く",
+   "url": "https://www.town.karuizawa.lg.jp/page/1835.html",
+   "source_title": "軽井沢町「堀辰雄文学記念館だより 令和4(2022)年度」／竹内清己「信濃路にみる〈恋─愛〉のメモリ」（『東洋学研究』57。谷田昌平「訂補年譜」による年譜） https://toyo.repo.nii.ac.jp/record/12408/files/toyogakukenkyu_57_107-126.pdf／堀辰雄「七つの手紙」（青空文庫） https://www.aozora.gr.jp/cards/001030/card47875.html",
+   "unverified": false,
+   "note": "川端は鎌倉に帰っていた。別荘を引き払った日は未確認。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "萩原朔太郎"
+   ],
+   "others": [],
+   "from": "1938-05-16",
+   "to": "1938-05-16",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "朔太郎が、堀から贈られた本への礼状を送る",
+   "url": "https://www.town.karuizawa.lg.jp/page/1835.html",
+   "source_title": "軽井沢町「堀辰雄文学記念館だより 令和4(2022)年度」",
+   "unverified": false,
+   "note": "贈られた本は『風立ちぬ』とみられる。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1938-10",
+   "to": "1938-10",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "軽井沢",
+   "detail": "木曽を回って鎌倉へ帰る川端が、軽井沢の堀の家へ別れの挨拶に来る",
+   "url": "https://www.aozora.gr.jp/cards/001030/card47880.html",
+   "source_title": "堀辰雄「山日記 その二」（青空文庫）／李聖傑の川端康成論（早稲田大学 博士論文）の年譜（1938年10月、木曽を経て帰る） https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+   "unverified": false,
+   "note": "本文の日付は10月9日で、訪問はその数日前である。年は川端の年譜による。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1939-03",
+   "to": "1940-03",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "鎌倉・小町",
+   "detail": "鎌倉の小町に住む堀の家へ、小林がたびたび遊びに来る",
+   "url": "https://kobayashihideo.jp/2017-12/%E5%B0%8F%E6%9E%97%E7%A7%80%E9%9B%84-%E3%81%9D%E3%81%AE%E5%8F%A4%E5%85%B8%E3%81%A8%E3%81%AE%E5%87%BA%E4%BC%9A%E3%81%84/",
+   "source_title": "石川則夫「小林秀雄 その古典との出会い――堀辰雄と林房雄を通して――」（『好＊信＊楽』2017年12月号）（『堀辰雄事典』の堀多恵子の回想を引く）",
+   "unverified": false,
+   "note": "期間は堀が鎌倉に住んだ期間である。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1939-03",
+   "to": "1940-03",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "鎌倉・二階堂",
+   "detail": "鎌倉に住んだ堀夫妻が、二階堂の川端の家へ遊びに行く",
+   "url": "https://kobayashihideo.jp/2017-12/%E5%B0%8F%E6%9E%97%E7%A7%80%E9%9B%84-%E3%81%9D%E3%81%AE%E5%8F%A4%E5%85%B8%E3%81%A8%E3%81%AE%E5%87%BA%E4%BC%9A%E3%81%84/",
+   "source_title": "石川則夫「小林秀雄 その古典との出会い――堀辰雄と林房雄を通して――」（『好＊信＊楽』2017年12月号）（『堀辰雄事典』の堀多恵子の回想を引く）",
+   "unverified": false,
+   "note": "期間は堀が鎌倉に住んだ期間である。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "小林秀雄",
+    "三好達治"
+   ],
+   "others": [],
+   "from": "1939-06",
+   "to": "1939-06",
+   "kind": "会合",
+   "in_person": true,
+   "place": "鎌倉・扇ヶ谷",
+   "detail": "『文芸』の座談会「詩歌について」に出席する",
+   "url": "https://kobayashihideo.jp/2017-12/%E5%B0%8F%E6%9E%97%E7%A7%80%E9%9B%84-%E3%81%9D%E3%81%AE%E5%8F%A4%E5%85%B8%E3%81%A8%E3%81%AE%E5%87%BA%E4%BC%9A%E3%81%84/",
+   "source_title": "石川則夫「小林秀雄 その古典との出会い――堀辰雄と林房雄を通して――」（『好＊信＊楽』2017年12月号）／吉田凞生編『小林秀雄必携』（学灯社、1989年） https://dl.ndl.go.jp/pid/13238337",
+   "unverified": false,
+   "note": "日付は掲載号である。石川は、4月に小林の家で開かれたとみる。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "萩原朔太郎"
+   ],
+   "others": [],
+   "from": "1942-08-27",
+   "to": "1942-08-27",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "堀が、朔太郎の生涯を年ごとにまとめた文章を『四季』の追悼号に発表する",
+   "url": "https://www.aozora.gr.jp/cards/001030/card47924.html",
+   "source_title": "堀辰雄「萩原朔太郎」（青空文庫）（『四季』第67号）",
+   "unverified": false,
+   "note": "朔太郎は同年5月に没した。堀は小学館版『萩原朔太郎全集』の編集委員も務めた。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "三好達治"
+   ],
+   "others": [],
+   "from": "1953-04-29",
+   "to": "1953-04-29",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "堀が最後のはがきを三好に送る",
+   "url": "https://kanazawa-u.repo.nii.ac.jp/record/40218/files/AN0004423X-33-2-274-233.pdf",
+   "source_title": "上野英雄「堀辰雄管見（その2）」（『金沢大学教養部論集 人文科学篇』33巻2号、1996年）（『堀辰雄全集』の書簡を引く）",
+   "unverified": false,
+   "note": "年は堀の没年による。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "川端康成",
+    "室生犀星",
+    "佐藤春夫",
+    "三好達治"
+   ],
+   "others": [
+    "中野重治",
+    "丸岡明",
+    "青野季吉",
+    "折口信夫"
+   ],
+   "from": "1953-06-03",
+   "to": "1953-06-03",
+   "kind": "葬儀",
+   "in_person": true,
+   "place": "東京・芝 増上寺",
+   "detail": "芝の増上寺で堀の告別式が開かれる。川端が葬儀委員長を務め、犀星、佐藤、中野らが弔辞を述べる",
+   "url": "https://www.aozora.gr.jp/cards/001763/card58570.html",
+   "source_title": "佐藤春夫「堀辰雄のこと」（『文学界』1953年8月号。青空文庫）／室生犀星『我が愛する詩人の伝記』「堀辰雄」の章（青空文庫） https://www.aozora.gr.jp/cards/001579/card55531.html／竹内清己「信濃路にみる〈恋─愛〉のメモリ」（『東洋学研究』57。谷田昌平「訂補年譜」による年譜） https://toyo.repo.nii.ac.jp/record/12408/files/toyogakukenkyu_57_107-126.pdf／川端康成記念会「川端康成年譜」 https://www.kawabata-kinenkai.org/nenpyo.html",
+   "unverified": false,
+   "note": "三好は会場で犀星と会った。",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "中原中也",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1925-04",
+   "to": "1925-04",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京",
+   "detail": "上京した中原が、富永太郎の紹介で小林と知り合う",
+   "url": "https://chuyakan.jp/about-chuya/",
+   "source_title": "中原中也記念館「中原中也について」年譜（4月、小林秀雄と知り合う）／「小林秀雄年譜」『現代文学大系 42 小林秀雄集』（筑摩書房、1965年） コマ241（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/1668549／中原中也記念館「館報」第13号（2008年）p.13-14 https://www.chuyakan.jp/collection-search/import/pdf/2008.pdf",
+   "unverified": false,
+   "note": "館報は、中原が小林を訪ねた日を4月2日とする",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "小林秀雄"
+   ],
+   "others": [
+    "富永太郎"
+   ],
+   "from": "1925-04-09",
+   "to": "1925-04-09",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "神奈川県片瀬",
+   "detail": "中原と小林が、片瀬で療養する富永太郎を見舞う",
+   "url": "https://www.kanabun.or.jp/bungakukan/kanagawabungaku/timeline/t01-15/",
+   "source_title": "神奈川近代文学館「神奈川近代文学年表」（出典は大岡昇平『富永太郎』）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1927",
+   "to": "1927",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "中原が「小詩論 小林秀雄に」「小林秀雄小論」を書く",
+   "url": "https://www.aozora.gr.jp/cards/000026/card50245.html",
+   "source_title": "青空文庫 中原中也「小詩論」／青空文庫 中原中也「小林秀雄小論」 https://www.aozora.gr.jp/cards/000026/card50244.html",
+   "unverified": true,
+   "note": "執筆の年は推定で、生前の発表の有無は未確認",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1934-08",
+   "to": "1934-08",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "小林が「中原中也の『骨』」を発表",
+   "url": "https://www.shinchosha.co.jp/zenshu/kobayashi/nenpu3.html",
+   "source_title": "新潮社「小林秀雄全集」収録作品年譜",
+   "unverified": false,
+   "note": "小林から中原への批評",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1935-01",
+   "to": "1935-01",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "小林が「中原中也の『山羊の歌』」を発表。同月から編集する『文学界』が中原の発表の場になる",
+   "url": "https://www.shinchosha.co.jp/zenshu/kobayashi/nenpu3.html",
+   "source_title": "新潮社「小林秀雄全集」収録作品年譜／中原中也記念館「中原中也について」年譜（1月、小林秀雄が「文学界」の編集責任者となり、中也は自由な発表の場を得る） https://chuyakan.jp/about-chuya/",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1937-06-14",
+   "to": "1937-06-14",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "横浜",
+   "detail": "中原と小林が横浜へ行く",
+   "url": "https://www.kanabun.or.jp/bungakukan/kanagawabungaku/timeline/s11-20/",
+   "source_title": "神奈川近代文学館「神奈川近代文学年表」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1937-09",
+   "to": "1937-09",
+   "kind": "会合",
+   "in_person": true,
+   "place": "神奈川県鎌倉",
+   "detail": "中原が詩集『在りし日の歌』の清書原稿を小林に託す",
+   "url": "https://chuyakan.jp/about-chuya/",
+   "source_title": "中原中也記念館「中原中也について」年譜（9月、詩集『在りし日の歌』を編集、清書して、小林秀雄に託す）",
+   "unverified": false,
+   "note": "日は未確認",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1930-01",
+   "to": "1930-01",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "中原が『白痴群』第5号に、小林への献辞をつけた詩「我が祈り」を発表する",
+   "url": "https://www.aozora.gr.jp/cards/000026/card51333.html",
+   "source_title": "青空文庫 中原中也「我が祈り 小林秀雄に」／中原中也記念館「館報」第13号（2008年）p.13-14 https://www.chuyakan.jp/collection-search/import/pdf/2008.pdf",
+   "unverified": false,
+   "note": "日付は掲載号",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "大岡昇平"
+   ],
+   "others": [],
+   "from": "1928",
+   "to": "1928",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京",
+   "detail": "中原と大岡が知り合う。大岡は19歳で、交友は中原の没年まで続く",
+   "url": "https://ypir.lib.yamaguchi-u.ac.jp/bg/1316/files/136652",
+   "source_title": "加藤邦彦「中原中也、その文学的出発」（山口大学 機関リポジトリ）（1928年春に出会う）／中原中也記念館「館報」第24号（2019年）p.11-12 https://www.chuyakan.jp/collection-search/import/pdf/2019.pdf",
+   "unverified": false,
+   "note": "月は「春」とだけ書かれている",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "大岡昇平"
+   ],
+   "others": [
+    "安原喜弘"
+   ],
+   "from": "1928",
+   "to": "1928",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 安原喜弘の家",
+   "detail": "大岡の紹介で中原と安原喜弘が知り合い、安原の家で3人で第九のレコードを聴く",
+   "url": "https://www.chuyakan.jp/collection-search/import/pdf/2002.pdf",
+   "source_title": "中原中也記念館「館報」第7号（2002年）p.12",
+   "unverified": false,
+   "note": "時期は「秋」とだけ書かれている",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "大岡昇平"
+   ],
+   "others": [
+    "河上徹太郎"
+   ],
+   "from": "1932",
+   "to": "1932",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 新橋 よし乃や",
+   "detail": "酒の席で、中原が大岡と河上徹太郎に議論をしかける",
+   "url": "https://ypir.lib.yamaguchi-u.ac.jp/bg/1316/files/136652",
+   "source_title": "加藤邦彦「中原中也、その文学的出発」（山口大学 機関リポジトリ）（大岡の回想を引く）",
+   "unverified": false,
+   "note": "時期は「秋」とだけ書かれている",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1932",
+   "to": "1932",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 京橋 ウヰンザア",
+   "detail": "酒場「ウヰンザア」で中原と坂口が知り合い、飲み友達になる",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（公益財団法人新潟市芸術文化振興財団 制作・運営、執筆：七北数人）／青空文庫 坂口安吾「二十七歳」 https://www.aozora.gr.jp/cards/001095/card42847.html／中原中也記念館「館報」第28号（2023年）p.11-12 https://www.chuyakan.jp/collection-search/import/pdf/2023.pdf",
+   "unverified": false,
+   "note": "時期は「秋頃」とだけ書かれている",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "坂口安吾"
+   ],
+   "others": [
+    "若園清太郎"
+   ],
+   "from": "1933-08-19",
+   "to": "1933-08-19",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "若園清太郎が訳したデボルド『悲劇役者』の出版記念会に、中原と坂口が出る",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（公益財団法人新潟市芸術文化振興財団 制作・運営、執筆：七北数人）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1934-03",
+   "to": "1934-03",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "坂口が『椎の木』に、中原の訳したランボー『学校時代の詩』の評「神童でなかつたラムボオの詩」を発表する",
+   "url": "https://www.aozora.gr.jp/cards/001095/card45817.html",
+   "source_title": "青空文庫 坂口安吾「神童でなかつたラムボオの詩」（初出：『椎の木』第3冊、1934年3月1日）",
+   "unverified": false,
+   "note": "坂口から中原への批評",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "太宰治"
+   ],
+   "others": [
+    "檀一雄",
+    "草野心平"
+   ],
+   "from": "1934",
+   "to": "1934",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "中原と草野、太宰と檀の二組に分かれて喧嘩をする",
+   "url": "https://www.chuyakan.jp/collection-search/import/pdf/2002.pdf",
+   "source_title": "中原中也記念館「館報」第7号（2002年）p.11（長谷川由美「中也と心平の青春交友」）",
+   "unverified": false,
+   "note": "月日と場所は未確認。中原と草野の交友は1934年11月に始まる",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "萩原朔太郎"
+   ],
+   "others": [],
+   "from": "1934-04",
+   "to": "1934-04",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "第1回「苑」の会に、中原と萩原が出る",
+   "url": "https://www.chuyakan.jp/collection-search/import/pdf/2016.pdf",
+   "source_title": "中原中也記念館「館報」第21号（2016年）p.14（『椎の木』第3年第5冊による）",
+   "unverified": false,
+   "note": "日は未確認",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "萩原朔太郎",
+    "室生犀星"
+   ],
+   "others": [
+    "伊東静雄",
+    "立原道造"
+   ],
+   "from": "1935",
+   "to": "1935",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 新宿",
+   "detail": "伊東静雄の詩集『わがひとに与ふる哀歌』の出版記念会に出る。会のあと、中原は伊東を自宅に泊める",
+   "url": "https://www.lib-sakai.jp/kyoudo/kyo_digi/itoshizuo/zone01Page00.htm",
+   "source_title": "堺市立図書館「手紙にみる伊東静雄 大阪市時代」／中原中也記念館「館報」第21号（2016年）p.14 https://www.chuyakan.jp/collection-search/import/pdf/2016.pdf",
+   "unverified": false,
+   "note": "発起人は萩原。月日は未確認",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "萩原朔太郎"
+   ],
+   "others": [],
+   "from": "1935",
+   "to": "1935",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "萩原の『絶望の逃走』の出版記念会に中原が出る",
+   "url": "https://www.chuyakan.jp/collection-search/import/pdf/2016.pdf",
+   "source_title": "中原中也記念館「館報」第21号（2016年）p.14／青空文庫 萩原朔太郎「中原中也君の印象」 https://www.aozora.gr.jp/cards/000067/card59333.html／前橋文学館「萩原朔太郎」年譜 https://www.maebashibungakukan.jp/sakutaro",
+   "unverified": true,
+   "note": "会の年月日は未確認で、年は本の刊行年（1935年10月刊）とした",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "萩原朔太郎"
+   ],
+   "others": [],
+   "from": "1937-01",
+   "to": "1937-01",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "萩原が『文学界』の「現代詩壇総覧」で、中原を『文学界』が生んだ新進詩人と評する",
+   "url": "https://www.chuyakan.jp/collection-search/import/pdf/2014.pdf",
+   "source_title": "中原中也記念館「館報」第19号（2014年）p.11-12",
+   "unverified": false,
+   "note": "日付は掲載号。萩原から中原への批評",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "萩原朔太郎"
+   ],
+   "others": [],
+   "from": "1937-10",
+   "to": "1937-10",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "中原が『ふらんす』に、萩原の評論集『無からの抗争』の評を発表する",
+   "url": "https://www.aozora.gr.jp/cards/000026/card55716.html",
+   "source_title": "青空文庫 中原中也「萩原朔太郎評論集 無からの抗争」（初出：『ふらんす』1937年10月号）",
+   "unverified": false,
+   "note": "日付は掲載号。中原から萩原への批評",
+   "audit": "2026-12-25 人物追加：中原中也"
   }
  ],
  "coverage": {
@@ -9827,6 +11211,9 @@
   "井上靖": "18件。文学賞の受賞の側：芥川賞（第22回）、芸術選奨、日本芸術院賞、野間文芸賞（第14回・第42回）、読売文学賞（第15回）、日本文学大賞（第1回・第14回）、菊池寛賞。室生犀星との面会1回は年が分からず書いていない",
   "吉川英治": "23件（菊池寛9、佐藤春夫6、志賀直哉3、正宗白鳥3、徳富蘇峰2、川端康成2、島崎藤村1、久米正雄1、横光利一1、大岡昇平1）。1933-04の『新潮』座談会、1938年のペン部隊の懇談と1940-05の講演旅行、1936-08の千葉亀雄賞の授賞式は重ねて書いていない。受賞の側：菊池寛賞（1953年）、文芸春秋読者賞（1955年）、朝日文化賞（1955年）、毎日芸術大賞（1962年）",
   "三好達治": "24件。朔太郎・犀星・梶井・堀・小林・坂口・川端・井伏・中野重治の9人",
-  "幸田露伴": "21件（日付のある対面と誌上の交流、書簡1件）。"
+  "幸田露伴": "21件（日付のある対面と誌上の交流、書簡1件）。",
+  "梶井基次郎": "20件。",
+  "堀辰雄": "38件",
+  "中原中也": "24件。"
  }
 }
