@@ -748,6 +748,28 @@
      "unverified": false,
      "note": "1925-04〜1927-03 は第二高等学院、1927-04〜1928-03 は英文科。学費が続かず中退。第二高等学院の同級は新庄嘉章、佐藤義美、暉峻康隆",
      "audit": "2026-12-25 人物追加：石川達三"
+    },
+    {
+     "name": "横光利一",
+     "role": "学生",
+     "from": "1916-04-07",
+     "to": "1917",
+     "url": "https://ypir.lib.yamaguchi-u.ac.jp/bg/1589/files/136875",
+     "source_title": "鐘俊梅「初期横光利一文学研究―闘いの軌跡―」（梅光学院大学 博士学位論文）／コトバンク「横光利一」 https://kotobank.jp/word/横光利一",
+     "unverified": false,
+     "note": "高等予科英文学科に入学し、1917年に除籍となる",
+     "audit": "2026-12-25 人物追加：横光利一"
+    },
+    {
+     "name": "横光利一",
+     "role": "学生",
+     "from": "1918",
+     "to": "1921-12-07",
+     "url": "https://ypir.lib.yamaguchi-u.ac.jp/bg/1589/files/136875",
+     "source_title": "鐘俊梅「初期横光利一文学研究―闘いの軌跡―」（梅光学院大学 博士学位論文）",
+     "unverified": false,
+     "note": "再入学し、1921年に専門部政治経済科へ移り、同年12月に除籍となる",
+     "audit": "2026-12-25 人物追加：横光利一"
     }
    ]
   },
@@ -920,6 +942,17 @@
      "unverified": false,
      "note": "学芸部で宗教・美術を担当。1937〜38年は召集で中国北部に駐屯（1938年に復帰）。久米正雄（1938年に東京日日新聞の学芸部長、D の既存の行）と在籍が重なるが、勤務地は大阪と東京で違う",
      "audit": "2026-12-25 人物追加：井上靖"
+    },
+    {
+     "name": "横光利一",
+     "role": "社友",
+     "from": "1936",
+     "to": null,
+     "url": "https://www.jstage.jst.go.jp/article/yokomitsuriichi/2021/19/2021_200/_article",
+     "source_title": "王洋・中井祐希「『定本横光利一全集』未収録資料紹介」『横光利一研究』19（2021年）",
+     "unverified": false,
+     "note": "1936年の渡欧の際に社友となる。1940年2月の座談会でも社友と紹介される。終了の記載なし",
+     "audit": "2026-12-25 人物追加：横光利一"
     }
    ]
   },
@@ -1121,6 +1154,17 @@
      "unverified": false,
      "note": "文芸科講師として文学概論を担当。1938年6月頃に教授へ昇格。『昭和文学全集 13』（角川書店、1953年、https://dl.ndl.go.jp/pid/1663363 ）コマ139の年譜は1945年12月頃の辞任と書き、食い違う",
      "audit": "2026-12-25 人物追加：小林秀雄"
+    },
+    {
+     "name": "横光利一",
+     "role": "教員",
+     "from": "1934",
+     "to": null,
+     "url": "https://waseda.repo.nii.ac.jp/record/1102/files/Honbun-5471.pdf",
+     "source_title": "十重田裕一「横光利一における大正・昭和期メディアと文学の研究」（早稲田大学 博士学位論文、2010年）",
+     "unverified": false,
+     "note": "文芸科の講師として、創作の指導を担当する。科長は山本有三。終了の記載なし",
+     "audit": "2026-12-25 人物追加：横光利一"
     }
    ]
   },
@@ -1421,6 +1465,18 @@
      "unverified": false,
      "note": "終わりは「一年間」による",
      "audit": "2026-12-25 人物追加：小林秀雄"
+    },
+    {
+     "name": "横光利一",
+     "role": "教員",
+     "from": "1930-04",
+     "to": null,
+     "url": "https://kotobank.jp/word/文化学院",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「文化学院」",
+     "unverified": false,
+     "note": "教授陣の一人。期間は未確認で、始まりは菊池寛が文学部長になった月とした。終了の記載なし",
+     "audit": "2026-12-25 人物追加：横光利一",
+     "period_assumed": true
     }
    ]
   },
@@ -2771,7 +2827,6 @@
     },
     {
      "name": "横光利一",
-     "in_list": false,
      "role": "顧問",
      "from": "1933-11",
      "to": null,
@@ -3143,6 +3198,17 @@
      "unverified": false,
      "note": "理科。落第と休学を含み、卒業まで5年かかった。入学の月は秋の入学式から置いた",
      "audit": "2026-12-25 人物追加：梶井基次郎"
+    },
+    {
+     "name": "織田作之助",
+     "role": "学生",
+     "from": "1931-04",
+     "to": "1936-03",
+     "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/71761/hkbk_17_151.pdf",
+     "source_title": "斎藤理生「織田作之助全集未収録作品紹介（三）」（『阪大近代文学研究』17、2019年）／高松敏男「白崎禮三と瀬川健一郎」（大阪府立図書館紀要37号） https://www.library.pref.osaka.jp/uploaded/attachment/457.pdf",
+     "unverified": false,
+     "note": "文科甲類。退学した。同級に白崎礼三と瀬川健一郎、1年上に青山光二がいた",
+     "audit": "2026-12-25 人物追加：織田作之助"
     }
    ]
   },
@@ -3631,6 +3697,95 @@
      "audit": "2026-12-25 人物追加：泉鏡花"
     }
    ]
+  },
+  {
+   "org": "大阪府立高津中学校",
+   "org_kind": "学校",
+   "from": null,
+   "to": null,
+   "url": "https://www.kansai-u.ac.jp/Museum/osaka-toshi/img/publication/catalog120414.pdf",
+   "source_title": "関西大学大阪都市遺産研究センター『織田作之助と「大阪」』展観目録（2012年）「織田作之助略年譜」",
+   "note": "大阪",
+   "audit": "2026-12-25 人物追加：織田作之助",
+   "members": [
+    {
+     "name": "織田作之助",
+     "role": "学生",
+     "from": "1926-04",
+     "to": "1931-03",
+     "url": "https://www.kansai-u.ac.jp/Museum/osaka-toshi/img/publication/catalog120414.pdf",
+     "source_title": "関西大学大阪都市遺産研究センター『織田作之助と「大阪」』展観目録（2012年）「織田作之助略年譜」",
+     "unverified": false,
+     "note": "同級に吉井栄治がいた",
+     "audit": "2026-12-25 人物追加：織田作之助"
+    }
+   ]
+  },
+  {
+   "org": "日本工業新聞社",
+   "org_kind": "勤務先",
+   "from": null,
+   "to": null,
+   "url": "https://www.kansai-u.ac.jp/Museum/osaka-toshi/img/publication/catalog120414.pdf",
+   "source_title": "関西大学大阪都市遺産研究センター『織田作之助と「大阪」』展観目録（2012年）「織田作之助略年譜」／コトバンク「織田作之助」 20世紀日本人名事典 https://kotobank.jp/word/織田作之助-40507",
+   "note": "大阪",
+   "audit": "2026-12-25 人物追加：織田作之助",
+   "members": [
+    {
+     "name": "織田作之助",
+     "role": "社員",
+     "from": "1939",
+     "to": "1940-08",
+     "url": "https://www.kansai-u.ac.jp/Museum/osaka-toshi/img/publication/catalog120414.pdf",
+     "source_title": "関西大学大阪都市遺産研究センター『織田作之助と「大阪」』展観目録（2012年）「織田作之助略年譜」／コトバンク「織田作之助」 20世紀日本人名事典 https://kotobank.jp/word/織田作之助-40507",
+     "unverified": false,
+     "note": "1939年4月頃に東京から大阪へ戻り、入社した",
+     "audit": "2026-12-25 人物追加：織田作之助"
+    }
+   ]
+  },
+  {
+   "org": "夕刊大阪新聞社",
+   "org_kind": "勤務先",
+   "from": null,
+   "to": null,
+   "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/67761/hkbk_14_15_096.pdf",
+   "source_title": "斎藤理生「織田作之助全集未収録作品紹介（一）」（『阪大近代文学研究』14-15、2017年）",
+   "note": "大阪",
+   "audit": "2026-12-25 人物追加：織田作之助",
+   "members": [
+    {
+     "name": "織田作之助",
+     "role": "記者",
+     "from": "1940-08",
+     "to": "1940-09",
+     "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/67761/hkbk_14_15_096.pdf",
+     "source_title": "斎藤理生「織田作之助全集未収録作品紹介（一）」（『阪大近代文学研究』14-15、2017年）",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-25 人物追加：織田作之助",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "三重県立第三中学校",
+   "org_kind": "学校",
+   "note": "現在の三重県立上野高等学校",
+   "audit": "2026-12-25 人物追加：横光利一",
+   "members": [
+    {
+     "name": "横光利一",
+     "role": "生徒",
+     "from": "1911-04",
+     "to": "1916-03",
+     "url": "https://ypir.lib.yamaguchi-u.ac.jp/bg/1589/files/136875",
+     "source_title": "鐘俊梅「初期横光利一文学研究―闘いの軌跡―」（梅光学院大学 博士学位論文）／尾西康充「知られざる三重 文学編 横光利一」『WAVE MIE UNIV.』40（三重大学、2009年7月） https://www.mie-u.ac.jp/about/pr/item/wm040_18_19.pdf",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-25 人物追加：横光利一"
+    }
+   ]
   }
  ],
  "coverage": {
@@ -3677,7 +3832,9 @@
   "堀辰雄": "3件。勤務先の記述は、読んだ事典と年譜にない",
   "中原中也": "7件",
   "石川達三": "7件（6組織）。早稲田大学は第二高等学院の期間を含む。中央公論社の特派員（1937〜1938年、1938年9月〜）は短い派遣のため追加していない",
-  "泉鏡花": "北陸英和学校と春陽堂を確かめた。博文館の社員だったとする出典はない"
+  "泉鏡花": "北陸英和学校と春陽堂を確かめた。博文館の社員だったとする出典はない",
+  "織田作之助": "関西大学の展観目録の略年譜、大阪府立中之島図書館「織田文庫」の書簡目録・雑誌目録、コトバンクの人物の項、斎藤理生の論文、青空文庫の織田の全作品",
+  "横光利一": "三重県立第三中学校、早稲田大学。明治大学文芸科の講師、文化学院の教授陣"
  },
  "moved_to_H": [
   {

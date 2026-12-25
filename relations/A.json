@@ -1166,6 +1166,17 @@
      "source_title": "コトバンク 日本大百科全書(ニッポニカ)「文芸春秋」",
      "unverified": false,
      "note": "編集同人。翌年同人制解消"
+    },
+    {
+     "name": "横光利一",
+     "role": "同人",
+     "from": "1923-01",
+     "to": "1924",
+     "url": "https://kotobank.jp/word/横光利一",
+     "source_title": "コトバンク「横光利一」／コトバンク 日本大百科全書(ニッポニカ)「文芸春秋」 https://kotobank.jp/word/文芸春秋-623106／尾西康充「知られざる三重 文学編 横光利一」『WAVE MIE UNIV.』40（三重大学、2009年7月） https://www.mie-u.ac.jp/about/pr/item/wm040_18_19.pdf",
+     "unverified": false,
+     "note": "編集同人。同人制は創刊の翌年に解消した。1923年5月号に「蠅」を発表",
+     "audit": "2026-12-25 人物追加：横光利一"
     }
    ]
   },
@@ -2590,6 +2601,17 @@
      "unverified": false,
      "note": "編集を担当した。同人は横光利一、川端康成、深田久弥、永井龍男らである。",
      "audit": "2026-12-25 人物追加：堀辰雄"
+    },
+    {
+     "name": "横光利一",
+     "role": "同人",
+     "from": "1929-10",
+     "to": "1930-03",
+     "url": "https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+     "source_title": "李聖傑「川端康成の「魔界」に関する研究―その生成を中心に―」（早稲田大学 博士学位論文、2013年）資料四「川端康成の年譜」（川端香男里編「年譜」『川端康成全集』第35巻を基本に作成）／コトバンク「横光利一」 https://kotobank.jp/word/横光利一／坂口安吾デジタルミュージアム 年譜 https://ango-museum.jp/history/chronology/",
+     "unverified": false,
+     "note": "堀辰雄が編集し、川端・深田久弥・永井龍男・吉村鉄太郎・犬養健らと同人になる",
+     "audit": "2026-12-25 人物追加：横光利一"
     }
    ]
   },
@@ -2809,19 +2831,6 @@
      "audit": "2026-12-25 人物追加：小林秀雄"
     },
     {
-     "name": "横光利一",
-     "in_list": false,
-     "role": "同人",
-     "from": "1933-10",
-     "to": "1944-04",
-     "url": "https://ango-museum.jp/history/chronology/",
-     "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（公益財団法人新潟市芸術文化振興財団 制作・運営、執筆：七北数人）（1933年10月、川端康成、横光利一、宇野浩二、小林秀雄、河上徹太郎、林房雄、武田麟太郎らが文化公論社から『文學界』を創刊）／吉田凞生「小林秀雄座談会・鼎談・対談要覧」、吉田凞生編『小林秀雄必携』（学灯社、1989年） コマ86（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合）（文学界同人座談会(第二回)、1936年2月号の出席者） https://dl.ndl.go.jp/pid/13238337",
-     "unverified": false,
-     "note": "to は戦前の休刊を当てた置き値",
-     "audit": "2026-12-25 人物追加：小林秀雄",
-     "period_assumed": true
-    },
-    {
      "name": "三好達治",
      "in_list": true,
      "role": "同人",
@@ -2867,6 +2876,29 @@
      "unverified": false,
      "note": "復刊の月は、河出書房版の年譜（コマ187）が7月と書く（創刊号は7月号）。to は同人制の誌の終わりで、A.json の坂口安吾の行と同じ",
      "audit": "2026-12-25 人物追加：石川達三"
+    },
+    {
+     "name": "横光利一",
+     "role": "同人",
+     "from": "1933-10",
+     "to": "1944-04",
+     "url": "https://kotobank.jp/word/横光利一",
+     "source_title": "コトバンク「横光利一」／坂口安吾デジタルミュージアム 年譜（1933年10月の項） https://ango-museum.jp/history/chronology/／李聖傑「川端康成の「魔界」に関する研究―その生成を中心に―」（早稲田大学 博士学位論文、2013年）資料四「川端康成の年譜」（川端香男里編「年譜」『川端康成全集』第35巻を基本に作成） https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+     "unverified": false,
+     "note": "加わった月は未確認。創刊者の一人とする年譜と、創刊の後に加わったとする年譜がある。始まりは創刊の月、終わりは終刊の月とした",
+     "audit": "2026-12-25 人物追加：横光利一",
+     "period_assumed": true
+    },
+    {
+     "name": "横光利一",
+     "role": "同人",
+     "from": "1947-06",
+     "to": "1947-12-30",
+     "url": "https://ango-museum.jp/history/chronology/",
+     "source_title": "坂口安吾デジタルミュージアム 年譜（1947年6月の項）",
+     "unverified": false,
+     "note": "同人形式で復刊した雑誌の同人。終わりは没日",
+     "audit": "2026-12-25 人物追加：横光利一"
     }
    ]
   },
@@ -3048,6 +3080,17 @@
      "unverified": false,
      "note": "創刊号に「創刊の辞」、12月まで片岡鉄兵と編集当番（記念会・李）。終わりは廃刊",
      "audit": "2026-12-25 人物追加：川端康成"
+    },
+    {
+     "name": "横光利一",
+     "role": "同人",
+     "from": "1924-10",
+     "to": "1927-05",
+     "url": "https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+     "source_title": "李聖傑「川端康成の「魔界」に関する研究―その生成を中心に―」（早稲田大学 博士学位論文、2013年）資料四「川端康成の年譜」（川端香男里編「年譜」『川端康成全集』第35巻を基本に作成）／コトバンク「横光利一」 https://kotobank.jp/word/横光利一／コトバンク「文芸時代」 https://kotobank.jp/word/文芸時代-128411",
+     "unverified": false,
+     "note": "創刊の同人14人の一人",
+     "audit": "2026-12-25 人物追加：横光利一"
     }
    ]
   },
@@ -3504,6 +3547,18 @@
      "unverified": false,
      "note": "入会の月は記載なし。同じ時期の会員に安部公房。1960年1月号の『新日本文学』の座談会「笑」に安部公房と出席（C）",
      "audit": "2026-12-25 人物追加：大江健三郎"
+    },
+    {
+     "name": "織田作之助",
+     "role": "会員",
+     "from": "1945-12-30",
+     "to": "1947-01-10",
+     "url": "https://www.library.pref.osaka.jp/site/osaka/oda-web-shokan.html",
+     "source_title": "大阪府立中之島図書館「織田文庫」第2期書簡目録（新日本文学会から「会員各位」にあてた文書2点）",
+     "unverified": true,
+     "note": "会員あての文書が旧蔵の書簡にある。期間は、会の創立から没するまでとした",
+     "audit": "2026-12-25 人物追加：織田作之助",
+     "period_assumed": true
     }
    ]
   },
@@ -6554,6 +6609,181 @@
      "period_assumed": true
     }
    ]
+  },
+  {
+   "group": "『海風』",
+   "kind": "同人誌",
+   "from": "1935-12",
+   "to": "1941-07",
+   "url": "https://www.library.pref.osaka.jp/site/osaka/oda-magazine.html",
+   "source_title": "大阪府立中之島図書館「織田文庫」雑誌目録／斎藤理生「織田作之助全集未収録作品紹介（三）」（『阪大近代文学研究』17、2019年） https://ir.library.osaka-u.ac.jp/repo/ouka/all/71761/hkbk_17_151.pdf／斎藤理生「織田作之助と太宰治」（『阪大近代文学研究』4、2006年） https://ir.library.osaka-u.ac.jp/repo/ouka/all/92640/hkbk_04_075.pdf／コトバンク「青山光二」（三高以来の友人の織田らと『海風』を創刊） https://kotobank.jp/word/青山光二-1048619",
+   "note": "三高の出身者らの同人誌。青山光二、白崎礼三、吉井栄治、柴野方彦らが加わる",
+   "audit": "2026-12-25 人物追加：織田作之助",
+   "members": [
+    {
+     "name": "織田作之助",
+     "role": "同人",
+     "from": "1935-12",
+     "to": "1941-07",
+     "url": "https://www.library.pref.osaka.jp/site/osaka/oda-magazine.html",
+     "source_title": "大阪府立中之島図書館「織田文庫」雑誌目録／斎藤理生「織田作之助全集未収録作品紹介（三）」（『阪大近代文学研究』17、2019年） https://ir.library.osaka-u.ac.jp/repo/ouka/all/71761/hkbk_17_151.pdf／斎藤理生「織田作之助と太宰治」（『阪大近代文学研究』4、2006年） https://ir.library.osaka-u.ac.jp/repo/ouka/all/92640/hkbk_04_075.pdf／コトバンク「青山光二」（三高以来の友人の織田らと『海風』を創刊） https://kotobank.jp/word/青山光二-1048619",
+     "unverified": false,
+     "note": "「雨」や「夫婦善哉」（1940年4月）を発表した雑誌",
+     "audit": "2026-12-25 人物追加：織田作之助"
+    }
+   ]
+  },
+  {
+   "group": "『大阪文学』",
+   "kind": "同人誌",
+   "from": "1941-12",
+   "to": null,
+   "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/71761/hkbk_17_151.pdf",
+   "source_title": "斎藤理生「織田作之助全集未収録作品紹介（三）」（『阪大近代文学研究』17、2019年）／コトバンク「杉山平一」（織田らと『大阪文学』を創刊） https://kotobank.jp/word/杉山平一-1083840／大阪府立中之島図書館「織田文庫」書簡目録（輝文館の「大阪文学編輯同人会」の案内） https://www.library.pref.osaka.jp/site/osaka/oda-shokan.html",
+   "note": "大阪の同人誌を統合し、輝文館から創刊された",
+   "audit": "2026-12-25 人物追加：織田作之助",
+   "members": [
+    {
+     "name": "織田作之助",
+     "role": "同人",
+     "from": "1941-12",
+     "to": "1943-10",
+     "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/71761/hkbk_17_151.pdf",
+     "source_title": "斎藤理生「織田作之助全集未収録作品紹介（三）」（『阪大近代文学研究』17、2019年）／コトバンク「杉山平一」（織田らと『大阪文学』を創刊） https://kotobank.jp/word/杉山平一-1083840／大阪府立中之島図書館「織田文庫」書簡目録（輝文館の「大阪文学編輯同人会」の案内） https://www.library.pref.osaka.jp/site/osaka/oda-shokan.html",
+     "unverified": false,
+     "note": "実質的な中心と目された。終わりは、織田文庫が所蔵する最後の号の月とした",
+     "audit": "2026-12-25 人物追加：織田作之助",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "浅沢句会",
+   "kind": "会",
+   "from": "1937",
+   "to": null,
+   "url": "https://www.kansai-u.ac.jp/Museum/osaka-toshi/img/publication/catalog120414.pdf",
+   "source_title": "関西大学大阪都市遺産研究センター『織田作之助と「大阪」』展観目録（2012年）（浅沢句会の句帖の解説）",
+   "note": "大阪の石濱純太郎邸で開かれた句会。藤沢桓夫と永尾宗斤が宗匠格を務めた",
+   "audit": "2026-12-25 人物追加：織田作之助",
+   "members": [
+    {
+     "name": "織田作之助",
+     "role": "会員",
+     "from": "1940-03",
+     "to": "1941",
+     "url": "https://www.kansai-u.ac.jp/Museum/osaka-toshi/img/publication/catalog120414.pdf",
+     "source_title": "関西大学大阪都市遺産研究センター『織田作之助と「大阪」』展観目録（2012年）（浅沢句会の句帖の解説）",
+     "unverified": false,
+     "note": "俳号は作之助または丈六。始まりは藤沢桓夫を頻繁に訪ねはじめた時期、終わりは句帖の推定年とした",
+     "audit": "2026-12-25 人物追加：織田作之助",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "『街』",
+   "kind": "同人誌",
+   "from": "1921-06",
+   "to": "1921-08",
+   "url": "https://kotobank.jp/word/横光利一",
+   "source_title": "コトバンク「横光利一」／十重田裕一「横光利一における大正・昭和期メディアと文学の研究」（早稲田大学 博士学位論文、2010年） https://waseda.repo.nii.ac.jp/record/1102/files/Honbun-5471.pdf",
+   "note": "富ノ沢麟太郎・藤森淳三・古賀龍視らと創刊した同人雑誌。終わりは確かめられた最後の号の月",
+   "audit": "2026-12-25 人物追加：横光利一",
+   "members": [
+    {
+     "name": "横光利一",
+     "role": "同人",
+     "from": "1921-06",
+     "to": "1921-08",
+     "url": "https://ypir.lib.yamaguchi-u.ac.jp/bg/1589/files/136875",
+     "source_title": "鐘俊梅「初期横光利一文学研究―闘いの軌跡―」（梅光学院大学 博士学位論文）／コトバンク「横光利一」 https://kotobank.jp/word/横光利一／尾西康充「知られざる三重 文学編 横光利一」『WAVE MIE UNIV.』40（三重大学、2009年7月） https://www.mie-u.ac.jp/about/pr/item/wm040_18_19.pdf",
+     "unverified": false,
+     "note": "6月号に「顔を斬る男」、8月号に「月夜」を発表。終わりは作品を確かめた最後の号",
+     "audit": "2026-12-25 人物追加：横光利一"
+    }
+   ]
+  },
+  {
+   "group": "『塔』",
+   "kind": "同人誌",
+   "from": "1922-05",
+   "to": "1922-08",
+   "url": "https://kotobank.jp/word/横光利一",
+   "source_title": "コトバンク「横光利一」／十重田裕一「横光利一における大正・昭和期メディアと文学の研究」（早稲田大学 博士学位論文、2010年） https://waseda.repo.nii.ac.jp/record/1102/files/Honbun-5471.pdf",
+   "note": "富ノ沢麟太郎・中山義秀・小島勗・中井繁一らと創刊した同人雑誌。終わりは確かめられた最後の号の月",
+   "audit": "2026-12-25 人物追加：横光利一",
+   "members": [
+    {
+     "name": "横光利一",
+     "role": "同人",
+     "from": "1922-05",
+     "to": "1922-08",
+     "url": "https://waseda.repo.nii.ac.jp/record/1102/files/Honbun-5471.pdf",
+     "source_title": "十重田裕一「横光利一における大正・昭和期メディアと文学の研究」（早稲田大学 博士学位論文、2010年）／コトバンク「横光利一」 https://kotobank.jp/word/横光利一／尾西康充「知られざる三重 文学編 横光利一」『WAVE MIE UNIV.』40（三重大学、2009年7月） https://www.mie-u.ac.jp/about/pr/item/wm040_18_19.pdf",
+     "unverified": false,
+     "note": "終わりは確かめられた最後の号の月",
+     "audit": "2026-12-25 人物追加：横光利一"
+    }
+   ]
+  },
+  {
+   "group": "新感覚派映画聯盟",
+   "kind": "会",
+   "from": "1926",
+   "to": null,
+   "url": "https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+   "source_title": "李聖傑「川端康成の「魔界」に関する研究―その生成を中心に―」（早稲田大学 博士学位論文、2013年）資料四「川端康成の年譜」（川端香男里編「年譜」『川端康成全集』第35巻を基本に作成）／川畑和成「衣笠資料にみるシナリオ「狂つた一頁」の成立過程」『横光利一研究』7（2009年） https://www.jstage.jst.go.jp/article/yokomitsuriichi/2009/7/2009_12/_article",
+   "note": "衣笠貞之助と、横光・川端・片岡鉄兵・岸田國士が加わった映画製作の集まり。「狂つた一頁」（1926年）を製作した。終わりの時期は未確認",
+   "audit": "2026-12-25 人物追加：横光利一",
+   "members": [
+    {
+     "name": "横光利一",
+     "role": "会員",
+     "from": "1926",
+     "to": null,
+     "url": "https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+     "source_title": "李聖傑「川端康成の「魔界」に関する研究―その生成を中心に―」（早稲田大学 博士学位論文、2013年）資料四「川端康成の年譜」（川端香男里編「年譜」『川端康成全集』第35巻を基本に作成）",
+     "unverified": false,
+     "note": "シナリオ「狂つた一頁」の製作に加わる。終了の記載なし",
+     "audit": "2026-12-25 人物追加：横光利一"
+    },
+    {
+     "name": "川端康成",
+     "role": "会員",
+     "from": "1926",
+     "to": null,
+     "url": "https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+     "source_title": "李聖傑「川端康成の「魔界」に関する研究―その生成を中心に―」（早稲田大学 博士学位論文、2013年）資料四「川端康成の年譜」（川端香男里編「年譜」『川端康成全集』第35巻を基本に作成）",
+     "unverified": false,
+     "note": "シナリオ「狂つた一頁」を書く。終了の記載なし",
+     "audit": "2026-12-25 人物追加：横光利一"
+    }
+   ]
+  },
+  {
+   "group": "十日会（句会）",
+   "kind": "会",
+   "from": "1936-02",
+   "to": null,
+   "url": "https://www.jstage.jst.go.jp/article/yokomitsuriichi/2021/19/2021_191/_article",
+   "source_title": "田部知季「『定本横光利一全集』未収録資料紹介」（島東吉「横光利一氏と語る」『曲水』1938年3月号の翻刻）『横光利一研究』19（2021年）",
+   "note": "横光のもとに集まる若い人達と、月に1回開いた句会。始まりは1936年2月より前で、年月は未確認",
+   "audit": "2026-12-25 人物追加：横光利一",
+   "members": [
+    {
+     "name": "横光利一",
+     "role": "主宰",
+     "from": "1936-02",
+     "to": null,
+     "url": "https://www.jstage.jst.go.jp/article/yokomitsuriichi/2021/19/2021_191/_article",
+     "source_title": "田部知季「『定本横光利一全集』未収録資料紹介」（島東吉「横光利一氏と語る」『曲水』1938年3月号の翻刻）『横光利一研究』19（2021年）／「横光利一参考文献目録」『横光利一研究』18（2020年）（大石悦子『師資相承 石田波郷と石塚友二』の項） https://www.jstage.jst.go.jp/article/yokomitsuriichi/2020/18/2020_171/_article",
+     "unverified": false,
+     "note": "横光の談話では、1936年2月の渡欧より前から毎月開いていた。始まりの年月は未確認で、渡欧の月とした。終了の記載なし",
+     "audit": "2026-12-25 人物追加：横光利一",
+     "period_assumed": true
+    }
+   ]
   }
  ],
  "coverage": {
@@ -6600,6 +6830,8 @@
   "堀辰雄": "9件（ほかに寄稿のみの雑誌がある）",
   "中原中也": "7件",
   "石川達三": "7件",
-  "泉鏡花": "コトバンクの人物・集まりの項、泉鏡花記念館の年表、吉田昌志「泉鏡花「年譜」補訂」（一〜二十三）、青空文庫の本人と同時代人の文章を調べた。龍土会への参加の記述はない"
+  "泉鏡花": "コトバンクの人物・集まりの項、泉鏡花記念館の年表、吉田昌志「泉鏡花「年譜」補訂」（一〜二十三）、青空文庫の本人と同時代人の文章を調べた。龍土会への参加の記述はない",
+  "織田作之助": "関西大学の展観目録の略年譜、大阪府立中之島図書館「織田文庫」の書簡目録・雑誌目録、コトバンクの人物の項、斎藤理生の論文、青空文庫の織田の全作品",
+  "横光利一": "『街』『塔』『文藝春秋』『文芸時代』『文学』『文学界』の同人。『詩と詩論』『作品』『詩・現実』は参加や執筆の記述のみで、同人とする記述は未確認"
  }
 }

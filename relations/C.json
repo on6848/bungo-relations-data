@@ -2481,13 +2481,13 @@
   {
    "people": [
     "菊池寛",
-    "武者小路実篤"
+    "武者小路実篤",
+    "横光利一"
    ],
    "others": [
     "河上徹太郎",
     "戸川貞雄",
     "長与善郎",
-    "横光利一",
     "亀井勝一郎"
    ],
    "from": "1942-11-04",
@@ -2621,10 +2621,10 @@
   {
    "people": [
     "川端康成",
-    "菊池寛"
+    "菊池寛",
+    "横光利一"
    ],
    "others": [
-    "横光利一",
     "池谷信三郎",
     "片岡鉄兵"
    ],
@@ -4562,10 +4562,10 @@
   {
    "people": [
     "坂口安吾",
-    "太宰治"
+    "太宰治",
+    "織田作之助"
    ],
    "others": [
-    "織田作之助",
     "平野謙"
    ],
    "from": "1946-11-22",
@@ -4583,10 +4583,10 @@
   {
    "people": [
     "坂口安吾",
-    "太宰治"
+    "太宰治",
+    "織田作之助"
    ],
    "others": [
-    "織田作之助",
     "林忠彦"
    ],
    "from": "1946-11-25",
@@ -6587,10 +6587,10 @@
     "小林秀雄",
     "川端康成",
     "佐藤春夫",
-    "菊池寛"
+    "菊池寛",
+    "横光利一"
    ],
    "others": [
-    "横光利一",
     "深田久弥",
     "広津和郎",
     "直木三十五",
@@ -6728,7 +6728,7 @@
    "kind": "会合",
    "in_person": true,
    "place": null,
-   "detail": "座談会に出席（掲載誌と題は抜粋で読めず）",
+   "detail": "座談会に出席",
    "url": "https://dl.ndl.go.jp/pid/13238337",
    "source_title": "吉田凞生「小林秀雄座談会・鼎談・対談要覧」、吉田凞生編『小林秀雄必携』（学灯社、1989年） コマ86（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合）",
    "unverified": false,
@@ -6738,10 +6738,10 @@
   {
    "people": [
     "小林秀雄",
-    "川端康成"
+    "川端康成",
+    "横光利一"
    ],
    "others": [
-    "横光利一",
     "深田久弥",
     "阿部知二",
     "武田麟太郎",
@@ -6792,10 +6792,10 @@
   {
    "people": [
     "小林秀雄",
-    "川端康成"
+    "川端康成",
+    "横光利一"
    ],
    "others": [
-    "横光利一",
     "林房雄",
     "武田麟太郎",
     "深田久弥",
@@ -6925,10 +6925,10 @@
   {
    "people": [
     "小林秀雄",
-    "川端康成"
+    "川端康成",
+    "横光利一"
    ],
    "others": [
-    "横光利一",
     "武田麟太郎",
     "深田久弥",
     "佐藤信衛",
@@ -6942,7 +6942,7 @@
    "kind": "会合",
    "in_person": true,
    "place": null,
-   "detail": "『文学界』の座談会に出席（題は抜粋で読めず）",
+   "detail": "『文学界』の座談会に出席",
    "url": "https://dl.ndl.go.jp/pid/13238337",
    "source_title": "吉田凞生「小林秀雄座談会・鼎談・対談要覧」、吉田凞生編『小林秀雄必携』（学灯社、1989年） コマ92（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合）",
    "unverified": false,
@@ -6953,10 +6953,10 @@
    "people": [
     "小林秀雄",
     "大岡昇平",
-    "中原中也"
+    "中原中也",
+    "横光利一"
    ],
    "others": [
-    "横光利一",
     "草野心平",
     "河上徹太郎",
     "佐藤正彰",
@@ -7894,11 +7894,11 @@
     "菊池寛",
     "佐藤春夫",
     "吉川英治",
-    "久米正雄"
+    "久米正雄",
+    "横光利一"
    ],
    "others": [
     "白井喬二",
-    "横光利一",
     "小島政二郎",
     "尾崎士郎",
     "北村小松",
@@ -7922,10 +7922,10 @@
    "people": [
     "吉川英治",
     "菊池寛",
-    "久米正雄"
+    "久米正雄",
+    "横光利一"
    ],
    "others": [
-    "横光利一",
     "中野実",
     "林芙美子",
     "岸田國士"
@@ -8664,10 +8664,10 @@
    "people": [
     "菊池寛",
     "久米正雄",
-    "吉川英治"
+    "吉川英治",
+    "横光利一"
    ],
    "others": [
-    "横光利一",
     "片岡鉄兵"
    ],
    "from": "1934",
@@ -12108,6 +12108,875 @@
    "unverified": false,
    "note": "月日の記載はなく、谷崎は「此の春」と書く",
    "audit": "2026-12-25 人物追加：泉鏡花"
+  },
+  {
+   "people": [
+    "織田作之助",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1940-02",
+   "to": "1940-02",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "「俗臭」が室生の推薦で第10回芥川賞の候補になる。受賞は逃す",
+   "url": "https://www.aozora.gr.jp/cards/000040/card46360.html",
+   "source_title": "青空文庫 織田作之助「わが文学修業」（『現代文学』1943年4月）／関西大学大阪都市遺産研究センター『織田作之助と「大阪」』展観目録（2012年）「織田作之助略年譜」 https://www.kansai-u.ac.jp/Museum/osaka-toshi/img/publication/catalog120414.pdf",
+   "unverified": false,
+   "note": "選考委員（室生）と候補者（織田）の関係で、一方向。織田は1943年4月の文章で、室生を「なんだか会うのが怖い作家」と書く",
+   "audit": "2026-12-25 人物追加：織田作之助"
+  },
+  {
+   "people": [
+    "織田作之助",
+    "川端康成"
+   ],
+   "others": [
+    "宇野浩二",
+    "青野季吉",
+    "武田麟太郎"
+   ],
+   "from": "1940-07",
+   "to": "1940-07",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "「夫婦善哉」が改造社の第1回文芸推薦を受ける。川端は宇野浩二、青野季吉、武田麟太郎とともに選考委員を務める",
+   "url": "https://www.kansai-u.ac.jp/Museum/osaka-toshi/img/publication/catalog120414.pdf",
+   "source_title": "関西大学大阪都市遺産研究センター『織田作之助と「大阪」』展観目録（2012年）／増田正子「織田作之助『夫婦善哉』を読む」 https://ouc.repo.nii.ac.jp/record/1075/files/Masuda.17.pdf",
+   "unverified": false,
+   "note": "選考委員（川端）と受賞者（織田）の関係で、一方向",
+   "audit": "2026-12-25 人物追加：織田作之助"
+  },
+  {
+   "people": [
+    "織田作之助",
+    "正宗白鳥"
+   ],
+   "others": [],
+   "from": "1941",
+   "to": "1941",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "白鳥が、織田の「動物集」（『大阪文学』）を賞賛する",
+   "url": "https://kotobank.jp/word/織田作之助-40507",
+   "source_title": "コトバンク「織田作之助」 日本大百科全書(ニッポニカ)",
+   "unverified": true,
+   "note": "白鳥から織田への一方向の評価。年は作品の発表年による",
+   "audit": "2026-12-25 人物追加：織田作之助"
+  },
+  {
+   "people": [
+    "織田作之助",
+    "太宰治"
+   ],
+   "others": [],
+   "from": "1945",
+   "to": "1946",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "青森に疎開していた太宰に、織田が長い手紙を送る",
+   "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/92640/hkbk_04_075.pdf",
+   "source_title": "斎藤理生「織田作之助と太宰治」（『阪大近代文学研究』4、2006年）（木村久邇典『太宰治と私』を引く）",
+   "unverified": true,
+   "note": "木村久邇典が伝える太宰の談話による。期間は太宰の疎開の時期とした",
+   "audit": "2026-12-25 人物追加：織田作之助"
+  },
+  {
+   "people": [
+    "織田作之助",
+    "井上靖"
+   ],
+   "others": [],
+   "from": "1946-08-05",
+   "to": "1946-08-05",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "毎日新聞社の井上が織田に、原稿の受け取りの礼と、社内の事情でしばらく預かることを伝える",
+   "url": "https://www.library.pref.osaka.jp/site/osaka/oda-shokan.html",
+   "source_title": "大阪府立中之島図書館「織田文庫」書簡目録（井上靖の書簡）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：織田作之助"
+  },
+  {
+   "people": [
+    "織田作之助",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1946-11-18",
+   "to": "1946-11-18",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "坂口が「肉体自体が思考する」（『読売新聞』）で、織田の小説は思考する肉体自体をねらっていると論じる",
+   "url": "https://www.aozora.gr.jp/cards/001095/card42906.html",
+   "source_title": "青空文庫 坂口安吾「肉体自体が思考する」",
+   "unverified": false,
+   "note": "坂口から織田への一方向の評論",
+   "audit": "2026-12-25 人物追加：織田作之助"
+  },
+  {
+   "people": [
+    "織田作之助",
+    "志賀直哉"
+   ],
+   "others": [],
+   "from": "1946-12",
+   "to": "1946-12",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "織田が「可能性の文学」（『改造』）で、志賀の小説を最高のものとする文壇の定説を批判する",
+   "url": "https://www.aozora.gr.jp/cards/000040/card46170.html",
+   "source_title": "青空文庫 織田作之助「可能性の文学」（『改造』1946年12月）",
+   "unverified": false,
+   "note": "織田から志賀への一方向の評論",
+   "audit": "2026-12-25 人物追加：織田作之助"
+  },
+  {
+   "people": [
+    "織田作之助",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1946-12",
+   "to": "1946-12",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "織田が「可能性の文学」（『改造』）で、小林の志賀直哉論を取り上げて批判する",
+   "url": "https://www.aozora.gr.jp/cards/000040/card46170.html",
+   "source_title": "青空文庫 織田作之助「可能性の文学」（『改造』1946年12月）",
+   "unverified": false,
+   "note": "織田から小林への一方向の評論",
+   "audit": "2026-12-25 人物追加：織田作之助"
+  },
+  {
+   "people": [
+    "織田作之助",
+    "横光利一"
+   ],
+   "others": [],
+   "from": "1946-12",
+   "to": "1946-12",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "織田が「可能性の文学」（『改造』）で、横光の「純粋小説論」と「紋章」を論じる",
+   "url": "https://www.aozora.gr.jp/cards/000040/card46170.html",
+   "source_title": "青空文庫 織田作之助「可能性の文学」（『改造』1946年12月）",
+   "unverified": false,
+   "note": "織田から横光への一方向の評論",
+   "audit": "2026-12-25 人物追加：織田作之助"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "横光利一"
+   ],
+   "others": [],
+   "from": "1934-07-15",
+   "to": "1934-07-15",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "堀が横光の小説「馬車」の批評を発表する",
+   "url": "https://www.aozora.gr.jp/cards/001030/card48301.html",
+   "source_title": "堀辰雄「「馬車」」（青空文庫）（『限定出版四季社・江川書房季報』第9号）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：堀辰雄"
+  },
+  {
+   "people": [
+    "横光利一",
+    "久米正雄"
+   ],
+   "others": [
+    "田中純",
+    "邦枝完二",
+    "竹久夢二"
+   ],
+   "from": "1919",
+   "to": "1920",
+   "kind": "会合",
+   "in_person": true,
+   "place": "文士の野球の試合",
+   "detail": "文士の野球の試合に飛び入りし、三塁手の久米の頭上へ安打を放つ",
+   "url": "https://www.aozora.gr.jp/cards/000168/card60291.html",
+   "source_title": "横光利一「自慢山ほど」（青空文庫）",
+   "unverified": true,
+   "note": "1924年の文に「四五年も前の話」とあり、年は逆算。場所は未確認",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "川端康成",
+    "菊池寛"
+   ],
+   "others": [],
+   "from": "1921-11-06",
+   "to": "1921-11-06",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 小石川中富坂 菊池寛宅",
+   "detail": "菊池の家で川端と初めて会う。夕方、3人で本郷弓町の江知勝へ行き、牛鍋を食べる",
+   "url": "https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+   "source_title": "李聖傑「川端康成の「魔界」に関する研究―その生成を中心に―」（早稲田大学 博士学位論文、2013年）資料四「川端康成の年譜」（川端香男里編「年譜」『川端康成全集』第35巻を基本に作成）／鐘俊梅「初期横光利一文学研究―闘いの軌跡―」（梅光学院大学 博士学位論文） https://ypir.lib.yamaguchi-u.ac.jp/bg/1589/files/136875",
+   "unverified": false,
+   "note": "日付は川端の年譜、食事は川端の回想による",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1922-09-20",
+   "to": "1922-09-20",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "川端に手紙を書く",
+   "url": "https://www.aozora.gr.jp/cards/000168/card60001.html",
+   "source_title": "横光利一「書翰」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "菊池寛"
+   ],
+   "others": [],
+   "from": "1923-03-14",
+   "to": "1923-03-14",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "菊池が横光に手紙を書き、「日輪」の執筆を促し、「蠅」を『文藝春秋』に載せると伝える",
+   "url": "https://ypir.lib.yamaguchi-u.ac.jp/bg/1589/files/136875",
+   "source_title": "鐘俊梅「初期横光利一文学研究―闘いの軌跡―」（梅光学院大学 博士学位論文）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "菊池寛"
+   ],
+   "others": [],
+   "from": "1923",
+   "to": "1924",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 横光利一の仮住まい（洋服屋の二階）",
+   "detail": "関東大震災の後、菊池が朝早く一人で横光の仮住まいを訪ねる。菊池はこの家を戯曲「震災余譚」の舞台にする",
+   "url": "https://www.aozora.gr.jp/cards/000168/card2154.html",
+   "source_title": "横光利一「汚ない家」（青空文庫）",
+   "unverified": false,
+   "note": "月日の記載なし。震災（1923年9月）の後の出来事で、年は1923〜1924年とした",
+   "audit": "2026-12-25 人物追加：横光利一",
+   "period_assumed": true
+  },
+  {
+   "people": [
+    "横光利一",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1924-11-04",
+   "to": "1924-11-04",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "川端に手紙を書き、『文藝春秋』の「文壇諸家価値調査表」への怒りを伝える",
+   "url": "https://www.aozora.gr.jp/cards/000168/card60002.html",
+   "source_title": "横光利一「書翰」（青空文庫）／速水豊「二つの交流──三重県立美術館での「川端康成と横光利一展」──」『横光利一研究』18（2020年） https://www.jstage.jst.go.jp/article/yokomitsuriichi/2020/18/2020_131/_article",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "川端康成"
+   ],
+   "others": [
+    "石浜金作",
+    "片岡鉄兵"
+   ],
+   "from": "1926",
+   "to": "1926",
+   "kind": "同居",
+   "in_person": true,
+   "place": "神奈川県 逗子",
+   "detail": "夏、川端が逗子に借りた家で合宿生活をする",
+   "url": "https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+   "source_title": "李聖傑「川端康成の「魔界」に関する研究―その生成を中心に―」（早稲田大学 博士学位論文、2013年）資料四「川端康成の年譜」（川端香男里編「年譜」『川端康成全集』第35巻を基本に作成）",
+   "unverified": false,
+   "note": "月日の記載なし",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "芥川龍之介"
+   ],
+   "others": [],
+   "from": "1927",
+   "to": "1927",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "芥川から「君は上海を見ておかねばいけない」と勧められる。横光は翌年、上海へ渡る",
+   "url": "https://www.aozora.gr.jp/cards/000168/card56935.html",
+   "source_title": "横光利一「静安寺の碑文」（青空文庫）／横光利一「北京と巴里（覚書）」（青空文庫） https://www.aozora.gr.jp/cards/000168/card56936.html",
+   "unverified": false,
+   "note": "芥川の没年とあり、月日と場所の記載なし",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "久米正雄"
+   ],
+   "others": [
+    "木村毅",
+    "藤森成吉",
+    "吉江孤雁"
+   ],
+   "from": "1927-05-15",
+   "to": "1927-05-18",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "名古屋・京都・大阪・神戸",
+   "detail": "改造社の講演会の講師として、久米らと各地を回る",
+   "url": "https://www.jstage.jst.go.jp/article/yokomitsuriichi/2006/4/2006_119/_article",
+   "source_title": "掛野剛史「横光利一年譜補訂」『横光利一研究』4（横光利一文学会、2006年）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "川端康成",
+    "菊池寛",
+    "室生犀星",
+    "佐藤春夫",
+    "泉鏡花"
+   ],
+   "others": [
+    "里見弴",
+    "小島政二郎",
+    "徳田秋声",
+    "近松秋江",
+    "上司小剣",
+    "久保田万太郎",
+    "長与善郎",
+    "岸田國士",
+    "犬養健",
+    "片岡鉄兵",
+    "佐佐木茂索",
+    "池谷信三郎",
+    "中河与一",
+    "三宅やす子",
+    "菅忠雄",
+    "関口次郎",
+    "豊島与志雄",
+    "宇野千代",
+    "山本有三"
+   ],
+   "from": "1929-04-24",
+   "to": "1929-04-24",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 赤坂山王 星ケ岡茶寮",
+   "detail": "文学者の有志が開いた改造社十年祝賀会に出席する",
+   "url": "https://waseda.repo.nii.ac.jp/record/1102/files/Honbun-5471.pdf",
+   "source_title": "十重田裕一「横光利一における大正・昭和期メディアと文学の研究」（早稲田大学 博士学位論文、2010年）",
+   "unverified": false,
+   "note": "『改造』1929年6月号の記事による出席者",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "菊池寛"
+   ],
+   "others": [
+    "佐佐木茂索",
+    "直木三十五",
+    "池谷信三郎"
+   ],
+   "from": "1930-09-15",
+   "to": "1930-09-25",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "京城・満洲",
+   "detail": "南満洲鉄道の招きで、菊池らと京城と満洲を回り、講演する",
+   "url": "https://www.jstage.jst.go.jp/article/yokomitsuriichi/2006/4/2006_119/_article",
+   "source_title": "掛野剛史「横光利一年譜補訂」『横光利一研究』4（横光利一文学会、2006年）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1930-11",
+   "to": "1930-11",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "小林が「横光利一」を『文藝春秋』に発表する",
+   "url": "https://www.shinchosha.co.jp/zenshu/kobayashi/nenpu1.html",
+   "source_title": "新潮社「小林秀雄全集」収録作品年譜",
+   "unverified": false,
+   "note": "小林から横光への批評",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "堀辰雄"
+   ],
+   "others": [],
+   "from": "1931-03-02",
+   "to": "1931-03-02",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "堀に手紙を書き、映画に刺激を受けて創作を進める作家と、停滞する作家がいると述べる",
+   "url": "https://waseda.repo.nii.ac.jp/record/1102/files/Honbun-5471.pdf",
+   "source_title": "十重田裕一「横光利一における大正・昭和期メディアと文学の研究」（早稲田大学 博士学位論文、2010年）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "川端康成"
+   ],
+   "others": [
+    "池谷信三郎",
+    "福田蘭童"
+   ],
+   "from": "1931-08",
+   "to": "1931-08",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "群馬県 北軽井沢 岸田國士の別荘",
+   "detail": "川端・池谷・福田と、岸田國士の別荘を訪ねる",
+   "url": "https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+   "source_title": "李聖傑「川端康成の「魔界」に関する研究―その生成を中心に―」（早稲田大学 博士学位論文、2013年）資料四「川端康成の年譜」（川端香男里編「年譜」『川端康成全集』第35巻を基本に作成）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1931-12",
+   "to": "1931-12",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "小林が「横光利一「書方草紙」を読む」を発表する",
+   "url": "https://www.shinchosha.co.jp/zenshu/kobayashi/nenpu2.html",
+   "source_title": "新潮社「小林秀雄全集」収録作品年譜",
+   "unverified": false,
+   "note": "小林から横光への批評",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "大岡昇平"
+   ],
+   "others": [],
+   "from": "1932-10",
+   "to": "1932-10",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "大岡が『作品』に「横光利一氏の「母」」を発表する。これを機に、同じ世田谷の北沢に住む2人の交流が始まる",
+   "url": "https://www.jstage.jst.go.jp/article/yokomitsuriichi/2008/6/2008_97/_article",
+   "source_title": "花﨑育代「大岡昇平における横光利一・覚え書」『横光利一研究』6（2008年）／花﨑育代「大正一三（一九二四）年を中心に──横光利一と小林秀雄──」『横光利一研究』18（2020年） https://www.jstage.jst.go.jp/article/yokomitsuriichi/2020/18/2020_55/_article",
+   "unverified": false,
+   "note": "個別に会った日の記載なし",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "久米正雄"
+   ],
+   "others": [
+    "三上於菟吉",
+    "杉山平助"
+   ],
+   "from": "1934-04-09",
+   "to": "1934-04-12",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "大阪・京都・神戸・名古屋",
+   "detail": "直木三十五の追悼講演会の講師として、久米らと各地を回る",
+   "url": "https://www.jstage.jst.go.jp/article/yokomitsuriichi/2006/4/2006_119/_article",
+   "source_title": "掛野剛史「横光利一年譜補訂」『横光利一研究』4（横光利一文学会、2006年）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "菊池寛",
+    "吉川英治"
+   ],
+   "others": [
+    "小島政二郎",
+    "子母沢寛"
+   ],
+   "from": "1934-09-21",
+   "to": "1934-09-23",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "盛岡・仙台・福島",
+   "detail": "菊池・吉川らと、21日に盛岡、22日に仙台、23日に福島で講演する",
+   "url": "https://www.jstage.jst.go.jp/article/yokomitsuriichi/2006/4/2006_119/_article",
+   "source_title": "掛野剛史「横光利一年譜補訂」『横光利一研究』4（横光利一文学会、2006年）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "久米正雄",
+    "川端康成",
+    "室生犀星"
+   ],
+   "others": [
+    "宇野浩二",
+    "佐佐木茂索",
+    "岡田三郎"
+   ],
+   "from": "1935-02-26",
+   "to": "1935-02-28",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "横光の小説「天使」の連載を前に、『名古屋新聞』が「「天使」への期待」として、久米・川端・犀星らの文章を載せる",
+   "url": "https://www.jstage.jst.go.jp/article/yokomitsuriichi/2006/4/2006_119/_article",
+   "source_title": "掛野剛史「横光利一年譜補訂」『横光利一研究』4（横光利一文学会、2006年）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "菊池寛",
+    "吉川英治"
+   ],
+   "others": [
+    "大佛次郎",
+    "小島政二郎",
+    "佐佐木茂索"
+   ],
+   "from": "1935-03-06",
+   "to": "1935-03-08",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "静岡・名古屋・岐阜",
+   "detail": "菊池・吉川らと、講演をして回る",
+   "url": "https://www.jstage.jst.go.jp/article/yokomitsuriichi/2006/4/2006_119/_article",
+   "source_title": "掛野剛史「横光利一年譜補訂」『横光利一研究』4（横光利一文学会、2006年）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1935-04",
+   "to": "1935-04",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "横光が「純粋小説論」（『改造』）で小林の文章を引く",
+   "url": "https://www.aozora.gr.jp/cards/000168/card2152.html",
+   "source_title": "横光利一「純粋小説論」（青空文庫）",
+   "unverified": false,
+   "note": "横光から小林への言及",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1935-06",
+   "to": "1935-06",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "小林が「横光利一「覚書」」を発表する",
+   "url": "https://www.shinchosha.co.jp/zenshu/kobayashi/nenpu3.html",
+   "source_title": "新潮社「小林秀雄全集」収録作品年譜",
+   "unverified": false,
+   "note": "小林から横光への批評",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1936-02-20",
+   "to": "1936-02-20",
+   "kind": "会合",
+   "in_person": true,
+   "place": "神戸",
+   "detail": "渡欧する横光を、川端が神戸で見送る",
+   "url": "https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+   "source_title": "李聖傑「川端康成の「魔界」に関する研究―その生成を中心に―」（早稲田大学 博士学位論文、2013年）資料四「川端康成の年譜」（川端香男里編「年譜」『川端康成全集』第35巻を基本に作成）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "川端康成"
+   ],
+   "others": [
+    "片岡鉄兵",
+    "岸田國士",
+    "中河与一"
+   ],
+   "from": "1936-12-15",
+   "to": "1936-12-15",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 大隈会館",
+   "detail": "十円会に、川端・片岡・岸田・中河らと出席する",
+   "url": "https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+   "source_title": "李聖傑「川端康成の「魔界」に関する研究―その生成を中心に―」（早稲田大学 博士学位論文、2013年）資料四「川端康成の年譜」（川端香男里編「年譜」『川端康成全集』第35巻を基本に作成）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "川端康成"
+   ],
+   "others": [
+    "片岡鉄兵"
+   ],
+   "from": "1938-04",
+   "to": "1938-04",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "埼玉県 行田・羽生",
+   "detail": "田山花袋の『田舎教師』の舞台を、川端・片岡と訪ねる",
+   "url": "https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+   "source_title": "李聖傑「川端康成の「魔界」に関する研究―その生成を中心に―」（早稲田大学 博士学位論文、2013年）資料四「川端康成の年譜」（川端香男里編「年譜」『川端康成全集』第35巻を基本に作成）／速水豊「二つの交流──三重県立美術館での「川端康成と横光利一展」──」『横光利一研究』18（2020年） https://www.jstage.jst.go.jp/article/yokomitsuriichi/2020/18/2020_131/_article",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "川端康成"
+   ],
+   "others": [
+    "式場隆三郎"
+   ],
+   "from": "1938-06-18",
+   "to": "1938-06-19",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "札幌",
+   "detail": "川端らと北海道へ講演に行く。途中、青森の浅虫で一泊する",
+   "url": "https://www.jstage.jst.go.jp/article/yokomitsuriichi/2006/4/2006_119/_article",
+   "source_title": "掛野剛史「横光利一年譜補訂」『横光利一研究』4（横光利一文学会、2006年）／横光利一「梅雨」（青空文庫） https://www.aozora.gr.jp/cards/000168/card58583.html",
+   "unverified": false,
+   "note": "日付は札幌での日程",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "久米正雄"
+   ],
+   "others": [
+    "古丁",
+    "外文",
+    "于明仁",
+    "仲賢礼",
+    "山田清三郎",
+    "木村毅",
+    "大宅壮一"
+   ],
+   "from": "1940-02-19",
+   "to": "1940-02-19",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 東日会館",
+   "detail": "満洲の作家を迎えた『華文大阪毎日』の座談会に、久米らと出席する",
+   "url": "https://www.jstage.jst.go.jp/article/yokomitsuriichi/2021/19/2021_200/_article",
+   "source_title": "王洋・中井祐希「『定本横光利一全集』未収録資料紹介──「作家们的座谈会」・「寄中国文学者」」『横光利一研究』19（2021年）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "川端康成"
+   ],
+   "others": [
+    "片岡鉄兵"
+   ],
+   "from": "1940-03",
+   "to": "1940-03",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "箱根・金谷・岡崎・焼津",
+   "detail": "川端・片岡と東海道を旅する",
+   "url": "https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+   "source_title": "李聖傑「川端康成の「魔界」に関する研究―その生成を中心に―」（早稲田大学 博士学位論文、2013年）資料四「川端康成の年譜」（川端香男里編「年譜」『川端康成全集』第35巻を基本に作成）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "室生犀星",
+    "吉川英治"
+   ],
+   "others": [
+    "森田たま",
+    "井口海仙"
+   ],
+   "from": "1940-05",
+   "to": "1940-05",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 錦水",
+   "detail": "『茶道月報』の座談会「春宵閑談」に、吉川・犀星・森田たまと出席する",
+   "url": "https://www.jstage.jst.go.jp/article/yokomitsuriichi/2021/19/2021_172/_article",
+   "source_title": "古矢篤史「『定本横光利一全集』未収録資料紹介──講演「無題」、座談会「春宵閑談」」『横光利一研究』19（2021年）",
+   "unverified": false,
+   "note": "日付は掲載号の月で、開いた日は未確認",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "小林秀雄",
+    "三好達治"
+   ],
+   "others": [
+    "河上徹太郎",
+    "亀井勝一郎",
+    "中村光夫",
+    "中山義秀",
+    "舟橋聖一"
+   ],
+   "from": "1942-04",
+   "to": "1942-04",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "『文学界』の座談会「「即戦体制下文学者の心」同人座談会」に出席する",
+   "url": "https://dl.ndl.go.jp/pid/13238337",
+   "source_title": "吉田凞生「小林秀雄座談会・鼎談・対談要覧」、吉田凞生編『小林秀雄必携』（学灯社、1989年） コマ102（国立国会図書館デジタルコレクション）",
+   "unverified": false,
+   "note": "日付は掲載号の月で、開いた日は未確認",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1944-05-27",
+   "to": "1944-05-27",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "川端に手紙を書き、日本文学報国会の小説部会の幹事長として葬儀に出たことを伝える",
+   "url": "https://www.aozora.gr.jp/cards/000168/card60003.html",
+   "source_title": "横光利一「書翰」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1945-11",
+   "to": "1945-11",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "山形県の疎開先",
+   "detail": "川端が鎌倉文庫の『紋章』の前金を、疎開先の横光に送る",
+   "url": "https://www.aozora.gr.jp/cards/000168/card3511.html",
+   "source_title": "横光利一「夜の靴」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "横光利一",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1947-12",
+   "to": "1947-12",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 世田谷 横光利一宅",
+   "detail": "川端が横光を見舞う",
+   "url": "https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+   "source_title": "李聖傑「川端康成の「魔界」に関する研究―その生成を中心に―」（早稲田大学 博士学位論文、2013年）資料四「川端康成の年譜」（川端香男里編「年譜」『川端康成全集』第35巻を基本に作成）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：横光利一"
   }
  ],
  "coverage": {
@@ -12155,6 +13024,8 @@
   "堀辰雄": "38件",
   "中原中也": "24件。",
   "石川達三": "16件（菊池寛4、川端康成4、久米正雄3、佐藤春夫3、坂口安吾3、吉川英治2、正宗白鳥1、井上靖1。複数人の出来事は重ねて数えた）。既に C.json にある出来事は重ねて書いていない。受賞の側：芥川賞（第1回、1935年）、文芸春秋読者賞（第26回、1964年）、菊池寛賞（第17回、1969年）",
-  "泉鏡花": "吉田昌志「泉鏡花「年譜」補訂」（一〜二十三）と青空文庫の本人・相手の文章を調べた"
+  "泉鏡花": "吉田昌志「泉鏡花「年譜」補訂」（一〜二十三）と青空文庫の本人・相手の文章を調べた",
+  "織田作之助": "関西大学の展観目録の略年譜、大阪府立中之島図書館「織田文庫」の書簡目録・雑誌目録、コトバンクの人物の項、斎藤理生の論文、青空文庫の織田の全作品、坂口安吾デジタルミュージアムの年譜",
+  "横光利一": "川端康成とは1921年から没年まで交流が続く。横光の川端宛の書簡は、川端康成記念会に34通が残る"
  }
 }
