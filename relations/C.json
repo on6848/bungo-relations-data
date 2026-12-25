@@ -6950,10 +6950,10 @@
     "小林秀雄",
     "大岡昇平",
     "中原中也",
-    "横光利一"
+    "横光利一",
+    "草野心平"
    ],
    "others": [
-    "草野心平",
     "河上徹太郎",
     "佐藤正彰",
     "諸井三郎",
@@ -11050,11 +11050,10 @@
    "people": [
     "中原中也",
     "太宰治",
-    "檀一雄"
-   ],
-   "others": [
+    "檀一雄",
     "草野心平"
    ],
+   "others": [],
    "from": "1934",
    "to": "1934",
    "kind": "会合",
@@ -13428,11 +13427,10 @@
   {
    "people": [
     "中原中也",
-    "高村光太郎"
-   ],
-   "others": [
+    "高村光太郎",
     "草野心平"
    ],
+   "others": [],
    "from": "1934",
    "to": "1934",
    "kind": "訪問",
@@ -13781,10 +13779,10 @@
   {
    "people": [
     "高村光太郎",
-    "佐藤春夫"
+    "佐藤春夫",
+    "草野心平"
    ],
    "others": [
-    "草野心平",
     "谷口吉郎",
     "菊池一雄"
    ],
@@ -17104,6 +17102,389 @@
    "unverified": false,
    "note": "",
    "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "草野心平"
+   ],
+   "others": [
+    "濱谷浩",
+    "那須良輔"
+   ],
+   "from": "1956",
+   "to": "1956",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "中国（太原、西安、蘭州、酒泉、ウルムチなど）",
+   "detail": "訪中文化使節団で渡航した草野が、途中から檀らとともに各地を回る",
+   "url": "https://dl.ndl.go.jp/pid/12498982/1/186",
+   "source_title": "長谷川渉編 年譜（『草野心平全集 第12巻』筑摩書房、1984年、コマ186）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12498982/1/186／『新潮日本文学アルバム 檀一雄』（新潮社、1986年、コマ43）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12461886/1/43",
+   "unverified": false,
+   "note": "合流した月日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "草野心平"
+   ],
+   "others": [
+    "伊藤信吉"
+   ],
+   "from": "1961",
+   "to": "1962",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "九州南部、宮崎",
+   "detail": "檀と草野が伊藤信吉らと九州を旅する",
+   "url": "https://dl.ndl.go.jp/pid/12471931/1/201",
+   "source_title": "石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ201）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/201／長谷川渉編 年譜（『草野心平全集 第12巻』筑摩書房、1984年、コマ195）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12498982/1/195",
+   "unverified": true,
+   "note": "檀の年譜は1961年の夏、草野の年譜は1962年の7月とする",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "草野心平"
+   ],
+   "others": [],
+   "from": "1965",
+   "to": "1965",
+   "kind": "会合",
+   "in_person": true,
+   "place": "NHKテレビ「この人この道―草野心平」",
+   "detail": "草野を取り上げたテレビ番組に、檀がゲストとして出演する",
+   "url": "https://dl.ndl.go.jp/pid/12498982/1/198",
+   "source_title": "長谷川渉編 年譜（『草野心平全集 第12巻』筑摩書房、1984年、コマ198）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12498982/1/198",
+   "unverified": false,
+   "note": "放送の月日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "草野心平"
+   ],
+   "others": [
+    "團伊玖磨"
+   ],
+   "from": "1966-08",
+   "to": "1966-08",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "東京 八丈島樫立の團伊玖磨の家",
+   "detail": "團伊玖磨の招きで、檀と草野が4日ほど滞在する",
+   "url": "https://dl.ndl.go.jp/pid/12498982/1/200",
+   "source_title": "長谷川渉編 年譜（『草野心平全集 第12巻』筑摩書房、1984年、コマ200）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12498982/1/200／『草野心平のすべて展』図録（コマ19）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12462835/1/19",
+   "unverified": false,
+   "note": "日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "草野心平"
+   ],
+   "others": [
+    "森茉莉",
+    "團伊玖磨",
+    "阿川弘之"
+   ],
+   "from": "1966",
+   "to": "1967",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 新宿 朝日生命ホール",
+   "detail": "歴程フェスティバル「未来を祭れ」で草野が詩を朗読し、檀と森茉莉が二分間スピーチに出る",
+   "url": "https://dl.ndl.go.jp/pid/12498982/1/201",
+   "source_title": "長谷川渉編 年譜（『草野心平全集 第12巻』筑摩書房、1984年、コマ201）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12498982/1/201",
+   "unverified": true,
+   "note": "開催の年月日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "中原中也",
+    "草野心平"
+   ],
+   "others": [],
+   "from": "1934-11",
+   "to": "1934-11",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 麻布 龍土軒",
+   "detail": "自作詩の朗読会で中原が「サーカス」を朗読し、草野と親しくなる",
+   "url": "https://www.chuyakan.jp/collection-search/import/pdf/2009.pdf",
+   "source_title": "中原中也記念館「館報」第14号（2009年）p.9-10／中原中也記念館「館報」第7号（2002年）p.11 https://www.chuyakan.jp/collection-search/import/pdf/2002.pdf",
+   "unverified": false,
+   "note": "月は、2人の交友を1934年11月からとする館報（2002年）による。朗読会の日は未確認",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "中原中也",
+    "草野心平"
+   ],
+   "others": [],
+   "from": "1937-02-10",
+   "to": "1937-02-10",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "中原が『日本学芸新聞』に、草野の詩集『母岩』の評を発表する",
+   "url": "https://www.aozora.gr.jp/cards/000026/card55708.html",
+   "source_title": "青空文庫 中原中也「草野心平詩集『母岩』」（初出：『日本学芸新聞』第21号、1937年2月10日）",
+   "unverified": false,
+   "note": "中原から草野への批評",
+   "audit": "2026-12-25 人物追加：中原中也"
+  },
+  {
+   "people": [
+    "高村光太郎",
+    "草野心平"
+   ],
+   "others": [
+    "黄瀛"
+   ],
+   "from": "1925-08",
+   "to": "1925-08",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 駒込林町 高村のアトリエ",
+   "detail": "草野が黄瀛に連れられて高村を初めて訪ねる",
+   "url": "https://dl.ndl.go.jp/pid/14200610",
+   "source_title": "『草野心平－その人と芸術展－図録』（いわき市立美術館、1995年） コマ93（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/14200610／『草野心平 るるる葬送』（思潮社、1989年） コマ127（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/13196768／「高村光太郎年譜」『高村光太郎 文芸読本』（河出書房新社、1979年） コマ134（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/12500555",
+   "unverified": false,
+   "note": "高村は《黄瀛の首》を制作していた。年は、高村の年譜が1925年の項に、草野ら若い友人が集まると書くことによる",
+   "audit": "2026-12-25 人物追加：高村光太郎"
+  },
+  {
+   "people": [
+    "高村光太郎",
+    "草野心平"
+   ],
+   "others": [],
+   "from": "1946",
+   "to": "1946",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "岩手 太田村 高村の山小屋",
+   "detail": "草野が、山小屋で独居する高村をたびたび訪ねる",
+   "url": "https://dl.ndl.go.jp/pid/1356286",
+   "source_title": "『日本詩人全集 第24 金子光晴・草野心平』（新潮社、1967年） コマ181（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） ／『草野心平－その人と芸術展－図録』（いわき市立美術館、1995年） コマ95（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合） https://dl.ndl.go.jp/pid/14200610",
+   "unverified": false,
+   "note": "図録は、9月に第14回賢治忌へ出席した後の訪問を記す",
+   "audit": "2026-12-25 人物追加：高村光太郎",
+   "period_assumed": true
+  },
+  {
+   "people": [
+    "宮沢賢治",
+    "草野心平"
+   ],
+   "others": [],
+   "from": "1925",
+   "to": "1933",
+   "kind": "書簡（期間）",
+   "in_person": false,
+   "place": "",
+   "detail": "草野が賢治を『銅鑼』の同人に誘い、賢治が没する1933年まで手紙を交わす。二人は一度も会っていない",
+   "letters": null,
+   "direction": "往復",
+   "first_letter": "1925（月日未確認）草野→賢治。『銅鑼』の同人に誘う手紙。賢治は「詩人としては自信がない」と返す",
+   "last_letter": "月日未確認。年譜は1933年に賢治が没するまでとする",
+   "url": "https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+   "source_title": "いわき市立いわき総合図書館編「本からたどる草野心平」（2023年）／大野香織の論文（『近代文学 研究と資料 第二次』6） https://waseda.repo.nii.ac.jp/record/66771/files/KindaiBungakuKenkyuToShiryoDai2ji_6_13.pdf",
+   "unverified": false,
+   "note": "始まりと終わりの月日は未確認",
+   "audit": "2026-12-26 人物追加：草野心平"
+  },
+  {
+   "people": [
+    "高村光太郎",
+    "草野心平"
+   ],
+   "others": [],
+   "from": "1928-11",
+   "to": "1928-11",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "",
+   "detail": "高村が草野の詩集『第百階級』に序を寄せる",
+   "url": "https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+   "source_title": "いわき市立いわき総合図書館編「本からたどる草野心平」（2023年）／国立新美術館アートコモンズ「詩の上州展 草野心平と群馬の詩人たち」 https://www.nact.jp/artcommons/user/detail/8731",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：草野心平"
+  },
+  {
+   "people": [
+    "萩原朔太郎",
+    "草野心平"
+   ],
+   "others": [],
+   "from": "1929",
+   "to": "1929",
+   "kind": "会合",
+   "in_person": true,
+   "place": "群馬 前橋 上毛新聞社",
+   "detail": "上毛新聞社に勤める草野が、帰郷中の萩原と会い、将棋の相手をする",
+   "url": "https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+   "source_title": "いわき市立いわき総合図書館編「本からたどる草野心平」（2023年）／国立新美術館アートコモンズ「詩の上州展 草野心平と群馬の詩人たち」 https://www.nact.jp/artcommons/user/detail/8731",
+   "unverified": false,
+   "note": "月日は未確認。草野の入社は6月",
+   "audit": "2026-12-26 人物追加：草野心平"
+  },
+  {
+   "people": [
+    "高村光太郎",
+    "草野心平"
+   ],
+   "others": [],
+   "from": "1928-09",
+   "to": "1930-11",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "群馬 赤城山",
+   "detail": "草野が前橋に住んだ時期に、高村らと赤城山に登る",
+   "period_assumed": true,
+   "url": "https://www.nact.jp/artcommons/user/detail/8731",
+   "source_title": "国立新美術館アートコモンズ「詩の上州展 草野心平と群馬の詩人たち」",
+   "unverified": true,
+   "note": "登山の年月日は未確認で、期間は前橋に住んだ時期を置いた",
+   "audit": "2026-12-26 人物追加：草野心平"
+  },
+  {
+   "people": [
+    "高村光太郎",
+    "横光利一",
+    "草野心平"
+   ],
+   "others": [
+    "宮沢清六"
+   ],
+   "from": "1934",
+   "to": "1934",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "",
+   "detail": "文圃堂版『宮沢賢治全集』の責任編集者に、草野、高村、横光が名を連ねる",
+   "url": "https://waseda.repo.nii.ac.jp/record/66771/files/KindaiBungakuKenkyuToShiryoDai2ji_6_13.pdf",
+   "source_title": "大野香織の論文（『近代文学 研究と資料 第二次』6）／いわき市立いわき総合図書館編「本からたどる草野心平」（2023年） https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+   "unverified": false,
+   "note": "月は未確認。3人が同席した日も未確認",
+   "audit": "2026-12-26 人物追加：草野心平"
+  },
+  {
+   "people": [
+    "菊池寛",
+    "横光利一",
+    "久米正雄",
+    "吉川英治",
+    "草野心平"
+   ],
+   "others": [
+    "河上徹太郎",
+    "岩倉政治"
+   ],
+   "from": "1943-08-25",
+   "to": "1943-08-27",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京",
+   "detail": "第2回大東亜文学者大会に出席する。久米が開会の挨拶、横光が日本代表の挨拶、吉川が宣誓文の朗読、菊池が議長を務め、草野は華中の代表として分科会で発言する",
+   "url": "https://kanagawa-u.repo.nii.ac.jp/record/12645/files/02%20%E7%AC%AC%E4%BA%8C%E5%9B%9E%E5%A4%A7%E6%9D%B1%E4%BA%9C%E6%96%87%E5%AD%A6%E8%80%85%E5%A4%A7%E4%BC%9A%E3%83%BB%E6%B1%BA%E6%88%A6%E4%BC%9A%E8%AD%B0%20%EF%BC%8D%E5%A4%AA%E5%B9%B3%E6%B4%8B%E6%88%A6%E4%BA%89%E6%9C%AB%E6%9C%9F%E3%81%AE%E6%96%87%E5%AD%A6%E8%80%85.pdf",
+   "source_title": "松本和也「第二回大東亜文学者大会・決戦会議」（神奈川大学）",
+   "unverified": false,
+   "note": "大会での同席。個別の会話は未確認",
+   "audit": "2026-12-26 人物追加：草野心平"
+  },
+  {
+   "people": [
+    "高村光太郎",
+    "草野心平"
+   ],
+   "others": [],
+   "from": "1948-11",
+   "to": "1948-11",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "",
+   "detail": "高村が草野の詩集『定本 蛙』の題字を書く",
+   "url": "https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+   "source_title": "いわき市立いわき総合図書館編「本からたどる草野心平」（2023年）",
+   "unverified": false,
+   "note": "月は詩集の刊行月",
+   "audit": "2026-12-26 人物追加：草野心平"
+  },
+  {
+   "people": [
+    "三好達治",
+    "草野心平"
+   ],
+   "others": [
+    "西脇順三郎",
+    "高橋新吉",
+    "山之口貘"
+   ],
+   "from": "1950-04-22",
+   "to": "1950-04-22",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 朝日講堂",
+   "detail": "現代詩人会の創立記念の講演会に、草野と三好が講師として出る",
+   "url": "https://www.japan-poets-association.com/about/history/",
+   "source_title": "日本現代詩人会「日本現代詩人会六〇年史」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：草野心平"
+  },
+  {
+   "people": [
+    "三好達治",
+    "草野心平"
+   ],
+   "others": [
+    "村野四郎",
+    "田中冬二"
+   ],
+   "from": "1950-07-05",
+   "to": "1950-07-05",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 読売講堂",
+   "detail": "草野の読売文学賞受賞を記念する講演会に、草野と三好が講師として出る",
+   "url": "https://www.japan-poets-association.com/about/history/",
+   "source_title": "日本現代詩人会「日本現代詩人会六〇年史」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：草野心平"
+  },
+  {
+   "people": [
+    "三好達治",
+    "草野心平"
+   ],
+   "others": [
+    "伊藤信吉",
+    "萩原葉子",
+    "吉田精一",
+    "村野四郎",
+    "慶光院芙沙子"
+   ],
+   "from": "1962",
+   "to": "1962",
+   "kind": "会合",
+   "in_person": true,
+   "place": "",
+   "detail": "座談会「萩原朔太郎の世界」に草野と三好が出席する。『無限』12号に掲載",
+   "url": "https://www.library.pref.gunma.jp/wysiwyg/file/download/1/1008",
+   "source_title": "群馬県立図書館「伊藤信吉 関連資料リスト」",
+   "unverified": true,
+   "note": "年は掲載号（1962年冬季号）による。開催の月日は未確認",
+   "audit": "2026-12-26 人物追加：草野心平"
   }
  ],
  "coverage": {
@@ -17162,6 +17543,7 @@
   "江戸川乱歩": "12件。朔太郎・谷崎・安吾・三島・佐藤春夫・小林秀雄・筒井・吉川の8人",
   "若山牧水": "17件。北原白秋、石川啄木、斎藤茂吉との交流が多い",
   "与謝野鉄幹": "20件。正岡子規、北原白秋、永井荷風との交流が多い",
-  "高浜虚子": "37件。正岡子規と夏目漱石との交流が大半を占める"
+  "高浜虚子": "37件。正岡子規と夏目漱石との交流が大半を占める",
+  "草野心平": "10件。相手は宮沢賢治、萩原朔太郎、高村光太郎、横光利一、菊池寛、久米正雄、吉川英治、三好達治"
  }
 }

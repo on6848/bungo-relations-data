@@ -979,6 +979,17 @@
      "unverified": false,
      "note": "大学の文学部教授。1928年の満洲旅行では、文学部長から休暇の許可を得た",
      "audit": "2026-12-26 人物追加：与謝野鉄幹"
+    },
+    {
+     "name": "草野心平",
+     "role": "学生",
+     "from": "1920-04",
+     "to": "1920-09",
+     "url": "https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+     "source_title": "いわき市立いわき総合図書館編「本からたどる草野心平」（2023年）／コトバンク「草野心平」 https://kotobank.jp/word/草野心平-16409",
+     "unverified": false,
+     "note": "普通部に編入し、9月に中退",
+     "audit": "2026-12-26 人物追加：草野心平"
     }
    ]
   },
@@ -4858,6 +4869,169 @@
      "period_assumed": true
     }
    ]
+  },
+  {
+   "org": "福島県立磐城中学校",
+   "org_kind": "学校",
+   "from": null,
+   "to": null,
+   "url": "https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+   "source_title": "いわき市立いわき総合図書館編「本からたどる草野心平」（2023年）／いわき市立草野心平記念文学館「草野心平の生涯」 https://www.k-shimpei.jp/life.html",
+   "note": "現在の磐城高等学校",
+   "audit": "2026-12-26 人物追加：草野心平",
+   "members": [
+    {
+     "name": "草野心平",
+     "role": "学生",
+     "from": "1916-04",
+     "to": "1919-11",
+     "url": "https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+     "source_title": "いわき市立いわき総合図書館編「本からたどる草野心平」（2023年）／いわき市立草野心平記念文学館「草野心平の生涯」 https://www.k-shimpei.jp/life.html",
+     "unverified": false,
+     "note": "4年2学期で中退",
+     "audit": "2026-12-26 人物追加：草野心平"
+    }
+   ]
+  },
+  {
+   "org": "嶺南大学（中国広州）",
+   "org_kind": "大学",
+   "from": null,
+   "to": null,
+   "url": "https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+   "source_title": "いわき市立いわき総合図書館編「本からたどる草野心平」（2023年）／コトバンク「草野心平」 https://kotobank.jp/word/草野心平-16409",
+   "note": "現在の中山大学",
+   "audit": "2026-12-26 人物追加：草野心平",
+   "members": [
+    {
+     "name": "草野心平",
+     "role": "学生",
+     "from": "1921-09",
+     "to": "1925-07",
+     "url": "https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+     "source_title": "いわき市立いわき総合図書館編「本からたどる草野心平」（2023年）／コトバンク「草野心平」 https://kotobank.jp/word/草野心平-16409",
+     "unverified": false,
+     "note": "排外運動の激化で卒業を前に帰国",
+     "audit": "2026-12-26 人物追加：草野心平"
+    }
+   ]
+  },
+  {
+   "org": "上毛新聞社",
+   "org_kind": "新聞社",
+   "from": null,
+   "to": null,
+   "url": "https://www.nact.jp/artcommons/user/detail/8731",
+   "source_title": "国立新美術館アートコモンズ「詩の上州展 草野心平と群馬の詩人たち」／いわき市立いわき総合図書館編「本からたどる草野心平」（2023年） https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+   "note": "",
+   "audit": "2026-12-26 人物追加：草野心平",
+   "members": [
+    {
+     "name": "草野心平",
+     "role": "社員",
+     "from": "1929-06",
+     "to": "1930",
+     "url": "https://www.nact.jp/artcommons/user/detail/8731",
+     "source_title": "国立新美術館アートコモンズ「詩の上州展 草野心平と群馬の詩人たち」／いわき市立いわき総合図書館編「本からたどる草野心平」（2023年） https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+     "unverified": false,
+     "note": "校正の仕事。1930年に退社。退社の月は未確認",
+     "audit": "2026-12-26 人物追加：草野心平"
+    }
+   ]
+  },
+  {
+   "org": "実業之世界社",
+   "org_kind": "出版社",
+   "from": null,
+   "to": null,
+   "url": "https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+   "source_title": "いわき市立いわき総合図書館編「本からたどる草野心平」（2023年）",
+   "note": "",
+   "audit": "2026-12-26 人物追加：草野心平",
+   "members": [
+    {
+     "name": "草野心平",
+     "role": "社員",
+     "from": "1932",
+     "to": "1934",
+     "url": "https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+     "source_title": "いわき市立いわき総合図書館編「本からたどる草野心平」（2023年）",
+     "unverified": false,
+     "note": "『財政経済二十五年史』の仕事をする。始まりは、1931年5月に開いた焼鳥屋を1年で閉じた年を置いた",
+     "audit": "2026-12-26 人物追加：草野心平",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "帝都日日新聞社",
+   "org_kind": "新聞社",
+   "from": null,
+   "to": null,
+   "url": "https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+   "source_title": "いわき市立いわき総合図書館編「本からたどる草野心平」（2023年）／コトバンク「草野心平」 https://kotobank.jp/word/草野心平-16409",
+   "note": "",
+   "audit": "2026-12-26 人物追加：草野心平",
+   "members": [
+    {
+     "name": "草野心平",
+     "role": "記者",
+     "from": "1934",
+     "to": "1939",
+     "url": "https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+     "source_title": "いわき市立いわき総合図書館編「本からたどる草野心平」（2023年）／コトバンク「草野心平」 https://kotobank.jp/word/草野心平-16409",
+     "unverified": false,
+     "note": "月は未確認",
+     "audit": "2026-12-26 人物追加：草野心平"
+    }
+   ]
+  },
+  {
+   "org": "中華民国（汪兆銘政権）国民政府宣伝部",
+   "org_kind": "官庁・軍",
+   "from": null,
+   "to": null,
+   "url": "https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+   "source_title": "いわき市立いわき総合図書館編「本からたどる草野心平」（2023年）／西野由希子 科学研究費補助金研究成果報告書（課題18520256、2009年） https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-18520256/18520256seika.pdf",
+   "note": "部長の林柏生は嶺南大学の同窓",
+   "audit": "2026-12-26 人物追加：草野心平",
+   "members": [
+    {
+     "name": "草野心平",
+     "role": "顧問",
+     "from": "1940-07",
+     "to": "1945-08",
+     "url": "https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+     "source_title": "いわき市立いわき総合図書館編「本からたどる草野心平」（2023年）／西野由希子 科学研究費補助金研究成果報告書（課題18520256、2009年） https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-18520256/18520256seika.pdf",
+     "unverified": false,
+     "note": "南京に住む。渡航の月は、年譜が7月、科学研究費の報告書が8月とする。終わりは終戦の月を置いた",
+     "audit": "2026-12-26 人物追加：草野心平",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "ハワイ大学",
+   "org_kind": "大学",
+   "from": null,
+   "to": null,
+   "url": "https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+   "source_title": "いわき市立いわき総合図書館編「本からたどる草野心平」（2023年）",
+   "note": "",
+   "audit": "2026-12-26 人物追加：草野心平",
+   "members": [
+    {
+     "name": "草野心平",
+     "role": "客員",
+     "from": "1969",
+     "to": "1969",
+     "url": "https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+     "source_title": "いわき市立いわき総合図書館編「本からたどる草野心平」（2023年）",
+     "unverified": false,
+     "note": "客員教授としてホノルルに滞在。月は未確認",
+     "audit": "2026-12-26 人物追加：草野心平"
+    }
+   ]
   }
  ],
  "coverage": {
@@ -4915,7 +5089,8 @@
   "江戸川乱歩": "10件",
   "若山牧水": "3件。学校は延岡中学校と早稲田大学、勤務先は中央新聞社",
   "与謝野鉄幹": "3件。徳山女学校、慶應義塾、文化学院。横浜高等女学校でも短歌を教えた",
-  "高浜虚子": "8件。学校は松山の中学校、三高、二高、東京専門学校、勤務先は万朝報社、俳書堂、国民新聞社"
+  "高浜虚子": "8件。学校は松山の中学校、三高、二高、東京専門学校、勤務先は万朝報社、俳書堂、国民新聞社",
+  "草野心平": "8件。学校3、勤務先4、客員1"
  },
  "moved_to_H": [
   {

@@ -303,6 +303,17 @@
      "unverified": false,
      "note": "創設時の会員。終わりは没日",
      "audit": "2026-12-26 人物追加：高浜虚子"
+    },
+    {
+     "name": "草野心平",
+     "role": "会員",
+     "from": "1975-12-15",
+     "to": "1988-11-12",
+     "url": "https://www.geijutuin.go.jp/member/late_list.html",
+     "source_title": "日本芸術院「物故会員一覧」（データ https://www.geijutuin.go.jp/search_member_late.json ：第二部 詩歌、昭和50年12月15日〜昭和63年11月12日）／いわき市立いわき総合図書館編「本からたどる草野心平」（2023年） https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+     "unverified": false,
+     "note": "第二部 詩歌。終わりは没日",
+     "audit": "2026-12-26 人物追加：草野心平"
     }
    ],
    "audit": "2026-12-21 追加"
@@ -1488,6 +1499,17 @@
      "unverified": false,
      "note": "終わりは没日",
      "audit": "2026-12-26 人物追加：高浜虚子"
+    },
+    {
+     "name": "草野心平",
+     "role": "受章者",
+     "from": "1987-11-03",
+     "to": "1988-11-12",
+     "url": "https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf",
+     "source_title": "いわき市立いわき総合図書館編「本からたどる草野心平」（2023年）／コトバンク「草野心平」 https://kotobank.jp/word/草野心平-16409",
+     "unverified": false,
+     "note": "日は授与の慣例による。終わりは没日",
+     "audit": "2026-12-26 人物追加：草野心平"
     }
    ],
    "audit": "2026-12-22 人物追加：金田一京助"
@@ -2867,6 +2889,42 @@
      "period_assumed": true
     }
    ]
+  },
+  {
+   "org": "現代詩人会・日本現代詩人会",
+   "org_kind": "職能団体",
+   "from": "1950-01-21",
+   "to": null,
+   "url": "https://www.japan-poets-association.com/about/history/",
+   "source_title": "日本現代詩人会「日本現代詩人会六〇年史」",
+   "note": "1950年1月21日に創立。のちに日本現代詩人会と改称",
+   "audit": "2026-12-26 人物追加：草野心平",
+   "members": [
+    {
+     "name": "草野心平",
+     "role": "会員",
+     "from": "1950-01-21",
+     "to": "1988-11-12",
+     "url": "https://www.japan-poets-association.com/about/history/",
+     "source_title": "日本現代詩人会「日本現代詩人会六〇年史」／日本現代詩人会「会の歴史」 https://www.japan-poets-association.com/about/history-3/",
+     "unverified": false,
+     "note": "創立時の会員。1950年12月に幹事となり、1955年と1956年の行事では幹事長。のちに名誉会員。終わりは没日を置いた",
+     "audit": "2026-12-26 人物追加：草野心平",
+     "period_assumed": true
+    },
+    {
+     "name": "三好達治",
+     "role": "会員",
+     "from": "1950-01-21",
+     "to": "1964-04-05",
+     "url": "https://www.japan-poets-association.com/about/history/",
+     "source_title": "日本現代詩人会「日本現代詩人会六〇年史」",
+     "unverified": false,
+     "note": "創立時の会員。終わりは没日を置いた",
+     "audit": "2026-12-26 人物追加：草野心平",
+     "period_assumed": true
+    }
+   ]
   }
  ],
  "coverage": {
@@ -2925,6 +2983,7 @@
   "江戸川乱歩": "5件（4団体）。日本文芸家協会と日本ペンクラブの会員であった記述は確かめられない",
   "若山牧水": "0件。沼津と日向の記念館の年譜、コトバンクの各事典に、団体の役職と受賞の記載はない",
   "与謝野鉄幹": "1件。日本古典全集刊行会。顕彰の組織と選考委員会への所属は、コトバンクの各事典と徳富蘇峰記念館の人物データベースに記載がない",
-  "高浜虚子": "5件。帝国芸術院、文化勲章、日本文学報国会、日本俳句作家協会、鎌倉ペンクラブ"
+  "高浜虚子": "5件。帝国芸術院、文化勲章、日本文学報国会、日本俳句作家協会、鎌倉ペンクラブ",
+  "草野心平": "日本芸術院、文化勲章、現代詩人会の3件。日本文学報国会は会員とする記述を確かめていない"
  }
 }

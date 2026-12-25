@@ -2232,19 +2232,17 @@
    "members": [
     {
      "name": "宮沢賢治",
-     "in_list": true,
      "role": "同人",
-     "from": null,
+     "from": "1925-09",
      "to": "1928-06",
-     "url": "https://kotobank.jp/word/銅鑼-106090",
-     "source_title": "コトバンク「銅鑼」改訂新版 世界大百科事典・デジタル大辞泉",
-     "unverified": true,
-     "note": "世界大百科がおもな同人に宮沢賢治を挙げ、大辞泉は「宮沢賢治・八木重吉らの作品を紹介」。参加の年月は未確認。終わりは誌の終刊",
+     "url": "https://otsuma.repo.nii.ac.jp/record/1540/files/OK20187.pdf",
+     "source_title": "杉浦静「詩雑誌「学校」研究（二）」（1989年）／コトバンク「銅鑼」改訂新版 世界大百科事典",
+     "unverified": false,
+     "note": "第4号（1925年9月）から寄稿する。終わりは誌の終刊",
      "audit": "2026-12-21 追加"
     },
     {
      "name": "草野心平",
-     "in_list": false,
      "role": "主宰",
      "from": "1925-04",
      "to": "1928-06",
@@ -6237,6 +6235,18 @@
      "note": "戦後の同人。加わった年月は未確認で、始まりは復刊の月とした",
      "audit": "2026-12-25 人物追加：中原中也",
      "period_assumed": true
+    },
+    {
+     "name": "草野心平",
+     "role": "主宰",
+     "from": "1935-05",
+     "to": "1988-11-12",
+     "url": "https://kotobank.jp/word/歴程-663957",
+     "source_title": "コトバンク「歴程」／いわき市立いわき総合図書館編「本からたどる草野心平」（2023年） https://library.city.iwaki.fukushima.jp/manage/archive/upload/647578c2460ed.pdf／コトバンク「草野心平」 https://kotobank.jp/word/草野心平-16409",
+     "unverified": false,
+     "note": "逸見猶吉とともに創刊の中心となり、1947年の復刊でも中心となる。1944年3月から1947年7月は中断。終わりは没日を置いた",
+     "audit": "2026-12-26 人物追加：草野心平",
+     "period_assumed": true
     }
    ]
   },
@@ -7892,6 +7902,104 @@
      "period_assumed": true
     }
    ]
+  },
+  {
+   "group": "『学校』",
+   "kind": "同人誌",
+   "from": "1928-12",
+   "to": null,
+   "url": "https://www.nact.jp/artcommons/user/detail/8731",
+   "source_title": "国立新美術館アートコモンズ「詩の上州展 草野心平と群馬の詩人たち」／杉浦静「詩雑誌「学校」研究（二）」（1989年） https://otsuma.repo.nii.ac.jp/record/1540/files/OK20187.pdf",
+   "note": "草野が前橋で創刊した詩誌。発行は学校社。終刊の月は未確認",
+   "audit": "2026-12-26 人物追加：草野心平",
+   "members": [
+    {
+     "name": "草野心平",
+     "role": "主宰",
+     "from": "1928-12",
+     "to": "1929-12",
+     "url": "https://www.nact.jp/artcommons/user/detail/8731",
+     "source_title": "国立新美術館アートコモンズ「詩の上州展 草野心平と群馬の詩人たち」／杉浦静「詩雑誌「学校」研究（二）」（1989年） https://otsuma.repo.nii.ac.jp/record/1540/files/OK20187.pdf",
+     "unverified": false,
+     "note": "終わりは『学校詩集』の刊行月を置いた",
+     "audit": "2026-12-26 人物追加：草野心平",
+     "period_assumed": true
+    },
+    {
+     "name": "伊藤信吉",
+     "in_list": false,
+     "role": "同人",
+     "from": "1929-02",
+     "to": "1929-12",
+     "url": "https://otsuma.repo.nii.ac.jp/record/1540/files/OK20187.pdf",
+     "source_title": "杉浦静「詩雑誌「学校」研究（二）」（1989年）／国立新美術館アートコモンズ「詩の上州展 草野心平と群馬の詩人たち」 https://www.nact.jp/artcommons/user/detail/8731",
+     "unverified": false,
+     "note": "第2号（1929年2月）から発行を手伝う。終わりは『学校詩集』の刊行月を置いた",
+     "audit": "2026-12-26 人物追加：草野心平",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "『黄鳥』",
+   "kind": "同人誌",
+   "from": "1942-11",
+   "to": null,
+   "url": "https://kwansei.repo.nii.ac.jp/record/29768/files/2.pdf",
+   "source_title": "大橋毅彦「廃墟の雑草・哀悼される兵士と蛙」／西野由希子 科学研究費補助金研究成果報告書（課題18520256、2009年） https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-18520256/18520256seika.pdf",
+   "note": "草野が南京で創刊した文芸誌。終刊は未確認",
+   "audit": "2026-12-26 人物追加：草野心平",
+   "members": [
+    {
+     "name": "草野心平",
+     "role": "主宰",
+     "from": "1942-11",
+     "to": "1945-08",
+     "url": "https://kwansei.repo.nii.ac.jp/record/29768/files/2.pdf",
+     "source_title": "大橋毅彦「廃墟の雑草・哀悼される兵士と蛙」／西野由希子 科学研究費補助金研究成果報告書（課題18520256、2009年） https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-18520256/18520256seika.pdf",
+     "unverified": false,
+     "note": "終わりは終戦の月を置いた",
+     "audit": "2026-12-26 人物追加：草野心平",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "『亜細亜』",
+   "kind": "同人誌",
+   "from": "1944-07-05",
+   "to": null,
+   "url": "https://kwansei.repo.nii.ac.jp/record/29768/files/2.pdf",
+   "source_title": "大橋毅彦「廃墟の雑草・哀悼される兵士と蛙」",
+   "note": "南京で刊行された詩誌。終刊は未確認",
+   "audit": "2026-12-26 人物追加：草野心平",
+   "members": [
+    {
+     "name": "草野心平",
+     "role": "主宰",
+     "from": "1944-07-05",
+     "to": "1945-08",
+     "url": "https://kwansei.repo.nii.ac.jp/record/29768/files/2.pdf",
+     "source_title": "大橋毅彦「廃墟の雑草・哀悼される兵士と蛙」",
+     "unverified": false,
+     "note": "編輯兼発行者。終わりは終戦の月を置いた",
+     "audit": "2026-12-26 人物追加：草野心平",
+     "period_assumed": true
+    },
+    {
+     "name": "池田克己",
+     "in_list": false,
+     "role": "同人",
+     "from": "1944-07-05",
+     "to": "1945-08",
+     "url": "https://kwansei.repo.nii.ac.jp/record/29768/files/2.pdf",
+     "source_title": "大橋毅彦「廃墟の雑草・哀悼される兵士と蛙」",
+     "unverified": false,
+     "note": "終わりは終戦の月を置いた",
+     "audit": "2026-12-26 人物追加：草野心平",
+     "period_assumed": true
+    }
+   ]
   }
  ],
  "coverage": {
@@ -7949,6 +8057,7 @@
   "江戸川乱歩": "4件。",
   "若山牧水": "車前草社、北斗会、『創作』（創作社）、『詩歌時代』の4件。新詩社、パンの会、観潮楼歌会への参加を書く資料はない",
   "与謝野鉄幹": "5件。あさ香社、新詩会、『スバル』、第2次『明星』、『冬柏』。新詩社の主宰と観潮楼歌会への参加もある",
-  "高浜虚子": "子規庵の句会、山会、木曜会の3件。『ホトトギス』の主宰は1898年10月に始まる"
+  "高浜虚子": "子規庵の句会、山会、木曜会の3件。『ホトトギス』の主宰は1898年10月に始まる",
+  "草野心平": "『学校』『歴程』『黄鳥』『亜細亜』の4件。"
  }
 }
