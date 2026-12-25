@@ -38,7 +38,7 @@ def load(k):
 
 def mem(name, r, lo=None, hi=None):
     """所属の期間。終わりの記載がなければ、集まりの終わり（hi）、それもなければ本人の記録の終わりまで。"""
-    to = r.get('to') or hi
+    to = r.get('to') or (hi if hi and yr(hi, True) >= yr(r['from']) else None)   # 会の終わりが本人の始まりより前なら使わない
     return {'id': name, 'from': r['from'] if not lo or yr(r['from']) >= yr(lo) else lo, 'to': to, 'to_assumed': not r.get('to')}
 
 REL = {}
@@ -70,7 +70,7 @@ for g in (d or {}).get('groups', []):
     if ms: out.append({'name': g['group'], 'kind': g.get('kind'), 'members': ms})
 REL['A'] = {'name': 'A. 結社・同人誌・会', 'desc': '同じ結社・同人誌・定例の会に属した期間', 'sessions': out}; stats['A'] = (used, total)
 
-# B. 師弟関係：同じ師の門下（師と、その弟子）が 1 つの集まり。師が 19 人の外なら弟子のみ
+# B. 師弟関係：同じ師の門下（師と、その弟子）が 1 つの集まり。師が people.txt の外なら弟子のみ
 d = load('B'); used = total = 0; by = {}; tree = {}
 for e in (d or {}).get('edges', []):
     total += 1
@@ -92,7 +92,7 @@ REL['B'] = {'name': 'B. 師弟関係', 'desc': '同じ師に入門・師事し�
 d = load('C'); used = total = 0; out = []
 for e in (d or {}).get('events', []):
     total += 1; check('C', f"{'・'.join(e['people'])} {e.get('from')}", e, e['people'])
-    if len(e['people']) < 2: errors.append(f"C {e['people']}：19 人のうち 2 人以上が必要")
+    if len(e['people']) < 2: errors.append(f"C {e['people']}：people.txt の人物が 2 人以上必要")
     if not usable(e): continue
     used += 1
     out.append({'name': f"{e.get('kind', '')}：{e.get('place') or e.get('detail', '')[:20]}", 'kind': e.get('kind'), 'in_person': e.get('in_person', True),
@@ -141,14 +141,14 @@ for w in works:
 REL['F'] = {'name': 'F. 同じ雑誌・新聞', 'desc': '同じ雑誌・新聞に作品を発表した時期（初出）', 'sessions': [{'name': k, 'members': v} for k, v in venue.items()]}; stats['F'] = (used, len(works))
 REL['G'] = {'name': 'G. 文学思潮（作品）', 'desc': '事典が作品ごとに書く思潮。同じ人物でも作品によって違う', 'sessions': [{'name': k, 'members': v} for k, v in school.items()]}; stats['G'] = (usedg, len(works))
 
-# 定義どうしを比べる量（1 年刻み。分母は 19 人の、居住の記録がある人年）
+# 定義どうしを比べる量（1 年刻み。分母は people.txt の人物の、居住の記録がある人年）
 def span(m):
     a = yr(m['from']) if isinstance(m['from'], str) else m['from']
     b = (yr(m['to'], True) if isinstance(m['to'], str) else m['to']) if m['to'] is not None else LIFE[m['id']][1]
     return a, min(b, LIFE[m['id']][1]) if b > a else b
 def metrics(sessions):
     alive = cov = multi = 0; biggest = 0
-    for y in range(1859, 1971):
+    for y in range(1850, max(int(b) for a, b in LIFE.values()) + 1):
         t = y + 0.5; n = {}
         for s in sessions:
             here = {m['id'] for m in s['members'] if span(m)[0] < y + 1 and max(span(m)[1], span(m)[0] + 1e-9) > y}   # その年に 1 日でも属する
