@@ -2756,7 +2756,8 @@
   {
    "people": [
     "川端康成",
-    "佐藤春夫"
+    "佐藤春夫",
+    "檀一雄"
    ],
    "others": [],
    "from": "1964-05",
@@ -2764,11 +2765,11 @@
    "kind": "葬儀",
    "in_person": true,
    "place": null,
-   "detail": "佐藤春夫の死（1964年5月6日）に際し、川端が弔辞を読む",
+   "detail": "佐藤春夫の死（1964年5月6日）に際し、川端と檀が弔辞を読む",
    "url": "https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
-   "source_title": "李聖傑「川端康成の「魔界」に関する研究―その生成を中心に―」（早稲田大学 博士学位論文、2013年）資料四「川端康成の年譜」（川端香男里編「年譜」『川端康成全集』第35巻を基本に作成） https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf（1964年：2月、尾崎士郎、5月、佐藤春夫の死に際し、弔辞を読む）",
+   "source_title": "李聖傑「川端康成の「魔界」に関する研究―その生成を中心に―」（早稲田大学 博士学位論文、2013年）資料四「川端康成の年譜」（川端香男里編「年譜」『川端康成全集』第35巻を基本に作成） https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf（1964年：2月、尾崎士郎、5月、佐藤春夫の死に際し、弔辞を読む）／『近代作家追悼文集成』第39巻コマ133（国立国会図書館デジタルコレクション、檀の弔辞） https://dl.ndl.go.jp/pid/12458864",
    "unverified": false,
-   "note": "葬儀の日と場所は未確認。出典は李論文の年譜の1件",
+   "note": "葬儀の日と場所は未確認",
    "audit": "2026-12-25 人物追加：川端康成"
   },
   {
@@ -4642,11 +4643,10 @@
   {
    "people": [
     "坂口安吾",
-    "井伏鱒二"
-   ],
-   "others": [
+    "井伏鱒二",
     "檀一雄"
    ],
+   "others": [],
    "from": "1934-12",
    "to": "1934-12",
    "kind": "会合",
@@ -11054,20 +11054,20 @@
   {
    "people": [
     "中原中也",
-    "太宰治"
+    "太宰治",
+    "檀一雄"
    ],
    "others": [
-    "檀一雄",
     "草野心平"
    ],
    "from": "1934",
    "to": "1934",
    "kind": "会合",
    "in_person": true,
-   "place": null,
+   "place": "東京 東中野の飲み屋 おかめ",
    "detail": "中原と草野、太宰と檀の二組に分かれて喧嘩をする",
    "url": "https://www.chuyakan.jp/collection-search/import/pdf/2002.pdf",
-   "source_title": "中原中也記念館「館報」第7号（2002年）p.11（長谷川由美「中也と心平の青春交友」）",
+   "source_title": "中原中也記念館「館報」第7号（2002年）p.11（長谷川由美「中也と心平の青春交友」）／『草野心平全集』第12巻コマ172（国立国会図書館デジタルコレクション、店の名）",
    "unverified": false,
    "note": "月日と場所は未確認。中原と草野の交友は1934年11月に始まる",
    "audit": "2026-12-25 人物追加：中原中也"
@@ -14821,6 +14821,611 @@
    "unverified": true,
    "note": "佐藤は「戦後」とのみ書く。期間は里見が上田に滞在した時期による推定",
    "audit": "2026-12-26 人物追加：里見弴"
+  },
+  {
+   "people": [
+    "久米正雄",
+    "檀一雄"
+   ],
+   "others": [],
+   "from": "1951",
+   "to": "1951",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "第24回直木賞の選評",
+   "detail": "久米が選考委員として、檀の作品を直木賞に推す",
+   "url": "https://dl.ndl.go.jp/pid/14080495",
+   "source_title": "『芥川賞・直木賞 受賞者名鑑』（国立国会図書館デジタルコレクション）",
+   "unverified": false,
+   "note": "1950年下半期の賞。発表の月は未確認。文字認識で確認した。画像は未照合",
+   "audit": "2026-12-25 人物追加：久米正雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "太宰治"
+   ],
+   "others": [],
+   "from": "1933",
+   "to": "1933",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京",
+   "detail": "檀が太宰と知り合い、交遊を始める",
+   "url": "https://dl.ndl.go.jp/pid/12471931/1/195",
+   "source_title": "石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ195）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/195／西日本シティ銀行 ふるさと歴史シリーズ「博多に強くなろう」檀一雄の略年譜 https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf",
+   "unverified": false,
+   "note": "月日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "佐藤春夫"
+   ],
+   "others": [
+    "古谷綱武"
+   ],
+   "from": "1933-12",
+   "to": "1933-12",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 佐藤春夫宅",
+   "detail": "檀が古谷綱武に伴われて佐藤を初めて訪ねる",
+   "url": "https://dl.ndl.go.jp/pid/14156166/1/48",
+   "source_title": "山梨県立文学館編『太宰治と檀一雄』（2000年、コマ48）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/14156166/1/48／石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ195）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/195",
+   "unverified": false,
+   "note": "日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "井伏鱒二"
+   ],
+   "others": [],
+   "from": "1933",
+   "to": "1934",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京",
+   "detail": "檀が井伏と知り合う",
+   "url": "https://dl.ndl.go.jp/pid/12471931/1/195",
+   "source_title": "石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ195）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/195",
+   "unverified": true,
+   "note": "年譜は1933年の項に、まもなく井伏を知ると書く。月日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "中原中也"
+   ],
+   "others": [
+    "森敦"
+   ],
+   "from": "1934",
+   "to": "1934",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京",
+   "detail": "檀が中也と知り合い、中也と森敦を『青い花』の同人に推す",
+   "url": "https://dl.ndl.go.jp/pid/12461886/1/16",
+   "source_title": "『新潮日本文学アルバム 檀一雄』（新潮社、1986年、コマ16）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12461886/1/16／西日本シティ銀行 ふるさと歴史シリーズ「博多に強くなろう」檀一雄の略年譜 https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf",
+   "unverified": false,
+   "note": "『青い花』は1934年12月に創刊した。月日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "太宰治"
+   ],
+   "others": [],
+   "from": "1935-01",
+   "to": "1935-01",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "檀が太宰の「道化の華」の原稿を読み、川端康成に頼みに行くよう勧める",
+   "url": "https://www.aozora.gr.jp/cards/000035/card1607.html",
+   "source_title": "太宰治「川端康成へ」（『文藝通信』1935年10月、青空文庫）",
+   "unverified": false,
+   "note": "太宰は「正月ごろ」と書く。日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "太宰治",
+    "井伏鱒二"
+   ],
+   "others": [
+    "中村地平"
+   ],
+   "from": "1935",
+   "to": "1935",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 神田淡路町の宿屋",
+   "detail": "井伏、檀、中村地平が、上京した太宰の兄を宿に訪ね、太宰への仕送りの継続を頼む",
+   "url": "https://www.aozora.gr.jp/cards/000035/card280.html",
+   "source_title": "太宰治「喝采」（青空文庫）／同「川端康成へ」（友人たちの骨折りで仕送りが続いたと書く） https://www.aozora.gr.jp/cards/000035/card1607.html",
+   "unverified": true,
+   "note": "太宰は「昨年の春」と書く。1935年の春と考えられる",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "佐藤春夫",
+    "久米正雄"
+   ],
+   "others": [],
+   "from": "1936-04",
+   "to": "1936-04",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "『文藝春秋』1936年4月号",
+   "detail": "檀の「夕張胡亭塾景観」が第2回芥川賞の候補となり、選評で久米が第一候補に推す。佐藤も檀を支持した",
+   "url": "https://dl.ndl.go.jp/pid/14156166/1/9",
+   "source_title": "山梨県立文学館編『太宰治と檀一雄』（2000年、コマ9）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/14156166/1/9／佐藤春夫「芥川賞の人々」（1958年、青空文庫） https://www.aozora.gr.jp/cards/001763/card58793.html／コトバンク 改訂新版 世界大百科事典「檀一雄」 https://kotobank.jp/word/檀一雄-94905",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "太宰治"
+   ],
+   "others": [],
+   "from": "1936",
+   "to": "1936",
+   "kind": "訪問",
+   "in_person": true,
+   "place": null,
+   "detail": "檀が太宰を訪ね、太宰から40円を借りる",
+   "url": "https://www.aozora.gr.jp/cards/000035/card1589.html",
+   "source_title": "太宰治「悶悶日記」（『文芸』1936年6月、青空文庫）",
+   "unverified": false,
+   "note": "月日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "太宰治"
+   ],
+   "others": [
+    "山崎剛平"
+   ],
+   "from": "1936-07-11",
+   "to": "1936-07-11",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 上野精養軒",
+   "detail": "太宰の『晩年』の出版記念会に檀が出席し、短いスピーチをする",
+   "url": "https://dl.ndl.go.jp/pid/14156166/1/11",
+   "source_title": "山梨県立文学館編『太宰治と檀一雄』（2000年、コマ11）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/14156166/1/11",
+   "unverified": false,
+   "note": "出席者は37人",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "太宰治"
+   ],
+   "others": [],
+   "from": "1937-05",
+   "to": "1937-07",
+   "kind": "同居",
+   "in_person": true,
+   "place": "東京 杉並区天沼の碧雲荘",
+   "detail": "檀が太宰の部屋などに身を寄せる",
+   "url": "https://dl.ndl.go.jp/pid/12471931/1/196",
+   "source_title": "石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ196）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/196／山梨県立文学館編『太宰治と檀一雄』（2000年、コマ48）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/14156166/1/48",
+   "unverified": true,
+   "note": "檀はほかの友人の家にも泊まった。1937年7月27日に召集を受けた",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "太宰治"
+   ],
+   "others": [],
+   "from": "1937-09",
+   "to": "1937-09",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "『日本浪曼派』1937年9月号",
+   "detail": "太宰が「檀君の近業について」を発表し、檀の小説を論じる",
+   "url": "https://www.aozora.gr.jp/cards/000035/card52377.html",
+   "source_title": "太宰治「檀君の近業について」（『日本浪曼派』1937年9月、青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "三島由紀夫"
+   ],
+   "others": [
+    "林富士馬"
+   ],
+   "from": "1942-05",
+   "to": "1944-06",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 石神井の檀の家",
+   "detail": "三島が林富士馬に伴われて檀を訪ねる",
+   "url": "https://dl.ndl.go.jp/pid/14156988/1/130",
+   "source_title": "小島千加子『三島由紀夫と檀一雄』（筑摩書房、1996年、コマ130）（文字認識で確認した。画像は未照合）",
+   "unverified": true,
+   "note": "月日は未確認。期間は檀がその家に住んだ時期である",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1943-07-08",
+   "to": "1943-07-09",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "新潟市、新潟県越後川口",
+   "detail": "檀が帰郷中の安吾を新潟に訪ねて酒を酌み、翌日に2人で越後川口の古田島家へ行く",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（新潟市芸術文化振興財団）／坂口安吾「わが戦争に対処せる工夫の数々」（1947年、青空文庫） https://www.aozora.gr.jp/cards/001095/card42854.html",
+   "unverified": false,
+   "note": "安吾の文章は、時期を秋と書く",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "坂口安吾"
+   ],
+   "others": [
+    "大井広介",
+    "南川潤",
+    "半田義之"
+   ],
+   "from": "1944",
+   "to": "1944",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "福岡県 麻生鉱業の炭坑",
+   "detail": "『現代文学』の仲間と炭坑を慰問し、坑内を見学する",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（新潟市芸術文化振興財団）／坂口安吾「明日は天気になれ」（青空文庫） https://www.aozora.gr.jp/cards/001095/card45935.html",
+   "unverified": false,
+   "note": "年の初めの出来事である。月日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "佐藤春夫"
+   ],
+   "others": [
+    "尾崎一雄"
+   ],
+   "from": "1946",
+   "to": "1946",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "福岡県 善光寺（現・みやま市）",
+   "detail": "善光寺に仮住まいする檀に、佐藤春夫から弔問と激励の手紙が届く",
+   "url": "https://dl.ndl.go.jp/pid/12471931/1/197",
+   "source_title": "石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ197）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/197／山梨県立文学館編『太宰治と檀一雄』（2000年、コマ48）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/14156166/1/48",
+   "unverified": false,
+   "note": "尾崎一雄からも手紙が届いた。月日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "川端康成"
+   ],
+   "others": [
+    "尾崎一雄"
+   ],
+   "from": "1946",
+   "to": "1946",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "福岡県 善光寺（現・みやま市）",
+   "detail": "善光寺に仮住まいする檀に、川端康成から弔問と激励の手紙が届く",
+   "url": "https://dl.ndl.go.jp/pid/12471931/1/197",
+   "source_title": "石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ197）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/197／山梨県立文学館編『太宰治と檀一雄』（2000年、コマ48）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/14156166/1/48",
+   "unverified": false,
+   "note": "尾崎一雄からも手紙が届いた。月日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1947-10",
+   "to": "1947-10",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "神奈川県 鎌倉",
+   "detail": "檀が川端を訪ね、小説「終りの火」の原稿を託す",
+   "url": "https://dl.ndl.go.jp/pid/12461886/1/58",
+   "source_title": "『新潮日本文学アルバム 檀一雄』（新潮社、1986年、コマ37・58）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12461886/1/37",
+   "unverified": false,
+   "note": "日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1947-10",
+   "to": "1947-10",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 安吾宅",
+   "detail": "上京した檀を安吾が自宅でもてなす",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（新潟市芸術文化振興財団）",
+   "unverified": false,
+   "note": "年譜は「10月頃」とする",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1948-06",
+   "to": "1948-06",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 安吾宅",
+   "detail": "太宰治の死の後、檀が安吾を訪ねる",
+   "url": "https://www.aozora.gr.jp/cards/001095/card42840.html",
+   "source_title": "坂口安吾「不良少年とキリスト」（『新潮』1948年7月、青空文庫）",
+   "unverified": true,
+   "note": "月は太宰の死と掲載誌の刊行の間とした",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1949-01",
+   "to": "1949-11-24",
+   "kind": "書簡（期間）",
+   "in_person": false,
+   "place": null,
+   "detail": "安吾が檀に手紙を送り、11月24日には檀の手紙が安吾に届く",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（新潟市芸術文化振興財団）",
+   "unverified": false,
+   "note": "始まりの日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1949-02",
+   "to": "1949-02",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 安吾宅",
+   "detail": "体調を崩した安吾のもとに、檀らが駆けつける",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（新潟市芸術文化振興財団）",
+   "unverified": false,
+   "note": "2月4日より後である。日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1949-08",
+   "to": "1949-08",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 安吾宅、石神井",
+   "detail": "檀が安吾を続けて訪ね、石神井に安吾の家を建てる計画を話す。2人で土地を下見する",
+   "url": "https://www.aozora.gr.jp/cards/001095/card43168.html",
+   "source_title": "坂口安吾「わが精神の周囲」（『群像』1949年10月、青空文庫）／坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（新潟市芸術文化振興財団） https://ango-museum.jp/history/chronology/",
+   "unverified": false,
+   "note": "日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "坂口安吾"
+   ],
+   "others": [
+    "尾崎士郎"
+   ],
+   "from": "1949-08-20",
+   "to": "1949-08",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "静岡県 伊東",
+   "detail": "安吾が伊東で、訪ねてきた檀や尾崎士郎と交遊する",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（新潟市芸術文化振興財団）／坂口安吾「わが精神の周囲」（青空文庫） https://www.aozora.gr.jp/cards/001095/card43168.html",
+   "unverified": false,
+   "note": "始まりは8月20日頃である。檀が滞在した日数は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1951-02-14",
+   "to": "1951-02",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "大阪",
+   "detail": "安吾の大阪取材に檀が合流する",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（新潟市芸術文化振興財団）／坂口安吾「安吾の新日本地理 道頓堀罷り通る」（『文藝春秋』1951年4月、青空文庫） https://www.aozora.gr.jp/cards/001095/card45902.html",
+   "unverified": false,
+   "note": "2月14日より後に合流した。日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1951-10",
+   "to": "1951-11-16",
+   "kind": "同居",
+   "in_person": true,
+   "place": "東京 石神井の檀宅",
+   "detail": "安吾が檀の家に滞在する",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（新潟市芸術文化振興財団）／石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ198）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/198／山梨県立文学館編『太宰治と檀一雄』（2000年、コマ48）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/14156166/1/48",
+   "unverified": false,
+   "note": "10月半ばに始まった。檀の全集の年譜は約2か月とする",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "坂口安吾"
+   ],
+   "others": [
+    "中野修"
+   ],
+   "from": "1951-10-18",
+   "to": "1951-10-19",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "埼玉県 高麗神社",
+   "detail": "安吾の取材に檀が同行し、高麗神社の祭りを見る",
+   "url": "https://www.aozora.gr.jp/cards/001095/card45910.html",
+   "source_title": "坂口安吾「高麗神社の祭の笛」（『文藝春秋』1951年12月、青空文庫）／坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（新潟市芸術文化振興財団） https://ango-museum.jp/history/chronology/",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1952-06",
+   "to": "1952-06",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "栃木県 足利",
+   "detail": "2人で足利の古墳と土地を見て回る",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（新潟市芸術文化振興財団）",
+   "unverified": false,
+   "note": "6月中旬である。日は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1953-07-25",
+   "to": "1953-08-05",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "新潟県、長野県松本",
+   "detail": "安吾と檀が川中島の合戦の取材で、新潟から松本へ旅をする",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（新潟市芸術文化振興財団）",
+   "unverified": false,
+   "note": "終わりは8月5日頃である",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "坂口安吾"
+   ],
+   "others": [
+    "尾崎士郎"
+   ],
+   "from": "1953-09",
+   "to": "1953-09",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "『小説新潮』1953年9月号",
+   "detail": "リレー小説「人生オペラ」で、檀が第1回、安吾が第2回、尾崎士郎が第3回を書く",
+   "url": "https://www.aozora.gr.jp/cards/001095/card42953.html",
+   "source_title": "坂口安吾「吝嗇神の宿」（『小説新潮』1953年9月、青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "坂口安吾"
+   ],
+   "others": [
+    "池島信平",
+    "田辺茂一"
+   ],
+   "from": "1955-05-27",
+   "to": "1955-05-27",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "安吾の没後百か日の法要で、檀、池島信平、田辺茂一が毎年の安吾忌の開催を宣言する",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（新潟市芸術文化振興財団）",
+   "unverified": false,
+   "note": "安吾は1955年2月17日に没した",
+   "audit": "2026-12-26 人物追加：檀一雄"
+  },
+  {
+   "people": [
+    "檀一雄",
+    "井上靖"
+   ],
+   "others": [],
+   "from": "1973",
+   "to": "1973",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "檀と井上が一緒に写真に写る",
+   "url": "https://dl.ndl.go.jp/pid/12461886/1/51",
+   "source_title": "『新潮日本文学アルバム 檀一雄』（新潮社、1986年、コマ51）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12461886/1/51",
+   "unverified": true,
+   "note": "撮影は1973年頃である。月日と場所は未確認",
+   "audit": "2026-12-26 人物追加：檀一雄"
   }
  ],
  "coverage": {
@@ -14874,6 +15479,7 @@
   "斎藤茂吉": "19件。北原白秋と芥川龍之介との交流が大半を占める",
   "中島敦": "青空文庫の中島敦の作品、『土方久功日記』第29・31冊、芥川賞・「古譚」・南洋庁の論文を調べた。",
   "鈴木三重吉": "青空文庫の公開作品で「三重吉」を検索し、広島市立中央図書館と成田市立図書館の資料、大学の論文、国立国会図書館デジタルコレクションで補った。『鈴木三重吉全集』の書簡は未読",
-  "里見弴": "24件。志賀直哉との交流が大半を占める。既存の13件にも里見が出る"
+  "里見弴": "24件。志賀直哉との交流が大半を占める。既存の13件にも里見が出る",
+  "檀一雄": "36件。坂口安吾と太宰治との交流が半分以上を占める"
  }
 }

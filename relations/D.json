@@ -418,6 +418,17 @@
      "unverified": false,
      "note": "文科大学英文科。入学の後まもなく退学した。退学の月の記載なし",
      "audit": "2026-12-26 人物追加：里見弴"
+    },
+    {
+     "name": "檀一雄",
+     "role": "学生",
+     "from": "1932-04",
+     "to": "1936-03",
+     "url": "https://dl.ndl.go.jp/pid/12471931/1/195",
+     "source_title": "石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ195〜196）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/195／西日本シティ銀行 ふるさと歴史シリーズ「博多に強くなろう」檀一雄の略年譜 https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf",
+     "unverified": false,
+     "note": "経済学部経済学科。20世紀日本人名事典は卒業を1935年とする",
+     "audit": "2026-12-26 人物追加：檀一雄"
     }
    ]
   },
@@ -4211,6 +4222,212 @@
      "audit": "2026-12-26 人物追加：鈴木三重吉"
     }
    ]
+  },
+  {
+   "org": "国分男子尋常高等小学校（福岡県）",
+   "org_kind": "学校",
+   "from": null,
+   "to": null,
+   "url": "https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf",
+   "source_title": "西日本シティ銀行 ふるさと歴史シリーズ「博多に強くなろう」檀一雄の略年譜 https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf／石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ195）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/195",
+   "note": "",
+   "audit": "2026-12-26 人物追加：檀一雄",
+   "members": [
+    {
+     "name": "檀一雄",
+     "role": "学生",
+     "from": "1918-04",
+     "to": "1919-09",
+     "url": "https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf",
+     "source_title": "西日本シティ銀行 ふるさと歴史シリーズ「博多に強くなろう」檀一雄の略年譜 https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf／石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ195）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/195",
+     "unverified": false,
+     "note": "1919年9月に足利へ移った",
+     "audit": "2026-12-26 人物追加：檀一雄"
+    },
+    {
+     "name": "檀一雄",
+     "role": "学生",
+     "from": "1920",
+     "to": "1921-01",
+     "url": "https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf",
+     "source_title": "西日本シティ銀行 ふるさと歴史シリーズ「博多に強くなろう」檀一雄の略年譜 https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf",
+     "unverified": false,
+     "note": "1921年1月に足利の小学校へ戻った。始まりの月は未確認",
+     "audit": "2026-12-26 人物追加：檀一雄"
+    }
+   ]
+  },
+  {
+   "org": "足利尋常高等小学校（栃木県）",
+   "org_kind": "学校",
+   "from": null,
+   "to": null,
+   "url": "https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf",
+   "source_title": "西日本シティ銀行 ふるさと歴史シリーズ「博多に強くなろう」檀一雄の略年譜 https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf／石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ195）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/195",
+   "note": "",
+   "audit": "2026-12-26 人物追加：檀一雄",
+   "members": [
+    {
+     "name": "檀一雄",
+     "role": "学生",
+     "from": "1919-09",
+     "to": "1920",
+     "url": "https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf",
+     "source_title": "西日本シティ銀行 ふるさと歴史シリーズ「博多に強くなろう」檀一雄の略年譜 https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf／石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ195）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/195",
+     "unverified": false,
+     "note": "1920年に国分へ戻った。月は未確認",
+     "audit": "2026-12-26 人物追加：檀一雄"
+    },
+    {
+     "name": "檀一雄",
+     "role": "学生",
+     "from": "1921-01",
+     "to": "1924-03",
+     "url": "https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf",
+     "source_title": "西日本シティ銀行 ふるさと歴史シリーズ「博多に強くなろう」檀一雄の略年譜 https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf",
+     "unverified": false,
+     "note": "1924年に尋常小学校の課程を卒業した",
+     "audit": "2026-12-26 人物追加：檀一雄"
+    }
+   ]
+  },
+  {
+   "org": "足利中学校（栃木県立）",
+   "org_kind": "学校",
+   "from": null,
+   "to": null,
+   "url": "https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf",
+   "source_title": "西日本シティ銀行 ふるさと歴史シリーズ「博多に強くなろう」檀一雄の略年譜 https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf／山梨県立文学館編『太宰治と檀一雄』（2000年、コマ6）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/14156166/1/6",
+   "note": "",
+   "audit": "2026-12-26 人物追加：檀一雄",
+   "members": [
+    {
+     "name": "檀一雄",
+     "role": "学生",
+     "from": "1924-04",
+     "to": "1928-03-27",
+     "url": "https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf",
+     "source_title": "西日本シティ銀行 ふるさと歴史シリーズ「博多に強くなろう」檀一雄の略年譜 https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf／山梨県立文学館編『太宰治と檀一雄』（2000年、コマ6）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/14156166/1/6",
+     "unverified": false,
+     "note": "1928年3月27日に卒業した",
+     "audit": "2026-12-26 人物追加：檀一雄"
+    }
+   ]
+  },
+  {
+   "org": "福岡高等学校",
+   "org_kind": "学校",
+   "from": null,
+   "to": null,
+   "url": "https://dl.ndl.go.jp/pid/12471931/1/195",
+   "source_title": "石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ195）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/195／西日本シティ銀行 ふるさと歴史シリーズ「博多に強くなろう」檀一雄の略年譜 https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf",
+   "note": "",
+   "audit": "2026-12-26 人物追加：檀一雄",
+   "members": [
+    {
+     "name": "檀一雄",
+     "role": "学生",
+     "from": "1928-04",
+     "to": "1932-03",
+     "url": "https://dl.ndl.go.jp/pid/12471931/1/195",
+     "source_title": "石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ195）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/195／西日本シティ銀行 ふるさと歴史シリーズ「博多に強くなろう」檀一雄の略年譜 https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf",
+     "unverified": false,
+     "note": "文科乙類",
+     "audit": "2026-12-26 人物追加：檀一雄"
+    }
+   ]
+  },
+  {
+   "org": "陸軍（召集・久留米 独立山砲兵第三聯隊）",
+   "org_kind": "官庁・軍",
+   "from": null,
+   "to": null,
+   "url": "https://dl.ndl.go.jp/pid/12471931/1/196",
+   "source_title": "石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ196）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/196／西日本シティ銀行 ふるさと歴史シリーズ「博多に強くなろう」檀一雄の略年譜 https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf",
+   "note": "",
+   "audit": "2026-12-26 人物追加：檀一雄",
+   "members": [
+    {
+     "name": "檀一雄",
+     "role": "兵",
+     "from": "1937-07-27",
+     "to": "1940-12",
+     "url": "https://dl.ndl.go.jp/pid/12471931/1/196",
+     "source_title": "石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ196）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/196／西日本シティ銀行 ふるさと歴史シリーズ「博多に強くなろう」檀一雄の略年譜 https://www.ncbank.co.jp/corporate/chiiki_shakaikoken/furusato_rekishi/digibook/print/H063.pdf",
+     "unverified": false,
+     "note": "1937年7月27日に召集を受けた。山梨県立文学館の略年譜は召集解除を1939年の末とする",
+     "audit": "2026-12-26 人物追加：檀一雄"
+    }
+   ]
+  },
+  {
+   "org": "生活必需品会社（満州 新京）",
+   "org_kind": "会社",
+   "from": null,
+   "to": null,
+   "url": "https://dl.ndl.go.jp/pid/12471931/1/196",
+   "source_title": "石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ196〜197）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/196",
+   "note": "",
+   "audit": "2026-12-26 人物追加：檀一雄",
+   "members": [
+    {
+     "name": "檀一雄",
+     "role": "社員",
+     "from": "1941",
+     "to": "1941",
+     "url": "https://dl.ndl.go.jp/pid/12471931/1/196",
+     "source_title": "石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ196〜197）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/196",
+     "unverified": true,
+     "note": "逸見猶吉の紹介で、1941年の前半に約半年勤めた。会社の正式名は未確認",
+     "audit": "2026-12-26 人物追加：檀一雄"
+    }
+   ]
+  },
+  {
+   "org": "大政翼賛会",
+   "org_kind": "勤務先",
+   "from": null,
+   "to": null,
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（新潟市芸術文化振興財団）",
+   "note": "",
+   "audit": "2026-12-26 人物追加：檀一雄",
+   "members": [
+    {
+     "name": "檀一雄",
+     "role": "職員",
+     "from": "1944",
+     "to": null,
+     "url": "https://ango-museum.jp/history/chronology/",
+     "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（新潟市芸術文化振興財団）",
+     "unverified": true,
+     "note": "1944年の初めの炭坑の慰問の後、大井広介の紹介で勤めた。離れた時期は未確認",
+     "audit": "2026-12-26 人物追加：檀一雄"
+    }
+   ]
+  },
+  {
+   "org": "陸軍（報道班員・中国）",
+   "org_kind": "官庁・軍",
+   "from": null,
+   "to": null,
+   "url": "https://dl.ndl.go.jp/pid/12471931/1/197",
+   "source_title": "石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ197）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/197",
+   "note": "",
+   "audit": "2026-12-26 人物追加：檀一雄",
+   "members": [
+    {
+     "name": "檀一雄",
+     "role": "報道班員",
+     "from": "1944-07",
+     "to": "1945-05",
+     "url": "https://dl.ndl.go.jp/pid/12471931/1/197",
+     "source_title": "石川弘編「年譜」（『檀一雄全集 第8巻』新潮社、1978年、コマ197）（文字認識で確認した。画像は未照合） https://dl.ndl.go.jp/pid/12471931/1/197",
+     "unverified": false,
+     "note": "高見順らとともに中国へ渡った",
+     "audit": "2026-12-26 人物追加：檀一雄"
+    }
+   ]
   }
  ],
  "coverage": {
@@ -4263,7 +4480,8 @@
   "斎藤茂吉": "6件",
   "中島敦": "京城中学校・第一高等学校・東京帝国大学・横浜高等女学校・南洋庁を年譜、学校の公式ページ、論文で確かめた",
   "鈴木三重吉": "広島市立中央図書館の略年譜、成田市立図書館の資料、コトバンク「鈴木三重吉」、年譜6種を確認",
-  "里見弴": "3件。ほかに既存の鎌倉文庫"
+  "里見弴": "3件。ほかに既存の鎌倉文庫",
+  "檀一雄": "11件（組織は9）"
  },
  "moved_to_H": [
   {
