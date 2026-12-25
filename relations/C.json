@@ -13094,10 +13094,10 @@
   {
    "people": [
     "斎藤茂吉",
-    "北原白秋"
+    "北原白秋",
+    "若山牧水"
    ],
    "others": [
-    "若山牧水",
     "前田夕暮",
     "阿部次郎",
     "島木赤彦",
@@ -15619,6 +15619,318 @@
    "unverified": false,
    "note": "1945年8月の終戦から1951年までの間。年月日と場所は未確認",
    "audit": "2026-12-25 人物追加：江戸川乱歩"
+  },
+  {
+   "people": [
+    "若山牧水",
+    "北原白秋"
+   ],
+   "others": [],
+   "from": "1904-06",
+   "to": "1904-06",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 早稲田大学",
+   "detail": "高等予科の教室で知り合う。牧水、白秋（号は射水）、中林蘇水は「早稲田の三水」と称する",
+   "url": "https://bokusui.jp/history/",
+   "source_title": "若山牧水記念文学館「牧水年譜」／沼津市若山牧水記念館「若山牧水略年譜」 http://web.thn.jp/bokusui/4nenpu/nenpu.htm",
+   "unverified": false,
+   "note": null,
+   "audit": "2026-12-26 人物追加：若山牧水"
+  },
+  {
+   "people": [
+    "若山牧水",
+    "北原白秋"
+   ],
+   "others": [],
+   "from": "1904-09",
+   "to": "1905-03",
+   "kind": "同居",
+   "in_person": true,
+   "place": "東京 牛込下戸塚町41（清致館）",
+   "detail": "同じ下宿の清致館に住む",
+   "url": "https://www.city.shinjuku.lg.jp/content/000459526.pdf",
+   "source_title": "新宿区「新宿区内に在住した文学者たち」／三枝昻之「牧水と啄木」（沼津牧水会『沼津市若山牧水記念館館報』第50号、2013年） http://leda.dataeast.jp/users/bokusui/9kanpou/Kanpou50.pdf",
+   "unverified": false,
+   "note": "終わりは白秋が高田馬場へ移った月による",
+   "audit": "2026-12-26 人物追加：若山牧水"
+  },
+  {
+   "people": [
+    "若山牧水",
+    "坪内逍遥"
+   ],
+   "others": [],
+   "from": "1904-11-29",
+   "to": "1904-11-29",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 早稲田大学",
+   "detail": "逍遥の講義「英詩文評釈」で、テニソンのドラマを読むのを聞く",
+   "url": "http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou43.pdf",
+   "source_title": "香川ヒサ「牧水と麦畑」（沼津牧水会『沼津市若山牧水記念館館報』第43号、2009年）",
+   "unverified": false,
+   "note": "牧水の日記による。教室の外で会った記述はない",
+   "audit": "2026-12-26 人物追加：若山牧水"
+  },
+  {
+   "people": [
+    "若山牧水",
+    "北原白秋"
+   ],
+   "others": [],
+   "from": "1906-05",
+   "to": "1906-09",
+   "kind": "同居",
+   "in_person": true,
+   "place": "東京 戸塚村大字源兵衛601（北原方）",
+   "detail": "白秋の家に同居する",
+   "url": "https://www.city.shinjuku.lg.jp/content/000459526.pdf",
+   "source_title": "新宿区「新宿区内に在住した文学者たち」",
+   "unverified": false,
+   "note": "牧水の行に「北原方」とある。白秋がここに住んだ時期は「1906年夏」と記される。終わりは牧水が牛込弁天町へ移った月による",
+   "audit": "2026-12-26 人物追加：若山牧水"
+  },
+  {
+   "people": [
+    "若山牧水",
+    "石川啄木"
+   ],
+   "others": [],
+   "from": "1910-05",
+   "to": "1911-07-01",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "牧水の依頼で、啄木が『創作』に短歌「手を眺めつつ」を寄せる。以後も短歌と評論を載せ、1911年7月号の巻頭を詩「はてしなき議論の後」が飾る",
+   "url": "http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou3.pdf",
+   "source_title": "藤岡武雄「啄木臨終に馳けつけた牧水」（沼津牧水会『沼津市若山牧水記念館館報』第3号、1989年）",
+   "unverified": false,
+   "note": null,
+   "audit": "2026-12-26 人物追加：若山牧水"
+  },
+  {
+   "people": [
+    "若山牧水",
+    "斎藤茂吉"
+   ],
+   "others": [],
+   "from": "1910-06",
+   "to": "1910-06",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "『アララギ』の合評で、茂吉が牧水の歌集『別離』の歌を取り上げる",
+   "url": "https://hiroshima.repo.nii.ac.jp/record/2020196/files/KokugoKyoikuKenkyu_26-1_228.pdf",
+   "source_title": "山根巴「斎藤茂吉と若山牧水」（『国語教育研究』26上、1980年）",
+   "unverified": false,
+   "note": null,
+   "audit": "2026-12-26 人物追加：若山牧水"
+  },
+  {
+   "people": [
+    "若山牧水",
+    "北原白秋",
+    "石川啄木"
+   ],
+   "others": [
+    "山本鼎",
+    "佐藤緑葉"
+   ],
+   "from": "1910-11",
+   "to": "1910-11",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 浅草",
+   "detail": "牧水と白秋たちが浅草を歩き、田原町で啄木に会う。牧水と啄木の初対面となる",
+   "url": "http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou3.pdf",
+   "source_title": "藤岡武雄「啄木臨終に馳けつけた牧水」（沼津牧水会『沼津市若山牧水記念館館報』第3号、1989年）／三枝昻之「牧水と啄木」（沼津牧水会『沼津市若山牧水記念館館報』第50号、2013年） http://leda.dataeast.jp/users/bokusui/9kanpou/Kanpou50.pdf",
+   "unverified": false,
+   "note": "紹介した人は、佐藤緑葉とする説と白秋とする説がある。時期を1910年の暮れとする資料もある",
+   "audit": "2026-12-26 人物追加：若山牧水"
+  },
+  {
+   "people": [
+    "若山牧水",
+    "石川啄木"
+   ],
+   "others": [],
+   "from": "1911-02-03",
+   "to": "1911-02-03",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 本郷弓町（啄木の家）",
+   "detail": "夜、牧水が初めて啄木の家を訪ねる",
+   "url": "http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou3.pdf",
+   "source_title": "藤岡武雄「啄木臨終に馳けつけた牧水」（沼津牧水会『沼津市若山牧水記念館館報』第3号、1989年）",
+   "unverified": false,
+   "note": "啄木の日記による",
+   "audit": "2026-12-26 人物追加：若山牧水"
+  },
+  {
+   "people": [
+    "若山牧水",
+    "石川啄木"
+   ],
+   "others": [
+    "土岐善麿"
+   ],
+   "from": "1912-04",
+   "to": "1912-04",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 小石川区久堅町（啄木の家）",
+   "detail": "病床の啄木を見舞い、歌集の原稿料の前借りを頼まれる。牧水は土岐善麿に交渉を頼み、『悲しき玩具』の刊行につながる",
+   "url": "http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou3.pdf",
+   "source_title": "藤岡武雄「啄木臨終に馳けつけた牧水」（沼津牧水会『沼津市若山牧水記念館館報』第3号、1989年）／三枝昻之「牧水と啄木」（沼津牧水会『沼津市若山牧水記念館館報』第50号、2013年） http://leda.dataeast.jp/users/bokusui/9kanpou/Kanpou50.pdf",
+   "unverified": false,
+   "note": "原稿料の20円は4月9日に善麿が届けた。牧水の訪問は4月7日とされる",
+   "audit": "2026-12-26 人物追加：若山牧水"
+  },
+  {
+   "people": [
+    "若山牧水",
+    "石川啄木",
+    "金田一京助"
+   ],
+   "others": [],
+   "from": "1912-04-13",
+   "to": "1912-04-13",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "小石川区久堅町74番地46号（現・文京区小石川5-11-7）の啄木の家",
+   "detail": "金田一と牧水が危篤の啄木を見舞う。金田一が仕事に出た後、牧水が啄木の父と妻とともに臨終に立ち会う",
+   "url": "http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou3.pdf",
+   "source_title": "藤岡武雄「啄木臨終に馳けつけた牧水」（沼津牧水会『沼津市若山牧水記念館館報』第3号、1989年）／黒岩剛仁「牧水と啄木」（沼津牧水会『沼津市若山牧水記念館館報』第66号） http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou66.pdf ／若山牧水記念文学館「牧水年譜」 https://bokusui.jp/history/ ／ 岩手県立図書館 子ども向け郷土資料 vol.1『金田一京助』（年表・本文。参考資料に『金田一京助先生年譜』三省堂 1972、『金田一京助全集』三省堂 1993 ほか） https://www.library.pref.iwate.jp/kids/kids_kyoudo/kyoudo_01.pdf",
+   "unverified": false,
+   "note": "家族以外で臨終に立ち会ったのは牧水のみである。死亡の届けや葬儀社の手配も牧水が行った。本文「その日、京助は啄木のお見まいに来ていましたが…しかしその数分後、啄木は息をひきとります」。場所は文京区の資料の啄木の終焉の地（https://www.city.bunkyo.lg.jp/b014/p003886.html）。啄木の死で関係は終わる",
+   "audit": "2026-12-26 人物追加：若山牧水"
+  },
+  {
+   "people": [
+    "若山牧水",
+    "萩原朔太郎",
+    "北原白秋"
+   ],
+   "others": [],
+   "from": "1913",
+   "to": "1914",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "『朱欒』の廃刊の後、白秋が朔太郎の詩稿を牧水の『創作』へ回す。朔太郎の詩が載り、2人は文通を始める",
+   "url": "https://www.aozora.gr.jp/cards/000067/card59398.html",
+   "source_title": "萩原朔太郎「追憶」（青空文庫）",
+   "unverified": true,
+   "note": "年の記載はない。始まりは『創作』が再刊された年、終わりは休刊の年による",
+   "audit": "2026-12-26 人物追加：若山牧水"
+  },
+  {
+   "people": [
+    "若山牧水",
+    "萩原朔太郎"
+   ],
+   "others": [],
+   "from": "1913",
+   "to": "1914",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京（創作社）",
+   "detail": "朔太郎が創作社に牧水を訪ね、初めて会う。その後、2人は幾度か浅草などを歩く",
+   "url": "https://www.aozora.gr.jp/cards/000067/card59398.html",
+   "source_title": "萩原朔太郎「追憶」（青空文庫）",
+   "unverified": true,
+   "note": "年の記載はない。『創作』の再刊から休刊までの期間とした",
+   "audit": "2026-12-26 人物追加：若山牧水"
+  },
+  {
+   "people": [
+    "若山牧水",
+    "室生犀星",
+    "北原白秋"
+   ],
+   "others": [],
+   "from": "1913",
+   "to": "1914",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "白秋の仲介で、犀星の詩が牧水の『創作』に載る",
+   "url": "https://www.aozora.gr.jp/cards/001579/card55531.html",
+   "source_title": "室生犀星「我が愛する詩人の伝記」（青空文庫）",
+   "unverified": true,
+   "note": "年の記載はない。『創作』の再刊から休刊までの期間とした",
+   "audit": "2026-12-26 人物追加：若山牧水"
+  },
+  {
+   "people": [
+    "若山牧水",
+    "斎藤茂吉"
+   ],
+   "others": [
+    "前田夕暮",
+    "土岐善麿",
+    "中村憲吉",
+    "古泉千樫",
+    "尾山篤二郎",
+    "西村陽吉"
+   ],
+   "from": "1914-03-07",
+   "to": "1914-03-07",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 銀座（カフェー・ヨーロッパ）",
+   "detail": "若手の歌人8人が晩餐会を開く。茂吉と牧水は2度目の対面となる",
+   "url": "http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou6.pdf",
+   "source_title": "上田治史「創作誌友大会」（沼津牧水会『沼津市若山牧水記念館館報』第6号、1991年）",
+   "unverified": false,
+   "note": "『創作』1914年4月号の編集便りによる。牧水は「一度逢ったことがあったのに忘れていた」と書く。最初に会った日は分からない",
+   "audit": "2026-12-26 人物追加：若山牧水"
+  },
+  {
+   "people": [
+    "若山牧水",
+    "斎藤茂吉"
+   ],
+   "others": [
+    "金子薫園",
+    "太田水穂",
+    "尾山篤二郎",
+    "古泉千樫",
+    "内藤鋠策"
+   ],
+   "from": "1914-03-28",
+   "to": "1914-03-28",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京（清風亭）",
+   "detail": "『創作』の誌友大会に茂吉が加わり、記念写真に写る",
+   "url": "http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou6.pdf",
+   "source_title": "上田治史「創作誌友大会」（沼津牧水会『沼津市若山牧水記念館館報』第6号、1991年）",
+   "unverified": false,
+   "note": "大会は4日間続いた。茂吉が出た日は、写真の日付による",
+   "audit": "2026-12-26 人物追加：若山牧水"
+  },
+  {
+   "people": [
+    "若山牧水",
+    "北原白秋"
+   ],
+   "others": [
+    "穂積忠"
+   ],
+   "from": "1921-04",
+   "to": "1921-04",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "静岡 田中村吉田（穂積忠の家）、沼津（香貫の家）",
+   "detail": "穂積の家に泊まる白秋を牧水が訪ねて酒を飲み、翌日は沼津の自宅に白秋を招いて飲む",
+   "url": "http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou53.pdf",
+   "source_title": "沼津牧水会『沼津市若山牧水記念館館報』第53号／沼津牧水会『沼津市若山牧水記念館館報』第38号（2007年） http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou38.pdf",
+   "unverified": false,
+   "note": null,
+   "audit": "2026-12-26 人物追加：若山牧水"
   }
  ],
  "coverage": {
@@ -15674,6 +15986,7 @@
   "鈴木三重吉": "青空文庫の公開作品で「三重吉」を検索し、広島市立中央図書館と成田市立図書館の資料、大学の論文、国立国会図書館デジタルコレクションで補った。『鈴木三重吉全集』の書簡は未読",
   "里見弴": "24件。志賀直哉との交流が大半を占める。既存の13件にも里見が出る",
   "檀一雄": "36件。坂口安吾と太宰治との交流が半分以上を占める",
-  "江戸川乱歩": "12件。朔太郎・谷崎・安吾・三島・佐藤春夫・小林秀雄・筒井・吉川の8人"
+  "江戸川乱歩": "12件。朔太郎・谷崎・安吾・三島・佐藤春夫・小林秀雄・筒井・吉川の8人",
+  "若山牧水": "17件。北原白秋、石川啄木、斎藤茂吉との交流が多い"
  }
 }

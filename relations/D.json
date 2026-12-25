@@ -869,6 +869,17 @@
      "unverified": false,
      "note": "政治経済学科の予科に編入し、1913年に大学部へ進んだ。卒業の月は未確認",
      "audit": "2026-12-25 人物追加：江戸川乱歩"
+    },
+    {
+     "name": "若山牧水",
+     "role": "学生",
+     "from": "1904-04",
+     "to": "1908-07-05",
+     "url": "https://bokusui.jp/history/",
+     "source_title": "若山牧水記念文学館「牧水年譜」／沼津市若山牧水記念館「若山牧水略年譜」 http://web.thn.jp/bokusui/4nenpu/nenpu.htm",
+     "unverified": false,
+     "note": "文学科高等予科から英文科へ進み、卒業した。同級に北原白秋と土岐善麿がいた",
+     "audit": "2026-12-26 人物追加：若山牧水"
     }
    ]
   },
@@ -4635,6 +4646,48 @@
      "period_assumed": true
     }
    ]
+  },
+  {
+   "org": "宮崎県立延岡中学校",
+   "org_kind": "学校",
+   "note": "現在の宮崎県立延岡高等学校",
+   "audit": "2026-12-26 人物追加：若山牧水",
+   "url": "https://bokusui.jp/history/",
+   "source_title": "若山牧水記念文学館「牧水年譜」",
+   "members": [
+    {
+     "name": "若山牧水",
+     "role": "学生",
+     "from": "1899",
+     "to": "1904-03",
+     "url": "https://bokusui.jp/history/",
+     "source_title": "若山牧水記念文学館「牧水年譜」",
+     "unverified": false,
+     "note": "在学中に回覧雑誌『曙』を作り、短歌を投稿した",
+     "audit": "2026-12-26 人物追加：若山牧水"
+    }
+   ]
+  },
+  {
+   "org": "中央新聞社",
+   "org_kind": "新聞社",
+   "note": "東京の日刊紙『中央新聞』を発行した",
+   "audit": "2026-12-26 人物追加：若山牧水",
+   "url": "http://web.thn.jp/bokusui/4nenpu/nenpu.htm",
+   "source_title": "沼津市若山牧水記念館「若山牧水略年譜」",
+   "members": [
+    {
+     "name": "若山牧水",
+     "role": "社員",
+     "from": "1909-07",
+     "to": "1909-12",
+     "url": "http://web.thn.jp/bokusui/4nenpu/nenpu.htm",
+     "source_title": "沼津市若山牧水記念館「若山牧水略年譜」／若山牧水記念文学館「牧水年譜」 https://bokusui.jp/history/ ／若山牧水「貧乏首尾無し」（『樹木とその葉』、青空文庫） https://www.aozora.gr.jp/cards/000162/card2619.html",
+     "unverified": false,
+     "note": "入社の月と退社の時期は日向の年譜による。沼津の年譜は、5か月後に退社したと記す",
+     "audit": "2026-12-26 人物追加：若山牧水"
+    }
+   ]
   }
  ],
  "coverage": {
@@ -4689,7 +4742,8 @@
   "鈴木三重吉": "広島市立中央図書館の略年譜、成田市立図書館の資料、コトバンク「鈴木三重吉」、年譜6種を確認",
   "里見弴": "3件。ほかに既存の鎌倉文庫",
   "檀一雄": "11件（組織は9）",
-  "江戸川乱歩": "10件"
+  "江戸川乱歩": "10件",
+  "若山牧水": "3件。学校は延岡中学校と早稲田大学、勤務先は中央新聞社"
  },
  "moved_to_H": [
   {

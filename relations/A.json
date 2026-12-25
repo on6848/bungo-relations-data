@@ -7462,6 +7462,214 @@
      "audit": "2026-12-25 人物追加：江戸川乱歩"
     }
    ]
+  },
+  {
+   "group": "車前草社",
+   "kind": "結社",
+   "from": "1905-08",
+   "to": "1907",
+   "url": "https://kotobank.jp/word/車前草社",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「車前草社」／沼津牧水会『沼津市若山牧水記念館館報』第21号（1998年） http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou21.pdf",
+   "note": "尾上柴舟を中心とする短歌結社。機関誌はなく、『新声』に1905年9月号から約2年間、作品を発表した。『明星』の浪漫主義に対する立場をとった",
+   "audit": "2026-12-26 人物追加：若山牧水",
+   "members": [
+    {
+     "name": "尾上柴舟",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1905-08",
+     "to": "1907",
+     "url": "https://kotobank.jp/word/車前草社",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「車前草社」／沼津牧水会『沼津市若山牧水記念館館報』第21号（1998年） http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou21.pdf",
+     "unverified": false,
+     "note": "終わりは『新声』への発表が続いた期間による",
+     "audit": "2026-12-26 人物追加：若山牧水",
+     "period_assumed": true
+    },
+    {
+     "name": "若山牧水",
+     "role": "会員",
+     "from": "1905-08",
+     "to": "1907",
+     "url": "https://kotobank.jp/word/車前草社",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「車前草社」／沼津牧水会『沼津市若山牧水記念館館報』第21号（1998年） http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou21.pdf",
+     "unverified": false,
+     "note": "結成時の会員。終わりは『新声』への発表が続いた期間による",
+     "audit": "2026-12-26 人物追加：若山牧水",
+     "period_assumed": true
+    },
+    {
+     "name": "前田夕暮",
+     "in_list": false,
+     "role": "会員",
+     "from": "1905-08",
+     "to": "1907",
+     "url": "https://kotobank.jp/word/車前草社",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「車前草社」／沼津牧水会『沼津市若山牧水記念館館報』第21号（1998年） http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou21.pdf",
+     "unverified": false,
+     "note": "結成時の会員。終わりは『新声』への発表が続いた期間による",
+     "audit": "2026-12-26 人物追加：若山牧水",
+     "period_assumed": true
+    },
+    {
+     "name": "正富汪洋",
+     "in_list": false,
+     "role": "会員",
+     "from": "1905-08",
+     "to": "1907",
+     "url": "https://kotobank.jp/word/車前草社",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「車前草社」／沼津牧水会『沼津市若山牧水記念館館報』第21号（1998年） http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou21.pdf",
+     "unverified": false,
+     "note": "結成時の会員。終わりは『新声』への発表が続いた期間による",
+     "audit": "2026-12-26 人物追加：若山牧水",
+     "period_assumed": true
+    },
+    {
+     "name": "三木露風",
+     "in_list": false,
+     "role": "会員",
+     "from": "1905",
+     "to": "1907",
+     "url": "https://kotobank.jp/word/車前草社",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「車前草社」／沼津牧水会『沼津市若山牧水記念館館報』第21号（1998年） http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou21.pdf",
+     "unverified": false,
+     "note": "結成の後に加わった。加わった月の記載はない",
+     "audit": "2026-12-26 人物追加：若山牧水",
+     "period_assumed": true
+    },
+    {
+     "name": "有本芳水",
+     "in_list": false,
+     "role": "会員",
+     "from": "1905",
+     "to": "1907",
+     "url": "https://kotobank.jp/word/車前草社",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「車前草社」／沼津牧水会『沼津市若山牧水記念館館報』第21号（1998年） http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou21.pdf",
+     "unverified": false,
+     "note": "結成の後に加わった。加わった月の記載はない",
+     "audit": "2026-12-26 人物追加：若山牧水",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "北斗会",
+   "kind": "同人誌",
+   "from": "1906",
+   "to": "1908-07",
+   "url": "http://web.thn.jp/bokusui/4nenpu/nenpu.htm",
+   "source_title": "沼津市若山牧水記念館「若山牧水略年譜」／若山牧水記念文学館「牧水年譜」 https://bokusui.jp/history/ ／コトバンク 20世紀日本人名事典「佐藤緑葉」 https://kotobank.jp/word/佐藤緑葉",
+   "note": "早稲田大学英文科の同級生による文学の会。回覧雑誌『北斗』を作った",
+   "audit": "2026-12-26 人物追加：若山牧水",
+   "members": [
+    {
+     "name": "若山牧水",
+     "role": "同人",
+     "from": "1906",
+     "to": "1908-07",
+     "url": "http://web.thn.jp/bokusui/4nenpu/nenpu.htm",
+     "source_title": "沼津市若山牧水記念館「若山牧水略年譜」／若山牧水記念文学館「牧水年譜」 https://bokusui.jp/history/",
+     "unverified": false,
+     "note": "終わりは早稲田大学の卒業の月による",
+     "audit": "2026-12-26 人物追加：若山牧水",
+     "period_assumed": true
+    },
+    {
+     "name": "土岐善麿",
+     "in_list": false,
+     "role": "同人",
+     "from": "1906",
+     "to": "1908-07",
+     "url": "http://web.thn.jp/bokusui/4nenpu/nenpu.htm",
+     "source_title": "沼津市若山牧水記念館「若山牧水略年譜」",
+     "unverified": false,
+     "note": "終わりは早稲田大学の卒業の月による",
+     "audit": "2026-12-26 人物追加：若山牧水",
+     "period_assumed": true
+    },
+    {
+     "name": "佐藤緑葉",
+     "in_list": false,
+     "role": "同人",
+     "from": "1906",
+     "to": "1908-07",
+     "url": "http://web.thn.jp/bokusui/4nenpu/nenpu.htm",
+     "source_title": "沼津市若山牧水記念館「若山牧水略年譜」／コトバンク 20世紀日本人名事典「佐藤緑葉」 https://kotobank.jp/word/佐藤緑葉",
+     "unverified": false,
+     "note": "終わりは早稲田大学の卒業の月による",
+     "audit": "2026-12-26 人物追加：若山牧水",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "『創作』（創作社）",
+   "kind": "結社",
+   "from": "1910-03",
+   "to": null,
+   "url": "https://kotobank.jp/word/若山牧水",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)・20世紀日本人名事典「若山牧水」／若山牧水記念文学館「牧水年譜」 https://bokusui.jp/history/ ／沼津市若山牧水記念館「若山牧水略年譜」 http://web.thn.jp/bokusui/4nenpu/nenpu.htm",
+   "note": "牧水が主宰した詩歌雑誌と短歌結社。1910年3月に東雲堂から創刊し、2回の休刊をはさんで続いた",
+   "audit": "2026-12-26 人物追加：若山牧水",
+   "members": [
+    {
+     "name": "若山牧水",
+     "role": "主宰",
+     "from": "1910-03",
+     "to": "1911",
+     "url": "https://bokusui.jp/history/",
+     "source_title": "若山牧水記念文学館「牧水年譜」／沼津市若山牧水記念館「若山牧水略年譜」 http://web.thn.jp/bokusui/4nenpu/nenpu.htm ／若山牧水「貧乏首尾無し」（『樹木とその葉』、青空文庫） https://www.aozora.gr.jp/cards/000162/card2619.html",
+     "unverified": false,
+     "note": "第1次。1910年9月に編集を友人の佐藤緑葉に任せて旅に出て、1911年1月に創作社を興し、編集に戻った。休刊の月は未確認",
+     "audit": "2026-12-26 人物追加：若山牧水",
+     "period_assumed": true
+    },
+    {
+     "name": "若山牧水",
+     "role": "主宰",
+     "from": "1913-08",
+     "to": "1914",
+     "url": "http://web.thn.jp/bokusui/4nenpu/nenpu.htm",
+     "source_title": "沼津市若山牧水記念館「若山牧水略年譜」／コトバンク 20世紀日本人名事典「若山牧水」 https://kotobank.jp/word/若山牧水 ／沼津牧水会『沼津市若山牧水記念館館報』第6号（1991年） http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou6.pdf",
+     "unverified": false,
+     "note": "第2次。編集発行人。1914年末に休刊した。牧水の随筆は、三浦へ移る1915年3月の休刊とする",
+     "audit": "2026-12-26 人物追加：若山牧水"
+    },
+    {
+     "name": "若山牧水",
+     "role": "主宰",
+     "from": "1917-02",
+     "to": "1928-09-17",
+     "url": "http://web.thn.jp/bokusui/4nenpu/nenpu.htm",
+     "source_title": "沼津市若山牧水記念館「若山牧水略年譜」／若山牧水「貧乏首尾無し」（『樹木とその葉』、青空文庫） https://www.aozora.gr.jp/cards/000162/card2619.html",
+     "unverified": false,
+     "note": "第3次。1917年2月に復刊し、没年まで主宰した",
+     "audit": "2026-12-26 人物追加：若山牧水"
+    }
+   ]
+  },
+  {
+   "group": "『詩歌時代』",
+   "kind": "同人誌",
+   "from": "1926-05",
+   "to": "1926-10",
+   "url": "http://web.thn.jp/bokusui/4nenpu/nenpu.htm",
+   "source_title": "沼津市若山牧水記念館「若山牧水略年譜」／沼津牧水会『沼津市若山牧水記念館館報』第12号（1994年） http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou12.pdf",
+   "note": "牧水が沼津で創刊した詩歌の総合雑誌。6冊で終わった",
+   "audit": "2026-12-26 人物追加：若山牧水",
+   "members": [
+    {
+     "name": "若山牧水",
+     "role": "主宰",
+     "from": "1926-05",
+     "to": "1926-10",
+     "url": "http://web.thn.jp/bokusui/4nenpu/nenpu.htm",
+     "source_title": "沼津市若山牧水記念館「若山牧水略年譜」／沼津牧水会『沼津市若山牧水記念館館報』第12号（1994年） http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou12.pdf",
+     "unverified": false,
+     "note": "経営が行き詰まり、10月号で廃刊した",
+     "audit": "2026-12-26 人物追加：若山牧水"
+    }
+   ]
   }
  ],
  "coverage": {
@@ -7516,6 +7724,7 @@
   "鈴木三重吉": "コトバンク「鈴木三重吉」「赤い鳥」「木曜会」「ホトトギス」、広島市立中央図書館の略年譜と「赤い鳥」作家索引、青空文庫の本文、大学の論文を確認。九日会、日本童話協会、童話作家協会は、三重吉の所属の記述が見つからず追加しない",
   "里見弴": "4件（回覧雑誌『麦』『白樺』、季刊『八雲』『文学界』）。ほかに既存の5件（『人間』、国民文芸会、『演劇新潮』、覚春会、九九九会）",
   "檀一雄": "6件（『新人』『鷭』、日本浪曼派、『現代文学』、劇団珊瑚座、『ポリタイア』）。『青い花』は既存の1件",
-  "江戸川乱歩": "4件。"
+  "江戸川乱歩": "4件。",
+  "若山牧水": "車前草社、北斗会、『創作』（創作社）、『詩歌時代』の4件。新詩社、パンの会、観潮楼歌会への参加を書く資料はない"
  }
 }
