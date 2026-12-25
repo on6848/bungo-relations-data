@@ -1492,6 +1492,18 @@
      "unverified": true,
      "note": "同人と書くのは同窓会の経歴のみ。コトバンク「四季」の各事典（ニッポニカ・世界大百科・マイペディアほか）の同人・参加者の列挙に井伏の名はなく、所属を事典・文学館で確かめられず。終わりは誌の終刊を置いた。確かめられれば萩原朔太郎・室生犀星と同じ誌の同人になる",
      "audit": "2026-12-25 人物追加：井伏鱒二"
+    },
+    {
+     "name": "三好達治",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1934-10",
+     "to": "1944-06",
+     "url": "https://kotobank.jp/word/四季-72528",
+     "source_title": "コトバンク「四季」 精選版 日本国語大辞典（三好達治・丸山薫・堀辰雄編集）・改訂新版 世界大百科事典・日本大百科全書(ニッポニカ)／国立国会図書館「近代日本人の肖像」三好達治 https://www.ndl.go.jp/portrait/datas/6241",
+     "unverified": false,
+     "note": "堀辰雄・丸山薫と編集した",
+     "audit": "2026-12-25 人物追加：三好達治"
     }
    ],
    "audit": "2026-12-21 追加"
@@ -2658,6 +2670,31 @@
      "note": "to は戦前の休刊を当てた置き値",
      "audit": "2026-12-25 人物追加：小林秀雄",
      "period_assumed": true
+    },
+    {
+     "name": "三好達治",
+     "in_list": true,
+     "role": "同人",
+     "from": "1936-08",
+     "to": "1944-04",
+     "url": "https://kotobank.jp/word/文学界-128322",
+     "source_title": "コトバンク「文学界」 改訂新版 世界大百科事典（同人にはさらに…井伏鱒二，三好達治，亀井勝一郎らが加わった）／コトバンク「三好達治」 20世紀日本人名事典 https://kotobank.jp/word/三好達治-16804",
+     "unverified": false,
+     "note": "同人に加わった年月は未確認。始まりは、同誌の座談会に出席した1936年8月と置いた",
+     "audit": "2026-12-25 人物追加：三好達治",
+     "period_assumed": true
+    },
+    {
+     "name": "三好達治",
+     "in_list": true,
+     "role": "同人",
+     "from": "1947-06",
+     "to": "1948-12",
+     "url": "https://ango-museum.jp/history/chronology/",
+     "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（公益財団法人新潟市芸術文化振興財団 制作・運営、執筆：七北数人）（1947年6月、同人形式で復刊。他の同人は三好達治…）",
+     "unverified": false,
+     "note": "戦後の復刊時の同人。終わりは同人制の雑誌の終わり",
+     "audit": "2026-12-25 人物追加：三好達治"
     }
    ]
   },
@@ -3377,6 +3414,19 @@
      "unverified": false,
      "note": "坂口は「同人」、事典は「執筆グループ」と書く。",
      "audit": "2026-12-25 人物追加：小林秀雄"
+    },
+    {
+     "name": "三好達治",
+     "in_list": true,
+     "role": "常連",
+     "from": "1931-10",
+     "to": "1932-03",
+     "url": "https://ango-museum.jp/history/chronology/",
+     "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（公益財団法人新潟市芸術文化振興財団 制作・運営、執筆：七北数人）（『文科』同人、牧野を中心とする文学グループに三好達治を挙げる）／坂口安吾「牧野さんの死」（青空文庫） https://www.aozora.gr.jp/cards/001095/card42982.html",
+     "unverified": false,
+     "note": "牧野信一を中心とするグループの一人。期間は雑誌の刊行の期間",
+     "audit": "2026-12-25 人物追加：三好達治",
+     "period_assumed": true
     }
    ]
   },
@@ -3619,6 +3669,19 @@
      "unverified": false,
      "note": "from は坂口が顔を出しはじめた年を当てた置き値。小林が加わった時期は未確認。終了の記載なし",
      "audit": "2026-12-25 人物追加：小林秀雄",
+     "period_assumed": true
+    },
+    {
+     "name": "三好達治",
+     "in_list": true,
+     "role": "会員",
+     "from": "1938",
+     "to": null,
+     "url": "https://ango-museum.jp/history/chronology/",
+     "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（公益財団法人新潟市芸術文化振興財団 制作・運営、執筆：七北数人）（1938年秋頃、旧知の小林秀雄、三好達治、尾崎一雄）／坂口安吾「文人囲碁会」（青空文庫） https://www.aozora.gr.jp/cards/001095/card42831.html",
+     "unverified": false,
+     "note": "加わった時期は未確認。始まりは、坂口安吾が会に顔を出しはじめた年と置いた。終了の記載なし",
+     "audit": "2026-12-25 人物追加：三好達治",
      "period_assumed": true
     }
    ]
@@ -5170,6 +5233,223 @@
      "audit": "2026-12-25 人物追加：吉川英治"
     }
    ]
+  },
+  {
+   "group": "『青空』",
+   "kind": "同人誌",
+   "from": "1925-01",
+   "to": "1927-06",
+   "url": "https://kotobank.jp/word/青空",
+   "source_title": "コトバンク「青空」 日本大百科全書(ニッポニカ)",
+   "note": "全28冊。旧制第三高等学校から東京帝国大学に進んだ学生を中心とする同人雑誌",
+   "audit": "2026-12-25 人物追加：三好達治",
+   "members": [
+    {
+     "name": "三好達治",
+     "in_list": true,
+     "role": "同人",
+     "from": "1926-04",
+     "to": "1927-06",
+     "url": "https://kotobank.jp/word/青空",
+     "source_title": "コトバンク「青空」 日本大百科全書(ニッポニカ)（のち…三好達治、北川冬彦らも参加した）／元木直子「三好達治「乳母車」論」（同志社大学学術リポジトリ）（中谷孝雄「三好君の印象」を引く。4月の末日の同人会で紹介され、その日から同人） https://doshisha.repo.nii.ac.jp/record/12419/files/016000510002.pdf／梶井基次郎「『青空』のことなど」（青空文庫） https://www.aozora.gr.jp/cards/000074/card43691.html",
+     "unverified": false,
+     "note": "1926年6月号に「乳母車」などを発表した。終わりは雑誌の終刊",
+     "audit": "2026-12-25 人物追加：三好達治"
+    }
+   ]
+  },
+  {
+   "group": "『椎の木』",
+   "kind": "同人誌",
+   "from": "1926",
+   "to": null,
+   "url": "https://kotobank.jp/word/百田宗治",
+   "source_title": "コトバンク「百田宗治」 ブリタニカ国際大百科事典 小項目事典（1926年詩誌『椎の木』を主宰創刊）",
+   "note": "百田宗治が主宰した詩誌。終刊の時期は未確認。室生犀星は「毎号書かして貰っていた」と書くが、同人とは書かない",
+   "audit": "2026-12-25 人物追加：三好達治",
+   "members": [
+    {
+     "name": "三好達治",
+     "in_list": true,
+     "role": "常連",
+     "from": "1926",
+     "to": null,
+     "url": "https://kotobank.jp/word/三好達治-16804",
+     "source_title": "コトバンク「三好達治」 改訂新版 世界大百科事典（百田宗治の《椎の木》などに参加）・20世紀日本人名事典／大阪市「三好達治文学碑」 https://www.city.osaka.lg.jp/keizaisenryaku/cmsfiles/contents/0000058/58306/2_miyoshitatsujibunngakuhi.pdf／室生犀星『我が愛する詩人の伝記』百田宗治の章（大正十五年終りに執筆していた詩人として丸山薫、三好達治らを挙げる。青空文庫） https://www.aozora.gr.jp/cards/001579/card55531.html",
+     "unverified": false,
+     "note": "終了の記載なし",
+     "audit": "2026-12-25 人物追加：三好達治"
+    }
+   ]
+  },
+  {
+   "group": "『亜』",
+   "kind": "同人誌",
+   "from": "1924-11",
+   "to": "1927-12",
+   "url": "https://kotobank.jp/word/安西冬衛",
+   "source_title": "コトバンク「安西冬衛」 日本大百科全書(ニッポニカ)（1924年11月創刊）／梶井基次郎「『亞』の回想」（第35号（終刊号）、1927年12月。青空文庫） https://www.aozora.gr.jp/cards/000074/card43690.html",
+   "note": "安西冬衛・北川冬彦・滝口武士らが大連で創刊した詩誌",
+   "audit": "2026-12-25 人物追加：三好達治",
+   "members": [
+    {
+     "name": "三好達治",
+     "in_list": true,
+     "role": "同人",
+     "from": "1927",
+     "to": "1927-12",
+     "url": "https://kotobank.jp/word/三好達治-16804",
+     "source_title": "コトバンク「三好達治」 改訂新版 世界大百科事典（安西冬衛、北川冬彦らの《亜》に参加）／梶井基次郎「『亞』の回想」（殊に最近北川と三好が加はつてから） https://www.aozora.gr.jp/cards/000074/card43690.html",
+     "unverified": false,
+     "note": "加わった月は未確認。1927年12月の終刊号に「最近」加わったとあるため、始まりは1927年と置いた",
+     "audit": "2026-12-25 人物追加：三好達治",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "『詩と詩論』",
+   "kind": "同人誌",
+   "from": "1928-09",
+   "to": "1933-06",
+   "url": "https://kotobank.jp/word/詩と詩論",
+   "source_title": "コトバンク「詩と詩論」 改訂新版 世界大百科事典・ブリタニカ国際大百科事典 小項目事典",
+   "note": "春山行夫が編集した季刊詩誌。1932年3月から『文学』と改題し、1933年6月に終刊",
+   "audit": "2026-12-25 人物追加：三好達治",
+   "members": [
+    {
+     "name": "三好達治",
+     "in_list": true,
+     "role": "同人",
+     "from": "1928-09",
+     "to": "1930",
+     "url": "https://kotobank.jp/word/三好達治-16804",
+     "source_title": "コトバンク「三好達治」 改訂新版 世界大百科事典（1928年には《詩と詩論》創刊同人となったがやがて離脱）／コトバンク「詩と詩論」 ブリタニカ（北川冬彦，三好達治らはこれに反発して『詩・現実』を創刊（1930）し，分裂した） https://kotobank.jp/word/詩と詩論",
+     "unverified": false,
+     "note": "創刊同人。終わりは『詩・現実』の創刊の年",
+     "audit": "2026-12-25 人物追加：三好達治"
+    }
+   ]
+  },
+  {
+   "group": "『詩・現実』",
+   "kind": "同人誌",
+   "from": "1930",
+   "to": null,
+   "url": "https://kotobank.jp/word/詩と詩論",
+   "source_title": "コトバンク「詩と詩論」 ブリタニカ国際大百科事典 小項目事典（『詩・現実』を創刊（1930））",
+   "note": "『詩と詩論』から離れた北川冬彦らの詩誌。終刊の時期は未確認",
+   "audit": "2026-12-25 人物追加：三好達治",
+   "members": [
+    {
+     "name": "三好達治",
+     "in_list": true,
+     "role": "同人",
+     "from": "1930",
+     "to": null,
+     "url": "https://kotobank.jp/word/三好達治-16804",
+     "source_title": "コトバンク「三好達治」 改訂新版 世界大百科事典（北川らの《詩・現実》に参加した）／大阪市「三好達治文学碑」 https://www.city.osaka.lg.jp/keizaisenryaku/cmsfiles/contents/0000058/58306/2_miyoshitatsujibunngakuhi.pdf",
+     "unverified": false,
+     "note": "終了の記載なし",
+     "audit": "2026-12-25 人物追加：三好達治"
+    }
+   ]
+  },
+  {
+   "group": "『文体』（1938年創刊）",
+   "kind": "同人誌",
+   "from": "1938-11",
+   "to": null,
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（公益財団法人新潟市芸術文化振興財団 制作・運営、執筆：七北数人）",
+   "note": "宇野千代のスタイル社から創刊された文芸誌。全7冊。終刊の月は未確認",
+   "audit": "2026-12-25 人物追加：三好達治",
+   "members": [
+    {
+     "name": "三好達治",
+     "in_list": true,
+     "role": "主宰",
+     "from": "1938-11",
+     "to": null,
+     "url": "https://ango-museum.jp/history/chronology/",
+     "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（公益財団法人新潟市芸術文化振興財団 制作・運営、執筆：七北数人）（編集主幹は三好達治）",
+     "unverified": false,
+     "note": "編集主幹。坂口安吾の作品を5冊に載せた。終了の記載なし",
+     "audit": "2026-12-25 人物追加：三好達治"
+    }
+   ]
+  },
+  {
+   "group": "雲の会",
+   "kind": "会",
+   "from": "1950",
+   "to": null,
+   "url": "https://www.aozora.gr.jp/cards/001154/card44823.html",
+   "source_title": "岸田國士「雲の会」（『文学界』1950年11月号。青空文庫）",
+   "note": "岸田國士の呼びかけで作家・詩人・批評家が集まり、演劇を観て語り合った会。1950年秋の参加者は43名。終わりは未確認",
+   "audit": "2026-12-25 人物追加：三好達治",
+   "members": [
+    {
+     "name": "三好達治",
+     "in_list": true,
+     "role": "会員",
+     "from": "1950",
+     "to": null,
+     "url": "https://www.aozora.gr.jp/cards/001154/card44823.html",
+     "source_title": "岸田國士「雲の会」（『文学界』1950年11月号。青空文庫）",
+     "unverified": false,
+     "note": "第1回の観劇の後の雑談に加わった。終了の記載なし",
+     "audit": "2026-12-25 人物追加：三好達治"
+    },
+    {
+     "name": "小林秀雄",
+     "in_list": true,
+     "role": "会員",
+     "from": "1950",
+     "to": null,
+     "url": "https://www.aozora.gr.jp/cards/001154/card44823.html",
+     "source_title": "岸田國士「雲の会」（『文学界』1950年11月号。青空文庫）",
+     "unverified": false,
+     "note": "第1回の観劇の後の雑談に加わった。終了の記載なし",
+     "audit": "2026-12-25 人物追加：三好達治"
+    },
+    {
+     "name": "井伏鱒二",
+     "in_list": true,
+     "role": "会員",
+     "from": "1950",
+     "to": null,
+     "url": "https://www.aozora.gr.jp/cards/001154/card44823.html",
+     "source_title": "岸田國士「雲の会」（『文学界』1950年11月号。青空文庫）",
+     "unverified": false,
+     "note": "第1回の観劇の後の雑談に加わった。終了の記載なし",
+     "audit": "2026-12-25 人物追加：三好達治"
+    }
+   ]
+  },
+  {
+   "group": "三国地方文化会",
+   "kind": "会",
+   "from": "1946",
+   "to": null,
+   "url": "https://www.library-archives.pref.fukui.lg.jp/bungaku/category/tenjikoremade/767.html",
+   "source_title": "福井県ふるさと文学館「2017（平成29）年度企画展示」三好達治展の解説",
+   "note": "三好達治が福井県三国で、地元の青年の畠中哲夫らと設立した会。蔵書を持ち寄り、三国文庫を開いた。終わりは未確認",
+   "audit": "2026-12-25 人物追加：三好達治",
+   "members": [
+    {
+     "name": "三好達治",
+     "in_list": true,
+     "role": "会員",
+     "from": "1946",
+     "to": null,
+     "url": "https://www.library-archives.pref.fukui.lg.jp/bungaku/category/tenjikoremade/767.html",
+     "source_title": "福井県ふるさと文学館「2017（平成29）年度企画展示」三好達治展の解説",
+     "unverified": false,
+     "note": "設立した一人で、活動の中心となった。1949年に東京へ移った。終了の記載なし",
+     "audit": "2026-12-25 人物追加：三好達治"
+    }
+   ]
   }
  ],
  "coverage": {
@@ -5209,6 +5489,7 @@
   "小林秀雄": "6件（青銅時代、山繭、作品、文科、文学界（昭和）、文人囲碁会）。『白痴群』『四季』『文学』（第一書房）『批評』は、同人と書く出典がなく寄稿・連載・座談会への出席のみのため入れていない。『跫音』は同人かを確かめられず入れていない",
   "久米正雄": "コトバンク「久米正雄」「新思潮」「人間」「帝国文学」「木曜会」「演劇新潮」、年譜4種を確認。",
   "井上靖": "4件（『焔』、『文學abc』、『聖餐』、キアラの会・『風景』）。",
-  "吉川英治": "5件。二十一日会（『大衆文芸』）と『博浪沙』は、同人と書く出典がなく追加していない"
+  "吉川英治": "5件。二十一日会（『大衆文芸』）と『博浪沙』は、同人と書く出典がなく追加していない",
+  "三好達治": "13件（12の結社・雑誌・会。『文学界』は戦前と戦後の2件）"
  }
 }

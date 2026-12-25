@@ -23,7 +23,7 @@ KINDS = [   # 上から順に照合する
 NAME = {'mushakoji.org': '調布市武者小路実篤記念館', 'saneatsu.org': '同館 収蔵品データベース', 'ango-museum.jp': '坂口安吾デジタルミュージアム', 'sohoukai.com': '蘇峰会', 'kawabata-kinenkai.org': '川端康成記念会', 'endo-shusaku.com': '遠藤周作学会', 'tokunagasunaonokai.org': '徳永直の会',
         'dl.ndl.go.jp': '国立国会図書館デジタルコレクション', 'ndlsearch.ndl.go.jp': '国立国会図書館サーチ', 'ndl.go.jp': '近代日本人の肖像ほか', 'crd.ndl.go.jp': 'レファレンス協同データベース', 'aozora.gr.jp': '青空文庫', 'ja.wikisource.org': 'ウィキソース', 'kotobank.jp': 'コトバンク', 'ja.wikipedia.org': 'ウィキペディア日本語版',
         'hyogo-u.repo.nii.ac.jp': '兵庫教育大学', 'hiroshima.repo.nii.ac.jp': '広島大学', 'waseda.repo.nii.ac.jp': '早稲田大学', 'gifu-u.repo.nii.ac.jp': '岐阜大学', 'opac.ll.chiba-u.jp': '千葉大学', 'cir.nii.ac.jp': 'CiNii Research', 'setsunan.repo.nii.ac.jp': '摂南大学',
-        'city.bunkyo.lg.jp': '文京区', 'city.shinjuku.lg.jp': '新宿区', 'library.shinjuku.tokyo.jp': '新宿区立図書館', 'city.nagasaki.lg.jp': '長崎市', 'city.hanamaki.iwate.jp': '花巻市', 'suginamigaku.org': 'すぎなみ学倶楽部（杉並区）',
+        'city.bunkyo.lg.jp': '文京区', 'city.shinjuku.lg.jp': '新宿区', 'library.shinjuku.tokyo.jp': '新宿区立図書館', 'city.nagasaki.lg.jp': '長崎市', 'city.hanamaki.iwate.jp': '花巻市', 'artm.pref.hyogo.jp': '兵庫県立美術館', 'library-archives.pref.fukui.lg.jp': '福井県立図書館・文書館', 'suginamigaku.org': 'すぎなみ学倶楽部（杉並区）',
         'kodansha.co.jp': '講談社', 'shinchosha.co.jp': '新潮社', 'colorful.futabanet.jp': '双葉社 COLORFUL', 'bunshun.jp': '文春オンライン', 'books.bunshun.jp': '本の話（文藝春秋）', 'iwanami.co.jp': '岩波書店',
         'seishikan-dousoukai.com': '福山誠之館同窓会', 'asahi-net.or.jp': '個人サイト（朝日ネット）', 'marxists.org': 'Marxists Internet Archive', 'tokyo-kurenaidan.com': '東京紅團（個人サイト）', 'tabi-mag.jp': 'ニッポン旅マガジン', 'japanpen.or.jp': '日本ペンクラブ', 'westjr.co.jp': 'JR西日本'}
 
@@ -41,7 +41,6 @@ def records():
     """(ファイルの種類, 記録, 出典のサイト) を1件ずつ返す。会員に URL がなければ、属する団体の URL を使う。"""
     for p in J('bungo-residences-v2.json')['people']:
         for s in p['stays']: yield '居住', s, sites(s)
-    for s in J('v2-additions/residence-fill-2026-12-22.json')['stays']: yield '補足', s, sites(s)
     for q, key in zip('ABCDEH', ('groups', 'edges', 'events', 'orgs', 'labels', 'orgs')):
         for g in J(f'relations/{q}.json')[key]:
             for m in g.get('members', [g]): yield q, m, sites(m) or sites(g)
@@ -57,7 +56,7 @@ def blocks():
     people = f'生年の順に、{len(order)}人である。\n\n{"、".join(order)}' + (f'\n\n作品（`F-*.json`）を収録していない人物：{"、".join(noF)}' if noF else '')
     files = '\n'.join(['| ファイル | 内容 | 件数 |', '|---|---|---:|',
         f'| `bungo-residences-v2.json` | 居住地・滞在（{span}）。人物ごとの元ファイルは `v2/` | {c(n["居住"])}件 |',
-        f'| `v2-additions/residence-fill-2026-12-22.json` | 住所が分からなかった期間を調べて埋めた記録（上のファイルには未統合） | {c(n["補足"])}件 |',
+        *(f'| `v2-additions/residence-fill-{d}.json` | 住所が分からなかった期間を調べて埋めた記録（1 行目のファイルに統合済み） | {len(J(f"v2-additions/residence-fill-{d}.json")["stays"])}件 |' for d in ('2026-12-22', '2026-12-25')),
         f'| `relations/A.json` | 結社・同人誌・会への所属 | {G["A"]}の集まり・{c(n["A"])}件 |', f'| `relations/B.json` | 師弟関係 | {c(n["B"])}件 |',
         f'| `relations/C.json` | 記録に残る交流（対面・書簡・誌上） | {c(n["C"])}件 |', f'| `relations/D.json` | 学校・勤務先への在籍 | {G["D"]}の組織・{c(n["D"])}件 |',
         f'| `relations/E.json` | 文学思潮・派（転向は期間を分ける） | {c(n["E"])}件 |', f'| `relations/H.json` | 文学者の団体・顕彰の組織・文学賞の選考委員会 | {G["H"]}の団体・{c(n["H"])}件 |',
