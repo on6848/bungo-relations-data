@@ -858,6 +858,17 @@
      "unverified": false,
      "note": "再入学し、1921年に専門部政治経済科へ移り、同年12月に除籍となる",
      "audit": "2026-12-25 人物追加：横光利一"
+    },
+    {
+     "name": "江戸川乱歩",
+     "role": "学生",
+     "from": "1912-09",
+     "to": "1916",
+     "url": "https://rikkyo.repo.nii.ac.jp/record/22131/files/AN0024904X_127_05.pdf",
+     "source_title": "石川巧「活字との密約：『貼雑年譜』に見る乱歩の雑誌偏愛」『立教大学日本文学』127号／https://kotobank.jp/word/江戸川乱歩-14570 コトバンク「江戸川乱歩」日本大百科全書(ニッポニカ)・20世紀日本人名事典・ブリタニカ国際大百科事典",
+     "unverified": false,
+     "note": "政治経済学科の予科に編入し、1913年に大学部へ進んだ。卒業の月は未確認",
+     "audit": "2026-12-25 人物追加：江戸川乱歩"
     }
    ]
   },
@@ -1041,6 +1052,17 @@
      "unverified": false,
      "note": "1936年の渡欧の際に社友となる。1940年2月の座談会でも社友と紹介される。終了の記載なし",
      "audit": "2026-12-25 人物追加：横光利一"
+    },
+    {
+     "name": "江戸川乱歩",
+     "role": "社員",
+     "from": "1923",
+     "to": "1924-11-30",
+     "url": "https://rikkyo.repo.nii.ac.jp/record/2001957/files/AA12321845_31_05.pdf",
+     "source_title": "「昭和二年（一九二七）の江戸川乱歩：最初の休筆と放浪について」『大衆文化』31号（立教大学江戸川乱歩記念大衆文化研究センター）／石川巧「活字との密約：『貼雑年譜』に見る乱歩の雑誌偏愛」『立教大学日本文学』127号 https://rikkyo.repo.nii.ac.jp/record/22131/files/AN0024904X_127_05.pdf",
+     "unverified": false,
+     "note": "広告部。入社の月は未確認。同じ時期に芥川龍之介と菊池寛が在籍するが、面識の記述はない",
+     "audit": "2026-12-25 人物追加：江戸川乱歩"
     }
    ]
   },
@@ -4428,6 +4450,191 @@
      "audit": "2026-12-26 人物追加：檀一雄"
     }
    ]
+  },
+  {
+   "org": "愛知県立第五中学校",
+   "org_kind": "学校",
+   "from": null,
+   "to": null,
+   "url": "https://rikkyo.repo.nii.ac.jp/record/22131/files/AN0024904X_127_05.pdf",
+   "source_title": "石川巧「活字との密約：『貼雑年譜』に見る乱歩の雑誌偏愛」『立教大学日本文学』127号",
+   "note": "名古屋の旧制中学校",
+   "audit": "2026-12-25 人物追加：江戸川乱歩",
+   "members": [
+    {
+     "name": "江戸川乱歩",
+     "role": "学生",
+     "from": "1907",
+     "to": "1912-03",
+     "url": "https://rikkyo.repo.nii.ac.jp/record/22131/files/AN0024904X_127_05.pdf",
+     "source_title": "石川巧「活字との密約：『貼雑年譜』に見る乱歩の雑誌偏愛」『立教大学日本文学』127号／丹羽みさと「旅する乱歩～大島・熱海編～」『大衆文化』31号 https://rikkyo.repo.nii.ac.jp/record/2001958/files/AA12321845_31_06.pdf",
+     "unverified": false,
+     "note": "入学の月は未確認",
+     "audit": "2026-12-25 人物追加：江戸川乱歩"
+    }
+   ]
+  },
+  {
+   "org": "加藤洋行",
+   "org_kind": "会社",
+   "from": "1916",
+   "to": null,
+   "url": "https://rikkyo.repo.nii.ac.jp/record/22131/files/AN0024904X_127_05.pdf",
+   "source_title": "石川巧「活字との密約：『貼雑年譜』に見る乱歩の雑誌偏愛」『立教大学日本文学』127号",
+   "note": "大阪支店に勤めた貿易会社。会社の設立と終わりの時期は未確認",
+   "audit": "2026-12-25 人物追加：江戸川乱歩",
+   "members": [
+    {
+     "name": "江戸川乱歩",
+     "role": "社員",
+     "from": "1916",
+     "to": "1917-06",
+     "url": "https://rikkyo.repo.nii.ac.jp/record/22131/files/AN0024904X_127_05.pdf",
+     "source_title": "石川巧「活字との密約：『貼雑年譜』に見る乱歩の雑誌偏愛」『立教大学日本文学』127号／『センター通信』20号（立教大学江戸川乱歩記念大衆文化研究センター） https://rikkyo.repo.nii.ac.jp/record/2002480/files/AA12252913_20_04.pdf",
+     "unverified": false,
+     "note": "入社の月は未確認",
+     "audit": "2026-12-25 人物追加：江戸川乱歩"
+    }
+   ]
+  },
+  {
+   "org": "鈴木商店 鳥羽造船所",
+   "org_kind": "会社",
+   "from": "1917-11",
+   "to": null,
+   "url": "https://rikkyo.repo.nii.ac.jp/record/22131/files/AN0024904X_127_05.pdf",
+   "source_title": "石川巧「活字との密約：『貼雑年譜』に見る乱歩の雑誌偏愛」『立教大学日本文学』127号",
+   "note": "三重県鳥羽の造船所。乱歩は社内の雑誌『日和』を編集した。造船所の設立と終わりの時期は未確認",
+   "audit": "2026-12-25 人物追加：江戸川乱歩",
+   "members": [
+    {
+     "name": "江戸川乱歩",
+     "role": "社員",
+     "from": "1917-11",
+     "to": "1919-01",
+     "url": "https://rikkyo.repo.nii.ac.jp/record/22131/files/AN0024904X_127_05.pdf",
+     "source_title": "石川巧「活字との密約：『貼雑年譜』に見る乱歩の雑誌偏愛」『立教大学日本文学』127号／『大衆文化』34号（立教大学江戸川乱歩記念大衆文化研究センター） https://rikkyo.repo.nii.ac.jp/record/2002438/files/AA12321845_34_05.pdf",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-25 人物追加：江戸川乱歩"
+    }
+   ]
+  },
+  {
+   "org": "三人書房",
+   "org_kind": "書店",
+   "from": "1919-02",
+   "to": "1920",
+   "url": "https://www.city.bunkyo.lg.jp/b014/p003891.html",
+   "source_title": "文京区「江戸川乱歩」",
+   "note": "本郷区駒込林町の団子坂で、乱歩が弟2人と営んだ古書店。閉店の月は未確認",
+   "audit": "2026-12-25 人物追加：江戸川乱歩",
+   "members": [
+    {
+     "name": "江戸川乱歩",
+     "role": "経営者",
+     "from": "1919-02",
+     "to": "1920",
+     "url": "https://www.city.bunkyo.lg.jp/b014/p003891.html",
+     "source_title": "文京区「江戸川乱歩」",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-25 人物追加：江戸川乱歩"
+    }
+   ]
+  },
+  {
+   "org": "東京市社会局",
+   "org_kind": "官庁",
+   "from": "1920-02",
+   "to": null,
+   "url": "https://rikkyo.repo.nii.ac.jp/record/22131/files/AN0024904X_127_05.pdf",
+   "source_title": "石川巧「活字との密約：『貼雑年譜』に見る乱歩の雑誌偏愛」『立教大学日本文学』127号",
+   "note": "始まりは乱歩の勤めの始まり。局の設置と終わりの時期は未確認",
+   "audit": "2026-12-25 人物追加：江戸川乱歩",
+   "members": [
+    {
+     "name": "江戸川乱歩",
+     "role": "職員",
+     "from": "1920-02",
+     "to": "1920",
+     "url": "https://rikkyo.repo.nii.ac.jp/record/22131/files/AN0024904X_127_05.pdf",
+     "source_title": "石川巧「活字との密約：『貼雑年譜』に見る乱歩の雑誌偏愛」『立教大学日本文学』127号",
+     "unverified": false,
+     "note": "辞めた月は未確認",
+     "audit": "2026-12-25 人物追加：江戸川乱歩"
+    }
+   ]
+  },
+  {
+   "org": "大阪時事新報社",
+   "org_kind": "新聞社",
+   "from": "1920-10",
+   "to": null,
+   "url": "https://rikkyo.repo.nii.ac.jp/record/22131/files/AN0024904X_127_05.pdf",
+   "source_title": "石川巧「活字との密約：『貼雑年譜』に見る乱歩の雑誌偏愛」『立教大学日本文学』127号",
+   "note": "東京の時事新報社とは別の会社。始まりは乱歩の勤めの始まり",
+   "audit": "2026-12-25 人物追加：江戸川乱歩",
+   "members": [
+    {
+     "name": "江戸川乱歩",
+     "role": "社員",
+     "from": "1920-10",
+     "to": "1921-04",
+     "url": "https://rikkyo.repo.nii.ac.jp/record/22131/files/AN0024904X_127_05.pdf",
+     "source_title": "石川巧「活字との密約：『貼雑年譜』に見る乱歩の雑誌偏愛」『立教大学日本文学』127号",
+     "unverified": false,
+     "note": "記者",
+     "audit": "2026-12-25 人物追加：江戸川乱歩"
+    }
+   ]
+  },
+  {
+   "org": "日本工人倶楽部",
+   "org_kind": "団体",
+   "from": "1921-04",
+   "to": null,
+   "url": "https://rikkyo.repo.nii.ac.jp/record/22131/files/AN0024904X_127_05.pdf",
+   "source_title": "石川巧「活字との密約：『貼雑年譜』に見る乱歩の雑誌偏愛」『立教大学日本文学』127号",
+   "note": "工学士の団体。乱歩は機関誌『工人』を編集した。始まりは乱歩の勤めの始まり",
+   "audit": "2026-12-25 人物追加：江戸川乱歩",
+   "members": [
+    {
+     "name": "江戸川乱歩",
+     "role": "職員",
+     "from": "1921-04",
+     "to": "1922",
+     "url": "https://rikkyo.repo.nii.ac.jp/record/22131/files/AN0024904X_127_05.pdf",
+     "source_title": "石川巧「活字との密約：『貼雑年譜』に見る乱歩の雑誌偏愛」『立教大学日本文学』127号",
+     "unverified": false,
+     "note": "書記長。辞めた月は未確認",
+     "audit": "2026-12-25 人物追加：江戸川乱歩"
+    }
+   ]
+  },
+  {
+   "org": "宝石社",
+   "org_kind": "出版社",
+   "from": "1956",
+   "to": null,
+   "url": "https://kotobank.jp/word/宝石-132225",
+   "source_title": "コトバンク「宝石」",
+   "note": "探偵小説誌『宝石』の発行元。1956年に岩谷書店から独立した。『宝石』は1964年に終刊した",
+   "audit": "2026-12-25 人物追加：江戸川乱歩",
+   "members": [
+    {
+     "name": "江戸川乱歩",
+     "role": "編集者",
+     "from": "1957",
+     "to": null,
+     "url": "https://kotobank.jp/word/宝石-132225",
+     "source_title": "コトバンク「宝石」／https://kotobank.jp/word/江戸川乱歩-14570 コトバンク「江戸川乱歩」",
+     "unverified": false,
+     "note": "『宝石』の編集と経営に加わった。終わりの時期は未確認",
+     "audit": "2026-12-25 人物追加：江戸川乱歩",
+     "period_assumed": true
+    }
+   ]
   }
  ],
  "coverage": {
@@ -4481,7 +4688,8 @@
   "中島敦": "京城中学校・第一高等学校・東京帝国大学・横浜高等女学校・南洋庁を年譜、学校の公式ページ、論文で確かめた",
   "鈴木三重吉": "広島市立中央図書館の略年譜、成田市立図書館の資料、コトバンク「鈴木三重吉」、年譜6種を確認",
   "里見弴": "3件。ほかに既存の鎌倉文庫",
-  "檀一雄": "11件（組織は9）"
+  "檀一雄": "11件（組織は9）",
+  "江戸川乱歩": "10件"
  },
  "moved_to_H": [
   {

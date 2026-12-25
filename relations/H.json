@@ -999,6 +999,18 @@
      "unverified": false,
      "note": "詩部会の会長を務めた。終わりは会の解消の年",
      "audit": "2026-12-25 人物追加：高村光太郎"
+    },
+    {
+     "name": "江戸川乱歩",
+     "role": "会員",
+     "from": "1942-10-20",
+     "to": "1945",
+     "url": "https://rikkyo.repo.nii.ac.jp/record/2002214/files/BD1807335X_07.pdf",
+     "source_title": "「江戸川乱歩旧蔵「戦時下資料」からみる乱歩の戦時下」（立教大学学術リポジトリ）",
+     "unverified": false,
+     "note": "小説部会。始まりは部会の初の総会に出席した日で、終わりは会の解散の年",
+     "audit": "2026-12-25 人物追加：江戸川乱歩",
+     "period_assumed": true
     }
    ],
    "audit": "2026-12-21 追加"
@@ -2668,6 +2680,88 @@
      "period_assumed": true
     }
    ]
+  },
+  {
+   "org": "日本推理作家協会（探偵作家クラブ・日本探偵作家クラブ）",
+   "org_kind": "職能・親睦団体",
+   "from": "1947-06",
+   "to": null,
+   "url": "https://kotobank.jp/word/日本推理作家協会-1386152",
+   "source_title": "コトバンク「日本推理作家協会」／https://kotobank.jp/word/江戸川乱歩-14570 コトバンク「江戸川乱歩」",
+   "note": "1947年6月に探偵作家クラブとして結成し、後に日本探偵作家クラブと改めた。1963年に社団法人日本推理作家協会となった",
+   "audit": "2026-12-25 人物追加：江戸川乱歩",
+   "members": [
+    {
+     "name": "江戸川乱歩",
+     "role": "会長",
+     "from": "1947-06",
+     "to": null,
+     "url": "https://kotobank.jp/word/日本推理作家協会-1386152",
+     "source_title": "コトバンク「日本推理作家協会」／https://kotobank.jp/word/江戸川乱歩-14570 コトバンク「江戸川乱歩」",
+     "unverified": false,
+     "note": "初代会長。会長を退いた時期は未確認",
+     "audit": "2026-12-25 人物追加：江戸川乱歩",
+     "period_assumed": true
+    },
+    {
+     "name": "江戸川乱歩",
+     "role": "理事長",
+     "from": "1963",
+     "to": null,
+     "url": "https://kotobank.jp/word/日本推理作家協会-1386152",
+     "source_title": "コトバンク「日本推理作家協会」／https://kotobank.jp/word/江戸川乱歩-14570 コトバンク「江戸川乱歩」",
+     "unverified": false,
+     "note": "社団法人の初代理事長。退いた時期は未確認",
+     "audit": "2026-12-25 人物追加：江戸川乱歩",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "日本推理作家協会賞（探偵作家クラブ賞） 選考委員会",
+   "org_kind": "文学賞の選考委員会",
+   "from": "1947-12",
+   "to": null,
+   "url": "http://www.mystery.or.jp/prize/detail/10011",
+   "source_title": "日本推理作家協会「第1回 日本推理作家協会賞」",
+   "note": "第1回の選考は1947年12月29日に始まった。坂口安吾の『不連続殺人事件』は1949年の第2回長篇賞を受けた",
+   "audit": "2026-12-25 人物追加：江戸川乱歩",
+   "members": [
+    {
+     "name": "江戸川乱歩",
+     "role": "選考委員",
+     "from": "1947-12",
+     "to": "1962",
+     "url": "http://www.mystery.or.jp/prize/detail/10011",
+     "source_title": "日本推理作家協会「第1回 日本推理作家協会賞」／「第2回」 http://www.mystery.or.jp/prize/detail/10022／「第3回」 http://www.mystery.or.jp/prize/detail/10031／「第4回」 http://www.mystery.or.jp/prize/detail/10041／「第5回」 http://www.mystery.or.jp/prize/detail/10051／「第6回」 http://www.mystery.or.jp/prize/detail/10061／「第7回」 http://www.mystery.or.jp/prize/detail/10071／「第11回」 http://www.mystery.or.jp/prize/detail/10111／「第15回」 http://www.mystery.or.jp/prize/detail/10151",
+     "unverified": false,
+     "note": "第1回から第7回、第10回、第11回の選考に加わり、第15回の選評を書いた。ほかの回は未確認",
+     "audit": "2026-12-25 人物追加：江戸川乱歩"
+    }
+   ]
+  },
+  {
+   "org": "江戸川乱歩賞 選考委員会",
+   "org_kind": "文学賞の選考委員会",
+   "from": "1955",
+   "to": null,
+   "url": "http://www.mystery.or.jp/prize/detail/20011",
+   "source_title": "日本推理作家協会「第1回 江戸川乱歩賞」",
+   "note": "1954年10月に乱歩の還暦を機に設けた賞の選考委員会。荒正人、大下宇陀児、木々高太郎、長沼弘毅らが委員を務めた",
+   "audit": "2026-12-25 人物追加：江戸川乱歩",
+   "members": [
+    {
+     "name": "江戸川乱歩",
+     "role": "選考委員",
+     "from": "1955",
+     "to": "1964",
+     "url": "http://www.mystery.or.jp/prize/detail/20011",
+     "source_title": "日本推理作家協会「第1回 江戸川乱歩賞」／「第3回」 http://www.mystery.or.jp/prize/detail/20031／「第9回」 http://www.mystery.or.jp/prize/detail/20091／「第10回」 http://www.mystery.or.jp/prize/detail/20101／「第11回」 http://www.mystery.or.jp/prize/detail/20111",
+     "unverified": false,
+     "note": "第10回（1964年）は病中のため中島河太郎が代わって出席した",
+     "audit": "2026-12-25 人物追加：江戸川乱歩"
+    }
+   ]
   }
  ],
  "coverage": {
@@ -2722,6 +2816,7 @@
   "中島敦": "コトバンクの各事典と陳佳敏の年譜に、文学者の団体への所属の記述はない。第15回芥川賞の候補だったことは C に書いた",
   "鈴木三重吉": "コトバンク「鈴木三重吉」、広島市立中央図書館の略年譜、『近代文学研究叢書 第41巻』の本文の検索を確認。文学者の団体の会員・役員、賞の選考委員の記述が見つからない。1928年設立の騎道少年団は乗馬による少年教育の団体のため追加しない",
   "里見弴": "2件。ほかに既存の鎌倉ペンクラブ。菊池寛賞（第2回）と読売文学賞（第7回、第22回）は受賞のため所属に含めない",
-  "檀一雄": "0件。コトバンクの事典の項、檀の全集の年譜、山梨県立文学館の図録、日本文学振興会の直木賞の受賞者一覧を調べた。選考委員、役員、会員とする記述はない。"
+  "檀一雄": "0件。コトバンクの事典の項、檀の全集の年譜、山梨県立文学館の図録、日本文学振興会の直木賞の受賞者一覧を調べた。選考委員、役員、会員とする記述はない。",
+  "江戸川乱歩": "5件（4団体）。日本文芸家協会と日本ペンクラブの会員であった記述は確かめられない"
  }
 }
