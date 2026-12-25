@@ -30,6 +30,43 @@
      "unverified": true,
      "note": "1891年10月に尾崎紅葉の門下に入り、事典は硯友社の作家とする。江見水蔭『自己中心明治文壇史』は、鏡花らを硯友社の社員でなく紅葉の門下生の集まり「藻社」の側とする",
      "audit": "2026-12-25 人物追加：泉鏡花"
+    },
+    {
+     "name": "山田美妙",
+     "role": "同人",
+     "from": "1885-02",
+     "to": "1888-12",
+     "url": "https://kotobank.jp/word/硯友社-61122",
+     "source_title": "コトバンク 改訂新版 世界大百科事典・日本大百科全書(ニッポニカ)・山川 日本史小辞典「硯友社」",
+     "unverified": false,
+     "note": "尾崎紅葉、石橋思案らとともに結成した創立の同人。1888年10月に始まる『都の花』の主幹となり、離脱した。紅葉は『我楽多文庫』第13号の発刊の頃と書く。終わりの月は推定",
+     "audit": "2026-12-26 人物追加：山田美妙",
+     "period_assumed": true
+    },
+    {
+     "name": "石橋思案",
+     "in_list": false,
+     "role": "同人",
+     "from": "1885-02",
+     "to": "1903-10",
+     "url": "https://kotobank.jp/word/硯友社-61122",
+     "source_title": "コトバンク 改訂新版 世界大百科事典・日本大百科全書(ニッポニカ)・山川 日本史小辞典「硯友社」",
+     "unverified": false,
+     "note": "創立の同人。終わりは結社の解体の時期",
+     "audit": "2026-12-26 人物追加：山田美妙",
+     "period_assumed": true
+    },
+    {
+     "name": "丸岡九華",
+     "in_list": false,
+     "role": "同人",
+     "from": "1885-02",
+     "to": null,
+     "url": "https://kotobank.jp/word/硯友社-61122",
+     "source_title": "コトバンク 改訂新版 世界大百科事典・日本大百科全書(ニッポニカ)・山川 日本史小辞典「硯友社」",
+     "unverified": false,
+     "note": "創立の同人。後に実業に就いたと紅葉が書く。終了の記載なし",
+     "audit": "2026-12-26 人物追加：山田美妙"
     }
    ]
   },
@@ -2446,6 +2483,90 @@
      "unverified": false,
      "note": "加入の月（8月）は手塚英孝『小林多喜二』中国語訳 第7章（https://www.marxists.org/chinese/reference-books/xiaolin-bio/07.htm）。終わりは労芸の分裂（1927年11月）で前衛芸術家同盟へ移ったため（ニッポニカの「分裂後は前衛芸術家同盟」、手塚 第7・8章）。",
      "audit": "2026-12-22 人物追加：小林多喜二"
+    },
+    {
+     "name": "葉山嘉樹",
+     "role": "会員",
+     "from": "1927-06",
+     "to": "1932-05",
+     "url": "https://kotobank.jp/word/%E8%91%89%E5%B1%B1%E5%98%89%E6%A8%B9-116465",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「葉山嘉樹」／宮本百合子「婦人と文学」（青空文庫） https://www.aozora.gr.jp/cards/000311/card2927.html／手塚英孝『小林多喜二』の中国語訳 第11章 https://www.marxists.org/chinese/reference-books/xiaolin-bio/11.htm",
+     "unverified": false,
+     "note": "結成に加わった。1927年11月の分裂の後も残り、解散まで属した",
+     "audit": "2026-12-26 人物追加：葉山嘉樹"
+    },
+    {
+     "name": "平林たい子",
+     "role": "会員",
+     "from": "1927-06",
+     "to": null,
+     "url": "https://kotobank.jp/word/%E5%B9%B3%E6%9E%97%E3%81%9F%E3%81%84%E5%AD%90-121611",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「平林たい子」",
+     "unverified": false,
+     "note": "後に脱退した。脱退の時期の記載はない",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "in_list": false
+    },
+    {
+     "name": "黒島伝治",
+     "role": "会員",
+     "from": "1927",
+     "to": "1930",
+     "url": "https://kotobank.jp/word/%E9%BB%92%E5%B3%B6%E4%BC%9D%E6%B2%BB-57888",
+     "source_title": "コトバンク 20世紀日本人名事典「黒島伝治」",
+     "unverified": false,
+     "note": "創立に加わった。脱退して文戦打倒同盟を結成した",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "in_list": false
+    },
+    {
+     "name": "前田河広一郎",
+     "role": "会員",
+     "from": "1927-06",
+     "to": null,
+     "url": "https://www.aozora.gr.jp/cards/000311/card2927.html",
+     "source_title": "宮本百合子「婦人と文学」（青空文庫）",
+     "unverified": false,
+     "note": "終わりの記載はない",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "in_list": false
+    },
+    {
+     "name": "青野季吉",
+     "role": "会員",
+     "from": "1927-06",
+     "to": "1932-05",
+     "url": "https://www.aozora.gr.jp/cards/000311/card2927.html",
+     "source_title": "宮本百合子「婦人と文学」（青空文庫）／コトバンク 日本大百科全書(ニッポニカ)「葉山嘉樹」 https://kotobank.jp/word/%E8%91%89%E5%B1%B1%E5%98%89%E6%A8%B9-116465",
+     "unverified": false,
+     "note": "解散のときに葉山と対立した",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "in_list": false
+    },
+    {
+     "name": "里村欣三",
+     "role": "会員",
+     "from": null,
+     "to": "1932-05",
+     "url": "https://www.marxists.org/chinese/reference-books/xiaolin-bio/11.htm",
+     "source_title": "手塚英孝『小林多喜二』の中国語訳 第11章／コトバンク 日本大百科全書(ニッポニカ)「葉山嘉樹」 https://kotobank.jp/word/%E8%91%89%E5%B1%B1%E5%98%89%E6%A8%B9-116465",
+     "unverified": false,
+     "note": "加入の時期の記載はない。解散の後に葉山とプロレタリア作家クラブを作った",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "岩藤雪夫",
+     "role": "会員",
+     "from": "1927",
+     "to": null,
+     "url": "https://kansai-u.repo.nii.ac.jp/records/2004782",
+     "source_title": "浦西和彦「岩藤雪夫の「鉄」と「賃銀奴隷宣言」」（『國文學』50号、関西大学国文学会、1974年）",
+     "unverified": false,
+     "note": "1927年12月までに、葉山の紹介で加わった",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "in_list": false
     }
    ]
   },
@@ -3561,7 +3682,7 @@
    "to": "1898-08",
    "url": "https://kotobank.jp/word/国民之友-64285",
    "source_title": "コトバンク「国民之友」精選版 日本国語大辞典（明治20年2月創刊、同31年8月終刊。全372冊）・ブリタニカ国際大百科事典・改訂新版 世界大百科事典・日本大百科全書",
-   "note": "民友社の総合雑誌（同人誌ではないが kind の語彙に合わせた）。ブリタニカは文芸欄「藻塩草」の執筆者として「森鴎外，尾崎紅葉，幸田露伴，坪内逍遙，森田思軒，二葉亭四迷，山田美妙，徳冨蘆花，宮崎湖処子，国木田独歩ら明治20年代の文学者を網羅」と名を挙げる。寄稿が F にのみある樋口一葉（わかれ道、1896-01）は事典の執筆者の列に名がなく入れていない。ほかの人物：山田美妙、二葉亭四迷、森田思軒、宮崎湖処子、山路愛山、内田魯庵、北村透谷",
+   "note": "民友社の総合雑誌（同人誌ではないが kind の語彙に合わせた）。ブリタニカは文芸欄「藻塩草」の執筆者として「森鴎外，尾崎紅葉，幸田露伴，坪内逍遙，森田思軒，二葉亭四迷，山田美妙，徳冨蘆花，宮崎湖処子，国木田独歩ら明治20年代の文学者を網羅」と名を挙げる。寄稿が F にのみある樋口一葉（わかれ道、1896-01）は事典の執筆者の列に名がなく入れていない。ほかの人物：森田思軒、宮崎湖処子、山路愛山、内田魯庵、北村透谷",
    "audit": "2026-12-25 人物追加：徳富蘇峰",
    "members": [
     {
@@ -3651,6 +3772,30 @@
      "note": "始まりは民友社に入った年、終わりは雑誌の廃刊の月を置いた",
      "audit": "2026-12-26 人物追加：徳富蘆花",
      "period_assumed": true
+    },
+    {
+     "name": "山田美妙",
+     "role": "常連",
+     "from": "1889-01",
+     "to": "1898-08",
+     "url": "https://kotobank.jp/word/国民之友-64285",
+     "source_title": "コトバンク ブリタニカ国際大百科事典 小項目事典・日本大百科全書(ニッポニカ)「国民之友」",
+     "unverified": false,
+     "note": "文芸欄の執筆者として事典が名を挙げる。始まりは小説「蝴蝶」の掲載、終わりは雑誌の終刊",
+     "audit": "2026-12-26 人物追加：山田美妙",
+     "period_assumed": true
+    },
+    {
+     "name": "二葉亭四迷",
+     "role": "常連",
+     "from": "1888",
+     "to": "1898-08",
+     "url": "https://kotobank.jp/word/国民之友-64285",
+     "source_title": "コトバンク ブリタニカ国際大百科事典「国民之友」／内田魯庵「二葉亭四迷の一生」（青空文庫） https://www.aozora.gr.jp/cards/000165/card49573.html",
+     "unverified": false,
+     "note": "文芸欄の執筆者に名が挙がる。始まりは翻訳「あひゞき」を載せた年、終わりは廃刊の月とした",
+     "audit": "2026-12-26 人物追加：二葉亭四迷",
+     "period_assumed": true
     }
    ]
   },
@@ -3661,7 +3806,7 @@
    "to": "1890",
    "url": "https://www.aozora.gr.jp/cards/000165/card49571.html",
    "source_title": "内田魯庵「美妙斎美妙」（『きのふけふ』博文館、1916年3月。青空文庫）",
-   "note": "魯庵「徳富蘇峰、朝比奈碌堂、森田思軒の三人が新らしい文人の会合を思立って文学会を組織した…この三人が幹事となって文壇各方面の第一流と目される名士を毎月案内して会合した…二、三年後に自然的に解体した」。魯庵の文に年月はない。ほかの人物：森田思軒、朝比奈知泉（碌堂）、山田美妙、依田学海（百川）",
+   "note": "魯庵「徳富蘇峰、朝比奈碌堂、森田思軒の三人が新らしい文人の会合を思立って文学会を組織した…この三人が幹事となって文壇各方面の第一流と目される名士を毎月案内して会合した…二、三年後に自然的に解体した」。魯庵の文に年月はない。ほかの人物：森田思軒、朝比奈知泉（碌堂）",
    "period_assumed": true,
    "audit": "2026-12-25 人物追加：徳富蘇峰",
    "members": [
@@ -3728,6 +3873,31 @@
      "unverified": false,
      "note": "始まりは『露団々』で世に出た1889年、終わりは会の終わりを置いた仮の値",
      "audit": "2026-12-25 人物追加：幸田露伴",
+     "period_assumed": true
+    },
+    {
+     "name": "山田美妙",
+     "role": "会員",
+     "from": "1888-09",
+     "to": "1890",
+     "url": "https://www.aozora.gr.jp/cards/000165/files/49571_54020.html",
+     "source_title": "内田魯庵「美妙斎美妙」（青空文庫）",
+     "unverified": false,
+     "note": "最初の少数の会員に、依田学海（百川）とともに加わった。期間は会の期間",
+     "audit": "2026-12-26 人物追加：山田美妙",
+     "period_assumed": true
+    },
+    {
+     "name": "依田学海",
+     "in_list": false,
+     "role": "会員",
+     "from": "1888-09",
+     "to": "1890",
+     "url": "https://www.aozora.gr.jp/cards/000165/files/49571_54020.html",
+     "source_title": "内田魯庵「美妙斎美妙」（青空文庫）",
+     "unverified": false,
+     "note": "最初の少数の会員。期間は会の期間",
+     "audit": "2026-12-26 人物追加：山田美妙",
      "period_assumed": true
     }
    ]
@@ -9053,6 +9223,400 @@
      "audit": "2026-12-26 人物追加：有島武郎"
     }
    ]
+  },
+  {
+   "group": "『都の花』",
+   "kind": "同人誌",
+   "from": "1888-10-21",
+   "to": "1893-06",
+   "url": "https://kotobank.jp/word/都の花-139550",
+   "source_title": "コトバンク 改訂新版 世界大百科事典ほか「都の花」",
+   "note": "金港堂が発行した商業の文芸雑誌。109号まで続いた。美妙は38号（1890年5月）まで実質的に編集した。寄稿者には幸田露伴、尾崎紅葉、二葉亭四迷、田山花袋、樋口一葉らがいる",
+   "audit": "2026-12-26 人物追加：山田美妙",
+   "members": [
+    {
+     "name": "山田美妙",
+     "role": "主幹",
+     "from": "1888-10-21",
+     "to": "1890-05",
+     "url": "https://kotobank.jp/word/都の花-139550",
+     "source_title": "コトバンク 改訂新版 世界大百科事典ほか「都の花」",
+     "unverified": false,
+     "note": "創刊から38号まで実質的に編集した。38号の刊行月を終わりとした",
+     "audit": "2026-12-26 人物追加：山田美妙",
+     "period_assumed": true
+    },
+    {
+     "name": "中根香亭",
+     "in_list": false,
+     "role": "名義上の主幹",
+     "from": "1888-10-21",
+     "to": null,
+     "url": "https://ritsumei.repo.nii.ac.jp/record/16298/files/rnb_98_fukuionuki.pdf",
+     "source_title": "福井辰彦・大貫俊彦「山田美妙・内田不知庵往復書簡紹介」（『論究日本文学』98、2013年）",
+     "unverified": false,
+     "note": "本名は淑。金港堂の編集者。終了の記載なし",
+     "audit": "2026-12-26 人物追加：山田美妙"
+    }
+   ]
+  },
+  {
+   "group": "『以良都女』",
+   "kind": "同人誌",
+   "from": "1887-07-09",
+   "to": "1891-06",
+   "url": "https://ci.nii.ac.jp/ncid/BN15155549",
+   "source_title": "『「以良都女」解題・総目次・索引』（不二出版、1983年）の書誌（CiNii Books。明治20年7月〜明治24年6月）",
+   "note": "成美社が発行した婦人雑誌。創刊号の日付は1887年7月9日である",
+   "audit": "2026-12-26 人物追加：山田美妙",
+   "members": [
+    {
+     "name": "山田美妙",
+     "role": "主幹",
+     "from": "1887-07-09",
+     "to": "1891-06",
+     "url": "https://kotobank.jp/word/山田美妙-144162",
+     "source_title": "コトバンク 改訂新版 世界大百科事典・日本大百科全書(ニッポニカ)・ブリタニカ国際大百科事典 小項目事典「山田美妙」",
+     "unverified": false,
+     "note": "編集を主導した。終わりは総目次が示す終刊の時期",
+     "audit": "2026-12-26 人物追加：山田美妙",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "『新小説』（第1次）",
+   "kind": "同人誌",
+   "from": "1889-01",
+   "to": "1890-06",
+   "url": "https://kotobank.jp/word/新小説-81966",
+   "source_title": "コトバンク 百科事典マイペディア「新小説」",
+   "note": "14名の文学同好会が編集し、発行した。事典が名を挙げるのは6名である",
+   "audit": "2026-12-26 人物追加：山田美妙",
+   "members": [
+    {
+     "name": "山田美妙",
+     "role": "同人",
+     "from": "1889-01",
+     "to": "1890-06",
+     "url": "https://kotobank.jp/word/新小説-81966",
+     "source_title": "コトバンク 百科事典マイペディア「新小説」",
+     "unverified": false,
+     "note": "編集と発行に加わった文学同好会の1人。期間は雑誌の期間",
+     "audit": "2026-12-26 人物追加：山田美妙",
+     "period_assumed": true
+    },
+    {
+     "name": "須藤南翠",
+     "in_list": false,
+     "role": "同人",
+     "from": "1889-01",
+     "to": "1890-06",
+     "url": "https://kotobank.jp/word/新小説-81966",
+     "source_title": "コトバンク 百科事典マイペディア「新小説」",
+     "unverified": false,
+     "note": "編集と発行に加わった文学同好会の1人。期間は雑誌の期間",
+     "audit": "2026-12-26 人物追加：山田美妙",
+     "period_assumed": true
+    },
+    {
+     "name": "森田思軒",
+     "in_list": false,
+     "role": "同人",
+     "from": "1889-01",
+     "to": "1890-06",
+     "url": "https://kotobank.jp/word/新小説-81966",
+     "source_title": "コトバンク 百科事典マイペディア「新小説」",
+     "unverified": false,
+     "note": "編集と発行に加わった文学同好会の1人。期間は雑誌の期間",
+     "audit": "2026-12-26 人物追加：山田美妙",
+     "period_assumed": true
+    },
+    {
+     "name": "饗庭篁村",
+     "in_list": false,
+     "role": "同人",
+     "from": "1889-01",
+     "to": "1890-06",
+     "url": "https://kotobank.jp/word/新小説-81966",
+     "source_title": "コトバンク 百科事典マイペディア「新小説」",
+     "unverified": false,
+     "note": "編集と発行に加わった文学同好会の1人。期間は雑誌の期間",
+     "audit": "2026-12-26 人物追加：山田美妙",
+     "period_assumed": true
+    },
+    {
+     "name": "石橋忍月",
+     "in_list": false,
+     "role": "同人",
+     "from": "1889-01",
+     "to": "1890-06",
+     "url": "https://kotobank.jp/word/新小説-81966",
+     "source_title": "コトバンク 百科事典マイペディア「新小説」",
+     "unverified": false,
+     "note": "編集と発行に加わった文学同好会の1人。期間は雑誌の期間",
+     "audit": "2026-12-26 人物追加：山田美妙",
+     "period_assumed": true
+    },
+    {
+     "name": "依田学海",
+     "in_list": false,
+     "role": "同人",
+     "from": "1889-01",
+     "to": "1890-06",
+     "url": "https://kotobank.jp/word/新小説-81966",
+     "source_title": "コトバンク 百科事典マイペディア「新小説」",
+     "unverified": false,
+     "note": "編集と発行に加わった文学同好会の1人。期間は雑誌の期間",
+     "audit": "2026-12-26 人物追加：山田美妙",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "『文芸戦線』",
+   "kind": "同人誌",
+   "from": "1924-06",
+   "to": "1932-07",
+   "url": "https://kotobank.jp/word/%E6%96%87%E8%8A%B8%E6%88%A6%E7%B7%9A-128414",
+   "source_title": "コトバンク 改訂新版 世界大百科事典・百科事典マイペディア・日本大百科全書(ニッポニカ)「文芸戦線」",
+   "note": "『種蒔く人』の後を受けて創刊した。1927年6月から労農芸術家連盟の機関誌である。1931年1月に『文戦』と改題した",
+   "audit": "2026-12-26 人物追加：葉山嘉樹",
+   "members": [
+    {
+     "name": "葉山嘉樹",
+     "role": "同人",
+     "from": "1926",
+     "to": "1932-05",
+     "url": "https://kotobank.jp/word/%E8%91%89%E5%B1%B1%E5%98%89%E6%A8%B9-116465",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「葉山嘉樹」・日本人名大辞典・百科事典マイペディア「葉山嘉樹」",
+     "unverified": false,
+     "note": "「セメント樽の中の手紙」（1926年1月）の後に同人に推された。加入の月の記載はない。終わりは労農芸術家連盟が解散した月とした。「牢獄の半日」（1924年10月）などを同人になる前に寄せた",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "period_assumed": true
+    },
+    {
+     "name": "青野季吉",
+     "role": "同人",
+     "from": "1924-06",
+     "to": null,
+     "url": "https://kotobank.jp/word/%E9%9D%92%E9%87%8E%E5%AD%A3%E5%90%89-24150",
+     "source_title": "コトバンク「青野季吉」／改訂新版 世界大百科事典「文芸戦線」（創刊した人物に挙げる）",
+     "unverified": false,
+     "note": "終わりの記載はない",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "in_list": false
+    },
+    {
+     "name": "前田河広一郎",
+     "role": "同人",
+     "from": "1924-06",
+     "to": null,
+     "url": "https://kotobank.jp/word/%E5%89%8D%E7%94%B0%E6%B2%B3%E5%BA%83%E4%B8%80%E9%83%8E-16676",
+     "source_title": "コトバンク「前田河広一郎」／改訂新版 世界大百科事典「文芸戦線」（創刊した人物に挙げる）",
+     "unverified": false,
+     "note": "終わりの記載はない",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "in_list": false
+    },
+    {
+     "name": "里村欣三",
+     "role": "同人",
+     "from": "1926",
+     "to": null,
+     "url": "https://kotobank.jp/word/%E9%87%8C%E6%9D%91%E6%AC%A3%E4%B8%89-1078915",
+     "source_title": "コトバンク 20世紀日本人名事典「里村欣三」",
+     "unverified": false,
+     "note": "終わりの記載はない",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "in_list": false
+    },
+    {
+     "name": "黒島伝治",
+     "role": "同人",
+     "from": "1926",
+     "to": "1930",
+     "url": "https://kotobank.jp/word/%E9%BB%92%E5%B3%B6%E4%BC%9D%E6%B2%BB-57888",
+     "source_title": "コトバンク 20世紀日本人名事典「黒島伝治」",
+     "unverified": false,
+     "note": "終わりは労農芸術家連盟を脱退した年とした",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "鶴田知也",
+     "role": "同人",
+     "from": "1927",
+     "to": null,
+     "url": "https://kotobank.jp/word/%E9%B6%B4%E7%94%B0%E7%9F%A5%E4%B9%9F-572958",
+     "source_title": "コトバンク 20世紀日本人名事典・日本人名大辞典「鶴田知也」",
+     "unverified": false,
+     "note": "終わりの記載はない",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "in_list": false
+    },
+    {
+     "name": "伊藤永之介",
+     "role": "同人",
+     "from": "1928",
+     "to": null,
+     "url": "https://kotobank.jp/word/%E4%BC%8A%E8%97%A4%E6%B0%B8%E4%B9%8B%E4%BB%8B-31668",
+     "source_title": "コトバンク ブリタニカ国際大百科事典「伊藤永之介」",
+     "unverified": false,
+     "note": "終わりの記載はない",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "日本プロレタリア芸術連盟（プロ芸）",
+   "kind": "会",
+   "from": "1926-11",
+   "to": "1928-03-25",
+   "url": "https://kotobank.jp/word/全日本無産者芸術連盟-1354286",
+   "source_title": "コトバンク「全日本無産者芸術連盟」（プロ芸と前衛芸術家同盟が合同）／「中野重治」ニッポニカ https://kotobank.jp/word/中野重治-107806",
+   "note": "1927年6月に分裂し、7月に機関誌『プロレタリア芸術』を創刊した。1928年3月に前衛芸術家同盟と合同し、ナップとなった",
+   "audit": "2026-12-26 人物追加：葉山嘉樹",
+   "members": [
+    {
+     "name": "葉山嘉樹",
+     "role": "会員",
+     "from": "1926-11",
+     "to": "1927-06",
+     "url": "https://www.aozora.gr.jp/cards/000311/card2927.html",
+     "source_title": "宮本百合子「婦人と文学」（青空文庫）／手塚英孝『小林多喜二』の中国語訳 第7章 https://www.marxists.org/chinese/reference-books/xiaolin-bio/07.htm",
+     "unverified": false,
+     "note": "1927年6月に脱退し、労農芸術家連盟を作った。加入の月の記載はなく、始まりは連盟が改組して発足した月とした",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "プロレタリア作家クラブ",
+   "kind": "会",
+   "from": "1932",
+   "to": null,
+   "url": "https://kotobank.jp/word/%E8%91%89%E5%B1%B1%E5%98%89%E6%A8%B9-116465",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「葉山嘉樹」／葉山嘉樹「遺言文学」（青空文庫） https://www.aozora.gr.jp/cards/000031/card1819.html",
+   "note": "労農芸術家連盟の解散のときに青野季吉らと対立した作家が作った。終わりの記載はない",
+   "audit": "2026-12-26 人物追加：葉山嘉樹",
+   "members": [
+    {
+     "name": "葉山嘉樹",
+     "role": "創設者",
+     "from": "1932",
+     "to": null,
+     "url": "https://kotobank.jp/word/%E8%91%89%E5%B1%B1%E5%98%89%E6%A8%B9-116465",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「葉山嘉樹」／葉山嘉樹「遺言文学」（青空文庫） https://www.aozora.gr.jp/cards/000031/card1819.html",
+     "unverified": false,
+     "note": "「遺言文学」に、自作を朗読する会の様子を書いた。終わりの記載はない",
+     "audit": "2026-12-26 人物追加：葉山嘉樹"
+    },
+    {
+     "name": "里村欣三",
+     "role": "創設",
+     "from": "1932",
+     "to": null,
+     "url": "https://kotobank.jp/word/%E8%91%89%E5%B1%B1%E5%98%89%E6%A8%B9-116465",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「葉山嘉樹」",
+     "unverified": false,
+     "note": "終わりの記載はない",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "『極楽世界』",
+   "kind": "同人誌",
+   "from": "1921-05",
+   "to": "1921",
+   "url": "https://www.jstage.jst.go.jp/article/nihonbungaku/25/4/25_KJ00010004402/_article",
+   "source_title": "浅田隆「名古屋時代の葉山嘉樹と『極楽世界』（上）」（『日本文学』25巻4号、1976年）",
+   "note": "名古屋の「極楽会愛知本部」の機関誌。1921年5月12日前後に創刊し、6月9日前後に第2号を出した",
+   "audit": "2026-12-26 人物追加：葉山嘉樹",
+   "members": [
+    {
+     "name": "葉山嘉樹",
+     "role": "同人",
+     "from": "1921-05",
+     "to": "1921",
+     "url": "https://www.jstage.jst.go.jp/article/nihonbungaku/25/4/25_KJ00010004402/_article",
+     "source_title": "浅田隆「名古屋時代の葉山嘉樹と『極楽世界』（上）」（『日本文学』25巻4号、1976年）",
+     "unverified": false,
+     "note": "雑誌は2号か3号で終わった。終わりは第2号の年とした",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "period_assumed": true
+    },
+    {
+     "name": "赤尾敏",
+     "role": "同人",
+     "from": "1921-05",
+     "to": "1921",
+     "url": "https://www.jstage.jst.go.jp/article/nihonbungaku/25/4/25_KJ00010004402/_article",
+     "source_title": "浅田隆「名古屋時代の葉山嘉樹と『極楽世界』（上）」（『日本文学』25巻4号、1976年）",
+     "unverified": false,
+     "note": "雑誌は2号か3号で終わった。終わりは第2号の年とした",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "井箆節三",
+     "role": "同人",
+     "from": "1921-05",
+     "to": "1921",
+     "url": "https://www.jstage.jst.go.jp/article/nihonbungaku/25/4/25_KJ00010004402/_article",
+     "source_title": "浅田隆「名古屋時代の葉山嘉樹と『極楽世界』（上）」（『日本文学』25巻4号、1976年）",
+     "unverified": false,
+     "note": "雑誌は2号か3号で終わった。終わりは第2号の年とした",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "鵜飼桂六",
+     "role": "同人",
+     "from": "1921-05",
+     "to": "1921",
+     "url": "https://www.jstage.jst.go.jp/article/nihonbungaku/25/4/25_KJ00010004402/_article",
+     "source_title": "浅田隆「名古屋時代の葉山嘉樹と『極楽世界』（上）」（『日本文学』25巻4号、1976年）",
+     "unverified": false,
+     "note": "雑誌は2号か3号で終わった。終わりは第2号の年とした",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "佐藤一英",
+     "role": "同人",
+     "from": "1921-05",
+     "to": "1921",
+     "url": "https://www.jstage.jst.go.jp/article/nihonbungaku/25/4/25_KJ00010004402/_article",
+     "source_title": "浅田隆「名古屋時代の葉山嘉樹と『極楽世界』（上）」（『日本文学』25巻4号、1976年）",
+     "unverified": false,
+     "note": "雑誌は2号か3号で終わった。終わりは第2号の年とした",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "吉田一穂",
+     "role": "同人",
+     "from": "1921-05",
+     "to": "1921",
+     "url": "https://www.jstage.jst.go.jp/article/nihonbungaku/25/4/25_KJ00010004402/_article",
+     "source_title": "浅田隆「名古屋時代の葉山嘉樹と『極楽世界』（上）」（『日本文学』25巻4号、1976年）",
+     "unverified": false,
+     "note": "雑誌は2号か3号で終わった。終わりは第2号の年とした",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "period_assumed": true,
+     "in_list": false
+    }
+   ]
   }
  ],
  "coverage": {
@@ -9118,6 +9682,9 @@
   "松岡譲": "コトバンク「松岡譲」「新思潮」「木曜会」、漱石山房記念館のブログと館報、長岡市立図書館の館報を確認",
   "小川未明": "10件。『早稲田文学』と『赤い鳥』の常連で、青鳥会と『お話の木』を主宰した",
   "新美南吉": "新美南吉記念館の年表、中野区立図書館、東京外国語大学、日野市郷土資料館、コトバンクの8事典を確認。『チチノキ』『オリオン』『風媒花』の同人、『赤い鳥』の投稿者である",
-  "有島武郎": "10件。『白樺』の創刊の同人で、個人雑誌『泉』を出した"
+  "有島武郎": "10件。『白樺』の創刊の同人で、個人雑誌『泉』を出した",
+  "山田美妙": "6件。寄稿のみの雑誌（『読売新聞』『女学雑誌』『文芸倶楽部』など）は加えていない",
+  "葉山嘉樹": "5件。『文芸戦線』の同人で、労農芸術家連盟に結成から解散まで属した",
+  "二葉亭四迷": "『国民之友』の執筆者。雨声会は招待を辞退し、入会していない"
  }
 }

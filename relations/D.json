@@ -37,6 +37,18 @@
      "source_title": "コトバンク 山川 日本史小辞典 改訂新版「尾崎紅葉」",
      "unverified": false,
      "note": "「1883年(明治16)大学予備門に入学」。終わりは改称"
+    },
+    {
+     "name": "山田美妙",
+     "role": "学生",
+     "from": "1884-09",
+     "to": "1886-04",
+     "url": "https://sophia.repo.nii.ac.jp/record/2007411/files/200000020494_000124000_19.pdf",
+     "source_title": "大橋崇行「山田美妙・初期草稿の問題」（上智大学学術情報リポジトリ）",
+     "unverified": false,
+     "note": "1884年9月に在籍し、1885年末にも在学した。後に中退した。中退の月は未確認で、終わりは学校の改称の月とした",
+     "audit": "2026-12-26 人物追加：山田美妙",
+     "period_assumed": true
     }
    ]
   },
@@ -989,6 +1001,17 @@
      "unverified": false,
      "note": "英文科に移り、卒業する。卒業論文は「ラフカディオ・ハーンを論ず」",
      "audit": "2026-12-26 人物追加：小川未明"
+    },
+    {
+     "name": "葉山嘉樹",
+     "role": "学生",
+     "from": "1913-03-29",
+     "to": "1913-12",
+     "url": "https://kotobank.jp/word/%E8%91%89%E5%B1%B1%E5%98%89%E6%A8%B9-116465",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「葉山嘉樹」／浅田隆「葉山嘉樹論の前提―豊津受容の様相をめぐって―」（『奈良大学紀要』4号、1975年。浦西和彦の年譜を引く） https://nara-u.repo.nii.ac.jp/records/2001161／田口律男「横光利一と葉山嘉樹」（2018年） https://www.jstage.jst.go.jp/article/yokomitsuriichi/2018/16/2018_39/_article",
+     "unverified": false,
+     "note": "高等予科の文科。1913年の年末に除籍となった",
+     "audit": "2026-12-26 人物追加：葉山嘉樹"
     }
    ]
   },
@@ -1105,6 +1128,18 @@
      "source_title": "コトバンク 日本大百科全書（ニッポニカ）「石川啄木」",
      "unverified": false,
      "note": "1909年春に校正係、1910年9月から朝日歌壇の選者。終わりは没日（文京区「文京ゆかりの文人 石川啄木」https://www.city.bunkyo.lg.jp/bunka/kanko/bunjin/takuboku.html で明治45年4月13日）。在職のまま没したかは事典に明記なし"
+    },
+    {
+     "name": "二葉亭四迷",
+     "role": "社員",
+     "from": "1904-03",
+     "to": "1909-05-10",
+     "url": "https://www.aozora.gr.jp/cards/000165/card49573.html",
+     "source_title": "内田魯庵「二葉亭四迷の一生」（青空文庫）／宮永孝「サンクト・ペテルブルグの二葉亭四迷」『社会志林』66巻2号（法政大学、2019年） https://hosei.ecats-library.jp/da/repository/00022366/shakai_66_2_p1t.pdf／コトバンク 日本大百科全書(ニッポニカ)「二葉亭四迷」 https://kotobank.jp/word/二葉亭四迷-124962",
+     "unverified": false,
+     "note": "籍は大阪朝日新聞で、東京出張員として東京の編集局にも出入りした。1908年からロシア特派員となる。終わりは没日とした",
+     "audit": "2026-12-26 人物追加：二葉亭四迷",
+     "period_assumed": true
     }
    ]
   },
@@ -2304,6 +2339,17 @@
      "unverified": false,
      "note": "外国電報の翻訳を担当し、のちに『不如帰』『思出の記』『黒潮』を連載した。終わりは、1902年12月28日に告別の辞を蘇峰に示し、翌1903年の正月に新聞との関係が切れたという『蘆花伝』の記述による。1912〜13年にも小説を寄稿した",
      "audit": "2026-12-26 人物追加：徳富蘆花"
+    },
+    {
+     "name": "山田美妙",
+     "role": "社員",
+     "from": "1899-09",
+     "to": "1901",
+     "url": "https://doi.org/10.15002/00010241",
+     "source_title": "中丸宣明「全集編集余話」（『日本文学誌要』88、2013年。塩田良平の年譜を引く）",
+     "unverified": false,
+     "note": "「逆雨順風」などを連載した。1901年の秋までに退社した",
+     "audit": "2026-12-26 人物追加：山田美妙"
     }
    ]
   },
@@ -3993,6 +4039,17 @@
      "unverified": false,
      "note": "英語部文科に学び、卒業した",
      "audit": "2026-12-26 人物追加：新美南吉"
+    },
+    {
+     "name": "二葉亭四迷",
+     "role": "教員",
+     "from": "1899-09",
+     "to": "1902-05",
+     "url": "https://www.aozora.gr.jp/cards/000165/card49573.html",
+     "source_title": "内田魯庵「二葉亭四迷の一生」（青空文庫）／コトバンク 日本大百科全書(ニッポニカ)「二葉亭四迷」 https://kotobank.jp/word/二葉亭四迷-124962",
+     "unverified": false,
+     "note": "ロシア語の教授である。辞職して大陸へ渡った",
+     "audit": "2026-12-26 人物追加：二葉亭四迷"
     }
    ]
   },
@@ -5783,6 +5840,374 @@
      "period_assumed": true
     }
    ]
+  },
+  {
+   "org": "東京府第二中学校",
+   "org_kind": "学校",
+   "url": "https://kotobank.jp/word/尾崎紅葉",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)・ブリタニカ国際大百科事典 小項目事典「尾崎紅葉」",
+   "note": "東京府の構内に置かれた中学校。事典は現在の都立日比谷高等学校とする",
+   "audit": "2026-12-26 人物追加：山田美妙",
+   "members": [
+    {
+     "name": "山田美妙",
+     "role": "学生",
+     "from": "1880",
+     "to": null,
+     "url": "https://www.aozora.gr.jp/cards/000726/files/45983_28183.html",
+     "source_title": "長谷川時雨「田沢稲船」（河井酔茗の評伝を引く。青空文庫）",
+     "unverified": true,
+     "note": "「13歳」で入学したとあり、数え年から1880年とした。紅葉の2級上である。退学の時期は未確認",
+     "audit": "2026-12-26 人物追加：山田美妙"
+    },
+    {
+     "name": "尾崎紅葉",
+     "role": "学生",
+     "from": "1882",
+     "to": "1883",
+     "url": "https://www.aozora.gr.jp/cards/000091/files/3830_17027.html",
+     "source_title": "尾崎紅葉「硯友社の沿革」（『新小説』1901年1月。青空文庫）",
+     "unverified": true,
+     "note": "入学は「明治十五年の頃」とある。程なく三田英学校へ転じた。終わりは大学予備門に入った年",
+     "audit": "2026-12-26 人物追加：山田美妙",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "金港堂",
+   "org_kind": "出版社",
+   "url": "https://ritsumei.repo.nii.ac.jp/record/16298/files/rnb_98_fukuionuki.pdf",
+   "source_title": "福井辰彦・大貫俊彦「山田美妙・内田不知庵往復書簡紹介」（『論究日本文学』98、2013年）",
+   "note": "東京の出版社。1888年に『都の花』を創刊した",
+   "audit": "2026-12-26 人物追加：山田美妙",
+   "members": [
+    {
+     "name": "山田美妙",
+     "role": "社員（編集者）",
+     "from": "1888-10",
+     "to": "1890-05",
+     "url": "https://ritsumei.repo.nii.ac.jp/record/16298/files/rnb_98_fukuionuki.pdf",
+     "source_title": "福井辰彦・大貫俊彦「山田美妙・内田不知庵往復書簡紹介」（『論究日本文学』98、2013年）",
+     "unverified": false,
+     "note": "編集局で三宅米吉と同僚であった。期間は『都の花』を編集した時期",
+     "audit": "2026-12-26 人物追加：山田美妙",
+     "period_assumed": true
+    },
+    {
+     "name": "三宅米吉",
+     "in_list": false,
+     "role": "社員（編集者）",
+     "from": "1889",
+     "to": null,
+     "url": "https://ritsumei.repo.nii.ac.jp/record/16298/files/rnb_98_fukuionuki.pdf",
+     "source_title": "福井辰彦・大貫俊彦「山田美妙・内田不知庵往復書簡紹介」（『論究日本文学』98、2013年）",
+     "unverified": false,
+     "note": "1889年8月の書簡で在籍が確かめられる。終了の記載なし",
+     "audit": "2026-12-26 人物追加：山田美妙"
+    },
+    {
+     "name": "中根香亭",
+     "in_list": false,
+     "role": "社員（編集者）",
+     "from": "1888",
+     "to": null,
+     "url": "https://www.aozora.gr.jp/cards/000091/files/3830_17027.html",
+     "source_title": "尾崎紅葉「硯友社の沿革」（『新小説』1901年1月。青空文庫）",
+     "unverified": false,
+     "note": "本名は淑。美妙の才を認めて金港堂に迎えた。終了の記載なし",
+     "audit": "2026-12-26 人物追加：山田美妙"
+    }
+   ]
+  },
+  {
+   "org": "やまと新聞社",
+   "org_kind": "新聞社",
+   "url": "https://doi.org/10.15002/00010241",
+   "source_title": "中丸宣明「全集編集余話」（『日本文学誌要』88、2013年。塩田良平の年譜を引く）",
+   "note": "『やまと新聞』の発行元",
+   "audit": "2026-12-26 人物追加：山田美妙",
+   "members": [
+    {
+     "name": "山田美妙",
+     "role": "社員",
+     "from": "1897",
+     "to": "1899",
+     "url": "https://doi.org/10.15002/00010241",
+     "source_title": "中丸宣明「全集編集余話」（『日本文学誌要』88、2013年。塩田良平の年譜を引く）",
+     "unverified": false,
+     "note": "1897年春に入社し、1899年春まで在社した。1年ほどで退社したとする記述もある",
+     "audit": "2026-12-26 人物追加：山田美妙"
+    }
+   ]
+  },
+  {
+   "org": "福岡県立豊津中学校",
+   "org_kind": "学校",
+   "note": "",
+   "audit": "2026-12-26 人物追加：葉山嘉樹",
+   "members": [
+    {
+     "name": "葉山嘉樹",
+     "role": "学生",
+     "from": null,
+     "to": "1913-03-22",
+     "url": "https://nara-u.repo.nii.ac.jp/records/2001161",
+     "source_title": "浅田隆「葉山嘉樹論の前提―豊津受容の様相をめぐって―」（『奈良大学紀要』4号、1975年。浦西和彦の年譜を引く）／コトバンク 改訂新版 世界大百科事典「葉山嘉樹」 https://kotobank.jp/word/%E8%91%89%E5%B1%B1%E5%98%89%E6%A8%B9-116465",
+     "unverified": false,
+     "note": "入学の年月の記載はない",
+     "audit": "2026-12-26 人物追加：葉山嘉樹"
+    },
+    {
+     "name": "堺利彦",
+     "role": "学生",
+     "from": "1882-06",
+     "to": "1886-03",
+     "url": "https://nara-u.repo.nii.ac.jp/records/2001161",
+     "source_title": "浅田隆「葉山嘉樹論の前提―豊津受容の様相をめぐって―」（『奈良大学紀要』4号、1975年。浦西和彦の年譜を引く）",
+     "unverified": false,
+     "note": "首席で卒業した。葉山が生まれる前である",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "in_list": false
+    },
+    {
+     "name": "鶴田知也",
+     "role": "学生",
+     "from": null,
+     "to": "1920",
+     "url": "https://nara-u.repo.nii.ac.jp/records/2001142",
+     "source_title": "浅田隆「「海に生くる人々」試論」（『奈良大学紀要』3号、1974年）",
+     "unverified": false,
+     "note": "入学の年の記載はない",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "org": "門司鉄道管理局",
+   "org_kind": "勤務先",
+   "note": "",
+   "audit": "2026-12-26 人物追加：葉山嘉樹",
+   "members": [
+    {
+     "name": "葉山嘉樹",
+     "role": "職員",
+     "from": null,
+     "to": null,
+     "url": "https://kotobank.jp/word/%E8%91%89%E5%B1%B1%E5%98%89%E6%A8%B9-116465",
+     "source_title": "コトバンク 20世紀日本人名事典「葉山嘉樹」",
+     "unverified": false,
+     "note": "勤めた時期の記載はない。明治専門学校の前に挙がる",
+     "audit": "2026-12-26 人物追加：葉山嘉樹"
+    }
+   ]
+  },
+  {
+   "org": "明治専門学校",
+   "org_kind": "勤務先",
+   "note": "福岡県戸畑にあった",
+   "audit": "2026-12-26 人物追加：葉山嘉樹",
+   "members": [
+    {
+     "name": "葉山嘉樹",
+     "role": "職員",
+     "from": "1917-09",
+     "to": "1920-10",
+     "url": "https://www.jstage.jst.go.jp/article/nihonbungaku/24/8/24_KJ00010006422/_article",
+     "source_title": "浅田隆「葉山嘉樹と『極楽世界』」（『日本文学』24巻8号、1975年。浦西和彦の年譜を引く）／コトバンク 20世紀日本人名事典「葉山嘉樹」 https://kotobank.jp/word/%E8%91%89%E5%B1%B1%E5%98%89%E6%A8%B9-116465",
+     "unverified": false,
+     "note": "解雇された",
+     "audit": "2026-12-26 人物追加：葉山嘉樹"
+    }
+   ]
+  },
+  {
+   "org": "名古屋セメント",
+   "org_kind": "勤務先",
+   "note": "",
+   "audit": "2026-12-26 人物追加：葉山嘉樹",
+   "members": [
+    {
+     "name": "葉山嘉樹",
+     "role": "工務係",
+     "from": "1920-10",
+     "to": "1921",
+     "url": "https://www.jstage.jst.go.jp/article/nihonbungaku/24/8/24_KJ00010006422/_article",
+     "source_title": "浅田隆「葉山嘉樹と『極楽世界』」（『日本文学』24巻8号、1975年。浦西和彦の年譜を引く）／コトバンク 日本大百科全書(ニッポニカ)「葉山嘉樹」 https://kotobank.jp/word/%E8%91%89%E5%B1%B1%E5%98%89%E6%A8%B9-116465",
+     "unverified": false,
+     "note": "1921年に労働組合を作ろうとして解雇された。世界大百科事典は、名古屋へ出た年を1919年とする",
+     "audit": "2026-12-26 人物追加：葉山嘉樹"
+    }
+   ]
+  },
+  {
+   "org": "名古屋新聞社",
+   "org_kind": "新聞社",
+   "note": "",
+   "audit": "2026-12-26 人物追加：葉山嘉樹",
+   "members": [
+    {
+     "name": "葉山嘉樹",
+     "role": "社会部記者",
+     "from": "1921-06",
+     "to": "1921-10",
+     "url": "https://kotobank.jp/word/%E8%91%89%E5%B1%B1%E5%98%89%E6%A8%B9-116465",
+     "source_title": "コトバンク 20世紀日本人名事典「葉山嘉樹」・日本大百科全書(ニッポニカ)「葉山嘉樹」／浅田隆「名古屋時代の葉山嘉樹と『極楽世界』（上）」（『日本文学』25巻4号、1976年） https://www.jstage.jst.go.jp/article/nihonbungaku/25/4/25_KJ00010004402/_article／森山重雄「葉山嘉樹と名古屋事件」（『日本文学』20巻8号、1971年） https://www.jstage.jst.go.jp/article/nihonbungaku/20/8/20_KJ00010033723/_article",
+     "unverified": false,
+     "note": "主筆の小林橘川に認められて入り、労働問題を担当した。終わりは愛知時計電機の争議で検挙された月とした",
+     "audit": "2026-12-26 人物追加：葉山嘉樹",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "東京外国語学校（旧、1873〜1885年）",
+   "org_kind": "学校",
+   "note": "1885年9月に東京商業学校へ合併された",
+   "audit": "2026-12-26 人物追加：二葉亭四迷",
+   "members": [
+    {
+     "name": "二葉亭四迷",
+     "role": "学生",
+     "from": "1881",
+     "to": "1885-09",
+     "url": "https://kotobank.jp/word/二葉亭四迷-124962",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「二葉亭四迷」／文京区「二葉亭四迷」 https://www.city.bunkyo.lg.jp/b014/p003930.html／内田魯庵「二葉亭四迷の一生」（青空文庫） https://www.aozora.gr.jp/cards/000165/card49573.html",
+     "unverified": false,
+     "note": "露語科で学んだ。終わりは東京商業学校に合併された月とした",
+     "audit": "2026-12-26 人物追加：二葉亭四迷",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "東京商業学校",
+   "org_kind": "学校",
+   "note": "のちの一橋大学",
+   "audit": "2026-12-26 人物追加：二葉亭四迷",
+   "members": [
+    {
+     "name": "二葉亭四迷",
+     "role": "学生",
+     "from": "1885-09",
+     "to": "1886-01",
+     "url": "https://www.aozora.gr.jp/cards/000165/card49573.html",
+     "source_title": "内田魯庵「二葉亭四迷の一生」（青空文庫）／コトバンク 改訂新版 世界大百科事典「二葉亭四迷」 https://kotobank.jp/word/二葉亭四迷-124962",
+     "unverified": false,
+     "note": "外国語学校の合併で編入され、翌年1月に退学した。始まりは合併の月とした",
+     "audit": "2026-12-26 人物追加：二葉亭四迷",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "桜井女学校",
+   "org_kind": "学校",
+   "note": "のちの女子学院",
+   "audit": "2026-12-26 人物追加：二葉亭四迷",
+   "members": [
+    {
+     "name": "二葉亭四迷",
+     "role": "教員",
+     "from": null,
+     "to": null,
+     "url": "https://www.aozora.gr.jp/cards/000165/card49573.html",
+     "source_title": "内田魯庵「二葉亭四迷の一生」（青空文庫）",
+     "unverified": true,
+     "note": "文学を無報酬で短い期間教えた。『浮雲』を書いた頃で、年は書かれていない",
+     "audit": "2026-12-26 人物追加：二葉亭四迷"
+    }
+   ]
+  },
+  {
+   "org": "内閣官報局",
+   "org_kind": "官庁・軍",
+   "note": "",
+   "audit": "2026-12-26 人物追加：二葉亭四迷",
+   "members": [
+    {
+     "name": "二葉亭四迷",
+     "role": "社員",
+     "from": "1889",
+     "to": "1897",
+     "url": "https://kotobank.jp/word/二葉亭四迷-124962",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「二葉亭四迷」／コトバンク 日本大百科全書(ニッポニカ)「二葉亭四迷」 https://kotobank.jp/word/二葉亭四迷-124962／内田魯庵「二葉亭四迷の一生」（青空文庫） https://www.aozora.gr.jp/cards/000165/card49573.html",
+     "unverified": false,
+     "note": "海外の新聞と雑誌の翻訳を担当した",
+     "audit": "2026-12-26 人物追加：二葉亭四迷"
+    }
+   ]
+  },
+  {
+   "org": "陸軍大学校",
+   "org_kind": "官庁・軍",
+   "note": "",
+   "audit": "2026-12-26 人物追加：二葉亭四迷",
+   "members": [
+    {
+     "name": "二葉亭四迷",
+     "role": "教員",
+     "from": "1898",
+     "to": null,
+     "url": "https://hosei.ecats-library.jp/da/repository/00022366/shakai_66_2_p1t.pdf",
+     "source_title": "宮永孝「サンクト・ペテルブルグの二葉亭四迷」『社会志林』66巻2号（法政大学、2019年）／コトバンク 日本大百科全書(ニッポニカ)「二葉亭四迷」 https://kotobank.jp/word/二葉亭四迷-124962",
+     "unverified": false,
+     "note": "ロシア語教授の嘱託である。終わりの記載はない",
+     "audit": "2026-12-26 人物追加：二葉亭四迷"
+    }
+   ]
+  },
+  {
+   "org": "海軍（軍令部）",
+   "org_kind": "官庁・軍",
+   "note": "",
+   "audit": "2026-12-26 人物追加：二葉亭四迷",
+   "members": [
+    {
+     "name": "二葉亭四迷",
+     "role": "社員",
+     "from": "1898",
+     "to": null,
+     "url": "https://hosei.ecats-library.jp/da/repository/00022366/shakai_66_2_p1t.pdf",
+     "source_title": "宮永孝「サンクト・ペテルブルグの二葉亭四迷」『社会志林』66巻2号（法政大学、2019年）／内田魯庵「二葉亭四迷の一生」（青空文庫） https://www.aozora.gr.jp/cards/000165/card49573.html",
+     "unverified": false,
+     "note": "編修書記として勤めた。終わりの記載はない",
+     "audit": "2026-12-26 人物追加：二葉亭四迷"
+    }
+   ]
+  },
+  {
+   "org": "京師警務学堂",
+   "org_kind": "学校",
+   "note": "北京に置かれた警察学校",
+   "audit": "2026-12-26 人物追加：二葉亭四迷",
+   "members": [
+    {
+     "name": "二葉亭四迷",
+     "role": "職員（提調代理）",
+     "from": "1902",
+     "to": "1903-07",
+     "url": "https://kotobank.jp/word/二葉亭四迷-124962",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「二葉亭四迷」／内田魯庵「二葉亭四迷の一生」（青空文庫） https://www.aozora.gr.jp/cards/000165/card49573.html",
+     "unverified": false,
+     "note": "北京の警察学校で、事務長にあたる提調代理を務めた。終わりは帰国の月とした",
+     "audit": "2026-12-26 人物追加：二葉亭四迷",
+     "period_assumed": true
+    },
+    {
+     "name": "川島浪速",
+     "role": "監督",
+     "from": "1901",
+     "to": null,
+     "url": "https://kotobank.jp/word/川島浪速-15918",
+     "source_title": "コトバンク「川島浪速」",
+     "unverified": false,
+     "note": "警務学堂を主宰した",
+     "audit": "2026-12-26 人物追加：二葉亭四迷",
+     "in_list": false
+    }
+   ]
   }
  ],
  "coverage": {
@@ -5848,7 +6273,10 @@
   "松岡譲": "コトバンク「松岡譲」、長岡市立図書館、漱石山房記念館を確認。文筆のほかに勤務先の記述は見つからない",
   "小川未明": "6件。学校は高田中学校、東京専門学校、早稲田大学。勤務先は早稲田文学社、読売新聞社、文光堂",
   "新美南吉": "新美南吉記念館の年表と東京外国語大学の資料で、学校と勤め先の7か所を確かめた。『哈爾賓日日新聞』は寄稿のみで、社員ではない",
-  "有島武郎": "8件。学校は学習院、札幌農学校、アメリカの2大学。勤務先は東北帝国大学農科大学と同志社大学"
+  "有島武郎": "8件。学校は学習院、札幌農学校、アメリカの2大学。勤務先は東北帝国大学農科大学と同志社大学",
+  "山田美妙": "5件。第一高等中学校は、1886年4月の改称の後の在籍を確かめられない",
+  "葉山嘉樹": "6件。学校は豊津中学校と早稲田大学、勤務先は鉄道、学校、セメント会社、新聞社",
+  "二葉亭四迷": "学校、官庁、新聞社の在籍"
  },
  "moved_to_H": [
   {
