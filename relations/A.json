@@ -22,14 +22,14 @@
     },
     {
      "name": "泉鏡花",
-     "in_list": false,
      "role": "同人",
-     "from": "1891",
+     "from": "1891-10",
      "to": "1903-10",
-     "url": "https://kotobank.jp/word/尾崎紅葉-17754",
-     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「尾崎紅葉」",
+     "url": "https://kotobank.jp/word/泉鏡花-15291",
+     "source_title": "コトバンク デジタル大辞泉・改訂新版 世界大百科事典「泉鏡花」／吉田昌志「泉鏡花「年譜」補訂（十九）」（昭和女子大学『学苑』2020年3月） https://swu.repo.nii.ac.jp/records/6885",
      "unverified": true,
-     "note": "紅葉に入門（1891年3月の横寺町転居の後、年月の記載なし）。開始年は未確認"
+     "note": "1891年10月に尾崎紅葉の門下に入り、事典は硯友社の作家とする。江見水蔭『自己中心明治文壇史』は、鏡花らを硯友社の社員でなく紅葉の門下生の集まり「藻社」の側とする",
+     "audit": "2026-12-25 人物追加：泉鏡花"
     }
    ]
   },
@@ -426,6 +426,18 @@
      "unverified": false,
      "note": "同人になった年は、全集の年譜が1948年末頃、20世紀日本人名事典が昭和24年（1949年）。from は年譜の月。to は三田文学会理事長の退任の月（同人の終わりの記載はない）。役職：編集委員 1966-08〜、編集長 1968-01〜1968-12（1年間の約束。終わりの月は年譜に記載なしで、約束の期間による）、三田文学会理事長 1991〜1995-04（就任の月は文字認識が欠け未確認）。1950-06〜1953-02 はフランス留学。雑誌は1976-10〜1985-04 に休刊",
      "audit": "2026-12-25 人物追加：遠藤周作"
+    },
+    {
+     "name": "泉鏡花",
+     "role": "常連",
+     "from": "1911",
+     "to": "1928-08",
+     "url": "https://kotobank.jp/word/三田文学-138774",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)・ブリタニカ国際大百科事典・百科事典マイペディア「三田文学」／泉鏡花「九九九会小記」（青空文庫） https://www.aozora.gr.jp/cards/000050/card50788.html",
+     "unverified": false,
+     "note": "事典が主な寄稿者として名を挙げる。始まりは永井荷風の主幹時代の寄稿、終わりは「九九九会小記」の掲載月による推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
     }
    ]
   },
@@ -994,6 +1006,39 @@
      "source_title": "コトバンク 改訂新版 世界大百科事典「文芸協会」",
      "unverified": true,
      "note": "発足の中心。逍遥との対立で離れた時期は未確認"
+    },
+    {
+     "name": "泉鏡花",
+     "role": "賛助員",
+     "from": "1906-02",
+     "to": null,
+     "url": "https://swu.repo.nii.ac.jp/records/5316",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（八）」（昭和女子大学『学苑』850号、2011年8月）",
+     "unverified": false,
+     "note": "1905年12月23日の発起人会で、承諾を得た賛助員31名の1人として報告された。始まりは発足の月。終わりは未確認",
+     "audit": "2026-12-25 人物追加：泉鏡花"
+    },
+    {
+     "name": "幸田露伴",
+     "role": "賛助員",
+     "from": "1906-02",
+     "to": null,
+     "url": "https://swu.repo.nii.ac.jp/records/5316",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（八）」（昭和女子大学『学苑』850号、2011年8月）",
+     "unverified": false,
+     "note": "1905年12月23日の発起人会で、承諾を得た賛助員31名の1人として報告された。始まりは発足の月。終わりは未確認",
+     "audit": "2026-12-25 人物追加：泉鏡花"
+    },
+    {
+     "name": "徳富蘇峰",
+     "role": "賛助員",
+     "from": "1906-02",
+     "to": null,
+     "url": "https://swu.repo.nii.ac.jp/records/5316",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（八）」（昭和女子大学『学苑』850号、2011年8月）",
+     "unverified": false,
+     "note": "1905年12月23日の発起人会で、承諾を得た賛助員31名の1人として報告された。始まりは発足の月。終わりは未確認",
+     "audit": "2026-12-25 人物追加：泉鏡花"
     }
    ]
   },
@@ -1435,6 +1480,18 @@
      "unverified": true,
      "note": "マイペディア「執筆者に森鴎外，島崎藤村，芥川龍之介らを得」、ブリタニカ「森鴎外，島崎藤村，芥川龍之介らの支持を受けた」。創刊時の賛同者。寄稿の回数・期間は未確認",
      "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "泉鏡花",
+     "role": "賛同作家",
+     "from": "1918-07",
+     "to": "1918-07",
+     "url": "https://swu.repo.nii.ac.jp/records/4812",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（四）」（昭和女子大学『学苑』821号、2009年3月）",
+     "unverified": false,
+     "note": "創刊号の「標榜語」に賛同する作家として名があり、童謡「あの紫は」を寄せた。創刊号のほかの寄稿は未確認",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
     }
    ]
   },
@@ -5735,18 +5792,6 @@
      "audit": "2026-12-25 人物追加：幸田露伴"
     },
     {
-     "name": "泉鏡花",
-     "in_list": false,
-     "role": "会員",
-     "from": "1907-06-18",
-     "to": "1916-04-18",
-     "url": "https://www.ritsumei.ac.jp/archives/column/article.html/?id=311",
-     "source_title": "立命館 史資料センター「西園寺公望の『雨聲會』について」（2025年5月14日。高橋正『西園寺公望と明治の文人たち』不二出版、2002年による）",
-     "unverified": false,
-     "note": "全7回に出席した",
-     "audit": "2026-12-25 人物追加：幸田露伴"
-    },
-    {
      "name": "永井荷風",
      "in_list": true,
      "role": "会員",
@@ -5757,6 +5802,17 @@
      "unverified": false,
      "note": "第5回（1910年11月）の補欠選挙で会員に選ばれ、第6・7回に出席した",
      "audit": "2026-12-25 人物追加：幸田露伴"
+    },
+    {
+     "name": "泉鏡花",
+     "role": "会員",
+     "from": "1907-06-18",
+     "to": "1916-04-18",
+     "url": "https://www.ritsumei.ac.jp/archives/column/article.html/?id=311",
+     "source_title": "立命館 史資料センター「西園寺公望の『雨聲會』について」（2025年5月14日。高橋正『西園寺公望と明治の文人たち』不二出版、2002年による）",
+     "unverified": false,
+     "note": "1907年6月18日の招待会に出席し、その後の全7回の会合にも出席した",
+     "audit": "2026-12-25 人物追加：泉鏡花"
     }
    ]
   },
@@ -6050,6 +6106,454 @@
      "audit": "2026-12-25 人物追加：石川達三"
     }
    ]
+  },
+  {
+   "group": "藻社",
+   "kind": "結社",
+   "from": "1902-03",
+   "to": "1903-10",
+   "url": "https://swu.repo.nii.ac.jp/records/4812",
+   "source_title": "吉田昌志「泉鏡花「年譜」補訂（四）」（昭和女子大学『学苑』821号、2009年3月）／吉田昌志「泉鏡花「年譜」補訂（十五）」（昭和女子大学『学苑』2015年1月） https://swu.repo.nii.ac.jp/records/5865／吉田昌志「泉鏡花「年譜」補訂（十八）」（昭和女子大学『学苑』2018年1月） https://swu.repo.nii.ac.jp/records/6387",
+   "note": "尾崎紅葉の門下生の会。1902年3月16日に川崎小向への遠足会を開き、同年9月に『俳藪』を改題した『文藪』を発行した。始まりは記録で確かめられる最初の月、終わりは紅葉の死の月による推定",
+   "audit": "2026-12-25 人物追加：泉鏡花",
+   "members": [
+    {
+     "name": "泉鏡花",
+     "role": "会員",
+     "from": "1902-03",
+     "to": "1903-10",
+     "url": "https://swu.repo.nii.ac.jp/records/4812",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（四）」（昭和女子大学『学苑』821号、2009年3月）／吉田昌志「泉鏡花「年譜」補訂（十五）」（昭和女子大学『学苑』2015年1月） https://swu.repo.nii.ac.jp/records/5865／吉田昌志「泉鏡花「年譜」補訂（十八）」（昭和女子大学『学苑』2018年1月） https://swu.repo.nii.ac.jp/records/6387",
+     "unverified": false,
+     "note": "1902年3月16日の遠足会に加わり、『文藪』に寄稿した。終わりは紅葉の死の月による推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "尾崎紅葉",
+     "role": "主宰",
+     "from": "1902-03",
+     "to": "1903-10-30",
+     "url": "https://swu.repo.nii.ac.jp/records/4812",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（四）」（昭和女子大学『学苑』821号、2009年3月）／吉田昌志「泉鏡花「年譜」補訂（十五）」（昭和女子大学『学苑』2015年1月） https://swu.repo.nii.ac.jp/records/5865／吉田昌志「泉鏡花「年譜」補訂（十八）」（昭和女子大学『学苑』2018年1月） https://swu.repo.nii.ac.jp/records/6387",
+     "unverified": false,
+     "note": "門下生の会の中心。始まりは記録で確かめられる最初の月",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "紫吟社",
+   "kind": "結社",
+   "from": "1899",
+   "to": "1903-10",
+   "url": "https://kotobank.jp/word/泉鏡花-15291",
+   "source_title": "コトバンク 20世紀日本人名事典「泉鏡花」／吉田昌志「泉鏡花「年譜」補訂（十五）」（昭和女子大学『学苑』2015年1月） https://swu.repo.nii.ac.jp/records/5865",
+   "note": "尾崎紅葉が中心の俳句の会。始まりと終わりは未確認。始まりは句会の記録で確かめられる最初の年、終わりは紅葉の死の月による推定",
+   "audit": "2026-12-25 人物追加：泉鏡花",
+   "members": [
+    {
+     "name": "泉鏡花",
+     "role": "同人",
+     "from": "1899",
+     "to": "1903-10",
+     "url": "https://kotobank.jp/word/泉鏡花-15291",
+     "source_title": "コトバンク 20世紀日本人名事典「泉鏡花」（「紅葉の紫吟社連衆の一人」）／吉田昌志「泉鏡花「年譜」補訂（十五）」（昭和女子大学『学苑』2015年1月） https://swu.repo.nii.ac.jp/records/5865",
+     "unverified": false,
+     "note": "1899〜1900年頃の句会に出席した記録がある。始まりはこの句会、終わりは紅葉の死の月による推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "尾崎紅葉",
+     "role": "主宰",
+     "from": "1899",
+     "to": "1903-10-30",
+     "url": "https://swu.repo.nii.ac.jp/records/5865",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十五）」（昭和女子大学『学苑』2015年1月）",
+     "unverified": true,
+     "note": "句会で点者を務めた。期間は推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "晩鐘会",
+   "kind": "会",
+   "from": "1901-09",
+   "to": null,
+   "url": "https://swu.repo.nii.ac.jp/records/4924",
+   "source_title": "吉田昌志「泉鏡花「年譜」補訂（五）」（昭和女子大学『学苑』826号、2009年8月）",
+   "note": "俳句雑誌『俳藪』の会。1901年9月10日の第2号に名簿が載る",
+   "audit": "2026-12-25 人物追加：泉鏡花",
+   "members": [
+    {
+     "name": "泉鏡花",
+     "role": "賛助会員",
+     "from": "1901-09",
+     "to": "1902-03",
+     "url": "https://swu.repo.nii.ac.jp/records/4924",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（五）」（昭和女子大学『学苑』826号、2009年8月）",
+     "unverified": false,
+     "note": "『俳藪』第2号の名簿と1902年1月19日号の賛助会員に名がある。同年3月締切の課題「汐干」の選者を務めた。終わりはこの締切の月による推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "尾崎紅葉",
+     "role": "賛助会員",
+     "from": "1902-01",
+     "to": "1902-03",
+     "url": "https://swu.repo.nii.ac.jp/records/4924",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（五）」（昭和女子大学『学苑』826号、2009年8月）",
+     "unverified": false,
+     "note": "1902年1月19日号の賛助会員に名がある。終わりは推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "鏡花会",
+   "kind": "会",
+   "from": "1908-06",
+   "to": "1911",
+   "url": "https://swu.repo.nii.ac.jp/records/5554",
+   "source_title": "吉田昌志「泉鏡花「年譜」補訂（十二）」（昭和女子大学『学苑』2013年1月）／長谷川時雨「江木欣々女史」（青空文庫） https://www.aozora.gr.jp/cards/000726/card45976.html",
+   "note": "鏡花の作品の愛読者の会。1908年6月に第1回を開き、1911年頃に第9回を開いた。木下利玄は1908年12月2日の第3回で鏡花に初めて会った。終わりは第9回の年による推定",
+   "audit": "2026-12-25 人物追加：泉鏡花",
+   "members": [
+    {
+     "name": "泉鏡花",
+     "role": "中心人物",
+     "from": "1908-06",
+     "to": "1911",
+     "url": "https://swu.repo.nii.ac.jp/records/5554",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十二）」（昭和女子大学『学苑』2013年1月）／吉田昌志「泉鏡花「年譜」補訂（十五）」（昭和女子大学『学苑』2015年1月） https://swu.repo.nii.ac.jp/records/5865",
+     "unverified": false,
+     "note": "愛読者が鏡花を囲んだ。終わりは第9回の年による推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "木下利玄",
+     "in_list": false,
+     "role": "会員",
+     "from": "1908-12-02",
+     "to": "1911",
+     "url": "https://swu.repo.nii.ac.jp/records/5554",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十二）」（昭和女子大学『学苑』2013年1月）",
+     "unverified": false,
+     "note": "第3回で鏡花に初めて会った。終わりは推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "長谷川時雨",
+     "in_list": false,
+     "role": "会員",
+     "from": "1908",
+     "to": "1911",
+     "url": "https://www.aozora.gr.jp/cards/000726/card45976.html",
+     "source_title": "長谷川時雨「江木欣々女史」（青空文庫）",
+     "unverified": false,
+     "note": "本人の回想に会の記述がある。期間は推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "文芸革新会",
+   "kind": "結社",
+   "from": "1909-04",
+   "to": null,
+   "url": "https://www.kanazawa-museum.jp/kyoka/kyoka/index.html",
+   "source_title": "泉鏡花記念館「泉鏡花について」（年表）／吉田昌志「泉鏡花「年譜」補訂（十五）」（昭和女子大学『学苑』2015年1月） https://swu.repo.nii.ac.jp/records/5865／吉田昌志「泉鏡花「年譜」補訂（一）」（昭和女子大学『学苑』795号、2007年1月） https://swu.repo.nii.ac.jp/records/4307",
+   "note": "自然主義文学に反対した文学者の会。後藤宙外、笹川臨風、登張竹風、樋口龍峡らが加わった。1909年に宇都宮、名古屋、伊勢で講演会を開いた。終わりは未確認",
+   "audit": "2026-12-25 人物追加：泉鏡花",
+   "members": [
+    {
+     "name": "泉鏡花",
+     "role": "会員",
+     "from": "1909-04",
+     "to": "1909-11",
+     "url": "https://www.kanazawa-museum.jp/kyoka/kyoka/index.html",
+     "source_title": "泉鏡花記念館「泉鏡花について」（年表）／吉田昌志「泉鏡花「年譜」補訂（六）」（昭和女子大学『学苑』843号、2011年1月） https://swu.repo.nii.ac.jp/records/5207／吉田昌志「泉鏡花「年譜」補訂（一）」（昭和女子大学『学苑』795号、2007年1月） https://swu.repo.nii.ac.jp/records/4307",
+     "unverified": false,
+     "note": "1909年4月に加わり、宇都宮と、11月の名古屋・伊勢の講演会に出た。終わりは確かめられる最後の講演会の月による推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "後藤宙外",
+     "in_list": false,
+     "role": "会員",
+     "from": "1909-04",
+     "to": null,
+     "url": "https://swu.repo.nii.ac.jp/records/5865",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十五）」（昭和女子大学『学苑』2015年1月）",
+     "unverified": false,
+     "note": "会の中心人物",
+     "audit": "2026-12-25 人物追加：泉鏡花"
+    },
+    {
+     "name": "笹川臨風",
+     "in_list": false,
+     "role": "会員",
+     "from": "1909-04",
+     "to": null,
+     "url": "https://swu.repo.nii.ac.jp/records/5865",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十五）」（昭和女子大学『学苑』2015年1月）",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-25 人物追加：泉鏡花"
+    },
+    {
+     "name": "登張竹風",
+     "in_list": false,
+     "role": "会員",
+     "from": "1909-04",
+     "to": null,
+     "url": "https://swu.repo.nii.ac.jp/records/5865",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十五）」（昭和女子大学『学苑』2015年1月）",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-25 人物追加：泉鏡花"
+    }
+   ]
+  },
+  {
+   "group": "覚春会",
+   "kind": "会",
+   "from": "1917",
+   "to": "1917-11",
+   "url": "https://swu.repo.nii.ac.jp/records/5485",
+   "source_title": "吉田昌志「泉鏡花「年譜」補訂（十一）」（昭和女子大学『学苑』2012年8月）／吉田昌志「泉鏡花「年譜」補訂（十七）」（昭和女子大学『学苑』2017年3月） https://swu.repo.nii.ac.jp/records/6142",
+   "note": "1917年の文学者の会。1917年11月7日に水上瀧太郎の大阪赴任の送別会を浅草 大金で開いた。始まりの月と終わりは未確認で、終わりは送別会の月による推定",
+   "audit": "2026-12-25 人物追加：泉鏡花",
+   "members": [
+    {
+     "name": "泉鏡花",
+     "role": "同人",
+     "from": "1917",
+     "to": "1917-11",
+     "url": "https://swu.repo.nii.ac.jp/records/5485",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十一）」（昭和女子大学『学苑』2012年8月）／吉田昌志「泉鏡花「年譜」補訂（十七）」（昭和女子大学『学苑』2017年3月） https://swu.repo.nii.ac.jp/records/6142",
+     "unverified": false,
+     "note": "『中央文学』1917年11月号の口絵「覚春会の人々」と、11月7日の送別会に名がある。期間は推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "里見弴",
+     "in_list": false,
+     "role": "同人",
+     "from": "1917",
+     "to": "1917-11",
+     "url": "https://swu.repo.nii.ac.jp/records/5485",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十一）」（昭和女子大学『学苑』2012年8月）",
+     "unverified": false,
+     "note": "1917年11月7日の送別会に出席した。期間は推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "吉井勇",
+     "in_list": false,
+     "role": "同人",
+     "from": "1917",
+     "to": "1917-11",
+     "url": "https://swu.repo.nii.ac.jp/records/5485",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十一）」（昭和女子大学『学苑』2012年8月）",
+     "unverified": false,
+     "note": "1917年11月7日の送別会に出席した。期間は推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "久保田万太郎",
+     "in_list": false,
+     "role": "同人",
+     "from": "1917",
+     "to": "1917-11",
+     "url": "https://swu.repo.nii.ac.jp/records/5485",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十一）」（昭和女子大学『学苑』2012年8月）",
+     "unverified": false,
+     "note": "1917年11月7日の送別会に出席した。期間は推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "水上瀧太郎",
+     "in_list": false,
+     "role": "同人",
+     "from": "1917",
+     "to": "1917-11",
+     "url": "https://swu.repo.nii.ac.jp/records/5485",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十一）」（昭和女子大学『学苑』2012年8月）",
+     "unverified": false,
+     "note": "1917年11月7日の送別会に出席した。期間は推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "小村雪岱",
+     "in_list": false,
+     "role": "同人",
+     "from": "1917",
+     "to": "1917-11",
+     "url": "https://swu.repo.nii.ac.jp/records/5485",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十一）」（昭和女子大学『学苑』2012年8月）",
+     "unverified": false,
+     "note": "1917年11月7日の送別会に出席した。期間は推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "小山内薫",
+     "in_list": false,
+     "role": "同人",
+     "from": "1917",
+     "to": "1917-11",
+     "url": "https://swu.repo.nii.ac.jp/records/5485",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十一）」（昭和女子大学『学苑』2012年8月）",
+     "unverified": false,
+     "note": "1917年11月7日の送別会に出席した。期間は推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "長田秀雄",
+     "in_list": false,
+     "role": "同人",
+     "from": "1917",
+     "to": "1917-11",
+     "url": "https://swu.repo.nii.ac.jp/records/5485",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十一）」（昭和女子大学『学苑』2012年8月）",
+     "unverified": false,
+     "note": "1917年11月7日の送別会に出席した。期間は推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "田中純",
+     "in_list": false,
+     "role": "同人",
+     "from": "1917",
+     "to": "1917-11",
+     "url": "https://swu.repo.nii.ac.jp/records/5485",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十一）」（昭和女子大学『学苑』2012年8月）",
+     "unverified": false,
+     "note": "1917年11月7日の送別会に出席した。期間は推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "九九九会",
+   "kind": "会",
+   "from": "1921-04",
+   "to": "1939-09-07",
+   "url": "https://www.aozora.gr.jp/cards/000050/card50788.html",
+   "source_title": "泉鏡花「九九九会小記」（『三田文学』1928年8月。青空文庫）／吉田昌志「泉鏡花「年譜」補訂（五）」（昭和女子大学『学苑』826号、2009年8月） https://swu.repo.nii.ac.jp/records/4924／吉田昌志「泉鏡花「年譜」補訂（四）」（昭和女子大学『学苑』821号、2009年3月） https://swu.repo.nii.ac.jp/records/4812／吉田昌志「泉鏡花「年譜」補訂（二十）」（昭和女子大学『学苑』2020年10月） https://swu.repo.nii.ac.jp/records/7020",
+   "note": "鏡花を囲む会。会費を9円99銭とした。1921年4月に日本橋の初音で会食し、関東大震災で中断した後、1928年5月に再開した。会場は日本橋檜物町の藤村家。終わりは未確認で、鏡花の没日は推定",
+   "audit": "2026-12-25 人物追加：泉鏡花",
+   "members": [
+    {
+     "name": "泉鏡花",
+     "role": "会員",
+     "from": "1921-04",
+     "to": "1939-09-07",
+     "url": "https://www.aozora.gr.jp/cards/000050/card50788.html",
+     "source_title": "泉鏡花「九九九会小記」（『三田文学』1928年8月。青空文庫）／吉田昌志「泉鏡花「年譜」補訂（五）」（昭和女子大学『学苑』826号、2009年8月） https://swu.repo.nii.ac.jp/records/4924／吉田昌志「泉鏡花「年譜」補訂（四）」（昭和女子大学『学苑』821号、2009年3月） https://swu.repo.nii.ac.jp/records/4812／吉田昌志「泉鏡花「年譜」補訂（二十）」（昭和女子大学『学苑』2020年10月） https://swu.repo.nii.ac.jp/records/7020",
+     "unverified": false,
+     "note": "1928年に「九九九会小記」を書いた。終わりは未確認で、没日は推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "里見弴",
+     "in_list": false,
+     "role": "会員",
+     "from": "1921-04",
+     "to": "1939-09-07",
+     "url": "https://www.aozora.gr.jp/cards/000050/card50788.html",
+     "source_title": "泉鏡花「九九九会小記」（『三田文学』1928年8月。青空文庫）／吉田昌志「泉鏡花「年譜」補訂（五）」（昭和女子大学『学苑』826号、2009年8月） https://swu.repo.nii.ac.jp/records/4924／吉田昌志「泉鏡花「年譜」補訂（四）」（昭和女子大学『学苑』821号、2009年3月） https://swu.repo.nii.ac.jp/records/4812／吉田昌志「泉鏡花「年譜」補訂（二十）」（昭和女子大学『学苑』2020年10月） https://swu.repo.nii.ac.jp/records/7020",
+     "unverified": false,
+     "note": "最初の幹事を務めた。終わりは未確認で、鏡花の没日は推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "水上瀧太郎",
+     "in_list": false,
+     "role": "会員",
+     "from": "1921-04",
+     "to": "1939-09-07",
+     "url": "https://www.aozora.gr.jp/cards/000050/card50788.html",
+     "source_title": "泉鏡花「九九九会小記」（『三田文学』1928年8月。青空文庫）／吉田昌志「泉鏡花「年譜」補訂（五）」（昭和女子大学『学苑』826号、2009年8月） https://swu.repo.nii.ac.jp/records/4924／吉田昌志「泉鏡花「年譜」補訂（四）」（昭和女子大学『学苑』821号、2009年3月） https://swu.repo.nii.ac.jp/records/4812／吉田昌志「泉鏡花「年譜」補訂（二十）」（昭和女子大学『学苑』2020年10月） https://swu.repo.nii.ac.jp/records/7020",
+     "unverified": false,
+     "note": "終わりは未確認で、鏡花の没日は推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "久保田万太郎",
+     "in_list": false,
+     "role": "会員",
+     "from": "1921-04",
+     "to": "1939-09-07",
+     "url": "https://www.aozora.gr.jp/cards/000050/card50788.html",
+     "source_title": "泉鏡花「九九九会小記」（『三田文学』1928年8月。青空文庫）／吉田昌志「泉鏡花「年譜」補訂（五）」（昭和女子大学『学苑』826号、2009年8月） https://swu.repo.nii.ac.jp/records/4924／吉田昌志「泉鏡花「年譜」補訂（四）」（昭和女子大学『学苑』821号、2009年3月） https://swu.repo.nii.ac.jp/records/4812／吉田昌志「泉鏡花「年譜」補訂（二十）」（昭和女子大学『学苑』2020年10月） https://swu.repo.nii.ac.jp/records/7020",
+     "unverified": false,
+     "note": "終わりは未確認で、鏡花の没日は推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "小村雪岱",
+     "in_list": false,
+     "role": "会員",
+     "from": "1921-04",
+     "to": "1939-09-07",
+     "url": "https://www.aozora.gr.jp/cards/000050/card50788.html",
+     "source_title": "泉鏡花「九九九会小記」（『三田文学』1928年8月。青空文庫）／吉田昌志「泉鏡花「年譜」補訂（五）」（昭和女子大学『学苑』826号、2009年8月） https://swu.repo.nii.ac.jp/records/4924／吉田昌志「泉鏡花「年譜」補訂（四）」（昭和女子大学『学苑』821号、2009年3月） https://swu.repo.nii.ac.jp/records/4812／吉田昌志「泉鏡花「年譜」補訂（二十）」（昭和女子大学『学苑』2020年10月） https://swu.repo.nii.ac.jp/records/7020",
+     "unverified": false,
+     "note": "終わりは未確認で、鏡花の没日は推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "岡田三郎助",
+     "in_list": false,
+     "role": "会員",
+     "from": "1921-04",
+     "to": "1939-09-07",
+     "url": "https://www.aozora.gr.jp/cards/000050/card50788.html",
+     "source_title": "泉鏡花「九九九会小記」（『三田文学』1928年8月。青空文庫）／吉田昌志「泉鏡花「年譜」補訂（五）」（昭和女子大学『学苑』826号、2009年8月） https://swu.repo.nii.ac.jp/records/4924／吉田昌志「泉鏡花「年譜」補訂（四）」（昭和女子大学『学苑』821号、2009年3月） https://swu.repo.nii.ac.jp/records/4812／吉田昌志「泉鏡花「年譜」補訂（二十）」（昭和女子大学『学苑』2020年10月） https://swu.repo.nii.ac.jp/records/7020",
+     "unverified": false,
+     "note": "終わりは未確認で、鏡花の没日は推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "岡田八千代",
+     "in_list": false,
+     "role": "会員",
+     "from": "1921-04",
+     "to": "1939-09-07",
+     "url": "https://www.aozora.gr.jp/cards/000050/card50788.html",
+     "source_title": "泉鏡花「九九九会小記」（『三田文学』1928年8月。青空文庫）／吉田昌志「泉鏡花「年譜」補訂（五）」（昭和女子大学『学苑』826号、2009年8月） https://swu.repo.nii.ac.jp/records/4924／吉田昌志「泉鏡花「年譜」補訂（四）」（昭和女子大学『学苑』821号、2009年3月） https://swu.repo.nii.ac.jp/records/4812／吉田昌志「泉鏡花「年譜」補訂（二十）」（昭和女子大学『学苑』2020年10月） https://swu.repo.nii.ac.jp/records/7020",
+     "unverified": false,
+     "note": "終わりは未確認で、鏡花の没日は推定",
+     "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    }
+   ]
   }
  ],
  "coverage": {
@@ -6095,6 +6599,7 @@
   "梶井基次郎": "3件",
   "堀辰雄": "9件（ほかに寄稿のみの雑誌がある）",
   "中原中也": "7件",
-  "石川達三": "7件"
+  "石川達三": "7件",
+  "泉鏡花": "コトバンクの人物・集まりの項、泉鏡花記念館の年表、吉田昌志「泉鏡花「年譜」補訂」（一〜二十三）、青空文庫の本人と同時代人の文章を調べた。龍土会への参加の記述はない"
  }
 }
