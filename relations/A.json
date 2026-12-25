@@ -67,6 +67,18 @@
      "unverified": false,
      "note": "創立の同人。後に実業に就いたと紅葉が書く。終了の記載なし",
      "audit": "2026-12-26 人物追加：山田美妙"
+    },
+    {
+     "name": "徳田秋声",
+     "role": "同人",
+     "from": "1895-06",
+     "to": "1903-10",
+     "url": "https://kotobank.jp/word/%E7%A1%AF%E5%8F%8B%E7%A4%BE-61122",
+     "source_title": "コトバンク 百科事典マイペディア・ブリタニカ国際大百科事典 小項目事典・山川 日本史小辞典「硯友社」／徳田秋聲記念館 館報『夢香山』第8号 https://www.kanazawa-museum.jp/shusei/mukouyama/pdf/mukouyama_08.pdf",
+     "unverified": true,
+     "note": "事典は、硯友社から秋声らの新人が育ったと書く。社員と明記した資料は確かめられない。期間は紅葉に入門した月から紅葉の死の月まで",
+     "audit": "2026-12-26 人物追加：徳田秋声",
+     "period_assumed": true
     }
    ]
   },
@@ -237,6 +249,18 @@
      "unverified": false,
      "note": "加入の年月は出典に記載なし。本人が「『破戒』出版後」（『破戒』は1906年3月刊）に藤村と初めて会ったと書くため、from に1906年を置いた。それ以前から出席していた可能性は否定できない。to は会の事実上の終わり（1907年、世界大百科）",
      "audit": "2026-12-25 人物追加：正宗白鳥",
+     "period_assumed": true
+    },
+    {
+     "name": "徳田秋声",
+     "role": "常連",
+     "from": "1902",
+     "to": "1907",
+     "url": "https://www.aozora.gr.jp/cards/001055/card45663.html",
+     "source_title": "蒲原有明「龍土会の記」（青空文庫）／コトバンク 改訂新版 世界大百科事典「竜土会」 https://kotobank.jp/word/竜土会-1215993／小山内薫「芝、麻布」（青空文庫） https://www.aozora.gr.jp/cards/000479/card55651.html",
+     "unverified": false,
+     "note": "有明は、赤城下の清風亭で開いた第2回から加わったと記憶する。出席の年月日は確かめられない。終わりは会の終わりに合わせた",
+     "audit": "2026-12-26 人物追加：徳田秋声",
      "period_assumed": true
     }
    ]
@@ -1847,6 +1871,17 @@
      "unverified": false,
      "note": "童謡「毛蟲採」から「山鳩と豆畑」までを載せる。1936年10月の鈴木三重吉の追悼号にも「秋風」を寄せた",
      "audit": "2026-12-26 人物追加：三木露風"
+    },
+    {
+     "name": "徳田秋声",
+     "role": "賛同作家",
+     "from": "1918-07",
+     "to": "1918-07",
+     "url": "https://swu.repo.nii.ac.jp/records/4812",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（四）」（昭和女子大学『学苑』）／徳田秋聲記念館「寸々語」2022年4月21日の記事 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2022.html",
+     "unverified": false,
+     "note": "創刊号の賛同作家の一人。同じ号に童話「手づま使」が載る。執筆は小島政二郎の代作である",
+     "audit": "2026-12-26 人物追加：徳田秋声"
     }
    ]
   },
@@ -2243,6 +2278,17 @@
      "note": "創刊号に「乞食」を載せ、60編以上を寄せる。1912年に同誌から「推讃の辞」を受ける。終わりは第2次の休刊による",
      "audit": "2026-12-26 人物追加：小川未明",
      "period_assumed": true
+    },
+    {
+     "name": "徳田秋声",
+     "role": "常連",
+     "from": null,
+     "to": null,
+     "url": "https://kotobank.jp/word/%E6%97%A9%E7%A8%B2%E7%94%B0%E6%96%87%E5%AD%A6-154113",
+     "source_title": "コトバンク 精選版 日本国語大辞典「早稲田文学」",
+     "unverified": true,
+     "note": "外部からの参加者として名が挙がる。時期は書かれていない",
+     "audit": "2026-12-26 人物追加：徳田秋声"
     }
    ],
    "audit": "2026-12-21 追加"
@@ -6465,6 +6511,18 @@
      "unverified": false,
      "note": "1907年6月18日の招待会に出席し、その後の全7回の会合にも出席した",
      "audit": "2026-12-25 人物追加：泉鏡花"
+    },
+    {
+     "name": "徳田秋声",
+     "role": "会員",
+     "from": "1907-06-18",
+     "to": "1916-04-18",
+     "url": "https://www.ritsumei.ac.jp/archives/column/article.html/?id=311",
+     "source_title": "立命館 史資料センター「西園寺公望の『雨聲會』について」（2025年5月14日）",
+     "unverified": false,
+     "note": "1907年6月18日、1907年10月18日、1908年5月27日、1909年6月16日、1910年11月25日の会に出席した。1911年11月17日は多忙で欠席した。1916年の会への出席は確かめられない。終わりは会の終わりに合わせた",
+     "audit": "2026-12-26 人物追加：徳田秋声",
+     "period_assumed": true
     }
    ]
   },
@@ -6804,6 +6862,18 @@
      "note": "門下生の会の中心。始まりは記録で確かめられる最初の月",
      "audit": "2026-12-25 人物追加：泉鏡花",
      "period_assumed": true
+    },
+    {
+     "name": "徳田秋声",
+     "role": "会員",
+     "from": "1903-02",
+     "to": "1903-10",
+     "url": "https://swu.repo.nii.ac.jp/records/4812",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（四）」（昭和女子大学『学苑』）",
+     "unverified": false,
+     "note": "始まりは、機関誌『文藪』の広告に編輯者として名が載る月。終わりは紅葉の死の月による推定",
+     "audit": "2026-12-26 人物追加：徳田秋声",
+     "period_assumed": true
     }
    ]
   },
@@ -6839,6 +6909,18 @@
      "unverified": true,
      "note": "句会で点者を務めた。期間は推定",
      "audit": "2026-12-25 人物追加：泉鏡花",
+     "period_assumed": true
+    },
+    {
+     "name": "徳田秋声",
+     "role": "同人",
+     "from": "1895-06",
+     "to": "1903-10",
+     "url": "https://www.kanazawa-museum.jp/shusei/mukouyama/pdf/mukouyama_08.pdf",
+     "source_title": "徳田秋聲記念館 館報『夢香山』第8号",
+     "unverified": true,
+     "note": "紅葉に誘われて俳句を始めた。紫吟社の同人と明記した資料は確かめられない。始まりは入門の月、終わりは紅葉の死の月による推定",
+     "audit": "2026-12-26 人物追加：徳田秋声",
      "period_assumed": true
     }
    ]
@@ -6876,6 +6958,17 @@
      "note": "1902年1月19日号の賛助会員に名がある。終わりは推定",
      "audit": "2026-12-25 人物追加：泉鏡花",
      "period_assumed": true
+    },
+    {
+     "name": "徳田秋声",
+     "role": "賛助会員",
+     "from": "1902-01",
+     "to": null,
+     "url": "https://swu.repo.nii.ac.jp/records/4924",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（五）」（昭和女子大学『学苑』）",
+     "unverified": false,
+     "note": "1902年1月19日発行の『俳藪』に、賛助会員17名の1人として名が載る",
+     "audit": "2026-12-26 人物追加：徳田秋声"
     }
    ]
   },
@@ -10517,6 +10610,198 @@
      "in_list": false
     }
    ]
+  },
+  {
+   "group": "二日会（徳田秋声を囲む会）",
+   "kind": "会",
+   "from": "1926",
+   "to": "1932",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2021.html",
+   "source_title": "徳田秋聲記念館「寸々語」2021年2月10日の記事／同 2017年2月27日 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2017.html／同 2018年3月9日 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2018.html",
+   "note": "秋声の妻の命日にちなみ、毎月2日に文学者が集まった会。1932年の「秋声会」（後の「あらくれ会」）の前身。会員名簿には60名弱の名がある",
+   "audit": "2026-12-26 人物追加：徳田秋声",
+   "members": [
+    {
+     "name": "徳田秋声",
+     "role": "中心",
+     "from": "1926",
+     "to": "1932",
+     "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2021.html",
+     "source_title": "徳田秋聲記念館「寸々語」2021年2月10日の記事／同 2017年2月27日 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2017.html",
+     "unverified": false,
+     "note": "終わりは後身の会ができた年とした",
+     "audit": "2026-12-26 人物追加：徳田秋声",
+     "period_assumed": true
+    },
+    {
+     "name": "室生犀星",
+     "role": "会員",
+     "from": null,
+     "to": "1932",
+     "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2017.html",
+     "source_title": "徳田秋聲記念館「寸々語」2017年2月19日の記事／同 2013年5月4日 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2013.html",
+     "unverified": false,
+     "note": "記録冊子に出席の署名がある。加わった時期は確かめられない",
+     "audit": "2026-12-26 人物追加：徳田秋声",
+     "period_assumed": true
+    },
+    {
+     "name": "久米正雄",
+     "role": "会員",
+     "from": null,
+     "to": "1932",
+     "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2018.html",
+     "source_title": "徳田秋聲記念館「寸々語」2018年3月9日の記事",
+     "unverified": false,
+     "note": "会員名簿に名がある。出席の記録はない",
+     "audit": "2026-12-26 人物追加：徳田秋声",
+     "period_assumed": true
+    },
+    {
+     "name": "加能作次郎",
+     "role": "会員",
+     "from": "1928",
+     "to": null,
+     "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2021.html",
+     "source_title": "徳田秋聲記念館「寸々語」2021年2月10日の記事",
+     "unverified": false,
+     "note": "1928年から10回以上の出席が記録される",
+     "audit": "2026-12-26 人物追加：徳田秋声",
+     "in_list": false
+    },
+    {
+     "name": "岡田三郎",
+     "role": "会員",
+     "from": null,
+     "to": null,
+     "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2017.html",
+     "source_title": "徳田秋聲記念館「寸々語」2017年5月24日の記事",
+     "unverified": false,
+     "note": "第32回の記録に名がある",
+     "audit": "2026-12-26 人物追加：徳田秋声",
+     "in_list": false
+    },
+    {
+     "name": "榊山潤",
+     "role": "会員",
+     "from": null,
+     "to": null,
+     "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2017.html",
+     "source_title": "徳田秋聲記念館「寸々語」2017年6月30日の記事",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-26 人物追加：徳田秋声",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "あらくれ会（徳田秋声の会）",
+   "kind": "会",
+   "from": "1932",
+   "to": null,
+   "url": "https://www.kanazawa-museum.jp/shusei/exhibit/exhibition_past64.html",
+   "source_title": "徳田秋聲記念館 過去の企画展「秋聲交遊録―『あらくれ会』の人々」（2025年）／徳田秋聲記念館「寸々語」2025年8月23日の記事 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2025.html",
+   "note": "二日会が発展した会。初めの名は「秋声会」で、後に「あらくれ会」と改めた。機関誌『あらくれ』は1932年7月創刊。1895年に始まる俳句結社の秋声会とは別の会である。改称の時期と会の終わりは確かめられない",
+   "audit": "2026-12-26 人物追加：徳田秋声",
+   "members": [
+    {
+     "name": "徳田秋声",
+     "role": "中心",
+     "from": "1932",
+     "to": "1943-11-18",
+     "url": "https://www.kanazawa-museum.jp/shusei/exhibit/exhibition_past64.html",
+     "source_title": "徳田秋聲記念館 過去の企画展「秋聲交遊録―『あらくれ会』の人々」（2025年）",
+     "unverified": false,
+     "note": "終わりは没した日とした",
+     "audit": "2026-12-26 人物追加：徳田秋声",
+     "period_assumed": true
+    },
+    {
+     "name": "室生犀星",
+     "role": "発起人",
+     "from": "1932",
+     "to": null,
+     "url": "https://www.kanazawa-museum.jp/shusei/exhibit/exhibition_past47.html",
+     "source_title": "徳田秋聲記念館 過去の企画展「徳田さんと僕」（2019年）",
+     "unverified": false,
+     "note": "秋声会の発起人に名を連ねた",
+     "audit": "2026-12-26 人物追加：徳田秋声"
+    },
+    {
+     "name": "楢崎勤",
+     "role": "発起人",
+     "from": "1932",
+     "to": null,
+     "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2021.html",
+     "source_title": "徳田秋聲記念館「寸々語」2021年12月4日の記事",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-26 人物追加：徳田秋声",
+     "in_list": false
+    },
+    {
+     "name": "尾崎士郎",
+     "role": "発起人",
+     "from": "1932",
+     "to": null,
+     "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2025.html",
+     "source_title": "徳田秋聲記念館「寸々語」2025年5月30日の記事",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-26 人物追加：徳田秋声",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "二十七日会（中央公論社）",
+   "kind": "会",
+   "from": "1929",
+   "to": null,
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2017.html",
+   "source_title": "徳田秋聲記念館「寸々語」2017年3月2日の記事／同 2022年6月9日 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2022.html",
+   "note": "中央公論社の嶋中雄作を中心に、毎月27日に文学者が集まった会。「二七会」とも書く。始まりは白鳥の書簡で確かめられる最初の年である",
+   "audit": "2026-12-26 人物追加：徳田秋声",
+   "members": [
+    {
+     "name": "徳田秋声",
+     "role": "会員",
+     "from": "1929",
+     "to": "1943-11-18",
+     "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2022.html",
+     "source_title": "徳田秋聲記念館「寸々語」2022年6月9日の記事／同 2017年3月2日 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2017.html",
+     "unverified": false,
+     "note": "始まりは書簡で確かめられる最初の年、終わりは没した日とした",
+     "audit": "2026-12-26 人物追加：徳田秋声",
+     "period_assumed": true
+    },
+    {
+     "name": "正宗白鳥",
+     "role": "会員",
+     "from": "1929",
+     "to": null,
+     "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2017.html",
+     "source_title": "徳田秋聲記念館「寸々語」2017年3月2日の記事",
+     "unverified": false,
+     "note": "1929年に、会に出るため上京すると秋声へ書き送った",
+     "audit": "2026-12-26 人物追加：徳田秋声",
+     "period_assumed": true
+    },
+    {
+     "name": "嶋中雄作",
+     "role": "主宰",
+     "from": "1929",
+     "to": null,
+     "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2022.html",
+     "source_title": "徳田秋聲記念館「寸々語」2022年6月9日の記事",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-26 人物追加：徳田秋声",
+     "period_assumed": true,
+     "in_list": false
+    }
+   ]
   }
  ],
  "coverage": {
@@ -10588,6 +10873,7 @@
   "二葉亭四迷": "『国民之友』の執筆者。雨声会は招待を辞退し、入会していない",
   "三木露風": "9件。早稲田詩社の創立の同人で、未来社と牧神会を主宰した",
   "堀口大學": "コトバンクの各事典、長岡市立図書館、三田文学編集部、日本芸術院、日本ペンクラブ、神奈川近代文学館の年表、論文3本、青空文庫を調べた。『詩と詩論』、『明星』（第2次）、『冬柏』の同人とする記述は見つからない",
-  "種田山頭火": "7件。防府の文芸誌と俳句の会、『層雲』、熊本の三八九の会、松山の柿の会"
+  "種田山頭火": "7件。防府の文芸誌と俳句の会、『層雲』、熊本の三八九の会、松山の柿の会",
+  "徳田秋声": "11件。記念館の記事と館報、鏡花の年譜の補訂、事典を調べた。俳句結社の秋声会（1895年〜）の会員とする記述はない"
  }
 }

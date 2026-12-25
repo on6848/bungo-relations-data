@@ -347,6 +347,17 @@
      "unverified": false,
      "note": "第二部（文芸）の詩歌。終わりは没日",
      "audit": "2026-12-26 人物追加：堀口大學"
+    },
+    {
+     "name": "徳田秋声",
+     "role": "会員",
+     "from": "1937-06-24",
+     "to": "1943-11-18",
+     "url": "https://www.geijutuin.go.jp/member/late_list.html",
+     "source_title": "日本芸術院「物故会員一覧」（データ https://www.geijutuin.go.jp/search_member_late.json）",
+     "unverified": false,
+     "note": "第二部 小説・戯曲。創設時の会員",
+     "audit": "2026-12-26 人物追加：徳田秋声"
     }
    ],
    "audit": "2026-12-21 追加"
@@ -532,6 +543,18 @@
      "note": "退任の時期の記載はない",
      "audit": "2026-12-26 人物追加：堀口大學",
      "in_list": false
+    },
+    {
+     "name": "徳田秋声",
+     "role": "会員",
+     "from": "1935-11-26",
+     "to": "1943-11-18",
+     "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2022.html",
+     "source_title": "徳田秋聲記念館「寸々語」2022年11月26日の記事",
+     "unverified": false,
+     "note": "創設時の会員。終わりは没した日とした",
+     "audit": "2026-12-26 人物追加：徳田秋声",
+     "period_assumed": true
     }
    ],
    "audit": "2026-12-21 追加"
@@ -872,6 +895,18 @@
      "unverified": false,
      "note": "to の年は、同じ月に出発したアジア連帯文化使節団の年（1956年）による",
      "audit": "2026-12-25 人物追加：石川達三"
+    },
+    {
+     "name": "徳田秋声",
+     "role": "会員",
+     "from": "1926",
+     "to": "1942",
+     "url": "https://www.kanazawa-museum.jp/shusei/mukouyama/pdf/mukouyama_07.pdf",
+     "source_title": "徳田秋聲記念館 館報『夢香山』第7号（松本徹の発言）",
+     "unverified": true,
+     "note": "菊池寛と協会を設立したという発言のみに基づく。期間は協会の存続に合わせた",
+     "audit": "2026-12-26 人物追加：徳田秋声",
+     "period_assumed": true
     }
    ],
    "audit": "2026-12-21 追加"
@@ -1113,6 +1148,18 @@
      "note": "就任と退任の日は未確認で、会の存続期間を置いた。俳句部会の理事に水原秋桜子、幹事長に富安風生がいた",
      "audit": "2026-12-26 人物追加：高浜虚子",
      "period_assumed": true
+    },
+    {
+     "name": "徳田秋声",
+     "role": "会員",
+     "from": "1942-06-18",
+     "to": "1943-11-18",
+     "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/index.html",
+     "source_title": "徳田秋聲記念館「寸々語」2026年12月9日の記事／同 2025年8月15日 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2025.html／同 2023年12月28日 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2023.html",
+     "unverified": true,
+     "note": "発会式に出席した。小説部会長への就任を勧められて断り切れなかったと、長男が戦後の座談会で語る。就任の日と正式な役職名は確かめられない。終わりは没した日とした",
+     "audit": "2026-12-26 人物追加：徳田秋声",
+     "period_assumed": true
     }
    ],
    "audit": "2026-12-21 追加"
@@ -1258,6 +1305,17 @@
      "unverified": false,
      "note": "3月29日の会合は欠席し、参加の意思を示した。第1回文芸懇話会賞（1935年、「紋章」）を受賞。終わりは会の解散",
      "audit": "2026-12-25 人物追加：横光利一"
+    },
+    {
+     "name": "徳田秋声",
+     "role": "会員",
+     "from": "1934-03-29",
+     "to": "1937-07-16",
+     "url": "https://aslp.law.keio.ac.jp/pdf/AN00224504-20250928-0001.pdf",
+     "source_title": "玉井清「「文藝懇話会」をめぐる文人佐藤春夫と新官僚松本学（一）」『法学研究』98巻9号（慶應義塾大学法学研究会、2025年）／徳田秋聲記念館「寸々語」2018年9月20日の記事 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2018.html",
+     "unverified": false,
+     "note": "山本有三と菊池寛の勧めで加わる。終わりは会の解散",
+     "audit": "2026-12-26 人物追加：徳田秋声"
     }
    ],
    "audit": "2026-12-21 追加"
@@ -2267,6 +2325,50 @@
      "unverified": false,
      "note": "該当箇所は二つに分かれて読め、年（1964年）は同じ年の刊行『異国の旅』（1964年12月）と次の行の昭和40年による。吉行淳之介（1980〜1993）と在任が重なる",
      "audit": "2026-12-25 人物追加：井上靖"
+    },
+    {
+     "name": "徳田秋声",
+     "role": "選考委員",
+     "from": "1941",
+     "to": "1942",
+     "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2021.html",
+     "source_title": "徳田秋聲記念館「寸々語」2021年11月5日の記事／同 2020年9月9日 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2020.html",
+     "unverified": false,
+     "note": "第1回と第2回の委員",
+     "audit": "2026-12-26 人物追加：徳田秋声"
+    },
+    {
+     "name": "島崎藤村",
+     "role": "選考委員",
+     "from": "1941",
+     "to": "1942",
+     "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2021.html",
+     "source_title": "徳田秋聲記念館「寸々語」2021年11月5日の記事／同 2020年9月9日 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2020.html",
+     "unverified": false,
+     "note": "第1回の委員。第2回の賞金の扱いにも関わる",
+     "audit": "2026-12-26 人物追加：徳田秋声"
+    },
+    {
+     "name": "菊池寛",
+     "role": "選考委員",
+     "from": "1941",
+     "to": "1942",
+     "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2021.html",
+     "source_title": "徳田秋聲記念館「寸々語」2021年11月5日の記事／同 2020年9月9日 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2020.html",
+     "unverified": false,
+     "note": "第1回の委員。第2回の賞金の扱いにも関わる",
+     "audit": "2026-12-26 人物追加：徳田秋声"
+    },
+    {
+     "name": "武者小路実篤",
+     "role": "選考委員",
+     "from": "1941",
+     "to": "1942",
+     "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2021.html",
+     "source_title": "徳田秋聲記念館「寸々語」2021年11月5日の記事／同 2020年9月9日 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2020.html",
+     "unverified": false,
+     "note": "第1回の委員。第2回の賞金の扱いにも関わる",
+     "audit": "2026-12-26 人物追加：徳田秋声"
     }
    ],
    "from": "1941",
@@ -3510,6 +3612,7 @@
   "二葉亭四迷": "該当する記述がない",
   "三木露風": "2件。聖墳墓騎士の称号と紫綬褒章。芸術院、日本文学報国会、著作家組合への所属は、調べた出典に記載がない",
   "堀口大學": "コトバンクの各事典、長岡市立図書館、三田文学編集部、日本芸術院、日本ペンクラブ、神奈川近代文学館の年表、論文3本、青空文庫を調べた。日本文学報国会の役員に名は見つからない",
-  "種田山頭火": "0件。コトバンクの各事典、山頭火ふるさと館の年譜、防府市の冊子、福田周の論文に、文学者の団体や選考委員会の記述はない"
+  "種田山頭火": "0件。コトバンクの各事典、山頭火ふるさと館の年譜、防府市の冊子、福田周の論文に、文学者の団体や選考委員会の記述はない",
+  "徳田秋声": "6件"
  }
 }

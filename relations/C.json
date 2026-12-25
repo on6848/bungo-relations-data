@@ -2791,9 +2791,7 @@
     "川端康成",
     "島崎藤村"
    ],
-   "others": [
-    "徳田秋声"
-   ],
+   "others": [],
    "from": "1943-08",
    "to": "1943-08",
    "kind": "葬儀",
@@ -4501,11 +4499,10 @@
     "志賀直哉",
     "谷崎潤一郎",
     "正宗白鳥",
-    "佐藤春夫"
-   ],
-   "others": [
+    "佐藤春夫",
     "徳田秋声"
    ],
+   "others": [],
    "from": "1933-10",
    "to": "1933-10",
    "kind": "誌上",
@@ -6584,14 +6581,14 @@
     "川端康成",
     "佐藤春夫",
     "菊池寛",
-    "横光利一"
+    "横光利一",
+    "徳田秋声"
    ],
    "others": [
     "深田久弥",
     "広津和郎",
     "直木三十五",
     "杉山平助",
-    "徳田秋声",
     "宇野浩二"
    ],
    "from": "1933-11",
@@ -8607,10 +8604,10 @@
   {
    "people": [
     "島崎藤村",
-    "吉川英治"
+    "吉川英治",
+    "徳田秋声"
    ],
    "others": [
-    "徳田秋声",
     "近松秋江",
     "山本有三",
     "広津和郎",
@@ -9640,7 +9637,8 @@
     "国木田独歩",
     "島崎藤村",
     "田山花袋",
-    "泉鏡花"
+    "泉鏡花",
+    "徳田秋声"
    ],
    "others": [
     "巌谷小波",
@@ -9649,7 +9647,6 @@
     "川上眉山",
     "後藤宙外",
     "塚原渋柿園",
-    "徳田秋声",
     "広津柳浪",
     "柳川春葉",
     "西園寺公望",
@@ -11240,10 +11237,10 @@
   {
    "people": [
     "坂口安吾",
-    "石川達三"
+    "石川達三",
+    "徳田秋声"
    ],
    "others": [
-    "徳田秋声",
     "広津和郎",
     "宇野浩二",
     "尾崎一雄",
@@ -11618,12 +11615,12 @@
   {
    "people": [
     "泉鏡花",
-    "尾崎紅葉"
+    "尾崎紅葉",
+    "徳田秋声"
    ],
    "others": [
     "巌谷小波",
-    "小栗風葉",
-    "徳田秋声"
+    "小栗風葉"
    ],
    "from": "1900-09",
    "to": "1900-09",
@@ -11677,12 +11674,12 @@
    "people": [
     "泉鏡花",
     "尾崎紅葉",
-    "田山花袋"
+    "田山花袋",
+    "徳田秋声"
    ],
    "others": [
     "石橋思案",
     "巌谷小波",
-    "徳田秋声",
     "柳川春葉",
     "小栗風葉"
    ],
@@ -11722,13 +11719,13 @@
   {
    "people": [
     "泉鏡花",
-    "森鷗外"
+    "森鷗外",
+    "徳田秋声"
    ],
    "others": [
     "小杉天外",
     "後藤宙外",
     "巌谷小波",
-    "徳田秋声",
     "西園寺公望",
     "竹越与三郎"
    ],
@@ -11775,10 +11772,10 @@
   {
    "people": [
     "泉鏡花",
-    "谷崎潤一郎"
+    "谷崎潤一郎",
+    "徳田秋声"
    ],
    "others": [
-    "徳田秋声",
     "横山大観",
     "鏑木清方",
     "長谷川時雨",
@@ -12466,11 +12463,11 @@
     "室生犀星",
     "佐藤春夫",
     "泉鏡花",
-    "里見弴"
+    "里見弴",
+    "徳田秋声"
    ],
    "others": [
     "小島政二郎",
-    "徳田秋声",
     "近松秋江",
     "上司小剣",
     "久保田万太郎",
@@ -17084,7 +17081,8 @@
   {
    "people": [
     "菊池寛",
-    "高浜虚子"
+    "高浜虚子",
+    "徳田秋声"
    ],
    "others": [],
    "from": "1941-12-24",
@@ -17096,7 +17094,7 @@
    "url": "https://dl.ndl.go.jp/pid/1072004",
    "source_title": "日本文学報国会 編『文芸年鑑 2603年版』（桃蹊書房、1943年）コマ45（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合）",
    "unverified": false,
-   "note": "",
+   "note": "秋声は大会で発言した（徳田秋聲記念館「寸々語」2020年7月26日、円地文子の文による）",
    "audit": "2026-12-26 人物追加：高浜虚子"
   },
   {
@@ -18937,14 +18935,14 @@
   {
    "people": [
     "小川未明",
-    "正宗白鳥"
+    "正宗白鳥",
+    "徳田秋声"
    ],
    "others": [
     "相馬御風",
     "片上伸",
     "岩野泡鳴",
-    "中村星湖",
-    "徳田秋声"
+    "中村星湖"
    ],
    "from": "1914",
    "to": "1914",
@@ -19911,11 +19909,10 @@
   {
    "people": [
     "有島武郎",
-    "里見弴"
-   ],
-   "others": [
+    "里見弴",
     "徳田秋声"
    ],
+   "others": [],
    "from": "1921-06-02",
    "to": "1921-06-02",
    "kind": "会合",
@@ -20636,7 +20633,8 @@
     "二葉亭四迷",
     "坪内逍遥",
     "田山花袋",
-    "正宗白鳥"
+    "正宗白鳥",
+    "徳田秋声"
    ],
    "others": [
     "島村抱月",
@@ -20659,7 +20657,7 @@
    "url": "https://hosei.ecats-library.jp/da/repository/00022366/shakai_66_2_p1t.pdf",
    "source_title": "宮永孝「サンクト・ペテルブルグの二葉亭四迷」『社会志林』66巻2号（法政大学、2019年）",
    "unverified": false,
-   "note": "案内は60人に送られた。論文は参加者の一部の名を挙げる",
+   "note": "案内は60人に送られた。論文は参加者の一部の名を挙げる秋声の出席は吉田昌志「泉鏡花「年譜」補訂（九）」による",
    "audit": "2026-12-26 人物追加：二葉亭四迷"
   },
   {
@@ -21457,6 +21455,902 @@
    "note": "教室の外で会った記述はない。日付は在学の期間とした",
    "audit": "2026-12-26 人物追加：種田山頭火",
    "period_assumed": true
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "尾崎紅葉"
+   ],
+   "others": [
+    "金尾種次郎"
+   ],
+   "from": "1902-01",
+   "to": "1902-01",
+   "kind": "会合",
+   "in_person": true,
+   "place": "大阪 千日前",
+   "detail": "大阪に滞在中の紅葉に呼ばれ、書店主の金尾種次郎と3人で会食する",
+   "url": "https://swu.repo.nii.ac.jp/records/6703",
+   "source_title": "吉田昌志「尾崎紅葉の死（一）」（昭和女子大学『学苑』939号、2019年1月。徳田秋声『思ひ出るまゝ』の要約）",
+   "unverified": false,
+   "note": "紅葉の京阪旅行は1901年12月29日から1902年1月9日まで。会食の日は確かめられない",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "尾崎紅葉"
+   ],
+   "others": [],
+   "from": "1903-03-03",
+   "to": "1903-03-03",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 本郷（東京帝国大学の病院）",
+   "detail": "紅葉が大学病院に入院する日、先に病院へ着いて迎える",
+   "url": "https://swu.repo.nii.ac.jp/records/6703",
+   "source_title": "吉田昌志「尾崎紅葉の死（一）」（昭和女子大学『学苑』939号、2019年1月）",
+   "unverified": false,
+   "note": "入院は3月14日まで",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "尾崎紅葉",
+    "泉鏡花"
+   ],
+   "others": [
+    "小栗風葉",
+    "柳川春葉",
+    "中山白峰"
+   ],
+   "from": "1903-04-26",
+   "to": "1903-05",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "千葉 銚子",
+   "detail": "銚子で療養する紅葉を、鏡花、風葉、春葉、中山白峰とともに見舞う",
+   "url": "https://swu.repo.nii.ac.jp/records/6865",
+   "source_title": "吉田昌志「尾崎紅葉の死（二）」（昭和女子大学『学苑』）",
+   "unverified": false,
+   "note": "帰京は5月1日または2日",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "尾崎紅葉",
+    "泉鏡花"
+   ],
+   "others": [
+    "小栗風葉",
+    "半井桃水",
+    "星野麦人"
+   ],
+   "from": "1903-08-26",
+   "to": "1903-08-26",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 牛込横寺町（紅葉宅）",
+   "detail": "病中の紅葉を、鏡花、風葉、半井桃水らと見舞う",
+   "url": "https://swu.repo.nii.ac.jp/records/5865",
+   "source_title": "吉田昌志「泉鏡花「年譜」補訂（十五）」（昭和女子大学『学苑』）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "尾崎紅葉"
+   ],
+   "others": [
+    "斎藤松洲",
+    "村上麻知",
+    "泉斜汀",
+    "小栗風葉"
+   ],
+   "from": "1903-10-22",
+   "to": "1903-10-23",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 牛込横寺町（紅葉宅）",
+   "detail": "紅葉の夜伽をし、病室を描いた図に署名と句を添える",
+   "url": "https://swu.repo.nii.ac.jp/records/5865",
+   "source_title": "吉田昌志「泉鏡花「年譜」補訂（十五）」（昭和女子大学『学苑』）",
+   "unverified": false,
+   "note": "署名の日は10月23日とする推定。鏡花も22日に夜伽をした",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "泉鏡花",
+    "島崎藤村",
+    "田山花袋",
+    "森鷗外"
+   ],
+   "others": [
+    "巌谷小波",
+    "内田魯庵",
+    "大町桂月",
+    "小栗風葉",
+    "川上眉山",
+    "小杉天外",
+    "後藤宙外",
+    "塚原渋柿園",
+    "広津柳浪",
+    "柳川春葉",
+    "西園寺公望",
+    "竹越与三郎",
+    "横井時雄"
+   ],
+   "from": "1908-05-27",
+   "to": "1908-05-27",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 築地（瓢屋）",
+   "detail": "第3回の雨声会に同席する",
+   "url": "https://www.ritsumei.ac.jp/archives/column/article.html/?id=311",
+   "source_title": "立命館 史資料センター「西園寺公望の『雨聲會』について」（2025年5月14日）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "泉鏡花",
+    "島崎藤村",
+    "田山花袋",
+    "森鷗外"
+   ],
+   "others": [
+    "巌谷小波",
+    "内田魯庵",
+    "小杉天外",
+    "後藤宙外",
+    "塚原渋柿園",
+    "広津柳浪",
+    "柳川春葉",
+    "西園寺公望",
+    "竹越与三郎"
+   ],
+   "from": "1909-06-16",
+   "to": "1909-06-16",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 日本橋（常磐屋）",
+   "detail": "第4回の雨声会に同席する",
+   "url": "https://www.ritsumei.ac.jp/archives/column/article.html/?id=311",
+   "source_title": "立命館 史資料センター「西園寺公望の『雨聲會』について」（2025年5月14日）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "泉鏡花",
+    "島崎藤村",
+    "田山花袋",
+    "森鷗外"
+   ],
+   "others": [
+    "巌谷小波",
+    "内田魯庵",
+    "大町桂月",
+    "小杉天外",
+    "後藤宙外",
+    "塚原渋柿園",
+    "広津柳浪",
+    "柳川春葉",
+    "西園寺公望",
+    "竹越与三郎",
+    "斎藤実"
+   ],
+   "from": "1910-11-25",
+   "to": "1910-11-25",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 日本橋（常磐屋）",
+   "detail": "第5回の雨声会に同席する",
+   "url": "https://www.ritsumei.ac.jp/archives/column/article.html/?id=311",
+   "source_title": "立命館 史資料センター「西園寺公望の『雨聲會』について」（2025年5月14日）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1908",
+   "to": "1908",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京（秋声宅）",
+   "detail": "『国民新聞』の文芸欄を設けた虚子が秋声の家を訪れ、小説「新世帯」の執筆を依頼する",
+   "url": "https://www.kanazawa-museum.jp/shusei/exhibit/exhibition_past61.html",
+   "source_title": "徳田秋聲記念館 過去の企画展「虚子と秋聲」（2024年）／徳田秋聲記念館「寸々語」2024年9月22日の記事 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2024.html",
+   "unverified": false,
+   "note": "連載の開始は10月。訪問の月日は確かめられない",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "高浜虚子",
+    "夏目漱石"
+   ],
+   "others": [],
+   "from": "1908",
+   "to": "1908",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京",
+   "detail": "虚子と能を見に出かけ、漱石と一緒になって3人で「大原御幸」を見る",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2024.html",
+   "source_title": "徳田秋聲記念館「寸々語」2024年10月9日の記事",
+   "unverified": false,
+   "note": "月日と会場は確かめられない",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "泉鏡花"
+   ],
+   "others": [
+    "柳川春葉",
+    "巌谷小波",
+    "江見水蔭"
+   ],
+   "from": "1912-10-30",
+   "to": "1912-10-30",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 芝公園（紅葉館）",
+   "detail": "紅葉の十年祭で、鏡花、春葉とともに幹事を務める",
+   "url": "https://swu.repo.nii.ac.jp/records/7020",
+   "source_title": "吉田昌志「泉鏡花「年譜」補訂（二十）」（昭和女子大学『学苑』）",
+   "unverified": false,
+   "note": "幹事は4人で、小栗風葉は欠席した",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "正宗白鳥",
+    "小川未明",
+    "鈴木三重吉"
+   ],
+   "others": [
+    "中村武羅夫",
+    "本間久雄",
+    "生方敏郎",
+    "滝田樗陰",
+    "岩野泡鳴",
+    "上司小剣",
+    "森田草平",
+    "水守亀之助"
+   ],
+   "from": "1913",
+   "to": "1913",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 神楽坂（東陽軒）",
+   "detail": "秋声の『爛』の出版記念会に、白鳥、未明、三重吉らが出席する",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2021.html",
+   "source_title": "徳田秋聲記念館「寸々語」2021年12月4日の記事",
+   "unverified": false,
+   "note": "『爛』の刊行の翌日。月日は確かめられない",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "小川未明"
+   ],
+   "others": [],
+   "from": "1914",
+   "to": "1914",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京（未明宅）",
+   "detail": "未明を訪ね、所蔵する壺を見せてもらう",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2025.html",
+   "source_title": "徳田秋聲記念館「寸々語」2025年10月29日の記事（秋声「文士の生活」の紹介）",
+   "unverified": false,
+   "note": "月日は確かめられない",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "夏目漱石"
+   ],
+   "others": [],
+   "from": "1915-09-19",
+   "to": "1915-09-19",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "『東京朝日新聞』に「奔流」を連載中の秋声が、漱石に絵葉書を送り、『あらくれ』を贈ると伝える",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2020.html",
+   "source_title": "徳田秋聲記念館「寸々語」2020年6月7日の記事",
+   "unverified": false,
+   "note": "「奔流」の連載は漱石の推薦による",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "夏目漱石"
+   ],
+   "others": [],
+   "from": "1915-10-11",
+   "to": "1915-10-11",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "『大阪朝日新聞』",
+   "detail": "漱石が談話「文壇のこのごろ」で秋声の作品を評する",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2013.html",
+   "source_title": "徳田秋聲記念館「寸々語」2013年4月1日の記事",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "鈴木三重吉"
+   ],
+   "others": [],
+   "from": "1918-04-14",
+   "to": "1918-04-14",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "三重吉が『赤い鳥』への童話の執筆を葉書で頼む",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2023.html",
+   "source_title": "徳田秋聲記念館「寸々語」2023年12月2日の記事",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "菊池寛"
+   ],
+   "others": [],
+   "from": "1918-07-24",
+   "to": "1918-07-24",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "千葉 勝山",
+   "detail": "菊池が、房州に滞在中の秋声を子どもたちと訪ね、『時事新報』の小説を依頼する",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2024.html",
+   "source_title": "徳田秋聲記念館「寸々語」2024年11月4日の記事",
+   "unverified": false,
+   "note": "依頼に応じて「路傍の花」を連載した",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "島崎藤村"
+   ],
+   "others": [],
+   "from": "1920-03-20",
+   "to": "1920-03-20",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "藤村が、秋声と花袋を酒席に招きたいと書き送る",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/index.html",
+   "source_title": "徳田秋聲記念館「寸々語」2026年4月9日の記事",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "田山花袋"
+   ],
+   "others": [
+    "近松秋江",
+    "佐藤紅緑"
+   ],
+   "from": "1920-05",
+   "to": "1920-05",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "大阪 江戸堀",
+   "detail": "花袋と大阪へ行き、近松秋江と3人で同じ宿に泊まる",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2023.html",
+   "source_title": "徳田秋聲記念館「寸々語」2023年4月21日の記事／田山花袋「大阪で」（青空文庫） https://www.aozora.gr.jp/cards/000214/card48831.html",
+   "unverified": false,
+   "note": "『大阪時事新報』の懸賞小説の講演会のため",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "島崎藤村",
+    "田山花袋",
+    "泉鏡花"
+   ],
+   "others": [],
+   "from": "1920",
+   "to": "1920",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "夏の酒席で藤村、花袋、鏡花と同席する",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2022.html",
+   "source_title": "徳田秋聲記念館「寸々語」2022年1月27日の記事（秋声の談話「風格を崩さぬ作家」の紹介）",
+   "unverified": false,
+   "note": "年は記念館の記述による。会の名、月日、場所は確かめられない",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "田山花袋",
+    "久米正雄"
+   ],
+   "others": [],
+   "from": "1920-11-23",
+   "to": "1920-11-23",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 有楽座",
+   "detail": "花袋と秋声の誕生50年を祝う会が開かれ、久米が司会を務める",
+   "url": "https://www.kanazawa-museum.jp/shusei/exhibit/exhibition_past53.html",
+   "source_title": "徳田秋聲記念館 過去の企画展「祝賀会のこと」（2021年）／徳田秋聲記念館「寸々語」2022年11月3日の記事 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2022.html／吉田昌志「泉鏡花「年譜」補訂（十七）」（昭和女子大学『学苑』） https://swu.repo.nii.ac.jp/records/6142",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "島崎藤村"
+   ],
+   "others": [],
+   "from": "1921",
+   "to": "1921",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "藤村の誕生50年を祝う会に出席する",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2019.html",
+   "source_title": "徳田秋聲記念館「寸々語」2019年7月5日の記事",
+   "unverified": false,
+   "note": "月日は確かめられない",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "川端康成"
+   ],
+   "others": [
+    "水守亀之助"
+   ],
+   "from": "1921-05",
+   "to": "1921-05",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京",
+   "detail": "水守亀之助『愛着』の出版記念会に、ともに出席する",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2021.html",
+   "source_title": "徳田秋聲記念館「寸々語」2021年9月16日の記事",
+   "unverified": false,
+   "note": "『文章倶楽部』7月号の口絵に集合写真がある",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "久米正雄",
+    "菊池寛"
+   ],
+   "others": [
+    "加能作次郎",
+    "島田清次郎",
+    "近松秋江"
+   ],
+   "from": "1921-05",
+   "to": "1921-05",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 森ヶ崎（大金）",
+   "detail": "料理旅館の大金に集まり、花札で遊ぶ",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2023.html",
+   "source_title": "徳田秋聲記念館「寸々語」2023年4月29日の記事（近松秋江の長田幹彦宛書簡の紹介）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "芥川龍之介"
+   ],
+   "others": [
+    "与謝野晶子"
+   ],
+   "from": "1924-03",
+   "to": "1924-03",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "『女性改造』の座談会「家庭に於ける文芸書の選択に就いて」に出席する",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2018.html",
+   "source_title": "徳田秋聲記念館「寸々語」2018年4月13日の記事",
+   "unverified": false,
+   "note": "日付は掲載号で、開催日は確かめられない",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "田山花袋",
+    "芥川龍之介"
+   ],
+   "others": [],
+   "from": "1925-01",
+   "to": "1925-01",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "『新潮』の合評会に出席し、花袋と創作の態度を論じ合う",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2020.html",
+   "source_title": "徳田秋聲記念館「寸々語」2020年7月26日の記事",
+   "unverified": false,
+   "note": "日付は掲載号で、開催日は確かめられない",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "芥川龍之介"
+   ],
+   "others": [],
+   "from": "1925",
+   "to": "1925",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 田端（芥川宅）",
+   "detail": "長男とともに田端の芥川を訪ねる",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2020.html",
+   "source_title": "徳田秋聲記念館「寸々語」2020年10月10日の記事",
+   "unverified": false,
+   "note": "月日は確かめられない",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1928",
+   "to": "1928",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "長野 軽井沢",
+   "detail": "夏に軽井沢の犀星を訪ねる",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2019.html",
+   "source_title": "徳田秋聲記念館「寸々語」2019年7月13日の記事",
+   "unverified": false,
+   "note": "8月11日付の犀星の書簡より前。月日は確かめられない",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1928-08-11",
+   "to": "1928-08-11",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "犀星が、軽井沢から歯朶を送り、育て方を手紙で伝える",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2020.html",
+   "source_title": "徳田秋聲記念館「寸々語」2020年2月13日の記事",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "正宗白鳥"
+   ],
+   "others": [],
+   "from": "1929-07-21",
+   "to": "1929-07-21",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "外遊中の白鳥が、ロンドンでの暮らしを書き送る",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2022.html",
+   "source_title": "徳田秋聲記念館「寸々語」2022年7月14日の記事",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "谷崎潤一郎",
+    "佐藤春夫"
+   ],
+   "others": [],
+   "from": "1930-08",
+   "to": "1930-08",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "谷崎と佐藤が連名の挨拶状を秋声に送る",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2018.html",
+   "source_title": "徳田秋聲記念館「寸々語」2018年10月20日の記事",
+   "unverified": false,
+   "note": "月は C.json の同じ挨拶状の項による。記念館は年のみ書く",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "久米正雄"
+   ],
+   "others": [],
+   "from": "1931-11-03",
+   "to": "1931-11-03",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "秋声の還暦を祝う会に久米が出席する",
+   "url": "https://www.kanazawa-museum.jp/shusei/exhibit/exhibition_past53.html",
+   "source_title": "徳田秋聲記念館 過去の企画展「祝賀会のこと」（2021年）／徳田秋聲記念館「寸々語」2017年12月19日の記事 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2017.html",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "島崎藤村"
+   ],
+   "others": [],
+   "from": "1932-06-09",
+   "to": "1932-06-09",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "藤村が、京都の旅行と『あらくれ』への寄稿について葉書を送る",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2025.html",
+   "source_title": "徳田秋聲記念館「寸々語」2025年8月23日の記事",
+   "unverified": false,
+   "note": "創刊号に藤村の「京都日記」が載った",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "井伏鱒二"
+   ],
+   "others": [],
+   "from": "1934-12",
+   "to": "1935-01",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "『あらくれ』『新潮』",
+   "detail": "井伏が『あらくれ』の秋声の特集号に「わたくしごと小感」を寄せ、秋声が『新潮』1935年1月号で応じる",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2018.html",
+   "source_title": "徳田秋聲記念館「寸々語」2018年4月14日の記事",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1934-12",
+   "to": "1934-12",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "『あらくれ』",
+   "detail": "犀星が『あらくれ』の秋声の特集号に「徳田さんと僕」を寄せる",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2018.html",
+   "source_title": "徳田秋聲記念館「寸々語」2018年4月17日の記事",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1935-05",
+   "to": "1935-05",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "『作品』",
+   "detail": "安吾が「枯淡の風格を排す」で、秋声の「旅日記」の文章を批判する",
+   "url": "https://www.aozora.gr.jp/cards/001095/card45738.html",
+   "source_title": "坂口安吾「枯淡の風格を排す」（『作品』第6巻第5号。青空文庫）",
+   "unverified": false,
+   "note": "安吾からの一方の批判",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "島崎藤村"
+   ],
+   "others": [
+    "上司小剣"
+   ],
+   "from": "1935-11",
+   "to": "1935-11",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 芝公園（三縁亭）",
+   "detail": "『夜明け前』の完成を祝う会の幹事を務める",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2020.html",
+   "source_title": "徳田秋聲記念館「寸々語」2020年10月22日の記事／同 2012年10月14日 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2012.html／島崎藤村『桃の雫』（青空文庫） https://www.aozora.gr.jp/cards/000158/card4854.html",
+   "unverified": false,
+   "note": "日は確かめられない",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "久米正雄"
+   ],
+   "others": [],
+   "from": "1936",
+   "to": "1936",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "久米が、文芸懇話会賞を受けるよう手紙で勧める",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2022.html",
+   "source_title": "徳田秋聲記念館「寸々語」2022年11月21日の記事",
+   "unverified": false,
+   "note": "月日は確かめられない",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "吉川英治"
+   ],
+   "others": [
+    "上司小剣"
+   ],
+   "from": "1936",
+   "to": "1936",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京湾",
+   "detail": "東京湾に入港した巡洋艦三隈を、吉川、上司小剣と見学する",
+   "url": "https://www.aozora.gr.jp/cards/001562/card55316.html",
+   "source_title": "吉川英治「折々の記」（青空文庫）",
+   "unverified": true,
+   "note": "年は「昨年の八月に竣工」という記述からの推定",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "幸田露伴"
+   ],
+   "others": [],
+   "from": "1937-06-28",
+   "to": "1937-06-28",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京会館",
+   "detail": "露伴の文化勲章の受章を祝う会に出席する",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2022.html",
+   "source_title": "徳田秋聲記念館「寸々語」2022年4月28日の記事",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "室生犀星"
+   ],
+   "others": [
+    "細野燕台",
+    "小杉天外"
+   ],
+   "from": "1938",
+   "to": "1938",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "神奈川 鎌倉",
+   "detail": "犀星と鎌倉へ行き、細野燕台と小杉天外を訪ねる",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2019.html",
+   "source_title": "徳田秋聲記念館「寸々語」2019年9月13日の記事／同 2018年9月19日 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2018.html",
+   "unverified": false,
+   "note": "月日は確かめられない",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "武者小路実篤"
+   ],
+   "others": [
+    "中野重治"
+   ],
+   "from": "1942-06-18",
+   "to": "1942-06-18",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 日比谷公会堂",
+   "detail": "日本文学報国会の発会式に同席する",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2025.html",
+   "source_title": "徳田秋聲記念館「寸々語」2025年8月15日の記事（中野重治の回想の紹介）",
+   "unverified": false,
+   "note": "場所は C.json の同じ日の項による",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1943-06",
+   "to": "1943-06",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 本郷森川町（秋声宅）",
+   "detail": "川端が病床の秋声を見舞い、大磯へ移ることを勧める",
+   "url": "https://www.kanazawa-museum.jp/shusei/sunsungo/log_2017.html",
+   "source_title": "徳田秋聲記念館「寸々語」2017年3月31日の記事（秋声の随筆「病床より」の紹介）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "people": [
+    "徳田秋声",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1943-08-22",
+   "to": "1943-08-22",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 本郷森川町（秋声宅）",
+   "detail": "川端が秋声の家を訪れているときに、藤村の死の知らせが届く",
+   "url": "https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+   "source_title": "李聖傑「川端康成の「魔界」に関する研究―その生成を中心に―」（早稲田大学 博士学位論文、2013年）資料四「川端康成の年譜」／徳田秋聲記念館「寸々語」2023年8月15日の記事 https://www.kanazawa-museum.jp/shusei/sunsungo/log_2023.html",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：徳田秋声"
   }
  ],
  "coverage": {
@@ -21529,6 +22423,7 @@
   "二葉亭四迷": "逍遥・漱石・鷗外・蘇峰・美妙・花袋・白鳥・抱月との交流",
   "三木露風": "12件。自伝『我が歩める道』の年譜、日本大学と奈良教育大学の論文、青空文庫を調べた",
   "堀口大學": "コトバンクの各事典、長岡市立図書館、三田文学編集部、日本芸術院、日本ペンクラブ、神奈川近代文学館の年表、論文3本、青空文庫を調べた。吉井勇、三好達治、堀辰雄、川端康成、横光利一との面会や書簡の日付は見つからない",
-  "種田山頭火": "1件。坪内逍遥の講義を受けた。"
+  "種田山頭火": "1件。坪内逍遥の講義を受けた。",
+  "徳田秋声": "44件。尾崎紅葉、泉鏡花、島崎藤村、田山花袋との交流が多い"
  }
 }
