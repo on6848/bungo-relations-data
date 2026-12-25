@@ -441,11 +441,10 @@
    "people": [
     "森鷗外",
     "夏目漱石",
-    "正岡子規"
-   ],
-   "others": [
+    "正岡子規",
     "高浜虚子"
    ],
+   "others": [],
    "from": "1896-01-03",
    "to": "1896-01-03",
    "kind": "会合",
@@ -7621,11 +7620,10 @@
   {
    "people": [
     "芥川龍之介",
-    "久米正雄"
-   ],
-   "others": [
+    "久米正雄",
     "高浜虚子"
    ],
+   "others": [],
    "from": "1918-07-08",
    "to": "1918-07-08",
    "kind": "会合",
@@ -13827,11 +13825,10 @@
   {
    "people": [
     "夏目漱石",
-    "鈴木三重吉"
-   ],
-   "others": [
+    "鈴木三重吉",
     "高浜虚子"
    ],
+   "others": [],
    "from": "1906-04-11",
    "to": "1906-05",
    "kind": "誌上",
@@ -13849,9 +13846,7 @@
     "夏目漱石",
     "鈴木三重吉"
    ],
-   "others": [
-    "高浜虚子"
-   ],
+   "others": [],
    "from": "1906-09",
    "to": "1906-09",
    "kind": "訪問",
@@ -13911,10 +13906,10 @@
   {
    "people": [
     "夏目漱石",
-    "鈴木三重吉"
+    "鈴木三重吉",
+    "高浜虚子"
    ],
    "others": [
-    "高浜虚子",
     "中川芳太郎",
     "坂本四方太",
     "野間真綱",
@@ -16351,6 +16346,764 @@
    "unverified": false,
    "note": "",
    "audit": "2026-12-26 人物追加：与謝野鉄幹"
+  },
+  {
+   "people": [
+    "横光利一",
+    "高浜虚子"
+   ],
+   "others": [
+    "上ノ畑純一"
+   ],
+   "from": "1936-02",
+   "to": "1936-03",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "郵船箱根丸",
+   "detail": "ヨーロッパへ向かう船で虚子と同じ食卓につく。3月3日の洋上の句会で、横光の句が虚子の選に入る",
+   "url": "https://www.aozora.gr.jp/cards/000168/card56934.html",
+   "source_title": "横光利一「欧洲紀行」（青空文庫）",
+   "unverified": false,
+   "note": "下船の日は未確認。終わりは句会の月とした",
+   "audit": "2026-12-25 人物追加：横光利一"
+  },
+  {
+   "people": [
+    "与謝野鉄幹",
+    "高浜虚子"
+   ],
+   "others": [
+    "与謝野晶子",
+    "小村欣一"
+   ],
+   "from": "1928-05-29",
+   "to": "1928-05-29",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "哈爾浜→日本",
+   "detail": "満洲を旅行中の鉄幹と晶子が、同席者と4人で虚子に絵葉書を書く",
+   "url": "https://www.aozora.gr.jp/cards/000320/card43481.html",
+   "source_title": "与謝野晶子「満蒙遊記」（青空文庫）",
+   "unverified": false,
+   "note": "小村欣一にも同じ席で絵葉書を書いた",
+   "audit": "2026-12-26 人物追加：与謝野鉄幹"
+  },
+  {
+   "people": [
+    "泉鏡花",
+    "高浜虚子"
+   ],
+   "others": [
+    "長田幹彦"
+   ],
+   "from": "1917-01-17",
+   "to": "1917-01-17",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 帝国ホテル",
+   "detail": "鏡花の小説の翻訳を望むシェルコフ夫人の午餐会に同席した。鏡花は翻訳を断った",
+   "url": "https://swu.repo.nii.ac.jp/records/7020",
+   "source_title": "吉田昌志「泉鏡花「年譜」補訂（二十）」（昭和女子大学『学苑』2020年10月）（吉田遼人の調査報告による）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：泉鏡花"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1891",
+   "to": "1891",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "松山→東京",
+   "detail": "河東碧梧桐の紹介で子規に手紙を送り、文通を始める",
+   "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/57/view/7509",
+   "source_title": "愛媛県生涯学習センター『愛媛県史 人物』「高浜虚子」／高浜虚子「子規居士と余」（青空文庫） https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "高浜虚子"
+   ],
+   "others": [
+    "河東碧梧桐"
+   ],
+   "from": "1891",
+   "to": "1891",
+   "kind": "会合",
+   "in_person": true,
+   "place": "松山",
+   "detail": "帰省した子規に会い、俳句の指導を受け、「虚子」の号をもらう",
+   "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/57/view/7509",
+   "source_title": "愛媛県生涯学習センター『愛媛県史 人物』「高浜虚子」／高浜虚子「子規居士と余」（青空文庫） https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "unverified": false,
+   "note": "夏のこと。月日は未確認",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "正岡子規",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1892",
+   "to": "1892",
+   "kind": "会合",
+   "in_person": true,
+   "place": "松山 子規の家",
+   "detail": "子規の家で漱石と初めて会い、子規の母が作った松山鮓を3人で食べる",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "source_title": "高浜虚子「漱石氏と私」（青空文庫）",
+   "unverified": true,
+   "note": "虚子は「明治二十四、五年の頃」の春休みか夏休みと書く。年は確定していない",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1892-11",
+   "to": "1892-11",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "京都 聖護院の下宿・嵐山",
+   "detail": "子規が京都の下宿を訪ねる。嵐山へ紅葉を見に行き、舟で将来の希望を語り合う",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "source_title": "高浜虚子「子規居士と余」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "高浜虚子"
+   ],
+   "others": [
+    "内藤鳴雪",
+    "伊藤松宇"
+   ],
+   "from": "1893",
+   "to": "1893",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 上根岸（子規の家）",
+   "detail": "三高の春休みに上京し、子規の家で開かれた句会に出る",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "source_title": "高浜虚子「子規居士と余」（青空文庫）",
+   "unverified": false,
+   "note": "月日は未確認",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1894-04",
+   "to": "1894-06",
+   "kind": "同居",
+   "in_person": true,
+   "place": "東京 上根岸82番地",
+   "detail": "三高を退学して上京し、子規の家に住む",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "source_title": "高浜虚子「子規居士と余」（青空文庫）",
+   "unverified": false,
+   "note": "始まりの月は、常盤会寄宿舎を出た時期からの推定",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "高浜虚子"
+   ],
+   "others": [
+    "河東碧梧桐"
+   ],
+   "from": "1894-12",
+   "to": "1894-12",
+   "kind": "同居",
+   "in_person": true,
+   "place": "東京 上根岸82番地",
+   "detail": "二高を退学して上京し、碧梧桐と共にしばらく子規の家に住む",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "source_title": "高浜虚子「子規居士と余」（青空文庫）",
+   "unverified": false,
+   "note": "本文に月の記載はない。二高に約3か月在学した後の時期を置いた",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1895-05-27",
+   "to": "1895-07-23",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "神戸病院",
+   "detail": "従軍の帰りに喀血して入院した子規を看護する",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "source_title": "高浜虚子「子規居士と余」（青空文庫）",
+   "unverified": false,
+   "note": "6月13日から7月5日までは松山に戻った",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1895-07-23",
+   "to": "1895-07-25",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "須磨保養院",
+   "detail": "療養に移った子規に付き添い、後継者になってほしいと頼まれる",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "source_title": "高浜虚子「子規居士と余」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1895",
+   "to": "1895",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "松山 一番町（漱石の下宿）",
+   "detail": "帰省した虚子が、松山の中学校に赴任した漱石を下宿に訪ねる",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "source_title": "高浜虚子「漱石氏と私」（青空文庫）",
+   "unverified": false,
+   "note": "月日は未確認",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1895",
+   "to": "1895",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 道灌山の茶店",
+   "detail": "学問をして後を継ぐよう子規に求められ、断る",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "source_title": "高浜虚子「子規居士と余」（青空文庫）／愛媛県生涯学習センター『愛媛県史 人物』「高浜虚子」 https://www.i-manabi.jp/system/regionals/regionals/ecode:2/57/view/7509",
+   "unverified": false,
+   "note": "子規が松山から東京に戻って1か月ほど後の冬。月日は未確認",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "坪内逍遥",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1895-09",
+   "to": "1895",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 東京専門学校",
+   "detail": "文科に入り、逍遥のワーズワースの講義を聞く",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "source_title": "高浜虚子「子規居士と余」（青空文庫）",
+   "unverified": false,
+   "note": "シェークスピアの講義を目当てに入学した。教室の外で会った記述はない",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1896-03-17",
+   "to": "1896-03-17",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "東京 上根岸",
+   "detail": "子規が虚子の小説「糊細工」を読んで笑い、「傑作」とほめる手紙を書く",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "source_title": "高浜虚子「子規居士と余」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1896",
+   "to": "1896",
+   "kind": "会合",
+   "in_person": true,
+   "place": "松山 二番町・道後温泉",
+   "detail": "帰省のたびに漱石と会い、道後温泉へ通い、神仙体の俳句を作る",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "source_title": "高浜虚子「漱石氏と私」（青空文庫）",
+   "unverified": false,
+   "note": "本文は「三十年」と書くが、漱石は1896年4月に松山を離れている",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1896-04",
+   "to": "1896-04",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "松山→宮島・広島",
+   "detail": "熊本へ赴任する漱石と同じ船で松山を出て、宮島に泊まり、広島で別れる",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "source_title": "高浜虚子「漱石氏と私」（青空文庫）",
+   "unverified": false,
+   "note": "本文は秋のことと書く。漱石が熊本に着いた1896年4月13日に合わせて4月とした",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1896-12-05",
+   "to": "1913-06-10",
+   "kind": "書簡（期間）",
+   "in_person": false,
+   "place": "熊本・東京→東京・鎌倉",
+   "detail": "漱石が熊本から送った手紙に始まり、『ホトトギス』の原稿、能や芝居の誘い、作品の感想を伝え合う",
+   "letters": null,
+   "direction": "漱石→虚子",
+   "first_letter": "1896-12-05",
+   "last_letter": "1913-06-10",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "source_title": "高浜虚子「漱石氏と私」（青空文庫）",
+   "unverified": false,
+   "note": "虚子の手元に残った手紙の最初と最後の日付による",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1899-09-10",
+   "to": "1899-09-10",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 上根岸（子規庵）",
+   "detail": "根岸庵例会で句を作る",
+   "url": "https://www.aozora.gr.jp/cards/001310/card51837.html",
+   "source_title": "高浜虚子「五百句」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "高浜虚子"
+   ],
+   "others": [
+    "内藤鳴雪",
+    "河東碧梧桐",
+    "坂本四方太",
+    "石井露月",
+    "五百木飄亭",
+    "松瀬青々"
+   ],
+   "from": "1899-10-21",
+   "to": "1899-10-21",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 猿楽町（ホトトギス発行所）",
+   "detail": "俳人たちが材料を持ち寄って闇汁会を開き、子規も鍋を囲む",
+   "url": "https://www.aozora.gr.jp/cards/000305/card43618.html",
+   "source_title": "正岡子規「闇汁図解」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "高浜虚子"
+   ],
+   "others": [
+    "寺田寅彦"
+   ],
+   "from": "1900-09",
+   "to": "1900-09",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 猿楽町・漱石の仮寓",
+   "detail": "英国へ発つ前の漱石が虚子の家を訪ね、西洋料理をごちそうする。漱石の仮寓で謡を謡う",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "source_title": "高浜虚子「漱石氏と私」（青空文庫）",
+   "unverified": false,
+   "note": "9月は漱石の出発の月。訪問の日は未確認",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "高浜虚子"
+   ],
+   "others": [
+    "中村不折",
+    "内藤鳴雪"
+   ],
+   "from": "1901-06",
+   "to": "1901-06",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 上根岸（子規庵）",
+   "detail": "子規の枕元に集まり、残って謡曲「舟弁慶」を謡う",
+   "url": "https://www.aozora.gr.jp/cards/000305/card1897.html",
+   "source_title": "正岡子規「墨汁一滴」（青空文庫）",
+   "unverified": false,
+   "note": "6月30日付の記事による",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1902-09-13",
+   "to": "1902-09-14",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 上根岸（子規庵）",
+   "detail": "泊まって子規を看護し、翌朝「九月十四日の朝」を口述のまま書き取る",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "source_title": "高浜虚子「子規居士と余」（青空文庫）／正岡子規「九月十四日の朝」（青空文庫） https://www.aozora.gr.jp/cards/000305/card50382.html",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1902-09-18",
+   "to": "1902-09-19",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 上根岸（子規庵）",
+   "detail": "看護で泊まった夜に子規が息を引き取り、月夜の道を碧梧桐たちへ知らせに行く",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "source_title": "高浜虚子「子規居士と余」（青空文庫）",
+   "unverified": false,
+   "note": "虚子は亡くなった時刻を19日の午前1時頃と書く",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "高浜虚子"
+   ],
+   "others": [
+    "坂本四方太"
+   ],
+   "from": "1904-09",
+   "to": "1904-09",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 千駄木（漱石の家）",
+   "detail": "漱石、坂本四方太と3人で連句を作る",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "source_title": "高浜虚子「漱石氏と私」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1904-12",
+   "to": "1904-12",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 千駄木（漱石の家）",
+   "detail": "漱石が書いた「吾輩は猫である」を本人の前で朗読し、直しを勧める。原稿を山会へ持って行く",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "source_title": "高浜虚子「漱石氏と私」（青空文庫）",
+   "unverified": false,
+   "note": "題名は、書き出しをそのまま使う案に虚子が賛成した",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1905-01",
+   "to": "1905-01",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "『ホトトギス』",
+   "detail": "「吾輩は猫である」を『ホトトギス』に載せ、漱石の小説家としての出発の場を作る",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "source_title": "高浜虚子「漱石氏と私」（青空文庫）／コトバンク 改訂新版 世界大百科事典「高浜虚子」 https://kotobank.jp/word/高浜虚子",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "高浜虚子"
+   ],
+   "others": [
+    "寺田寅彦",
+    "坂本四方太",
+    "野村伝四",
+    "野間真綱"
+   ],
+   "from": "1905-02-25",
+   "to": "1905-02-25",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 千駄木（漱石の家）",
+   "detail": "牛鍋を囲む「食牛会」に招かれる",
+   "url": "https://www.aozora.gr.jp/cards/001884/card58010.html",
+   "source_title": "小宮豊隆「知られざる漱石」（青空文庫）",
+   "unverified": true,
+   "note": "漱石の2月23日付の案内に名がある。当日の出席の記録は未確認",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1906-04",
+   "to": "1906-04",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 千駄木（漱石の家）",
+   "detail": "漱石が名作と伝えた鈴木三重吉「千鳥」を朗読し、会話の書き方などを批評する",
+   "url": "https://www.aozora.gr.jp/cards/000148/card2575.html",
+   "source_title": "夏目漱石「鈴木三重吉宛書簡―明治三十九年」（青空文庫）",
+   "unverified": false,
+   "note": "4月15日の消印の手紙に「今日」とある",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1906-10-11",
+   "to": "1906-10-11",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 千駄木（漱石の家）",
+   "detail": "漱石が面会日を木曜と決めた最初の木曜会に出る",
+   "url": "https://www.aozora.gr.jp/cards/001884/card58010.html",
+   "source_title": "小宮豊隆「知られざる漱石」（青空文庫）／高浜虚子「漱石氏と私」（青空文庫） https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "unverified": false,
+   "note": "漱石の10月12日付の手紙に「昨日は失敬」とある",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1907-04",
+   "to": "1907-04",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "京都",
+   "detail": "下鴨に滞在する漱石を訪ね、平八茶屋で昼食をとり、都踊を見て、祇園の一力で夜を明かす",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "source_title": "高浜虚子「漱石氏と私」（青空文庫）",
+   "unverified": false,
+   "note": "漱石の3月31日付の手紙の後。日は未確認",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1907-11",
+   "to": "1907-11",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "『鶏頭』序",
+   "detail": "漱石が虚子の短編集『鶏頭』に序文を書き、「余裕のある小説」を論じる",
+   "url": "https://www.aozora.gr.jp/cards/000148/card2667.html",
+   "source_title": "夏目漱石「高浜虚子著『鶏頭』序」（青空文庫）",
+   "unverified": false,
+   "note": "序文の日付による。『鶏頭』は1908年に出版された",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1909-01-01",
+   "to": "1909-01-01",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 早稲田南町（漱石の家）",
+   "detail": "元日に漱石を訪ね、漱石の謡に合わせて鼓を打つ",
+   "url": "https://www.aozora.gr.jp/cards/000148/card758.html",
+   "source_title": "夏目漱石「永日小品」（青空文庫）",
+   "unverified": false,
+   "note": "年は作品が発表された1909年とした",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1909",
+   "to": "1909",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 明治座",
+   "detail": "漱石を芝居に誘い、感想を『国民新聞』の記事のために聞く",
+   "url": "https://www.aozora.gr.jp/cards/000148/card2372.html",
+   "source_title": "夏目漱石「明治座の所感を虚子君に問れて」（青空文庫）／高浜虚子「漱石氏と私」（青空文庫） https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "unverified": true,
+   "note": "年は虚子が『国民新聞』の文芸欄を受け持った時期からの推定",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1910",
+   "to": "1910",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "修善寺",
+   "detail": "胃潰瘍で倒れた漱石を見舞う",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "source_title": "高浜虚子「漱石氏と私」（青空文庫）",
+   "unverified": false,
+   "note": "漱石の手紙に見舞いへの礼がある。月日は未確認",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1916-12-09",
+   "to": "1916-12-09",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 早稲田南町（漱石の家）",
+   "detail": "危篤の知らせで駆けつけ、漱石に声をかけ、「ああ、有難う、苦しい」という返事を聞く。臨終に立ち会う",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "source_title": "高浜虚子「漱石氏と私」（青空文庫）／高浜虚子「五百句」（青空文庫） https://www.aozora.gr.jp/cards/001310/card51837.html",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "芥川龍之介",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1918",
+   "to": "1919",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "鎌倉・『ホトトギス』",
+   "detail": "同じ鎌倉に住む芥川が俳句の批評を頼み、『ホトトギス』に句が載る",
+   "url": "https://www.aozora.gr.jp/cards/000879/card3771.html",
+   "source_title": "芥川龍之介「わが俳諧修業」（青空文庫）",
+   "unverified": false,
+   "note": "芥川が海軍機関学校の教官で、鎌倉に住んだ時期による",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "横光利一",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1936-03-04",
+   "to": "1936-03-04",
+   "kind": "会合",
+   "in_person": true,
+   "place": "シンガポール",
+   "detail": "箱根丸の寄港地でゴム園と植物園を回り、夜の俳句会に出る",
+   "url": "https://www.aozora.gr.jp/cards/001310/card51838.html",
+   "source_title": "高浜虚子「五百五十句」（青空文庫）／横光利一「欧洲紀行」（青空文庫） https://www.aozora.gr.jp/cards/000168/card56934.html",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：高浜虚子"
+  },
+  {
+   "people": [
+    "菊池寛",
+    "高浜虚子"
+   ],
+   "others": [],
+   "from": "1941-12-24",
+   "to": "1941-12-24",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 大政翼賛会",
+   "detail": "文学者愛国大会で虚子が詔書を読み上げ、菊池が座長を務める",
+   "url": "https://dl.ndl.go.jp/pid/1072004",
+   "source_title": "日本文学報国会 編『文芸年鑑 2603年版』（桃蹊書房、1943年）コマ45（国立国会図書館デジタルコレクション。文字認識による確認で、画像は未照合）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：高浜虚子"
   }
  ],
  "coverage": {
@@ -16408,6 +17161,7 @@
   "檀一雄": "36件。坂口安吾と太宰治との交流が半分以上を占める",
   "江戸川乱歩": "12件。朔太郎・谷崎・安吾・三島・佐藤春夫・小林秀雄・筒井・吉川の8人",
   "若山牧水": "17件。北原白秋、石川啄木、斎藤茂吉との交流が多い",
-  "与謝野鉄幹": "20件。正岡子規、北原白秋、永井荷風との交流が多い"
+  "与謝野鉄幹": "20件。正岡子規、北原白秋、永井荷風との交流が多い",
+  "高浜虚子": "37件。正岡子規と夏目漱石との交流が大半を占める"
  }
 }
