@@ -363,6 +363,39 @@
      "unverified": false,
      "note": "文学部国文学科。卒業論文は「芥川龍之介論」である。",
      "audit": "2026-12-25 人物追加：堀辰雄"
+    },
+    {
+     "name": "斎藤茂吉",
+     "role": "学生",
+     "from": "1905",
+     "to": "1910-12",
+     "url": "https://www.mokichi.or.jp/about-mokichi/rough-anniversary/",
+     "source_title": "斎藤茂吉記念館「茂吉略年譜」（1910年 医科大学卒業）／コトバンク 日本大百科全書(ニッポニカ)「斎藤茂吉」 https://kotobank.jp/word/斎藤茂吉",
+     "unverified": false,
+     "note": "医科大学（医学部）。月は未確認",
+     "audit": "2026-12-25 人物追加：斎藤茂吉"
+    },
+    {
+     "name": "斎藤茂吉",
+     "role": "教員",
+     "from": "1911-02",
+     "to": "1917-01",
+     "url": "https://gssc.dld.nihon-u.ac.jp/wp-content/uploads/journal/pdf09/9-93-104-koizumi.pdf",
+     "source_title": "小泉博明「斎藤茂吉と呉秀三―巣鴨病院の時代―」『日本大学大学院総合社会情報研究科紀要』No.9（2008年）／コトバンク「斎藤茂吉」 https://kotobank.jp/word/斎藤茂吉",
+     "unverified": false,
+     "note": "呉秀三のもとで医科大学の助手などを務め、東京府巣鴨病院に勤めた",
+     "audit": "2026-12-25 人物追加：斎藤茂吉"
+    },
+    {
+     "name": "中島敦",
+     "role": "学生",
+     "from": "1930",
+     "to": "1934",
+     "url": "https://uuair.repo.nii.ac.jp/record/11060/files/DT_INTL_000022_1_Full.pdf",
+     "source_title": "陳佳敏「中島敦とその時代」（宇都宮大学 博士論文、2019年）付録の年譜／コトバンク 日本大百科全書(ニッポニカ)・20世紀日本人名事典・改訂新版 世界大百科事典「中島敦」 https://kotobank.jp/word/中島敦-107687",
+     "unverified": false,
+     "note": "国文学科を1933年に卒業した。卒業論文は「耽美派の研究」。同年に大学院へ進み、1934年に中退した",
+     "audit": "2026-12-25 人物追加：中島敦"
     }
    ]
   },
@@ -476,6 +509,28 @@
      "unverified": false,
      "note": "理科乙類。1923年に病気で休学した。西村靖敬の略年譜は入学を1922年とする。",
      "audit": "2026-12-25 人物追加：堀辰雄"
+    },
+    {
+     "name": "斎藤茂吉",
+     "role": "学生",
+     "from": "1902-09",
+     "to": "1905",
+     "url": "https://www.mokichi.or.jp/about-mokichi/rough-anniversary/",
+     "source_title": "斎藤茂吉記念館「茂吉略年譜」（1902年 第一高等学校第三部入学）／コトバンク 日本大百科全書(ニッポニカ)「斎藤茂吉」 https://kotobank.jp/word/斎藤茂吉／斎藤茂吉「呉秀三先生」（青空文庫） https://www.aozora.gr.jp/cards/001059/files/5080_14191.html",
+     "unverified": false,
+     "note": "第三部（医科）。夏目漱石が教員を務めた時期と重なる",
+     "audit": "2026-12-25 人物追加：斎藤茂吉"
+    },
+    {
+     "name": "中島敦",
+     "role": "学生",
+     "from": "1926",
+     "to": "1930",
+     "url": "https://uuair.repo.nii.ac.jp/record/11060/files/DT_INTL_000022_1_Full.pdf",
+     "source_title": "陳佳敏「中島敦とその時代」（宇都宮大学 博士論文、2019年）付録の年譜／コトバンク 日本大百科全書(ニッポニカ)・20世紀日本人名事典・改訂新版 世界大百科事典「中島敦」 https://kotobank.jp/word/中島敦-107687／『中島敦全集 3』（筑摩書房、1993年）の年譜、225コマ。文字認識で確認した。画像は未照合 https://dl.ndl.go.jp/pid/13239112",
+     "unverified": false,
+     "note": "文科甲類。1927年の夏に肋膜炎にかかり、1年間休学した。『校友会雑誌』に1927年から1930年まで小説を発表し、1929年4月に文芸部の委員になった",
+     "audit": "2026-12-25 人物追加：中島敦"
     }
    ]
   },
@@ -1029,6 +1084,18 @@
      "unverified": true,
      "note": "「その後、三田英学校、神田共立学校を経て、1887(明治20)年に…明治学院普通学部本科に入学」。共立学校の在籍年は出典になく、to は明治学院入学の年",
      "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "斎藤茂吉",
+     "role": "学生",
+     "from": "1896-09",
+     "to": "1901",
+     "url": "https://www.mokichi.or.jp/about-mokichi/rough-anniversary/",
+     "source_title": "斎藤茂吉記念館「茂吉略年譜」（1896年 開成中学校第五級に編入学）／斎藤茂吉「呉秀三先生」（青空文庫） https://www.aozora.gr.jp/cards/001059/files/5080_14191.html／小泉博明「斎藤茂吉と浅草寺」（1896年9月に編入学） https://www.bgu.ac.jp/library/wp-content/uploads/sites/11/2022/08/1b1b411d9e9a96a361500b2dda9ca476.pdf",
+     "unverified": false,
+     "note": "在学の頃の名は東京府開成尋常中学校。卒業の年は未確認の値",
+     "audit": "2026-12-25 人物追加：斎藤茂吉",
+     "period_assumed": true
     }
    ]
   },
@@ -3786,6 +3853,178 @@
      "audit": "2026-12-25 人物追加：横光利一"
     }
    ]
+  },
+  {
+   "org": "長崎医学専門学校",
+   "org_kind": "学校",
+   "from": null,
+   "to": null,
+   "url": "https://kotobank.jp/word/斎藤茂吉",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「斎藤茂吉」（1917年12月から1921年3月まで長崎）／斎藤茂吉記念館「茂吉略年譜」 https://www.mokichi.or.jp/about-mokichi/rough-anniversary/",
+   "note": "",
+   "audit": "2026-12-25 人物追加：斎藤茂吉",
+   "members": [
+    {
+     "name": "斎藤茂吉",
+     "role": "教員",
+     "from": "1917-12",
+     "to": "1921-03",
+     "url": "https://kotobank.jp/word/斎藤茂吉",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「斎藤茂吉」（1917年12月から1921年3月まで長崎）／斎藤茂吉記念館「茂吉略年譜」 https://www.mokichi.or.jp/about-mokichi/rough-anniversary/",
+     "unverified": false,
+     "note": "精神病学の教授。県立長崎病院の精神科部長を兼ねた。退任後、ヨーロッパに留学した",
+     "audit": "2026-12-25 人物追加：斎藤茂吉"
+    }
+   ]
+  },
+  {
+   "org": "青山脳病院",
+   "org_kind": "病院",
+   "from": null,
+   "to": null,
+   "url": "https://gssc.dld.nihon-u.ac.jp/wp-content/uploads/journal/pdf11/11-105-116-Koizumi.pdf",
+   "source_title": "小泉博明「斎藤茂吉と青山脳病院院長（1）」『日本大学大学院総合社会情報研究科紀要』No.11（2010年）（1927年4月27日に警視庁が院長の就任を認可）／斎藤茂吉記念館「茂吉略年譜」 https://www.mokichi.or.jp/about-mokichi/rough-anniversary/／コトバンク 20世紀日本人名事典「斎藤茂吉」（昭和20年まで） https://kotobank.jp/word/斎藤茂吉",
+   "note": "",
+   "audit": "2026-12-25 人物追加：斎藤茂吉",
+   "members": [
+    {
+     "name": "斎藤茂吉",
+     "role": "院長",
+     "from": "1927-04-27",
+     "to": "1945",
+     "url": "https://gssc.dld.nihon-u.ac.jp/wp-content/uploads/journal/pdf11/11-105-116-Koizumi.pdf",
+     "source_title": "小泉博明「斎藤茂吉と青山脳病院院長（1）」『日本大学大学院総合社会情報研究科紀要』No.11（2010年）（1927年4月27日に警視庁が院長の就任を認可）／斎藤茂吉記念館「茂吉略年譜」 https://www.mokichi.or.jp/about-mokichi/rough-anniversary/／コトバンク 20世紀日本人名事典「斎藤茂吉」（昭和20年まで） https://kotobank.jp/word/斎藤茂吉",
+     "unverified": false,
+     "note": "養父の斎藤紀一が開いた精神科の病院。終わりの月は未確認",
+     "audit": "2026-12-25 人物追加：斎藤茂吉"
+    }
+   ]
+  },
+  {
+   "org": "郡山男子尋常高等小学校",
+   "org_kind": "学校",
+   "note": "奈良県",
+   "audit": "2026-12-25 人物追加：中島敦",
+   "members": [
+    {
+     "name": "中島敦",
+     "role": "学生",
+     "from": "1916",
+     "to": "1918",
+     "url": "https://uuair.repo.nii.ac.jp/record/11060/files/DT_INTL_000022_1_Full.pdf",
+     "source_title": "陳佳敏「中島敦とその時代」（宇都宮大学 博士論文、2019年）付録の年譜",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-25 人物追加：中島敦"
+    }
+   ]
+  },
+  {
+   "org": "浜松西尋常小学校",
+   "org_kind": "学校",
+   "note": "静岡県浜松市",
+   "audit": "2026-12-25 人物追加：中島敦",
+   "members": [
+    {
+     "name": "中島敦",
+     "role": "学生",
+     "from": "1918",
+     "to": "1920",
+     "url": "https://uuair.repo.nii.ac.jp/record/11060/files/DT_INTL_000022_1_Full.pdf",
+     "source_title": "陳佳敏「中島敦とその時代」（宇都宮大学 博士論文、2019年）付録の年譜",
+     "unverified": false,
+     "note": "3年生に転入した",
+     "audit": "2026-12-25 人物追加：中島敦"
+    }
+   ]
+  },
+  {
+   "org": "龍山公立尋常小学校",
+   "org_kind": "学校",
+   "note": "朝鮮の京城",
+   "audit": "2026-12-25 人物追加：中島敦",
+   "members": [
+    {
+     "name": "中島敦",
+     "role": "学生",
+     "from": "1920",
+     "to": "1922",
+     "url": "https://uuair.repo.nii.ac.jp/record/11060/files/DT_INTL_000022_1_Full.pdf",
+     "source_title": "陳佳敏「中島敦とその時代」（宇都宮大学 博士論文、2019年）付録の年譜",
+     "unverified": false,
+     "note": "5年生に転入し、1922年に卒業した",
+     "audit": "2026-12-25 人物追加：中島敦"
+    }
+   ]
+  },
+  {
+   "org": "京城中学校",
+   "org_kind": "学校",
+   "note": "朝鮮の京城にあった公立の中学校",
+   "audit": "2026-12-25 人物追加：中島敦",
+   "members": [
+    {
+     "name": "中島敦",
+     "role": "学生",
+     "from": "1922",
+     "to": "1926",
+     "url": "https://uuair.repo.nii.ac.jp/record/11060/files/DT_INTL_000022_1_Full.pdf",
+     "source_title": "陳佳敏「中島敦とその時代」（宇都宮大学 博士論文、2019年）付録の年譜",
+     "unverified": false,
+     "note": "4年を修了して第一高等学校に進んだ。湯浅克衛と同級だった",
+     "audit": "2026-12-25 人物追加：中島敦"
+    }
+   ]
+  },
+  {
+   "org": "横浜高等女学校",
+   "org_kind": "学校",
+   "note": "横浜の元町にあった私立の女学校。現在の横浜学園高等学校",
+   "audit": "2026-12-25 人物追加：中島敦",
+   "members": [
+    {
+     "name": "中島敦",
+     "role": "教員",
+     "from": "1933",
+     "to": "1941",
+     "url": "https://www.yokogaku.ed.jp/info/person.php",
+     "source_title": "横浜学園高等学校「ゆかりのある方たち」／陳佳敏「中島敦とその時代」（宇都宮大学 博士論文、2019年）付録の年譜 https://uuair.repo.nii.ac.jp/record/11060/files/DT_INTL_000022_1_Full.pdf／コトバンク 日本大百科全書(ニッポニカ)・20世紀日本人名事典・改訂新版 世界大百科事典「中島敦」 https://kotobank.jp/word/中島敦-107687／中島敦『李陵・弟子・名人伝 他三篇』（角川書店、1968年）の年譜、125コマ。文字認識で確認した。画像は未照合 https://dl.ndl.go.jp/pid/1650653",
+     "unverified": false,
+     "note": "国語の教師として8年間勤めた。1941年3月末に休職し、そのまま退職した",
+     "audit": "2026-12-25 人物追加：中島敦"
+    },
+    {
+     "name": "与謝野鉄幹",
+     "in_list": false,
+     "role": "教員",
+     "from": "1932",
+     "to": "1935",
+     "url": "https://www.yokogaku.ed.jp/info/person.php",
+     "source_title": "横浜学園高等学校「ゆかりのある方たち」",
+     "unverified": false,
+     "note": "短歌会の講師。妻の与謝野晶子も講師を務めた。始まりは「昭和7年頃」とされる",
+     "audit": "2026-12-25 人物追加：中島敦"
+    }
+   ]
+  },
+  {
+   "org": "南洋庁",
+   "org_kind": "官庁・軍",
+   "note": "日本の委任統治領だった南洋群島を治めた役所。パラオのコロールに置かれた",
+   "audit": "2026-12-25 人物追加：中島敦",
+   "members": [
+    {
+     "name": "中島敦",
+     "role": "職員",
+     "from": "1941-07",
+     "to": "1942-09-07",
+     "url": "https://www.ritsumei.ac.jp/acd/cg/lt/rb/594PDF/hasimoto.pdf",
+     "source_title": "橋本正志「旧南洋群島における国語読本第5次編纂の諸問題」（『立命館文學』594号）／清水久夫「『土方久功日記』と中島敦についての回想文」（跡見学園女子大学『にいくら』23号） https://atomi.repo.nii.ac.jp/record/3286/files/atomi_niikura23_06.pdf",
+     "unverified": false,
+     "note": "国語教科書の編修書記。1941年7月6日にパラオへ着き、1942年3月17日に帰国した。退職の辞令は同年9月7日に出た",
+     "audit": "2026-12-25 人物追加：中島敦"
+    }
+   ]
   }
  ],
  "coverage": {
@@ -3834,7 +4073,9 @@
   "石川達三": "7件（6組織）。早稲田大学は第二高等学院の期間を含む。中央公論社の特派員（1937〜1938年、1938年9月〜）は短い派遣のため追加していない",
   "泉鏡花": "北陸英和学校と春陽堂を確かめた。博文館の社員だったとする出典はない",
   "織田作之助": "関西大学の展観目録の略年譜、大阪府立中之島図書館「織田文庫」の書簡目録・雑誌目録、コトバンクの人物の項、斎藤理生の論文、青空文庫の織田の全作品",
-  "横光利一": "三重県立第三中学校、早稲田大学。明治大学文芸科の講師、文化学院の教授陣"
+  "横光利一": "三重県立第三中学校、早稲田大学。明治大学文芸科の講師、文化学院の教授陣",
+  "斎藤茂吉": "6件",
+  "中島敦": "京城中学校・第一高等学校・東京帝国大学・横浜高等女学校・南洋庁を年譜、学校の公式ページ、論文で確かめた"
  },
  "moved_to_H": [
   {
