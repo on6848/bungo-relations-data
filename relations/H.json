@@ -336,6 +336,17 @@
      "unverified": false,
      "note": "発令は1954年1月1日。1953年11月に、永井荷風、川端康成と共に選ばれる。同じ月に文化功労者となる。1951年に日本芸術院賞を受ける",
      "audit": "2026-12-26 人物追加：小川未明"
+    },
+    {
+     "name": "堀口大學",
+     "role": "会員",
+     "from": "1957-02-28",
+     "to": "1981-03-15",
+     "url": "https://www.geijutuin.go.jp/member/late_list.html",
+     "source_title": "日本芸術院「物故会員一覧」（データ https://www.geijutuin.go.jp/search_member_late.json ）",
+     "unverified": false,
+     "note": "第二部（文芸）の詩歌。終わりは没日",
+     "audit": "2026-12-26 人物追加：堀口大學"
     }
    ],
    "audit": "2026-12-21 追加"
@@ -498,6 +509,29 @@
      "unverified": false,
      "note": "「二つの自由」の発言で会員の作家と対立した（20世紀日本人名事典）",
      "audit": "2026-12-25 人物追加：石川達三"
+    },
+    {
+     "name": "堀口大學",
+     "role": "副会長",
+     "from": "1935-11-26",
+     "to": null,
+     "url": "https://japanpen.or.jp/about-list/shoushi/",
+     "source_title": "日本ペンクラブ「日本ペンクラブ 小史」（会長 島崎藤村、副会長 有島生馬・堀口大學）",
+     "unverified": false,
+     "note": "退任の時期の記載はない",
+     "audit": "2026-12-26 人物追加：堀口大學"
+    },
+    {
+     "name": "有島生馬",
+     "role": "副会長",
+     "from": "1935-11-26",
+     "to": null,
+     "url": "https://japanpen.or.jp/about-list/shoushi/",
+     "source_title": "日本ペンクラブ「日本ペンクラブ 小史」",
+     "unverified": false,
+     "note": "退任の時期の記載はない",
+     "audit": "2026-12-26 人物追加：堀口大學",
+     "in_list": false
     }
    ],
    "audit": "2026-12-21 追加"
@@ -1544,6 +1578,18 @@
      "unverified": false,
      "note": "日は授与の慣例による。終わりは没日",
      "audit": "2026-12-26 人物追加：草野心平"
+    },
+    {
+     "name": "堀口大學",
+     "role": "受章者",
+     "from": "1979-11-03",
+     "to": "1981-03-15",
+     "url": "https://kotobank.jp/word/堀口%20大學-1654631",
+     "source_title": "コトバンク 20世紀日本人名事典「堀口大學」（文化勲章〔昭和54年〕）／長岡市立図書館「堀口大學コレクション」略歴（『ふるさと長岡の人びと』による） https://www.lib.city.nagaoka.niigata.jp/c7b60a8921c1f2a28acea5100bff2943/%E7%89%B9%E8%89%B2%E8%B3%87%E6%96%99/%E5%A0%80%E5%8F%A3%E5%A4%A7%E5%AD%B8%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3",
+     "unverified": false,
+     "note": "年は事典による。月日は授与の慣例の日を置いた。終わりは没日",
+     "audit": "2026-12-26 人物追加：堀口大學",
+     "period_assumed": true
     }
    ],
    "audit": "2026-12-22 人物追加：金田一京助"
@@ -3260,6 +3306,138 @@
      "audit": "2026-12-26 人物追加：小川未明"
     }
    ]
+  },
+  {
+   "org": "聖墳墓騎士（教皇庁の称号）",
+   "org_kind": "顕彰の組織",
+   "from": "1927",
+   "to": null,
+   "url": "https://www.dld.nihon-u.ac.jp/pdf/kiyo_33.pdf",
+   "source_title": "近藤健史「現代によみがえる三木露風と『山崎新聞』」（『日本大学通信教育部研究紀要』33号）",
+   "note": "",
+   "audit": "2026-12-26 人物追加：三木露風",
+   "members": [
+    {
+     "name": "三木露風",
+     "role": "受章者",
+     "from": "1927-03",
+     "to": null,
+     "url": "https://www.dld.nihon-u.ac.jp/pdf/kiyo_33.pdf",
+     "source_title": "近藤健史「現代によみがえる三木露風と『山崎新聞』」（『日本大学通信教育部研究紀要』33号）",
+     "unverified": false,
+     "note": "ローマ教皇から勲章と騎士の称号を受ける",
+     "audit": "2026-12-26 人物追加：三木露風"
+    }
+   ]
+  },
+  {
+   "org": "紫綬褒章（受章者）",
+   "org_kind": "顕彰の組織",
+   "from": "1963",
+   "to": null,
+   "url": "https://www.city.mitaka.lg.jp/koho/2007/20070916/01.pdf",
+   "source_title": "『広報みたか』2007年9月16日号",
+   "note": "",
+   "audit": "2026-12-26 人物追加：三木露風",
+   "members": [
+    {
+     "name": "三木露風",
+     "role": "受章者",
+     "from": "1963",
+     "to": null,
+     "url": "https://www.city.mitaka.lg.jp/koho/2007/20070916/01.pdf",
+     "source_title": "『広報みたか』2007年9月16日号",
+     "unverified": false,
+     "note": "没後の1965年に勲四等瑞宝章を受ける",
+     "audit": "2026-12-26 人物追加：三木露風"
+    }
+   ]
+  },
+  {
+   "org": "大日本詩人協会",
+   "org_kind": "職能・親睦団体",
+   "from": "1941-06-17",
+   "to": "1942",
+   "url": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=AN00224504-202109280001",
+   "source_title": "玉井清「日本文学報国会結成に関する一考察」（『法学研究』第94巻第9号、2021年）23ページ",
+   "note": "詩人の団体。1941年6月17日に発会式を開いた。終わりは日本文学報国会の結成の年を置いた",
+   "audit": "2026-12-26 人物追加：堀口大學",
+   "members": [
+    {
+     "name": "堀口大學",
+     "role": "発起人",
+     "from": "1941-06-17",
+     "to": "1942",
+     "url": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=AN00224504-202109280001",
+     "source_title": "玉井清「日本文学報国会結成に関する一考察」（『法学研究』第94巻第9号、2021年）23ページ",
+     "unverified": false,
+     "note": "発会式を準備した一人。終わりは日本文学報国会の結成の年を置いた",
+     "audit": "2026-12-26 人物追加：堀口大學",
+     "period_assumed": true
+    },
+    {
+     "name": "北原白秋",
+     "role": "発起人",
+     "from": "1941-06-17",
+     "to": "1942",
+     "url": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=AN00224504-202109280001",
+     "source_title": "玉井清「日本文学報国会結成に関する一考察」（『法学研究』第94巻第9号、2021年）23ページ",
+     "unverified": false,
+     "note": "発会式を準備した一人。終わりは日本文学報国会の結成の年を置いた",
+     "audit": "2026-12-26 人物追加：堀口大學",
+     "period_assumed": true
+    },
+    {
+     "name": "佐藤春夫",
+     "role": "発起人",
+     "from": "1941-06-17",
+     "to": "1942",
+     "url": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=AN00224504-202109280001",
+     "source_title": "玉井清「日本文学報国会結成に関する一考察」（『法学研究』第94巻第9号、2021年）23ページ",
+     "unverified": false,
+     "note": "発会式を準備した一人。終わりは日本文学報国会の結成の年を置いた",
+     "audit": "2026-12-26 人物追加：堀口大學",
+     "period_assumed": true
+    },
+    {
+     "name": "島崎藤村",
+     "role": "顧問",
+     "from": "1941-06-17",
+     "to": "1942",
+     "url": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=AN00224504-202109280001",
+     "source_title": "玉井清「日本文学報国会結成に関する一考察」（『法学研究』第94巻第9号、2021年）23ページ",
+     "unverified": false,
+     "note": "顧問に推された。終わりは日本文学報国会の結成の年を置いた",
+     "audit": "2026-12-26 人物追加：堀口大學",
+     "period_assumed": true
+    },
+    {
+     "name": "西条八十",
+     "role": "発起人",
+     "from": "1941-06-17",
+     "to": "1942",
+     "url": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=AN00224504-202109280001",
+     "source_title": "玉井清「日本文学報国会結成に関する一考察」（『法学研究』第94巻第9号、2021年）23ページ",
+     "unverified": false,
+     "note": "発会式を準備した一人。終わりは日本文学報国会の結成の年を置いた",
+     "audit": "2026-12-26 人物追加：堀口大學",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "河井酔茗",
+     "role": "発起人",
+     "from": "1941-06-17",
+     "to": "1942",
+     "url": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=AN00224504-202109280001",
+     "source_title": "玉井清「日本文学報国会結成に関する一考察」（『法学研究』第94巻第9号、2021年）23ページ",
+     "unverified": false,
+     "note": "発会式を準備した一人。終わりは日本文学報国会の結成の年を置いた",
+     "audit": "2026-12-26 人物追加：堀口大學",
+     "period_assumed": true,
+     "in_list": false
+    }
+   ]
   }
  ],
  "coverage": {
@@ -3329,6 +3507,9 @@
   "有島武郎": "1件。著作家組合の評議員",
   "山田美妙": "調べたが無かった（コトバンクの各事典、福井辰彦・中丸宣明・大橋崇行の論文、内田魯庵と尾崎紅葉の回想に、文学団体の役員、文学賞、顕彰の記述なし）",
   "葉山嘉樹": "0件。コトバンクの事典の項と、浅田隆、浦西和彦らの論文に、文芸家の団体や選考委員会の役職の記述はない。受賞は第1回渡辺賞（1927年）",
-  "二葉亭四迷": "該当する記述がない"
+  "二葉亭四迷": "該当する記述がない",
+  "三木露風": "2件。聖墳墓騎士の称号と紫綬褒章。芸術院、日本文学報国会、著作家組合への所属は、調べた出典に記載がない",
+  "堀口大學": "コトバンクの各事典、長岡市立図書館、三田文学編集部、日本芸術院、日本ペンクラブ、神奈川近代文学館の年表、論文3本、青空文庫を調べた。日本文学報国会の役員に名は見つからない",
+  "種田山頭火": "0件。コトバンクの各事典、山頭火ふるさと館の年譜、防府市の冊子、福田周の論文に、文学者の団体や選考委員会の記述はない"
  }
 }

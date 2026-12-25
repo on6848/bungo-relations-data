@@ -346,6 +346,17 @@
      "unverified": false,
      "note": "1905年に与謝野鉄幹へ手紙を送って加わり、1908年1月に北原白秋、木下杢太郎らと脱退した",
      "audit": "人物追加：吉井勇"
+    },
+    {
+     "name": "堀口大學",
+     "role": "同人",
+     "from": "1909-09",
+     "to": null,
+     "url": "https://www.lib.city.nagaoka.niigata.jp/c7b60a8921c1f2a28acea5100bff2943/%E7%89%B9%E8%89%B2%E8%B3%87%E6%96%99/%E5%A0%80%E5%8F%A3%E5%A4%A7%E5%AD%B8%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3",
+     "source_title": "長岡市立図書館「堀口大學コレクション」略歴（『ふるさと長岡の人びと』による）／コトバンク 20世紀日本人名事典「堀口大學」 https://kotobank.jp/word/堀口%20大學-1654631 ／コトバンク 精選版 日本国語大辞典「堀口大学」（一八歳のとき新詩社にはいる） https://kotobank.jp/word/堀口大学-15003",
+     "unverified": false,
+     "note": "入社は『明星』の終刊（1908年11月）の後である。終わりの記載はない",
+     "audit": "2026-12-26 人物追加：堀口大學"
     }
    ]
   },
@@ -531,6 +542,17 @@
      "note": "事典が主な寄稿者として名を挙げる。始まりは永井荷風の主幹時代の寄稿、終わりは「九九九会小記」の掲載月による推定",
      "audit": "2026-12-25 人物追加：泉鏡花",
      "period_assumed": true
+    },
+    {
+     "name": "堀口大學",
+     "role": "常連",
+     "from": "1911-06",
+     "to": null,
+     "url": "http://www.mitabungaku.jp/bunjin003.html",
+     "source_title": "三田文学編集部「文人たち 堀口大學」（永野景瑚）／コトバンク ブリタニカ国際大百科事典「三田文学」 https://kotobank.jp/word/三田文学-138774",
+     "unverified": false,
+     "note": "1911年6月号に詩3篇が初めて載った。海外の滞在地からも寄稿した。終わりの記載はない",
+     "audit": "2026-12-26 人物追加：堀口大學"
     }
    ]
   },
@@ -1130,6 +1152,18 @@
      "unverified": false,
      "note": "『明星』終刊号の創刊予告に、執筆者として名が載る。期間は雑誌の発行期間を置いた",
      "audit": "2026-12-26 人物追加：与謝野鉄幹",
+     "period_assumed": true
+    },
+    {
+     "name": "堀口大學",
+     "role": "常連",
+     "from": "1910",
+     "to": "1913-12",
+     "url": "https://kotobank.jp/word/スバル-84610",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「スバル」（室生犀星、佐藤春夫、堀口大学らの新人が台頭）／三田文学編集部「文人たち 堀口大學」（永野景瑚） http://www.mitabungaku.jp/bunjin003.html",
+     "unverified": false,
+     "note": "1910年に永井荷風が『スバル』への寄稿に触れている。始まりはこの年、終わりは終刊の時期を置いた。初めて載った号は未確認",
+     "audit": "2026-12-26 人物追加：堀口大學",
      "period_assumed": true
     }
    ]
@@ -1802,6 +1836,17 @@
      "unverified": false,
      "note": "最初の童話「一房の葡萄」を1920年8月号に載せた",
      "audit": "2026-12-26 人物追加：有島武郎"
+    },
+    {
+     "name": "三木露風",
+     "role": "寄稿者",
+     "from": "1918-08",
+     "to": "1920-10",
+     "url": "https://www.library.city.hiroshima.jp/akaitori/sakuin/pdf/sakka6.pdf",
+     "source_title": "広島市立中央図書館「赤い鳥」総目次／コトバンク 改訂新版 世界大百科事典「三木露風」 https://kotobank.jp/word/三木露風-16763",
+     "unverified": false,
+     "note": "童謡「毛蟲採」から「山鳩と豆畑」までを載せる。1936年10月の鈴木三重吉の追悼号にも「秋風」を寄せた",
+     "audit": "2026-12-26 人物追加：三木露風"
     }
    ]
   },
@@ -1979,6 +2024,30 @@
      "unverified": true,
      "note": "1921年3月に三木露風・日夏耿之介らと脱退（世界大百科「日本詩人」、ニッポニカ「詩話会」は21年）。入会の年月は出典に記載なし",
      "audit": "2026-12-21 追加"
+    },
+    {
+     "name": "三木露風",
+     "role": "会員",
+     "from": "1917-11",
+     "to": "1921-03",
+     "url": "https://kotobank.jp/word/詩話会-1342655",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「詩話会」／コトバンク 改訂新版 世界大百科事典「日本詩人」 https://kotobank.jp/word/日本詩人-110175",
+     "unverified": false,
+     "note": "北原白秋、日夏耿之介らとともに脱退する。入会の月の記載はなく、始まりは会の期間とした",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "period_assumed": true
+    },
+    {
+     "name": "堀口大學",
+     "role": "会員",
+     "from": "1917-11",
+     "to": "1921-03",
+     "url": "https://mu.repo.nii.ac.jp/records/2024",
+     "source_title": "水野太朗「日夏耿之介と堀口大学による詩の共訳」（武蔵野大学『The Basis』第13号、2023年）／コトバンク ブリタニカ国際大百科事典「日本詩人」（人選の問題で脱退） https://kotobank.jp/word/日本詩人-110175",
+     "unverified": false,
+     "note": "1917年に日夏耿之介とともに参加し、4年後に退会した。始まりの月は会の発足、終わりの月は北原白秋らの脱退の月を置いた",
+     "audit": "2026-12-26 人物追加：堀口大學",
+     "period_assumed": true
     }
    ],
    "audit": "2026-12-21 追加"
@@ -7843,7 +7912,7 @@
      "period_assumed": true
     },
     {
-     "name": "三木露風",
+     "name": "有本芳水",
      "in_list": false,
      "role": "会員",
      "from": "1905",
@@ -7856,16 +7925,15 @@
      "period_assumed": true
     },
     {
-     "name": "有本芳水",
-     "in_list": false,
+     "name": "三木露風",
      "role": "会員",
      "from": "1905",
      "to": "1907",
-     "url": "https://kotobank.jp/word/車前草社",
-     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「車前草社」／沼津牧水会『沼津市若山牧水記念館館報』第21号（1998年） http://leda.dataeast.jp/users/bokusui/9kanpou/kanpou21.pdf",
+     "url": "https://dl.ndl.go.jp/pid/1184809",
+     "source_title": "三木露風『我が歩める道』（厚生閣書店、1928年）p.144、473。国立国会図書館デジタルコレクション／コトバンク 日本大百科全書(ニッポニカ)「車前草社」 https://kotobank.jp/word/車前草社-1334589",
      "unverified": false,
-     "note": "結成の後に加わった。加わった月の記載はない",
-     "audit": "2026-12-26 人物追加：若山牧水",
+     "note": "自伝では自分から退会し、前田夕暮が引き留めたとする。退会の月の記載はなく、終わりは会の期間とした",
+     "audit": "2026-12-26 人物追加：三木露風",
      "period_assumed": true
     }
    ]
@@ -9617,6 +9685,838 @@
      "in_list": false
     }
    ]
+  },
+  {
+   "group": "早稲田詩社",
+   "kind": "結社",
+   "from": "1907",
+   "to": null,
+   "url": "https://dl.ndl.go.jp/pid/1184809",
+   "source_title": "三木露風『我が歩める道』（厚生閣書店、1928年）p.65、474。国立国会図書館デジタルコレクション／コトバンク 日本大百科全書(ニッポニカ)「加藤介春」 https://kotobank.jp/word/加藤介春-1065900",
+   "note": "口語詩の運動を進めた詩人の結社。終わりの年月は確かめられない",
+   "audit": "2026-12-26 人物追加：三木露風",
+   "members": [
+    {
+     "name": "三木露風",
+     "role": "同人",
+     "from": "1907",
+     "to": null,
+     "url": "https://dl.ndl.go.jp/pid/1184809",
+     "source_title": "三木露風『我が歩める道』（厚生閣書店、1928年）p.65、474。国立国会図書館デジタルコレクション／コトバンク 百科事典マイペディア・ブリタニカ国際大百科事典「三木露風」 https://kotobank.jp/word/三木露風-16763",
+     "unverified": false,
+     "note": "創立の同人5人の1人",
+     "audit": "2026-12-26 人物追加：三木露風"
+    },
+    {
+     "name": "相馬御風",
+     "role": "同人",
+     "from": "1907",
+     "to": null,
+     "url": "https://dl.ndl.go.jp/pid/1184809",
+     "source_title": "三木露風『我が歩める道』（厚生閣書店、1928年）p.65。国立国会図書館デジタルコレクション／コトバンク 日本大百科全書(ニッポニカ)「加藤介春」 https://kotobank.jp/word/加藤介春-1065900",
+     "unverified": false,
+     "note": "創立の同人",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    },
+    {
+     "name": "人見東明",
+     "role": "同人",
+     "from": "1907",
+     "to": null,
+     "url": "https://dl.ndl.go.jp/pid/1184809",
+     "source_title": "三木露風『我が歩める道』（厚生閣書店、1928年）p.65。国立国会図書館デジタルコレクション／コトバンク 日本大百科全書(ニッポニカ)「加藤介春」 https://kotobank.jp/word/加藤介春-1065900",
+     "unverified": false,
+     "note": "創立の同人",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    },
+    {
+     "name": "野口雨情",
+     "role": "同人",
+     "from": "1907",
+     "to": null,
+     "url": "https://dl.ndl.go.jp/pid/1184809",
+     "source_title": "三木露風『我が歩める道』（厚生閣書店、1928年）p.65。国立国会図書館デジタルコレクション／コトバンク 精選版 日本国語大辞典「野口雨情」 https://kotobank.jp/word/野口雨情-17458",
+     "unverified": false,
+     "note": "創立の同人",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    },
+    {
+     "name": "加藤介春",
+     "role": "同人",
+     "from": "1907",
+     "to": null,
+     "url": "https://dl.ndl.go.jp/pid/1184809",
+     "source_title": "三木露風『我が歩める道』（厚生閣書店、1928年）p.65。国立国会図書館デジタルコレクション／コトバンク 日本大百科全書(ニッポニカ)「加藤介春」 https://kotobank.jp/word/加藤介春-1065900",
+     "unverified": false,
+     "note": "創立の同人",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    },
+    {
+     "name": "福田夕咲",
+     "role": "同人",
+     "from": null,
+     "to": null,
+     "url": "https://dl.ndl.go.jp/pid/1184809",
+     "source_title": "三木露風『我が歩める道』（厚生閣書店、1928年）p.65。国立国会図書館デジタルコレクション",
+     "unverified": false,
+     "note": "人見東明の推薦で、創立の後に加わる",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "新詩研究会・『風景』",
+   "kind": "会",
+   "from": "1913-12",
+   "to": null,
+   "url": "https://www.dld.nihon-u.ac.jp/wp-content/uploads/2026/03/kiyo_39.pdf",
+   "source_title": "近藤健史「三木露風と沖縄の詩人上里春生」（『日本大学通信教育部研究紀要』39号）",
+   "note": "山村暮鳥が結成した会。機関誌は『風景』",
+   "audit": "2026-12-26 人物追加：三木露風",
+   "members": [
+    {
+     "name": "三木露風",
+     "role": "参加者",
+     "from": "1913-12",
+     "to": null,
+     "url": "https://www.dld.nihon-u.ac.jp/wp-content/uploads/2026/03/kiyo_39.pdf",
+     "source_title": "近藤健史「三木露風と沖縄の詩人上里春生」（『日本大学通信教育部研究紀要』39号）",
+     "unverified": false,
+     "note": "加わった月の記載はなく、始まりは会の結成の月とした",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "period_assumed": true
+    },
+    {
+     "name": "萩原朔太郎",
+     "role": "参加者",
+     "from": "1913-12",
+     "to": null,
+     "url": "https://www.dld.nihon-u.ac.jp/wp-content/uploads/2026/03/kiyo_39.pdf",
+     "source_title": "近藤健史「三木露風と沖縄の詩人上里春生」（『日本大学通信教育部研究紀要』39号）",
+     "unverified": false,
+     "note": "加わった月の記載はなく、始まりは会の結成の月とした",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "period_assumed": true
+    },
+    {
+     "name": "山村暮鳥",
+     "role": "主宰",
+     "from": "1913-12",
+     "to": null,
+     "url": "https://www.dld.nihon-u.ac.jp/wp-content/uploads/2026/03/kiyo_39.pdf",
+     "source_title": "近藤健史「三木露風と沖縄の詩人上里春生」（『日本大学通信教育部研究紀要』39号）",
+     "unverified": false,
+     "note": "会を結成する",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "未来社・『未来』",
+   "kind": "同人誌",
+   "from": "1913",
+   "to": "1917-11",
+   "url": "https://www.dld.nihon-u.ac.jp/pdf/kiyo_36.pdf",
+   "source_title": "近藤健史「三木露風となか夫人」（『日本大学通信教育部研究紀要』36号）／三木露風『我が歩める道』（厚生閣書店、1928年）p.476。国立国会図書館デジタルコレクション https://dl.ndl.go.jp/pid/1184809",
+   "note": "写実主義と自然主義に対し、象徴主義と理想主義を掲げた。結成は1913年の秋、『未来』の創刊は1914年2月",
+   "audit": "2026-12-26 人物追加：三木露風",
+   "members": [
+    {
+     "name": "三木露風",
+     "role": "主宰",
+     "from": "1913",
+     "to": "1917-11",
+     "url": "https://dl.ndl.go.jp/pid/1184809",
+     "source_title": "三木露風『我が歩める道』（厚生閣書店、1928年）p.476。国立国会図書館デジタルコレクション／近藤健史「三木露風となか夫人」（『日本大学通信教育部研究紀要』36号） https://www.dld.nihon-u.ac.jp/pdf/kiyo_36.pdf／コトバンク ブリタニカ国際大百科事典「三木露風」 https://kotobank.jp/word/三木露風-16763",
+     "unverified": false,
+     "note": "月に1度の例会を自宅で開く。『未来』は1914年、1915年、1917年の3期に分けて出た",
+     "audit": "2026-12-26 人物追加：三木露風"
+    },
+    {
+     "name": "川路柳虹",
+     "role": "同人",
+     "from": "1913",
+     "to": null,
+     "url": "https://kotobank.jp/word/三木露風-16763",
+     "source_title": "コトバンク ブリタニカ国際大百科事典「三木露風」／近藤健史「三木露風となか夫人」（『日本大学通信教育部研究紀要』36号） https://www.dld.nihon-u.ac.jp/pdf/kiyo_36.pdf",
+     "unverified": false,
+     "note": "結成に加わる",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    },
+    {
+     "name": "西條八十",
+     "role": "同人",
+     "from": "1913",
+     "to": null,
+     "url": "https://kotobank.jp/word/三木露風-16763",
+     "source_title": "コトバンク ブリタニカ国際大百科事典「三木露風」／近藤健史「三木露風となか夫人」（『日本大学通信教育部研究紀要』36号） https://www.dld.nihon-u.ac.jp/pdf/kiyo_36.pdf",
+     "unverified": false,
+     "note": "結成に加わる",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    },
+    {
+     "name": "山田耕筰",
+     "role": "同人",
+     "from": "1914",
+     "to": null,
+     "url": "https://aska-r.repo.nii.ac.jp/record/5756/files/0021038201303023039.pdf",
+     "source_title": "浅田まり子「山田耕筰の歌曲研究」／近藤健史「三木露風となか夫人」（『日本大学通信教育部研究紀要』36号） https://www.dld.nihon-u.ac.jp/pdf/kiyo_36.pdf",
+     "unverified": false,
+     "note": "露風との親交がここから始まる",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    },
+    {
+     "name": "柳沢健",
+     "role": "同人",
+     "from": null,
+     "to": null,
+     "url": "https://www.dld.nihon-u.ac.jp/pdf/kiyo_36.pdf",
+     "source_title": "近藤健史「三木露風となか夫人」（『日本大学通信教育部研究紀要』36号）",
+     "unverified": false,
+     "note": "加わった年月の記載はない",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    },
+    {
+     "name": "山宮允",
+     "role": "同人",
+     "from": null,
+     "to": null,
+     "url": "https://www.dld.nihon-u.ac.jp/pdf/kiyo_36.pdf",
+     "source_title": "近藤健史「三木露風となか夫人」（『日本大学通信教育部研究紀要』36号）",
+     "unverified": false,
+     "note": "加わった年月の記載はない",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    },
+    {
+     "name": "灰野庄平",
+     "role": "同人",
+     "from": null,
+     "to": null,
+     "url": "https://www.dld.nihon-u.ac.jp/pdf/kiyo_36.pdf",
+     "source_title": "近藤健史「三木露風となか夫人」（『日本大学通信教育部研究紀要』36号）",
+     "unverified": false,
+     "note": "加わった年月の記載はない",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    },
+    {
+     "name": "北村初雄",
+     "role": "同人",
+     "from": null,
+     "to": null,
+     "url": "https://kotobank.jp/word/北村初雄-1069559",
+     "source_title": "コトバンク デジタル版 日本人名大辞典+Plus「北村初雄」／近藤健史「三木露風となか夫人」（『日本大学通信教育部研究紀要』36号） https://www.dld.nihon-u.ac.jp/pdf/kiyo_36.pdf",
+     "unverified": false,
+     "note": "露風に師事する",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    },
+    {
+     "name": "上里春生",
+     "role": "同人",
+     "from": null,
+     "to": null,
+     "url": "https://www.dld.nihon-u.ac.jp/wp-content/uploads/2026/03/kiyo_39.pdf",
+     "source_title": "近藤健史「三木露風と沖縄の詩人上里春生」（『日本大学通信教育部研究紀要』39号）",
+     "unverified": false,
+     "note": "露風に師事する",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    },
+    {
+     "name": "島田青風",
+     "role": "同人",
+     "from": null,
+     "to": null,
+     "url": "https://www.dld.nihon-u.ac.jp/wp-content/uploads/2026/03/kiyo_39.pdf",
+     "source_title": "近藤健史「三木露風と沖縄の詩人上里春生」（『日本大学通信教育部研究紀要』39号）",
+     "unverified": false,
+     "note": "加わった年月の記載はない",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "牧神会・『牧神』",
+   "kind": "同人誌",
+   "from": "1918",
+   "to": null,
+   "url": "https://dl.ndl.go.jp/pid/1184809",
+   "source_title": "三木露風『我が歩める道』（厚生閣書店、1928年）p.300、479。国立国会図書館デジタルコレクション",
+   "note": "会の始まりは露風の年譜による。雑誌の創刊は1920年10月である",
+   "audit": "2026-12-26 人物追加：三木露風",
+   "members": [
+    {
+     "name": "三木露風",
+     "role": "主宰",
+     "from": "1918",
+     "to": null,
+     "url": "https://dl.ndl.go.jp/pid/1184809",
+     "source_title": "三木露風『我が歩める道』（厚生閣書店、1928年）p.300、479。国立国会図書館デジタルコレクション／コトバンク 日本大百科全書(ニッポニカ)「三木露風」 https://kotobank.jp/word/三木露風-16763",
+     "unverified": false,
+     "note": "雑司ヶ谷の家で会を起こす。1920年10月に雑誌『牧神』を創刊した",
+     "audit": "2026-12-26 人物追加：三木露風"
+    },
+    {
+     "name": "山田耕筰",
+     "role": "同人",
+     "from": "1920",
+     "to": null,
+     "url": "https://aska-r.repo.nii.ac.jp/record/5756/files/0021038201303023039.pdf",
+     "source_title": "浅田まり子「山田耕筰の歌曲研究」／三木露風『我が歩める道』（厚生閣書店、1928年）p.300。国立国会図書館デジタルコレクション https://dl.ndl.go.jp/pid/1184809",
+     "unverified": false,
+     "note": "始まりは浅田の論文による",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    },
+    {
+     "name": "野口雨情",
+     "role": "同人",
+     "from": null,
+     "to": null,
+     "url": "https://dl.ndl.go.jp/pid/1184809",
+     "source_title": "三木露風『我が歩める道』（厚生閣書店、1928年）p.300。国立国会図書館デジタルコレクション",
+     "unverified": false,
+     "note": "加わった年月の記載はない",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    },
+    {
+     "name": "斎藤勇",
+     "role": "同人",
+     "from": null,
+     "to": null,
+     "url": "https://dl.ndl.go.jp/pid/1184809",
+     "source_title": "三木露風『我が歩める道』（厚生閣書店、1928年）p.300。国立国会図書館デジタルコレクション",
+     "unverified": false,
+     "note": "英文学者。加わった年月の記載はない",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    },
+    {
+     "name": "上里春生",
+     "role": "同人",
+     "from": null,
+     "to": null,
+     "url": "https://www.dld.nihon-u.ac.jp/wp-content/uploads/2026/03/kiyo_39.pdf",
+     "source_title": "近藤健史「三木露風と沖縄の詩人上里春生」（『日本大学通信教育部研究紀要』39号）",
+     "unverified": false,
+     "note": "加わった年月の記載はない",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "新詩会（1921年結成）",
+   "kind": "会",
+   "from": "1921-03",
+   "to": null,
+   "url": "https://kotobank.jp/word/日本詩人-110175",
+   "source_title": "コトバンク 改訂新版 世界大百科事典「日本詩人」",
+   "note": "正岡子規と与謝野鉄幹の新詩会（1897年）とは別の会",
+   "audit": "2026-12-26 人物追加：三木露風",
+   "members": [
+    {
+     "name": "三木露風",
+     "role": "会員",
+     "from": "1921-03",
+     "to": null,
+     "url": "https://kotobank.jp/word/日本詩人-110175",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「日本詩人」",
+     "unverified": false,
+     "note": "詩話会を脱退した詩人が結成する。終わりの記載はない",
+     "audit": "2026-12-26 人物追加：三木露風"
+    },
+    {
+     "name": "北原白秋",
+     "role": "会員",
+     "from": "1921-03",
+     "to": null,
+     "url": "https://kotobank.jp/word/日本詩人-110175",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「日本詩人」",
+     "unverified": false,
+     "note": "詩話会を脱退した詩人が結成する。終わりの記載はない",
+     "audit": "2026-12-26 人物追加：三木露風"
+    },
+    {
+     "name": "日夏耿之介",
+     "role": "会員",
+     "from": "1921-03",
+     "to": null,
+     "url": "https://kotobank.jp/word/日本詩人-110175",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「日本詩人」",
+     "unverified": false,
+     "note": "詩話会を脱退した詩人が結成する。終わりの記載はない",
+     "audit": "2026-12-26 人物追加：三木露風",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "日本童謡協会（1928年結成）",
+   "kind": "会",
+   "from": "1928",
+   "to": null,
+   "url": "https://dl.ndl.go.jp/pid/1184809",
+   "source_title": "三木露風『我が歩める道』（厚生閣書店、1928年）p.438、484。国立国会図書館デジタルコレクション",
+   "note": "",
+   "audit": "2026-12-26 人物追加：三木露風",
+   "members": [
+    {
+     "name": "三木露風",
+     "role": "発起人",
+     "from": "1928",
+     "to": null,
+     "url": "https://dl.ndl.go.jp/pid/1184809",
+     "source_title": "三木露風『我が歩める道』（厚生閣書店、1928年）p.438、484。国立国会図書館デジタルコレクション／近藤健史「三木露風とトラピスト修道院」（『日本大学通信教育部研究紀要』37号） https://www.dld.nihon-u.ac.jp/pdf/kiyo37.pdf",
+     "unverified": false,
+     "note": "露風が起こす。終わりの記載はない",
+     "audit": "2026-12-26 人物追加：三木露風"
+    }
+   ]
+  },
+  {
+   "group": "『詩人』",
+   "kind": "同人誌",
+   "from": "1916-12",
+   "to": "1917-05",
+   "url": "https://mu.repo.nii.ac.jp/records/2024",
+   "source_title": "水野太朗「日夏耿之介と堀口大学による詩の共訳」（武蔵野大学『The Basis』第13号、2023年）",
+   "note": "日夏耿之介、西条八十、山宮允、柳沢健、富田砕花、白鳥省吾が創刊した詩の雑誌。全5号",
+   "audit": "2026-12-26 人物追加：堀口大學",
+   "members": [
+    {
+     "name": "堀口大學",
+     "role": "同人",
+     "from": "1917",
+     "to": "1917-05",
+     "url": "https://mu.repo.nii.ac.jp/records/2024",
+     "source_title": "水野太朗「日夏耿之介と堀口大学による詩の共訳」（武蔵野大学『The Basis』第13号、2023年）",
+     "unverified": false,
+     "note": "一時帰国の間に、柳沢健の勧めで加わった。終わりは終刊の月を置いた",
+     "audit": "2026-12-26 人物追加：堀口大學",
+     "period_assumed": true
+    },
+    {
+     "name": "日夏耿之介",
+     "role": "同人",
+     "from": "1916-12",
+     "to": "1917-05",
+     "url": "https://mu.repo.nii.ac.jp/records/2024",
+     "source_title": "水野太朗「日夏耿之介と堀口大学による詩の共訳」（武蔵野大学『The Basis』第13号、2023年）",
+     "unverified": false,
+     "note": "創刊の同人",
+     "audit": "2026-12-26 人物追加：堀口大學",
+     "in_list": false
+    },
+    {
+     "name": "西条八十",
+     "role": "同人",
+     "from": "1916-12",
+     "to": "1917-05",
+     "url": "https://mu.repo.nii.ac.jp/records/2024",
+     "source_title": "水野太朗「日夏耿之介と堀口大学による詩の共訳」（武蔵野大学『The Basis』第13号、2023年）",
+     "unverified": false,
+     "note": "創刊の同人",
+     "audit": "2026-12-26 人物追加：堀口大學",
+     "in_list": false
+    },
+    {
+     "name": "柳沢健",
+     "role": "同人",
+     "from": "1916-12",
+     "to": "1917-05",
+     "url": "https://mu.repo.nii.ac.jp/records/2024",
+     "source_title": "水野太朗「日夏耿之介と堀口大学による詩の共訳」（武蔵野大学『The Basis』第13号、2023年）",
+     "unverified": false,
+     "note": "創刊の同人",
+     "audit": "2026-12-26 人物追加：堀口大學",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "『パンテオン』",
+   "kind": "同人誌",
+   "from": "1928",
+   "to": "1929",
+   "url": "https://mu.repo.nii.ac.jp/records/2024",
+   "source_title": "水野太朗「日夏耿之介と堀口大学による詩の共訳」（武蔵野大学『The Basis』第13号、2023年）／コトバンク ブリタニカ国際大百科事典「堀口大学」 https://kotobank.jp/word/堀口大学-15003",
+   "note": "第一書房の長谷川巳之吉が出した詩の雑誌。全10号。日夏、西条、堀口の3人が誌面を分担した",
+   "audit": "2026-12-26 人物追加：堀口大學",
+   "members": [
+    {
+     "name": "堀口大學",
+     "role": "主宰",
+     "from": "1928",
+     "to": "1929",
+     "url": "https://kotobank.jp/word/堀口大学-15003",
+     "source_title": "コトバンク ブリタニカ国際大百科事典「堀口大学」／水野太朗「日夏耿之介と堀口大学による詩の共訳」（武蔵野大学『The Basis』第13号、2023年） https://mu.repo.nii.ac.jp/records/2024",
+     "unverified": false,
+     "note": "誌面の3分の1を受け持った",
+     "audit": "2026-12-26 人物追加：堀口大學"
+    },
+    {
+     "name": "日夏耿之介",
+     "role": "主宰",
+     "from": "1928",
+     "to": "1929",
+     "url": "https://mu.repo.nii.ac.jp/records/2024",
+     "source_title": "水野太朗「日夏耿之介と堀口大学による詩の共訳」（武蔵野大学『The Basis』第13号、2023年）",
+     "unverified": false,
+     "note": "誌面の3分の1を受け持った。1929年に堀口と断絶した",
+     "audit": "2026-12-26 人物追加：堀口大學",
+     "in_list": false
+    },
+    {
+     "name": "西条八十",
+     "role": "主宰",
+     "from": "1928",
+     "to": "1929",
+     "url": "https://mu.repo.nii.ac.jp/records/2024",
+     "source_title": "水野太朗「日夏耿之介と堀口大学による詩の共訳」（武蔵野大学『The Basis』第13号、2023年）",
+     "unverified": false,
+     "note": "誌面の3分の1を受け持った",
+     "audit": "2026-12-26 人物追加：堀口大學",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "『オルフェオン』",
+   "kind": "同人誌",
+   "from": "1929",
+   "to": "1930",
+   "url": "https://kotobank.jp/word/堀口大学-15003",
+   "source_title": "コトバンク ブリタニカ国際大百科事典「堀口大学」",
+   "note": "堀口大學が一人で編集した詩の雑誌",
+   "audit": "2026-12-26 人物追加：堀口大學",
+   "members": [
+    {
+     "name": "堀口大學",
+     "role": "主宰",
+     "from": "1929",
+     "to": "1930",
+     "url": "https://kotobank.jp/word/堀口大学-15003",
+     "source_title": "コトバンク ブリタニカ国際大百科事典「堀口大学」（独力で『オルフェオン』）",
+     "unverified": false,
+     "note": "編集者",
+     "audit": "2026-12-26 人物追加：堀口大學"
+    },
+    {
+     "name": "萩原朔太郎",
+     "role": "寄稿者",
+     "from": "1929-12",
+     "to": "1929-12",
+     "url": "https://www.aozora.gr.jp/cards/000067/card59981.html",
+     "source_title": "萩原朔太郎「室生犀星君の人物について」（青空文庫。初出は『オルフェオン』第8号）",
+     "unverified": false,
+     "note": "第8号に随筆を寄せた",
+     "audit": "2026-12-26 人物追加：堀口大學"
+    }
+   ]
+  },
+  {
+   "group": "『層雲』",
+   "kind": "結社",
+   "from": "1911-04",
+   "to": "1992-08",
+   "url": "https://kotobank.jp/word/層雲-89123",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典・ブリタニカ国際大百科事典「層雲」",
+   "note": "荻原井泉水が主宰した自由律俳句の雑誌と結社。1944年4月にいったん終わり、1946年6月に復刊した",
+   "audit": "2026-12-26 人物追加：種田山頭火",
+   "members": [
+    {
+     "name": "種田山頭火",
+     "role": "同人・選者",
+     "from": "1913",
+     "to": "1940-10-11",
+     "url": "https://kotobank.jp/word/種田山頭火-18806",
+     "source_title": "コトバンク 20世紀日本人名事典・日本大百科全書(ニッポニカ)「種田山頭火」／山頭火ふるさと館「山頭火略年譜」 https://hofu-santoka.jp/santokalife/／新宿区立図書館「新宿区ゆかりの人物データベース」種田山頭火 https://www.library.shinjuku.tokyo.jp/database/jinbutuyukari/040/post34.html",
+     "unverified": false,
+     "note": "1913年に投句を始め、1916年に選者に加わる。終わりは没した日とした",
+     "audit": "2026-12-26 人物追加：種田山頭火",
+     "period_assumed": true
+    },
+    {
+     "name": "荻原井泉水",
+     "role": "主宰",
+     "from": "1911-04",
+     "to": "1976",
+     "url": "https://kotobank.jp/word/層雲-89123",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)・ブリタニカ国際大百科事典「層雲」",
+     "unverified": false,
+     "note": "創刊した人。終わりは没した年とした",
+     "audit": "2026-12-26 人物追加：種田山頭火",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "河東碧梧桐",
+     "role": "創刊の協力者",
+     "from": "1911-04",
+     "to": "1913",
+     "url": "https://kotobank.jp/word/層雲-89123",
+     "source_title": "コトバンク ブリタニカ国際大百科事典・精選版 日本国語大辞典「層雲」／コトバンク 20世紀日本人名事典「荻原井泉水」 https://kotobank.jp/word/荻原井泉水-17728",
+     "unverified": false,
+     "note": "井泉水と創刊に加わり、季題についての意見の違いから離れた。1913年に別れたとする事典による",
+     "audit": "2026-12-26 人物追加：種田山頭火",
+     "in_list": false
+    },
+    {
+     "name": "尾崎放哉",
+     "role": "同人",
+     "from": "1916",
+     "to": "1926-04-07",
+     "url": "https://kotobank.jp/word/尾崎放哉-17757",
+     "source_title": "コトバンク 20世紀日本人名事典・改訂新版 世界大百科事典「尾崎放哉」",
+     "unverified": false,
+     "note": "ニッポニカは投句の始まりを1915年の末とする。終わりは没した日とした",
+     "audit": "2026-12-26 人物追加：種田山頭火",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "野村朱鱗洞",
+     "role": "同人",
+     "from": null,
+     "to": "1918-10-31",
+     "url": "https://kotobank.jp/word/野村朱鱗洞-1389349",
+     "source_title": "コトバンク 20世紀日本人名事典「野村朱鱗洞」",
+     "unverified": false,
+     "note": "大正の初めに参加する。終わりは没した日とした",
+     "audit": "2026-12-26 人物追加：種田山頭火",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "久保白船",
+     "role": "同人",
+     "from": "1914",
+     "to": null,
+     "url": "https://www.maff.go.jp/chushi/kj/suou/3/column2.html",
+     "source_title": "中国四国農政局「コラム：江良碧松」",
+     "unverified": false,
+     "note": "1914年に田布施で開かれた層雲の大会に、山頭火とともに参加する。始まりはその年とした",
+     "audit": "2026-12-26 人物追加：種田山頭火",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "木村緑平",
+     "role": "同人",
+     "from": null,
+     "to": null,
+     "url": "https://toyoeiwa.repo.nii.ac.jp/record/1586/files/SN-N14_111-138.pdf",
+     "source_title": "福田周「山頭火―俳句にみる生と死の表現―」（東洋英和女学院大学学術リポジトリ）／コトバンク 20世紀日本人名事典「木村緑平」 https://kotobank.jp/word/木村緑平-1643727",
+     "unverified": false,
+     "note": "1919年には『層雲』で活躍していた。始まりと終わりの記載はない",
+     "audit": "2026-12-26 人物追加：種田山頭火",
+     "in_list": false
+    },
+    {
+     "name": "大山澄太",
+     "role": "同人",
+     "from": null,
+     "to": null,
+     "url": "https://kotobank.jp/word/大山澄太-1640894",
+     "source_title": "コトバンク 20世紀日本人名事典「大山澄太」",
+     "unverified": false,
+     "note": "井泉水に師事して参加する。時期の記載はない",
+     "audit": "2026-12-26 人物追加：種田山頭火",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "弥生吟社・椋鳥会",
+   "kind": "会",
+   "from": "1911",
+   "to": null,
+   "url": "https://www.city.hofu.yamaguchi.jp/uploaded/life/96714_106799_misc.pdf",
+   "source_title": "防府市の案内冊子「山頭火ふるさと館」／種田山頭火「雑信（一）」（青空文庫） https://www.aozora.gr.jp/cards/000146/card48244.html",
+   "note": "防府の俳句の会。弥生吟社が後に椋鳥会となる。終わりの記載はない",
+   "audit": "2026-12-26 人物追加：種田山頭火",
+   "members": [
+    {
+     "name": "種田山頭火",
+     "role": "会員",
+     "from": "1911",
+     "to": "1913",
+     "url": "https://www.city.hofu.yamaguchi.jp/uploaded/life/96714_106799_misc.pdf",
+     "source_title": "防府市の案内冊子「山頭火ふるさと館」／種田山頭火「雑信（一）」（青空文庫） https://www.aozora.gr.jp/cards/000146/card48244.html／種田山頭火「鎖ペンを握って」（青空文庫） https://www.aozora.gr.jp/cards/000146/card48239.html",
+     "unverified": false,
+     "note": "田螺公の号で活動する。1912年1月に退く意向を書いたが、1913年3月の文章でも会に触れる。終わりはその年とした",
+     "audit": "2026-12-26 人物追加：種田山頭火",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "『青年』（防府の文芸誌）",
+   "kind": "同人誌",
+   "from": "1911",
+   "to": null,
+   "url": "https://toyoeiwa.repo.nii.ac.jp/record/1586/files/SN-N14_111-138.pdf",
+   "source_title": "福田周「山頭火―俳句にみる生と死の表現―」（東洋英和女学院大学学術リポジトリ）／種田山頭火「夜長ノート」（『青年』1911年12月号、青空文庫） https://www.aozora.gr.jp/cards/000146/card48264.html",
+   "note": "防府の文学仲間が創刊した雑誌。終わりの記載はない",
+   "audit": "2026-12-26 人物追加：種田山頭火",
+   "members": [
+    {
+     "name": "種田山頭火",
+     "role": "同人",
+     "from": "1911",
+     "to": null,
+     "url": "https://toyoeiwa.repo.nii.ac.jp/record/1586/files/SN-N14_111-138.pdf",
+     "source_title": "福田周「山頭火―俳句にみる生と死の表現―」（東洋英和女学院大学学術リポジトリ）／種田山頭火「夜長ノート」（『青年』1911年12月号、青空文庫） https://www.aozora.gr.jp/cards/000146/card48264.html",
+     "unverified": false,
+     "note": "創刊に加わり、ツルゲーネフの小説の翻訳と俳句を載せる。終わりの記載はない",
+     "audit": "2026-12-26 人物追加：種田山頭火"
+    }
+   ]
+  },
+  {
+   "group": "白楊社（防府の短歌の会）",
+   "kind": "会",
+   "from": "1913-03",
+   "to": null,
+   "url": "https://www.aozora.gr.jp/cards/000146/card48239.html",
+   "source_title": "種田山頭火「鎖ペンを握って」（青空文庫）",
+   "note": "歌集を回覧する会。終わりの記載はない",
+   "audit": "2026-12-26 人物追加：種田山頭火",
+   "members": [
+    {
+     "name": "種田山頭火",
+     "role": "会員",
+     "from": "1913-03",
+     "to": null,
+     "url": "https://www.aozora.gr.jp/cards/000146/card48239.html",
+     "source_title": "種田山頭火「鎖ペンを握って」（青空文庫）",
+     "unverified": false,
+     "note": "最初の歌集に、会の運営についての意見を書く。終わりの記載はない",
+     "audit": "2026-12-26 人物追加：種田山頭火"
+    }
+   ]
+  },
+  {
+   "group": "『郷土』（防府の文芸誌）",
+   "kind": "同人誌",
+   "from": "1913",
+   "to": null,
+   "url": "https://toyoeiwa.repo.nii.ac.jp/record/1586/files/SN-N14_111-138.pdf",
+   "source_title": "福田周「山頭火―俳句にみる生と死の表現―」（東洋英和女学院大学学術リポジトリ）",
+   "note": "山頭火が防府で出した文芸誌。終わりの記載はない",
+   "audit": "2026-12-26 人物追加：種田山頭火",
+   "members": [
+    {
+     "name": "種田山頭火",
+     "role": "主宰",
+     "from": "1913",
+     "to": null,
+     "url": "https://toyoeiwa.repo.nii.ac.jp/record/1586/files/SN-N14_111-138.pdf",
+     "source_title": "福田周「山頭火―俳句にみる生と死の表現―」（東洋英和女学院大学学術リポジトリ）",
+     "unverified": false,
+     "note": "編集から発送までをほとんど一人で行う。論文は1913年ごろのこととして書く。創刊と終刊の月は分からない",
+     "audit": "2026-12-26 人物追加：種田山頭火",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "三八九の会（『三八九』）",
+   "kind": "会",
+   "from": "1931-01-05",
+   "to": "1933-02-28",
+   "url": "https://www.aozora.gr.jp/cards/000146/card45386.html",
+   "source_title": "種田山頭火「行乞記」（青空文庫）／種田山頭火「三八九雑記」（青空文庫） https://www.aozora.gr.jp/cards/000146/card48242.html／福田周「山頭火―俳句にみる生と死の表現―」（東洋英和女学院大学学術リポジトリ） https://toyoeiwa.repo.nii.ac.jp/record/1586/files/SN-N14_111-138.pdf",
+   "note": "会費で個人誌『三八九』を出す会。1931年2月から3月に第3集まで、1933年に第5集と第6集を出した",
+   "audit": "2026-12-26 人物追加：種田山頭火",
+   "members": [
+    {
+     "name": "種田山頭火",
+     "role": "主宰",
+     "from": "1931-01-05",
+     "to": "1933-02-28",
+     "url": "https://www.aozora.gr.jp/cards/000146/card45386.html",
+     "source_title": "種田山頭火「行乞記」（青空文庫）／種田山頭火「私を語る」（『三八九』第壱集、青空文庫） https://www.aozora.gr.jp/cards/000146/card48267.html／種田山頭火「三八九雑記」（『三八九』第六集、青空文庫） https://www.aozora.gr.jp/cards/000146/card48242.html",
+     "unverified": false,
+     "note": "熊本の貸二階で第1回の句会を開く。1931年3月の第3集の後に休み、小郡の其中庵で再開する。終わりは第6集の発行の日とした",
+     "audit": "2026-12-26 人物追加：種田山頭火",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "柿の会",
+   "kind": "会",
+   "from": "1940",
+   "to": null,
+   "url": "https://hofu-santoka.jp/santokalife/",
+   "source_title": "山頭火ふるさと館「山頭火略年譜」／種田山頭火「松山日記」（青空文庫） https://www.aozora.gr.jp/cards/000146/card50202.html／サライ.jp（小学館）「先人に学ぶ人生の仕舞い方」種田山頭火 https://serai.jp/hobby/1280397",
+   "note": "松山の一草庵を中心に開いた句会",
+   "audit": "2026-12-26 人物追加：種田山頭火",
+   "members": [
+    {
+     "name": "種田山頭火",
+     "role": "中心人物",
+     "from": "1940",
+     "to": "1940-10-11",
+     "url": "https://hofu-santoka.jp/santokalife/",
+     "source_title": "山頭火ふるさと館「山頭火略年譜」／種田山頭火「松山日記」（青空文庫） https://www.aozora.gr.jp/cards/000146/card50202.html／サライ.jp（小学館）「先人に学ぶ人生の仕舞い方」種田山頭火 https://serai.jp/hobby/1280397",
+     "unverified": false,
+     "note": "2月18日に第2回の句会を開く。10月10日の夜の句会の後、翌日の未明に没した",
+     "audit": "2026-12-26 人物追加：種田山頭火"
+    },
+    {
+     "name": "高橋一洵",
+     "role": "会員",
+     "from": "1940",
+     "to": null,
+     "url": "https://serai.jp/hobby/1280397",
+     "source_title": "サライ.jp（小学館）「先人に学ぶ人生の仕舞い方」種田山頭火／種田山頭火「松山日記」（青空文庫） https://www.aozora.gr.jp/cards/000146/card50202.html",
+     "unverified": false,
+     "note": "終わりの記載はない",
+     "audit": "2026-12-26 人物追加：種田山頭火",
+     "in_list": false
+    },
+    {
+     "name": "高木和蕾",
+     "role": "会員",
+     "from": "1940",
+     "to": null,
+     "url": "https://serai.jp/hobby/1280397",
+     "source_title": "サライ.jp（小学館）「先人に学ぶ人生の仕舞い方」種田山頭火／種田山頭火「松山日記」（青空文庫） https://www.aozora.gr.jp/cards/000146/card50202.html",
+     "unverified": false,
+     "note": "終わりの記載はない",
+     "audit": "2026-12-26 人物追加：種田山頭火",
+     "in_list": false
+    },
+    {
+     "name": "広瀬無水",
+     "role": "会員",
+     "from": "1940",
+     "to": null,
+     "url": "https://serai.jp/hobby/1280397",
+     "source_title": "サライ.jp（小学館）「先人に学ぶ人生の仕舞い方」種田山頭火／種田山頭火「松山日記」（青空文庫） https://www.aozora.gr.jp/cards/000146/card50202.html",
+     "unverified": false,
+     "note": "終わりの記載はない",
+     "audit": "2026-12-26 人物追加：種田山頭火",
+     "in_list": false
+    }
+   ]
   }
  ],
  "coverage": {
@@ -9685,6 +10585,9 @@
   "有島武郎": "10件。『白樺』の創刊の同人で、個人雑誌『泉』を出した",
   "山田美妙": "6件。寄稿のみの雑誌（『読売新聞』『女学雑誌』『文芸倶楽部』など）は加えていない",
   "葉山嘉樹": "5件。『文芸戦線』の同人で、労農芸術家連盟に結成から解散まで属した",
-  "二葉亭四迷": "『国民之友』の執筆者。雨声会は招待を辞退し、入会していない"
+  "二葉亭四迷": "『国民之友』の執筆者。雨声会は招待を辞退し、入会していない",
+  "三木露風": "9件。早稲田詩社の創立の同人で、未来社と牧神会を主宰した",
+  "堀口大學": "コトバンクの各事典、長岡市立図書館、三田文学編集部、日本芸術院、日本ペンクラブ、神奈川近代文学館の年表、論文3本、青空文庫を調べた。『詩と詩論』、『明星』（第2次）、『冬柏』の同人とする記述は見つからない",
+  "種田山頭火": "7件。防府の文芸誌と俳句の会、『層雲』、熊本の三八九の会、松山の柿の会"
  }
 }

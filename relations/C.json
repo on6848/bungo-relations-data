@@ -1851,7 +1851,8 @@
   {
    "people": [
     "佐藤春夫",
-    "芥川龍之介"
+    "芥川龍之介",
+    "堀口大學"
    ],
    "others": [],
    "from": "1927-01",
@@ -20736,6 +20737,726 @@
    "unverified": false,
    "note": "易風社が刊行した。二葉亭は同年5月10日に没した",
    "audit": "2026-12-26 人物追加：二葉亭四迷"
+  },
+  {
+   "people": [
+    "三木露風",
+    "森鷗外"
+   ],
+   "others": [],
+   "from": "1909",
+   "to": "1910",
+   "kind": "会合",
+   "in_person": true,
+   "place": "上野公園 精養軒",
+   "detail": "『スバル』の晩餐会で露風が鷗外と知り合い、鷗外が露風の詩に敬意を表する",
+   "url": "https://dl.ndl.go.jp/pid/1184809",
+   "source_title": "三木露風『我が歩める道』（厚生閣書店、1928年）p.149。国立国会図書館デジタルコレクション",
+   "unverified": false,
+   "note": "年の記載はない。『スバル』の創刊から露風が慶應義塾へ移るまでの間とした。露風の自伝のみに基づく",
+   "audit": "2026-12-26 人物追加：三木露風"
+  },
+  {
+   "people": [
+    "三木露風",
+    "永井荷風",
+    "森鷗外"
+   ],
+   "others": [
+    "木下杢太郎"
+   ],
+   "from": "1910-05",
+   "to": "1910-05",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "",
+   "detail": "『三田文学』の創刊号に3人の作品が並ぶ",
+   "url": "https://www.keio.ac.jp/ja/about/public-relations/stainedglass-1995-2010/194",
+   "source_title": "慶應義塾「ステンドグラス」194",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：三木露風"
+  },
+  {
+   "people": [
+    "三木露風",
+    "永井荷風"
+   ],
+   "others": [],
+   "from": null,
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": "",
+   "detail": "荷風が露風の詩を、ヴェルレーヌの面影を最もよく伝えるものと評した書簡を送る",
+   "url": "https://ypir.lib.yamaguchi-u.ac.jp/bg/1289/files/136625",
+   "source_title": "服部嘉香「三木露風の象徴味と宗教性」",
+   "unverified": true,
+   "note": "書簡は露風の詩集の再版の巻末に載る。服部は、どの詩集であったかの記憶を確かでないとする。年月の記載はない",
+   "audit": "2026-12-26 人物追加：三木露風"
+  },
+  {
+   "people": [
+    "三木露風",
+    "北原白秋"
+   ],
+   "others": [],
+   "from": "1912-06",
+   "to": "1912-06",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "",
+   "detail": "2人の詩を収めた『勿忘草』が、『朱欒』の特別号として出る",
+   "url": "https://www.aozora.gr.jp/cards/000106/card55753.html",
+   "source_title": "北原白秋「雪と花火余言」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：三木露風"
+  },
+  {
+   "people": [
+    "三木露風",
+    "北原白秋"
+   ],
+   "others": [
+    "西條八十"
+   ],
+   "from": "1914-01",
+   "to": "1918-11",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 池袋 露風の家",
+   "detail": "白秋が池袋の露風の家をときどき訪ねる",
+   "url": "https://www.dld.nihon-u.ac.jp/pdf/kiyo_36.pdf",
+   "source_title": "近藤健史「三木露風となか夫人」（『日本大学通信教育部研究紀要』36号）",
+   "unverified": false,
+   "note": "訪問の日付の記載はない。期間は露風が池袋に住んだ時期とした",
+   "audit": "2026-12-26 人物追加：三木露風"
+  },
+  {
+   "people": [
+    "三木露風",
+    "若山牧水"
+   ],
+   "others": [
+    "西條八十"
+   ],
+   "from": "1914-01",
+   "to": "1918-11",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 池袋 露風の家",
+   "detail": "牧水が池袋の露風の家をときどき訪ねる",
+   "url": "https://www.dld.nihon-u.ac.jp/pdf/kiyo_36.pdf",
+   "source_title": "近藤健史「三木露風となか夫人」（『日本大学通信教育部研究紀要』36号）",
+   "unverified": false,
+   "note": "訪問の日付の記載はない。期間は露風が池袋に住んだ時期とした",
+   "audit": "2026-12-26 人物追加：三木露風"
+  },
+  {
+   "people": [
+    "三木露風",
+    "芥川龍之介"
+   ],
+   "others": [],
+   "from": null,
+   "to": null,
+   "kind": "書簡",
+   "in_person": false,
+   "place": "",
+   "detail": "芥川が露風に書簡を送る",
+   "url": "https://ci.nii.ac.jp/ncid/BA46834725",
+   "source_title": "家森長治郎『若き日の三木露風』（和泉書院、2000年）の書誌",
+   "unverified": true,
+   "note": "書簡の復刻と解説が同書に載る。年月と内容は確かめられない",
+   "audit": "2026-12-26 人物追加：三木露風"
+  },
+  {
+   "people": [
+    "三木露風",
+    "室生犀星",
+    "萩原朔太郎",
+    "北原白秋",
+    "高村光太郎"
+   ],
+   "others": [
+    "福士幸次郎",
+    "川路柳虹",
+    "日夏耿之介",
+    "山村暮鳥"
+   ],
+   "from": "1916-09",
+   "to": "1916-09",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "",
+   "detail": "『感情』第4号「現代詩人号」に、露風、白秋、光太郎、朔太郎、犀星の詩が並ぶ",
+   "url": "https://otsuma.repo.nii.ac.jp/record/1606/files/OK14001.pdf",
+   "source_title": "飛高隆夫「詩誌「感情」とその周辺（一）」（大妻女子大学）",
+   "unverified": false,
+   "note": "編集した犀星が、寄稿への感謝を同号に書く",
+   "audit": "2026-12-26 人物追加：三木露風"
+  },
+  {
+   "people": [
+    "三木露風",
+    "萩原朔太郎"
+   ],
+   "others": [
+    "島田青風",
+    "西條八十"
+   ],
+   "from": "1917-05",
+   "to": "1917-05",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "",
+   "detail": "朔太郎が『文章世界』で露風とその一派の詩を批判する。西條八十と島田青風が反論する",
+   "url": "https://www.dld.nihon-u.ac.jp/pdf/kiyo_33.pdf",
+   "source_title": "近藤健史「現代によみがえる三木露風と『山崎新聞』」（『日本大学通信教育部研究紀要』33号）／三木露風『我が歩める道』（厚生閣書店、1928年）p.478。国立国会図書館デジタルコレクション https://dl.ndl.go.jp/pid/1184809／近藤健史「三木露風と沖縄の詩人上里春生」（『日本大学通信教育部研究紀要』39号） https://www.dld.nihon-u.ac.jp/wp-content/uploads/2026/03/kiyo_39.pdf",
+   "unverified": false,
+   "note": "露風の年譜は1916年の項に置く。雑誌の号の月に従った",
+   "audit": "2026-12-26 人物追加：三木露風"
+  },
+  {
+   "people": [
+    "三木露風",
+    "徳富蘇峰"
+   ],
+   "others": [],
+   "from": "1923",
+   "to": "1923",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "北海道 トラピスト修道院",
+   "detail": "蘇峰が修道院を見学し、露風と初めて会って語り合う",
+   "url": "https://dl.ndl.go.jp/pid/1184809",
+   "source_title": "三木露風『我が歩める道』（厚生閣書店、1928年）p.482。国立国会図書館デジタルコレクション",
+   "unverified": false,
+   "note": "月日の記載はない。9月1日の関東大震災より前に置かれる。露風の年譜のみに基づく",
+   "audit": "2026-12-26 人物追加：三木露風"
+  },
+  {
+   "people": [
+    "三木露風",
+    "宮沢賢治"
+   ],
+   "others": [],
+   "from": "1924-04-25",
+   "to": "1924-04-25",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "",
+   "detail": "露風が賢治に、『春と修羅』を贈られた礼状を送る",
+   "url": "https://www.dld.nihon-u.ac.jp/pdf/kiyo_35.pdf",
+   "source_title": "近藤健史「三木露風と宮沢賢治の文学的交流」（『日本大学通信教育部研究紀要』35号）／神戸新聞（2021年8月） https://www.kobe-np.co.jp/news/sougou/202108/0014613848.shtml",
+   "unverified": false,
+   "note": "霞城館に露風の控えが残る",
+   "audit": "2026-12-26 人物追加：三木露風"
+  },
+  {
+   "people": [
+    "三木露風",
+    "北原白秋"
+   ],
+   "others": [],
+   "from": "1925-08-06",
+   "to": "1925-08-06",
+   "kind": "会合",
+   "in_person": true,
+   "place": "",
+   "detail": "白秋が樺太への旅に発つ前夜、2人が会う",
+   "url": "https://www.aozora.gr.jp/cards/000106/card53493.html",
+   "source_title": "北原白秋「フレップ・トリップ」（青空文庫）",
+   "unverified": false,
+   "note": "場所の記載は確かめられない。露風は旅先の知人へ白秋を紹介する手紙を出した。2人は詩の雑誌を出す計画も立てていた",
+   "audit": "2026-12-26 人物追加：三木露風"
+  },
+  {
+   "people": [
+    "佐藤春夫",
+    "与謝野鉄幹",
+    "堀口大學"
+   ],
+   "others": [
+    "与謝野晶子"
+   ],
+   "from": "1910-05",
+   "to": "1910-05",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 与謝野夫妻の家",
+   "detail": "与謝野鉄幹が、佐藤と堀口を引き合わせる",
+   "url": "https://rittorsha.jp/column/2018/04/1.html",
+   "source_title": "石井千湖『文豪たちの友情』（立東舎、2018年）公開抜粋／佐藤春夫「分身の感あり」（青空文庫） https://www.aozora.gr.jp/cards/001763/card58683.html",
+   "unverified": false,
+   "note": "佐藤は、新詩社の歌会で与謝野晶子に紹介されたと書く。場と紹介者は食い違う",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "佐藤春夫",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1910-07",
+   "to": "1910-07",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京",
+   "detail": "第一高等学校の入学試験の会場で再会し、堀口が佐藤の下宿を訪ねる",
+   "url": "https://rittorsha.jp/column/2018/04/1.html",
+   "source_title": "石井千湖『文豪たちの友情』（立東舎、2018年）公開抜粋／佐藤春夫記念館「館長のつぶやき」70 https://kumano-express.com/sato-haruo/kancho-70/",
+   "unverified": false,
+   "note": "三田文学編集部の文は、受験を6月とする。2人とも不合格だった",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "佐藤春夫",
+    "永井荷風",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1910",
+   "to": "1910",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 永井荷風の家",
+   "detail": "佐藤と堀口が、与謝野鉄幹の推薦状を持って永井荷風を訪ねる",
+   "url": "https://rittorsha.jp/column/2018/04/1.html",
+   "source_title": "石井千湖『文豪たちの友情』（立東舎、2018年）公開抜粋",
+   "unverified": false,
+   "note": "月日の記載はない。2人は同じ年の9月に慶應義塾の予科に入学した",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "佐藤春夫",
+    "永井荷風",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1911",
+   "to": "1911",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 慶應義塾",
+   "detail": "荷風が佐藤と堀口に『三田文学』への寄稿を勧める",
+   "url": "http://www.mitabungaku.jp/bunjin003.html",
+   "source_title": "三田文学編集部「文人たち 堀口大學」（永野景瑚）",
+   "unverified": false,
+   "note": "月日の記載はない。堀口の詩は1911年6月号に初めて載ったので、それより前である",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "佐藤春夫",
+    "与謝野鉄幹",
+    "堀口大學"
+   ],
+   "others": [
+    "与謝野晶子"
+   ],
+   "from": "1911-07",
+   "to": "1911-07",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京",
+   "detail": "メキシコへ渡る堀口の送別会で佐藤が詩を朗読する。出発の日には与謝野夫妻と佐藤が見送る",
+   "url": "https://rittorsha.jp/column/2018/04/1.html",
+   "source_title": "石井千湖『文豪たちの友情』（立東舎、2018年）公開抜粋（堀口「青春の詩情（続）」による）",
+   "unverified": false,
+   "note": "日の記載はない",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "永井荷風",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1918-01-20",
+   "to": "1918-01-20",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 永井荷風の家",
+   "detail": "堀口が荷風を訪ね、訳詩集『昨日の花』の序文を頼む",
+   "url": "https://www.aozora.gr.jp/cards/001341/card54185.html",
+   "source_title": "永井荷風『断腸亭日乗』大正七年（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "永井荷風",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1918-01-23",
+   "to": "1918-01-23",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "荷風が、堀口の訳詩集『昨日の花』の序文を書く",
+   "url": "https://www.aozora.gr.jp/cards/001341/card54185.html",
+   "source_title": "永井荷風『断腸亭日乗』大正七年（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "永井荷風",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1918-08-31",
+   "to": "1918-08-31",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 永井荷風の家",
+   "detail": "堀口が荷風を訪ね、近く南米へ渡ると伝える",
+   "url": "https://www.aozora.gr.jp/cards/001341/card54185.html",
+   "source_title": "永井荷風『断腸亭日乗』大正七年（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "永井荷風",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1918-09-24",
+   "to": "1918-09-24",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "荷風が、堀口の詩集『月光とピエロ』の序文を書く",
+   "url": "https://www.aozora.gr.jp/cards/001341/card54185.html",
+   "source_title": "永井荷風『断腸亭日乗』大正七年（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "永井荷風",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1919-04-09",
+   "to": "1919-04-09",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "ブラジルの堀口が、シャルル・ゲランの詩集を荷風に贈る",
+   "url": "https://www.aozora.gr.jp/cards/001341/card54370.html",
+   "source_title": "永井荷風『断腸亭日乗』大正八年（青空文庫）",
+   "unverified": false,
+   "note": "日付は荷風が受け取った日。本の郵送である",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "永井荷風",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1920-06-12",
+   "to": "1920-06-12",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "ブラジルの堀口が、レニエの新著を荷風に送る",
+   "url": "https://www.aozora.gr.jp/cards/001341/card54938.html",
+   "source_title": "永井荷風『断腸亭日乗』大正九年（青空文庫）",
+   "unverified": false,
+   "note": "日付は荷風が受け取った日。荷風がレニエを愛読すると知り、新著が出るたびに送らせたと荷風が書く",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "永井荷風",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1920-10-05",
+   "to": "1920-10-05",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "南米の堀口が、レニエの新著を荷風に送る",
+   "url": "https://www.aozora.gr.jp/cards/001341/card54938.html",
+   "source_title": "永井荷風『断腸亭日乗』大正九年（青空文庫）",
+   "unverified": false,
+   "note": "日付は荷風が受け取った日",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "永井荷風",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1921-02-28",
+   "to": "1921-02-28",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "堀口がレニエの著書を荷風に送り、荷風は届くとすぐに読む",
+   "url": "https://www.aozora.gr.jp/cards/001341/card55302.html",
+   "source_title": "永井荷風『断腸亭日乗』大正十年（青空文庫）",
+   "unverified": false,
+   "note": "日付は荷風が受け取った日",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "北原白秋",
+    "与謝野鉄幹",
+    "堀口大學"
+   ],
+   "others": [
+    "与謝野晶子",
+    "戸川秋骨",
+    "新居格"
+   ],
+   "from": "1925-07-19",
+   "to": "1925-07-19",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "神奈川県 小田原 北原白秋の家",
+   "detail": "与謝野夫妻と堀口らが、伊豆からの帰りに北原白秋を訪ね、一時間ほど歓談する",
+   "url": "https://www.kanabun.or.jp/bungakukan/kanagawabungaku/timeline/t01-15/",
+   "source_title": "神奈川近代文学館「神奈川近代文学年表」大正元年〜15年（『明星』第二次による）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "佐藤春夫",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1925-10-11",
+   "to": "1925-10-11",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "佐藤が、堀口の訳詩集『月下の一群』を東京朝日新聞で評する",
+   "url": "https://www.aozora.gr.jp/cards/001763/card60759.html",
+   "source_title": "佐藤春夫「訳詩集『月下の一群』その著者堀口大学に与ふ」（青空文庫。初出は東京朝日新聞）",
+   "unverified": false,
+   "note": "堀口は『月下の一群』（1925年9月）を佐藤に献じた",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "佐藤春夫",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1926",
+   "to": "1926",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "佐藤が『佐藤春夫詩集』を堀口に献じ、詩「堀口大學に與ふ」を収める",
+   "url": "https://www.aozora.gr.jp/cards/001763/card59947.html",
+   "source_title": "佐藤春夫『佐藤春夫詩集』（第一書房、1926年。青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "与謝野鉄幹",
+    "堀口大學"
+   ],
+   "others": [
+    "与謝野晶子",
+    "新居格",
+    "吉田精一"
+   ],
+   "from": "1926-03-07",
+   "to": "1926-03-07",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "神奈川県 横浜 金沢八景",
+   "detail": "与謝野夫妻と堀口らが金沢八景と金沢文庫へ行き、吾妻屋に一泊する",
+   "url": "https://www.kanabun.or.jp/bungakukan/kanagawabungaku/timeline/t01-15/",
+   "source_title": "神奈川近代文学館「神奈川近代文学年表」大正元年〜15年（『明星』第二次による）",
+   "unverified": false,
+   "note": "『堀口大學全集』の年譜は、同じ顔ぶれの金沢八景の吟行を1926年2月とする。同じ旅の可能性がある",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "萩原朔太郎",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1929-12",
+   "to": "1929-12",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "朔太郎が、堀口の編集する『オルフェオン』第8号に随筆を寄せる",
+   "url": "https://www.aozora.gr.jp/cards/000067/card59981.html",
+   "source_title": "萩原朔太郎「室生犀星君の人物について」（青空文庫。初出は『オルフェオン』第8号）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "佐藤春夫",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1947-08",
+   "to": "1947-08",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "堀口が『明星』に載せた「数うた」に、佐藤が一連を加える",
+   "url": "https://otsuma.repo.nii.ac.jp/records/1440",
+   "source_title": "東順子「新資料堀口大學の書簡紹介」（大妻女子大学）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "佐藤春夫",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1947-09-14",
+   "to": "1947-09-14",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "堀口が佐藤に手紙を送る",
+   "url": "https://otsuma.repo.nii.ac.jp/records/1440",
+   "source_title": "東順子「新資料堀口大學の書簡紹介」（大妻女子大学）",
+   "unverified": false,
+   "note": "消印は9月15日である",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "佐藤春夫",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1947-12",
+   "to": "1947-12",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "佐藤が『群像』に、堀口へ贈る詩「霧のなかのをどり」を発表する",
+   "url": "https://otsuma.repo.nii.ac.jp/records/1440",
+   "source_title": "東順子「新資料堀口大學の書簡紹介」（大妻女子大学）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "佐藤春夫",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1948-07",
+   "to": "1948-07",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "新潟県 高田 堀口大學の家",
+   "detail": "佐藤が堀口を訪ね、「永く相おもふ」の陶印を譲り受ける",
+   "url": "https://otsuma.repo.nii.ac.jp/records/1440",
+   "source_title": "東順子「新資料堀口大學の書簡紹介」（大妻女子大学）",
+   "unverified": false,
+   "note": "堀口の回想は1956年7月とする。論文の著者は、作品の発表の時期から1948年7月が妥当とする",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "佐藤春夫",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1956-01",
+   "to": "1956-01",
+   "kind": "旅行",
+   "in_person": true,
+   "place": null,
+   "detail": "佐藤と堀口の両家がそろって旅行する",
+   "url": "https://otsuma.repo.nii.ac.jp/records/1440",
+   "source_title": "東順子「新資料堀口大學の書簡紹介」（大妻女子大学）",
+   "unverified": false,
+   "note": "行き先の記載はない",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "佐藤春夫",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1957-01-23",
+   "to": "1957-01-23",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "佐藤が読売新聞の夕刊に「分身の感あり」を書き、芸術院会員に推された堀口との交友を振り返る",
+   "url": "https://www.aozora.gr.jp/cards/001763/card58683.html",
+   "source_title": "佐藤春夫「分身の感あり」（青空文庫。初出は読売新聞夕刊）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "佐藤春夫",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1964-05",
+   "to": "1964-05",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京",
+   "detail": "佐藤が没する数日前に、2人でミロのヴィーナスの展覧会を見る",
+   "url": "https://rittorsha.jp/column/2018/04/1.html",
+   "source_title": "石井千湖『文豪たちの友情』（立東舎、2018年）公開抜粋",
+   "unverified": false,
+   "note": "佐藤は5月6日に没した。堀口は葬儀で友人代表として挽歌を読んだ",
+   "audit": "2026-12-26 人物追加：堀口大學"
+  },
+  {
+   "people": [
+    "種田山頭火",
+    "坪内逍遥"
+   ],
+   "others": [],
+   "from": "1902-09",
+   "to": "1904-02",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 早稲田大学",
+   "detail": "文学科の学生として、逍遥の倫理学と英文学の講義を受ける",
+   "url": "https://toyoeiwa.repo.nii.ac.jp/record/1586/files/SN-N14_111-138.pdf",
+   "source_title": "福田周「山頭火―俳句にみる生と死の表現―」（東洋英和女学院大学学術リポジトリ）の注2（村上護『山頭火』ミネルヴァ書房、2006年、35頁を引く）",
+   "unverified": false,
+   "note": "教室の外で会った記述はない。日付は在学の期間とした",
+   "audit": "2026-12-26 人物追加：種田山頭火",
+   "period_assumed": true
   }
  ],
  "coverage": {
@@ -20805,6 +21526,9 @@
   "有島武郎": "38件。志賀直哉と武者小路実篤との交流が多い",
   "山田美妙": "17件。樋口一葉、田山花袋、国木田独歩、徳富蘆花、夏目漱石との面会や書簡の記述は確かめられない",
   "葉山嘉樹": "3件。小林多喜二との文章と手紙、横光利一との付き合い",
-  "二葉亭四迷": "逍遥・漱石・鷗外・蘇峰・美妙・花袋・白鳥・抱月との交流"
+  "二葉亭四迷": "逍遥・漱石・鷗外・蘇峰・美妙・花袋・白鳥・抱月との交流",
+  "三木露風": "12件。自伝『我が歩める道』の年譜、日本大学と奈良教育大学の論文、青空文庫を調べた",
+  "堀口大學": "コトバンクの各事典、長岡市立図書館、三田文学編集部、日本芸術院、日本ペンクラブ、神奈川近代文学館の年表、論文3本、青空文庫を調べた。吉井勇、三好達治、堀辰雄、川端康成、横光利一との面会や書簡の日付は見つからない",
+  "種田山頭火": "1件。坪内逍遥の講義を受けた。"
  }
 }
