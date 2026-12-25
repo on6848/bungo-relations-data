@@ -10802,6 +10802,76 @@
      "in_list": false
     }
    ]
+  },
+  {
+   "group": "明六社",
+   "kind": "結社",
+   "from": "1873",
+   "to": "1875-11",
+   "url": "https://kotobank.jp/word/明六社",
+   "source_title": "コトバンク「明六社」日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典・デジタル大辞泉",
+   "note": "森有礼の提案で1873年に結成された学術団体。機関誌『明六雑誌』は1874年3月から1875年11月まで43号を刊行した。月例会は社交の会として1910年頃まで続いた",
+   "audit": "2026-12-26 人物追加：福沢諭吉",
+   "members": [
+    {
+     "name": "福沢諭吉",
+     "role": "会員",
+     "from": "1873",
+     "to": "1875-11",
+     "url": "https://kotobank.jp/word/明六社",
+     "source_title": "コトバンク「明六社」日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典／馬場国博「杉亨二」（『三田評論』福澤諭吉をめぐる人々） https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/around-yukichi-fukuzawa/201702-1",
+     "unverified": false,
+     "note": "発足時の社員10人の一人。終わりは『明六雑誌』の廃刊の月とした。退社の記載はない",
+     "audit": "2026-12-26 人物追加：福沢諭吉",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "三田演説会",
+   "kind": "会",
+   "from": "1874-06",
+   "to": null,
+   "url": "https://www.keio.ac.jp/ja/about/philosophy/fukuzawa/",
+   "source_title": "慶應義塾「創立者 福澤諭吉」年譜",
+   "note": "1875年5月1日に三田演説館が開館した",
+   "audit": "2026-12-26 人物追加：福沢諭吉",
+   "members": [
+    {
+     "name": "福沢諭吉",
+     "role": "主宰",
+     "from": "1874-06",
+     "to": null,
+     "url": "https://www.keio.ac.jp/ja/about/philosophy/fukuzawa/",
+     "source_title": "慶應義塾「創立者 福澤諭吉」年譜 https://www.keio.ac.jp/ja/about/philosophy/fukuzawa/／末木孝典「野口米次郎」（『三田評論』福澤諭吉をめぐる人々） https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/around-yukichi-fukuzawa/202305-1",
+     "unverified": false,
+     "note": "1873年から自宅で演説と討論の練習を始め、翌年6月に発会した。1890年代にも演説館で講話をした。終了の記載なし",
+     "audit": "2026-12-26 人物追加：福沢諭吉"
+    }
+   ]
+  },
+  {
+   "group": "交詢社",
+   "kind": "会",
+   "from": "1880-01",
+   "to": null,
+   "url": "https://kotobank.jp/word/交詢社",
+   "source_title": "コトバンク「交詢社」改訂新版 世界大百科事典・日本大百科全書(ニッポニカ)",
+   "note": "知識の交換を目的とする社交クラブ。1879年9月に31人が会合して創設を決めた。現在も続く",
+   "audit": "2026-12-26 人物追加：福沢諭吉",
+   "members": [
+    {
+     "name": "福沢諭吉",
+     "role": "主宰",
+     "from": "1880-01",
+     "to": null,
+     "url": "https://kotobank.jp/word/交詢社",
+     "source_title": "コトバンク「交詢社」改訂新版 世界大百科事典／慶應義塾「創立者 福澤諭吉」年譜 https://www.keio.ac.jp/ja/about/philosophy/fukuzawa/",
+     "unverified": false,
+     "note": "常議員会長。退任の記載なし",
+     "audit": "2026-12-26 人物追加：福沢諭吉"
+    }
+   ]
   }
  ],
  "coverage": {
@@ -10874,6 +10944,7 @@
   "三木露風": "9件。早稲田詩社の創立の同人で、未来社と牧神会を主宰した",
   "堀口大學": "コトバンクの各事典、長岡市立図書館、三田文学編集部、日本芸術院、日本ペンクラブ、神奈川近代文学館の年表、論文3本、青空文庫を調べた。『詩と詩論』、『明星』（第2次）、『冬柏』の同人とする記述は見つからない",
   "種田山頭火": "7件。防府の文芸誌と俳句の会、『層雲』、熊本の三八九の会、松山の柿の会",
-  "徳田秋声": "11件。記念館の記事と館報、鏡花の年譜の補訂、事典を調べた。俳句結社の秋声会（1895年〜）の会員とする記述はない"
+  "徳田秋声": "11件。記念館の記事と館報、鏡花の年譜の補訂、事典を調べた。俳句結社の秋声会（1895年〜）の会員とする記述はない",
+  "福沢諭吉": "明六社、三田演説会、交詢社の3件。"
  }
 }

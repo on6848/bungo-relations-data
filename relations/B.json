@@ -2146,6 +2146,68 @@
    "unverified": false,
    "note": "入門の月は館報による。事典は1895年とのみ書く",
    "audit": "2026-12-26 人物追加：徳田秋声"
+  },
+  {
+   "master": "白石照山",
+   "master_in_list": false,
+   "disciple": "福沢諭吉",
+   "disciple_in_list": true,
+   "from": "1848",
+   "to": "1853",
+   "end_kind": "記載なし",
+   "what": "中津の家塾「晩香堂」で漢学を学ぶ",
+   "url": "https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/around-yukichi-fukuzawa/202403-1",
+   "source_title": "松岡李奈「白石照山」（『三田評論』福澤諭吉をめぐる人々）／国立国会図書館「近代日本人の肖像」福沢諭吉 https://www.ndl.go.jp/portrait/datas/185 ／福沢諭吉『福翁自伝』（青空文庫） https://www.aozora.gr.jp/cards/000296/card1864.html",
+   "unverified": false,
+   "note": "始まりは「嘉永の初め頃（1848年頃）」、終わりは照山が中津藩から追放された事件の年とした。交流は照山の晩年まで続いた",
+   "audit": "2026-12-26 人物追加：福沢諭吉",
+   "period_assumed": true
+  },
+  {
+   "master": "緒方洪庵",
+   "master_in_list": false,
+   "disciple": "福沢諭吉",
+   "disciple_in_list": true,
+   "from": "1855-04-25",
+   "to": "1863-07-25",
+   "end_kind": "師の死",
+   "what": "大坂の適塾で蘭学を学ぶ",
+   "url": "https://www.keio.ac.jp/ja/about/philosophy/fukuzawa/",
+   "source_title": "慶應義塾「創立者 福澤諭吉」年譜／コトバンク「緒方洪庵」 https://kotobank.jp/word/緒方洪庵 ／国立国会図書館「近代日本人の肖像」福沢諭吉 https://www.ndl.go.jp/portrait/datas/185",
+   "unverified": false,
+   "note": "塾で学んだのは1858年までである。日付は西暦に換算した",
+   "audit": "2026-12-26 人物追加：福沢諭吉"
+  },
+  {
+   "master": "福沢諭吉",
+   "master_in_list": true,
+   "disciple": "小幡篤次郎",
+   "disciple_in_list": false,
+   "from": "1864",
+   "to": "1901-02-03",
+   "end_kind": "師の死",
+   "what": "中津から江戸へ出て英学を学び、塾長として慶應義塾の運営を支える",
+   "url": "https://kotobank.jp/word/小幡篤次郎",
+   "source_title": "コトバンク「小幡篤次郎」日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典／西澤直子「小幡篤次郎」（『三田評論』福澤諭吉をめぐる人々） https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/around-yukichi-fukuzawa/202406-1",
+   "unverified": false,
+   "note": "終わりは福沢の没日とした",
+   "audit": "2026-12-26 人物追加：福沢諭吉",
+   "period_assumed": true
+  },
+  {
+   "master": "福沢諭吉",
+   "master_in_list": true,
+   "disciple": "矢野龍渓",
+   "disciple_in_list": false,
+   "from": "1871-04-23",
+   "to": null,
+   "end_kind": "記載なし",
+   "what": "慶應義塾で学んで教員になる。福沢の推薦で大蔵省に入る",
+   "url": "https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/around-yukichi-fukuzawa/202107-1",
+   "source_title": "大久保忠宗「矢野文雄」（『三田評論』福澤諭吉をめぐる人々）／コトバンク「矢野竜渓」 https://kotobank.jp/word/矢野竜渓",
+   "unverified": false,
+   "note": "小説『経国美談』の作者。本名は文雄。始まりは入塾の日（旧暦）で、大蔵省への推薦は1878年である。日付は西暦に換算した",
+   "audit": "2026-12-26 人物追加：福沢諭吉"
   }
  ],
  "coverage": {
@@ -2219,6 +2281,7 @@
   "三木露風": "3件。全て弟子である。露風の師とする記述は、事典と家森長治郎・近藤健史の論文に見つからない",
   "堀口大學": "コトバンクの各事典、長岡市立図書館、三田文学編集部、日本芸術院、日本ペンクラブ、神奈川近代文学館の年表、論文3本、青空文庫を調べた",
   "種田山頭火": "2件。俳句の師は荻原井泉水、禅の師は望月義庵。",
-  "徳田秋声": "3件。師は尾崎紅葉。弟子の2件は未確認"
+  "徳田秋声": "3件。師は尾崎紅葉。弟子の2件は未確認",
+  "福沢諭吉": "師は白石照山と緒方洪庵。弟子は小幡篤次郎と矢野龍渓を書いた。"
  }
 }
