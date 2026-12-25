@@ -36,7 +36,7 @@ flowchart LR
 <!-- ファイル：sources.py が書く -->
 | ファイル | 内容 | 件数 |
 |---|---|---:|
-| `bungo-residences-v2.json` | 居住地・滞在（1859〜2023年）。人物ごとの元ファイルは `v2/` | 2,291件 |
+| `bungo-residences-v2.json` | 居住地・滞在（1859〜2023年）。人物ごとの元ファイルは `v2/` | 2,293件 |
 | `v2-additions/residence-fill-2026-12-22.json` | 住所が分からなかった期間を調べて埋めた記録（1 行目のファイルに統合済み） | 42件 |
 | `v2-additions/residence-fill-2026-12-25.json` | 住所が分からなかった期間を調べて埋めた記録（1 行目のファイルに統合済み） | 21件 |
 | `relations/A.json` | 結社・同人誌・会への所属 | 186の集まり・467件 |
@@ -73,9 +73,9 @@ flowchart LR
 | 自治体・国の機関 | [library.city.hiroshima.jp](https://www.library.city.hiroshima.jp/)（163）、[文京区](https://www.city.bunkyo.lg.jp/)（113）、[兵庫県立美術館](https://www.artm.pref.hyogo.jp/)（109）、[新宿区](https://www.city.shinjuku.lg.jp/)（88）、[新宿区立図書館](https://www.library.shinjuku.tokyo.jp/)（46） | 106 | 973 |
 | 新聞・出版社 | [講談社](https://www.kodansha.co.jp/)（191）、[新潮社](https://www.shinchosha.co.jp/)（56）、[双葉社 COLORFUL](https://colorful.futabanet.jp/)（24）、[文春オンライン](https://bunshun.jp/)（24）、[本の話（文藝春秋）](https://books.bunshun.jp/)（10） | 25 | 355 |
 | Wikipedia | [ウィキペディア日本語版](https://ja.wikipedia.org/)（303） | 1 | 303 |
-| その他 | [mokichi.or.jp](https://www.mokichi.or.jp/)（82）、[bokusui.jp](https://bokusui.jp/)（65）、[nabarimachinaka.blog.shinobi.jp](http://nabarimachinaka.blog.shinobi.jp/)（41）、[ncbank.co.jp](https://www.ncbank.co.jp/)（39）、[jmapps.ne.jp](https://jmapps.ne.jp/)（37） | 125 | 689 |
+| その他 | [mokichi.or.jp](https://www.mokichi.or.jp/)（82）、[bokusui.jp](https://bokusui.jp/)（65）、[nabarimachinaka.blog.shinobi.jp](http://nabarimachinaka.blog.shinobi.jp/)（41）、[ncbank.co.jp](https://www.ncbank.co.jp/)（39）、[jmapps.ne.jp](https://jmapps.ne.jp/)（37） | 125 | 691 |
 
-全16,880件の記録のうち、URL がウィキペディアのみの記録は70件（居住地70件）である。URL がなく書誌名のみを書いた記録は14件である。
+全16,882件の記録のうち、URL がウィキペディアのみの記録は70件（居住地70件）である。URL がなく書誌名のみを書いた記録は14件である。
 <!-- /出典サイト -->
 
 武者小路実篤記念館の件数が多いのは、同館が公開する作品の目録から、武者小路実篤の作品を1編ずつ収録したためである。
