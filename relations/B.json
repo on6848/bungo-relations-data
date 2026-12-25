@@ -215,7 +215,7 @@
   },
   {
    "master": "与謝野鉄幹",
-   "master_in_list": false,
+   "master_in_list": true,
    "disciple": "北原白秋",
    "disciple_in_list": true,
    "from": "1906",
@@ -229,7 +229,7 @@
   },
   {
    "master": "与謝野鉄幹",
-   "master_in_list": false,
+   "master_in_list": true,
    "disciple": "石川啄木",
    "disciple_in_list": true,
    "from": "1902",
@@ -406,7 +406,7 @@
   },
   {
    "master": "与謝野鉄幹",
-   "master_in_list": false,
+   "master_in_list": true,
    "disciple": "佐藤春夫",
    "disciple_in_list": true,
    "from": "1909",
@@ -1372,7 +1372,7 @@
   },
   {
    "master": "与謝野鉄幹",
-   "master_in_list": false,
+   "master_in_list": true,
    "disciple": "高村光太郎",
    "disciple_in_list": true,
    "from": "1900",
@@ -1446,6 +1446,99 @@
    "unverified": false,
    "note": "1918年に『創作』に入り、1923年に牧水の助手となった。後に『若山牧水伝』を書いた",
    "audit": "2026-12-26 人物追加：若山牧水"
+  },
+  {
+   "master": "落合直文",
+   "master_in_list": false,
+   "disciple": "与謝野鉄幹",
+   "disciple_in_list": true,
+   "from": "1892",
+   "to": "1903-12-16",
+   "end_kind": "師の死",
+   "what": "短歌・詩",
+   "url": "https://kotobank.jp/word/与謝野鉄幹-22118",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「与謝野鉄幹」／長福香菜「雑誌『明星』における落合直文の位置」（『大分県立芸術文化短期大学研究紀要』54、2016年） https://geitan.repo.nii.ac.jp/record/1557/files/54%28232-223%29%2827-36%29.pdf",
+   "unverified": false,
+   "note": "徳山から上京して入門した。直文は新詩社の顧問となり、『明星』の費用を援助した。鉄幹は師の通夜に出て、葬儀で門生総代を務めた",
+   "audit": "2026-12-26 人物追加：与謝野鉄幹"
+  },
+  {
+   "master": "与謝野鉄幹",
+   "master_in_list": true,
+   "disciple": "吉井勇",
+   "disciple_in_list": false,
+   "from": "1905",
+   "to": "1908-01",
+   "end_kind": "離反",
+   "what": "短歌・詩",
+   "url": "https://kotobank.jp/word/吉井勇-22121",
+   "source_title": "コトバンク ブリタニカ国際大百科事典・20世紀日本人名事典「吉井勇」／清水康次「『白樺』に先行する芸術運動」（大阪大学大学院文学研究科紀要53） https://ir.library.osaka-u.ac.jp/repo/ouka/all/27195/mgsl053_047.pdf",
+   "unverified": false,
+   "note": "新詩社に入り『明星』に歌を載せた。1908年1月に北原白秋、木下杢太郎らと退社した",
+   "audit": "2026-12-26 人物追加：与謝野鉄幹"
+  },
+  {
+   "master": "与謝野鉄幹",
+   "master_in_list": true,
+   "disciple": "木下杢太郎",
+   "disciple_in_list": false,
+   "from": "1907",
+   "to": "1908-01",
+   "end_kind": "離反",
+   "what": "短歌・詩",
+   "url": "https://kotobank.jp/word/木下杢太郎-51358",
+   "source_title": "コトバンク ブリタニカ国際大百科事典「木下杢太郎」／清水康次「『白樺』に先行する芸術運動」（大阪大学大学院文学研究科紀要53） https://ir.library.osaka-u.ac.jp/repo/ouka/all/27195/mgsl053_047.pdf",
+   "unverified": false,
+   "note": "大学在学中に新詩社へ入り、その夏の九州旅行に加わった。1908年1月に北原白秋、吉井勇らと退社した",
+   "audit": "2026-12-26 人物追加：与謝野鉄幹"
+  },
+  {
+   "master": "与謝野鉄幹",
+   "master_in_list": true,
+   "disciple": "平野万里",
+   "disciple_in_list": false,
+   "from": "1904",
+   "to": "1935-03-26",
+   "end_kind": "師の死",
+   "what": "短歌・詩",
+   "url": "https://kotobank.jp/word/平野万里-14821",
+   "source_title": "コトバンク デジタル版 日本人名大辞典+Plus・20世紀日本人名事典「平野万里」／清水康次「『白樺』に先行する芸術運動」（大阪大学大学院文学研究科紀要53） https://ir.library.osaka-u.ac.jp/repo/ouka/all/27195/mgsl053_047.pdf",
+   "unverified": false,
+   "note": "第一高等学校の在学中に師事し、生涯を新詩社とともにした。1904年8月に鉄幹と赤城山へ行った。始まりはこの年を置いた。終わりは師の没日",
+   "audit": "2026-12-26 人物追加：与謝野鉄幹",
+   "period_assumed": true
+  },
+  {
+   "master": "与謝野鉄幹",
+   "master_in_list": true,
+   "disciple": "窪田空穂",
+   "disciple_in_list": false,
+   "from": "1900",
+   "to": "1901",
+   "end_kind": "記載なし",
+   "what": "短歌・詩",
+   "url": "https://kotobank.jp/word/窪田空穂-16489",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)「窪田空穂」",
+   "unverified": false,
+   "note": "雑誌『文庫』への投稿が鉄幹に認められた。初期の『明星』に詩歌を載せ、1年足らずで離れた。終わりは、その記述から置いた年",
+   "audit": "2026-12-26 人物追加：与謝野鉄幹",
+   "period_assumed": true
+  },
+  {
+   "master": "与謝野鉄幹",
+   "master_in_list": true,
+   "disciple": "与謝野晶子",
+   "disciple_in_list": false,
+   "from": "1900",
+   "to": "1935-03-26",
+   "end_kind": "師の死",
+   "what": "短歌・詩",
+   "url": "https://kotobank.jp/word/与謝野晶子-22117",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典「与謝野晶子」",
+   "unverified": false,
+   "note": "新詩社の社友となり、『明星』に短歌を載せた。1901年に結婚し、ともに後進を指導した。終わりは鉄幹の没日",
+   "audit": "2026-12-26 人物追加：与謝野鉄幹",
+   "period_assumed": true
   }
  ],
  "coverage": {
@@ -1502,6 +1595,7 @@
   "里見弴": "1件（弟子の中戸川吉二）。泉鏡花と志賀直哉は、里見が影響を受けた作家として事典に載るが、師とする記述はない",
   "檀一雄": "0件。既存の1件（佐藤春夫→檀一雄）のみ。コトバンクの事典の項、檀の全集の年譜、山梨県立文学館の図録、新宿区の資料を調べた。井伏鱒二を師とする記述はない",
   "江戸川乱歩": "0件。コトバンク「江戸川乱歩」、立教大学の紀要、筒井康隆の随筆を調べた。",
-  "若山牧水": "2件。師は尾上柴舟、弟子は大悟法利雄"
+  "若山牧水": "2件。師は尾上柴舟、弟子は大悟法利雄",
+  "与謝野鉄幹": "師は落合直文。弟子は吉井勇、木下杢太郎、平野万里、窪田空穂、与謝野晶子など"
  }
 }
