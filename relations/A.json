@@ -1754,6 +1754,17 @@
      "unverified": false,
      "note": "同人ではない。童話4編と童謡23編が採られた。白秋が三重吉と決別した後、投稿をやめた",
      "audit": "2026-12-26 人物追加：新美南吉"
+    },
+    {
+     "name": "有島武郎",
+     "role": "寄稿者",
+     "from": "1920-08",
+     "to": "1920-08",
+     "url": "https://kotobank.jp/word/一房の葡萄",
+     "source_title": "コトバンク デジタル大辞泉「一房の葡萄」／コトバンク 日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典「赤い鳥」 https://kotobank.jp/word/赤い鳥",
+     "unverified": false,
+     "note": "最初の童話「一房の葡萄」を1920年8月号に載せた",
+     "audit": "2026-12-26 人物追加：有島武郎"
     }
    ]
   },
@@ -2680,6 +2691,18 @@
      "unverified": false,
      "note": "創刊の同人。1914年8月の後は『白樺』に作品を発表しない。終わりは最後に作品を発表した月で、脱退を届け出た日の記載はない",
      "audit": "2026-12-26 人物追加：里見弴"
+    },
+    {
+     "name": "有島武郎",
+     "role": "同人",
+     "from": "1910-04",
+     "to": "1923-06",
+     "url": "https://kotobank.jp/word/有島武郎-27990",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典・20世紀日本人名事典「有島武郎」／「有島武郎年譜」p.846（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成） https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+     "unverified": false,
+     "note": "創刊の同人。年長の同人として重んじられた。創刊号からの題字も書いた。終わりは没した月とした",
+     "audit": "2026-12-26 人物追加：有島武郎",
+     "period_assumed": true
     }
    ]
   },
@@ -8197,6 +8220,18 @@
      "unverified": false,
      "note": "毎回出席する人として名が挙がる。期間は会の期間とした",
      "period_assumed": true
+    },
+    {
+     "name": "有島武郎",
+     "role": "常連",
+     "from": "1918-02-28",
+     "to": "1918-08",
+     "url": "https://swu.repo.nii.ac.jp/records/6885",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十九）」（昭和女子大学『学苑』）／「有島武郎年譜」p.857（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成） https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+     "unverified": false,
+     "note": "毎回出席する人として名が挙がる。幹事にも推された。始まりは年譜にある最初の出席の日、終わりは会の期間とした",
+     "audit": "2026-12-26 人物追加：有島武郎",
+     "period_assumed": true
     }
    ],
    "audit": "人物追加：吉井勇"
@@ -8746,6 +8781,278 @@
     }
    ],
    "audit": "2026-12-26 人物追加：新美南吉"
+  },
+  {
+   "group": "『種蒔く人』",
+   "kind": "同人誌",
+   "from": "1921-02",
+   "to": "1923-08",
+   "url": "https://kotobank.jp/word/種蒔く人",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)・精選版 日本国語大辞典「種蒔く人」／天雲成津子『金子洋文の研究』（筑波大学 博士論文、2014年） https://tsukuba.repo.nii.ac.jp/record/35410/files/DA07154.pdf",
+   "note": "小牧近江、金子洋文、今野賢三らが秋田の土崎で創刊した雑誌。3号で休み、1921年10月に東京で再び創刊した。関東大震災の後に終わった",
+   "audit": "2026-12-26 人物追加：有島武郎",
+   "members": [
+    {
+     "name": "有島武郎",
+     "role": "支援者",
+     "from": "1921-10",
+     "to": "1923-06",
+     "url": "https://tsukuba.repo.nii.ac.jp/record/35410/files/DA07154.pdf",
+     "source_title": "天雲成津子『金子洋文の研究』（筑波大学 博士論文、2014年）",
+     "unverified": false,
+     "note": "東京での創刊に資金などの援助をした。同人ではない。終わりは没した月とした",
+     "audit": "2026-12-26 人物追加：有島武郎",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "『泉』",
+   "kind": "同人誌",
+   "from": "1922-10",
+   "to": "1923-08",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.870（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）／コトバンク 20世紀日本人名事典「足助素一」 https://kotobank.jp/word/足助素一",
+   "note": "有島武郎が一人で執筆した個人雑誌。足助素一の叢文閣が発行した。1923年8月の有島武郎記念号で終わった",
+   "audit": "2026-12-26 人物追加：有島武郎",
+   "members": [
+    {
+     "name": "有島武郎",
+     "role": "主宰",
+     "from": "1922-10",
+     "to": "1923-06",
+     "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+     "source_title": "「有島武郎年譜」p.870（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+     "unverified": false,
+     "note": "終わりは没した月とした",
+     "audit": "2026-12-26 人物追加：有島武郎",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "文化生活研究会",
+   "kind": "会",
+   "from": "1920-03",
+   "to": null,
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.862（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "note": "森本厚吉が始めた通信教育の会。有島武郎と吉野作造が顧問になった。終わりの記載はない",
+   "audit": "2026-12-26 人物追加：有島武郎",
+   "members": [
+    {
+     "name": "有島武郎",
+     "role": "顧問",
+     "from": "1920-03",
+     "to": null,
+     "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+     "source_title": "「有島武郎年譜」p.862（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+     "unverified": false,
+     "note": "終わりの記載はない",
+     "audit": "2026-12-26 人物追加：有島武郎"
+    },
+    {
+     "name": "森本厚吉",
+     "role": "主宰",
+     "from": "1920-03",
+     "to": null,
+     "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+     "source_title": "「有島武郎年譜」p.862（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+     "unverified": false,
+     "note": "終わりの記載はない",
+     "audit": "2026-12-26 人物追加：有島武郎",
+     "in_list": false
+    },
+    {
+     "name": "吉野作造",
+     "role": "顧問",
+     "from": "1920-03",
+     "to": null,
+     "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+     "source_title": "「有島武郎年譜」p.862（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+     "unverified": false,
+     "note": "終わりの記載はない",
+     "audit": "2026-12-26 人物追加：有島武郎",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "初心会",
+   "kind": "会",
+   "from": "1918-01-26",
+   "to": null,
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.857–858（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "note": "野村愛正の入選を祝って有島武郎の家に集まった人たちが続けた会。終わりの記載はない",
+   "audit": "2026-12-26 人物追加：有島武郎",
+   "members": [
+    {
+     "name": "有島武郎",
+     "role": "会員",
+     "from": "1918-01-26",
+     "to": null,
+     "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+     "source_title": "「有島武郎年譜」p.857（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+     "unverified": false,
+     "note": "会場は有島の家。終わりの記載はない",
+     "audit": "2026-12-26 人物追加：有島武郎"
+    },
+    {
+     "name": "秋田雨雀",
+     "role": "会員",
+     "from": "1918-01-26",
+     "to": null,
+     "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+     "source_title": "「有島武郎年譜」p.857（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+     "unverified": false,
+     "note": "最初の集まりに出席した。終わりの記載はない",
+     "audit": "2026-12-26 人物追加：有島武郎",
+     "in_list": false
+    },
+    {
+     "name": "生田長江",
+     "role": "会員",
+     "from": "1918-01-26",
+     "to": null,
+     "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+     "source_title": "「有島武郎年譜」p.857（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+     "unverified": false,
+     "note": "最初の集まりに出席した。終わりの記載はない",
+     "audit": "2026-12-26 人物追加：有島武郎",
+     "in_list": false
+    },
+    {
+     "name": "橋浦泰雄",
+     "role": "会員",
+     "from": "1918-01-26",
+     "to": null,
+     "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+     "source_title": "「有島武郎年譜」p.857（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+     "unverified": false,
+     "note": "最初の集まりに出席した。終わりの記載はない",
+     "audit": "2026-12-26 人物追加：有島武郎",
+     "in_list": false
+    },
+    {
+     "name": "野村愛正",
+     "role": "会員",
+     "from": "1918-01-26",
+     "to": null,
+     "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+     "source_title": "「有島武郎年譜」p.857（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+     "unverified": false,
+     "note": "最初の集まりに出席した。終わりの記載はない",
+     "audit": "2026-12-26 人物追加：有島武郎",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "「草の葉」会",
+   "kind": "会",
+   "from": "1917-03-12",
+   "to": null,
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.855（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "note": "有島武郎が第一高等学校の生徒らとホイットマンの詩集『草の葉』を読んだ会。終わりの記載はない",
+   "audit": "2026-12-26 人物追加：有島武郎",
+   "members": [
+    {
+     "name": "有島武郎",
+     "role": "主宰",
+     "from": "1917-03-12",
+     "to": null,
+     "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+     "source_title": "「有島武郎年譜」p.855（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+     "unverified": false,
+     "note": "終わりの記載はない",
+     "audit": "2026-12-26 人物追加：有島武郎"
+    },
+    {
+     "name": "蠟山政道",
+     "role": "会員",
+     "from": "1917-03-12",
+     "to": null,
+     "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+     "source_title": "「有島武郎年譜」p.855（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+     "unverified": false,
+     "note": "終わりの記載はない",
+     "audit": "2026-12-26 人物追加：有島武郎",
+     "in_list": false
+    },
+    {
+     "name": "谷川徹三",
+     "role": "会員",
+     "from": "1917-03-12",
+     "to": null,
+     "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+     "source_title": "「有島武郎年譜」p.855（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+     "unverified": false,
+     "note": "終わりの記載はない",
+     "audit": "2026-12-26 人物追加：有島武郎",
+     "in_list": false
+    },
+    {
+     "name": "八木沢善次",
+     "role": "会員",
+     "from": "1917-03-12",
+     "to": null,
+     "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+     "source_title": "「有島武郎年譜」p.855（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+     "unverified": false,
+     "note": "終わりの記載はない",
+     "audit": "2026-12-26 人物追加：有島武郎",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "黒百合会",
+   "kind": "会",
+   "from": "1908-09",
+   "to": null,
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.844（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "note": "札幌の農科大学にできた美術団体。終わりの記載はない",
+   "audit": "2026-12-26 人物追加：有島武郎",
+   "members": [
+    {
+     "name": "有島武郎",
+     "role": "中心人物",
+     "from": "1908-09",
+     "to": "1915-03",
+     "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+     "source_title": "「有島武郎年譜」p.844（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+     "unverified": false,
+     "note": "発足のときの指導役。終わりは札幌を離れた月とした",
+     "audit": "2026-12-26 人物追加：有島武郎",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "札幌独立基督教会",
+   "kind": "会",
+   "from": "1901-03-24",
+   "to": null,
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.836, 846（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）／中村建「田中義麿日記『未央手記』に見られる有島武郎との交流」（『北海道大学大学文書館年報』20、2025年） https://eprints.lib.hokudai.ac.jp/repo/huscap/all/94784/20_01.pdf",
+   "note": "札幌農学校の卒業生らが通ったキリスト教の教会。始まりは有島武郎が入会した日とした",
+   "audit": "2026-12-26 人物追加：有島武郎",
+   "members": [
+    {
+     "name": "有島武郎",
+     "role": "会員",
+     "from": "1901-03-24",
+     "to": "1910-05",
+     "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+     "source_title": "「有島武郎年譜」p.836, 843, 846（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）／中村建「田中義麿日記『未央手記』に見られる有島武郎との交流」（『北海道大学大学文書館年報』20、2025年） https://eprints.lib.hokudai.ac.jp/repo/huscap/all/94784/20_01.pdf",
+     "unverified": false,
+     "note": "1908年1月から日曜学校の校長を務めた。1910年5月に退会した",
+     "audit": "2026-12-26 人物追加：有島武郎"
+    }
+   ]
   }
  ],
  "coverage": {
@@ -8810,6 +9117,7 @@
   "吉井勇": "7件を追加。『スバル』『人間』国民文芸会『演劇新潮』覚春会は登録済み",
   "松岡譲": "コトバンク「松岡譲」「新思潮」「木曜会」、漱石山房記念館のブログと館報、長岡市立図書館の館報を確認",
   "小川未明": "10件。『早稲田文学』と『赤い鳥』の常連で、青鳥会と『お話の木』を主宰した",
-  "新美南吉": "新美南吉記念館の年表、中野区立図書館、東京外国語大学、日野市郷土資料館、コトバンクの8事典を確認。『チチノキ』『オリオン』『風媒花』の同人、『赤い鳥』の投稿者である"
+  "新美南吉": "新美南吉記念館の年表、中野区立図書館、東京外国語大学、日野市郷土資料館、コトバンクの8事典を確認。『チチノキ』『オリオン』『風媒花』の同人、『赤い鳥』の投稿者である",
+  "有島武郎": "10件。『白樺』の創刊の同人で、個人雑誌『泉』を出した"
  }
 }

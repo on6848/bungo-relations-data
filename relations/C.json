@@ -14637,10 +14637,10 @@
    "people": [
     "志賀直哉",
     "武者小路実篤",
-    "里見弴"
+    "里見弴",
+    "有島武郎"
    ],
    "others": [
-    "有島武郎",
     "小泉鉄",
     "田中雨村",
     "園池公致",
@@ -19281,6 +19281,747 @@
    "unverified": false,
    "note": "賢治の没後の会である。3人が交わした言葉は確かめられない",
    "audit": "2026-12-26 人物追加：新美南吉"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "志賀直哉"
+   ],
+   "others": [
+    "内村鑑三",
+    "小山内薫",
+    "魚住折蘆"
+   ],
+   "from": "1902-07",
+   "to": "1902-07",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 精華女学校",
+   "detail": "内村鑑三の夏期講談会に、有島と志賀がともに出席する",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.837（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "7月下旬の会。2人が言葉を交わした記述はない",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "志賀直哉"
+   ],
+   "others": [],
+   "from": "1906-11-13",
+   "to": "1906-11-13",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "ヨーロッパに滞在中の有島が、志賀に葉書を送る",
+   "url": "https://dwcla.repo.nii.ac.jp/record/1448/files/AN10175460-20160630-51.pdf",
+   "source_title": "生井知子「志賀直哉年譜考（十一）」（同志社女子大学）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "志賀直哉",
+    "武者小路実篤"
+   ],
+   "others": [
+    "黒木三次",
+    "田村寛貞"
+   ],
+   "from": "1907-04-25",
+   "to": "1907-04-25",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京（有島家）",
+   "detail": "志賀と武者小路が有島生馬の絵を見に来る。帰国した有島と夜半まで語り合う",
+   "url": "https://dwcla.repo.nii.ac.jp/record/1448/files/AN10175460-20160630-51.pdf",
+   "source_title": "生井知子「志賀直哉年譜考（十一）」（同志社女子大学）／「有島武郎年譜」p.842（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成） https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "志賀直哉",
+    "武者小路実篤"
+   ],
+   "others": [],
+   "from": "1907-05-03",
+   "to": "1907-05-03",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京（有島家）",
+   "detail": "志賀が武者小路を誘って有島を訪ね、12時近くまで話を聞く",
+   "url": "https://dwcla.repo.nii.ac.jp/record/1448/files/AN10175460-20160630-51.pdf",
+   "source_title": "生井知子「志賀直哉年譜考（十一）」（同志社女子大学）／「有島武郎年譜」p.842（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成） https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "志賀直哉"
+   ],
+   "others": [],
+   "from": "1907-05-09",
+   "to": "1907-05-09",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 麻布三河台（志賀家）",
+   "detail": "有島が午前に志賀を訪ねる",
+   "url": "https://dwcla.repo.nii.ac.jp/record/1448/files/AN10175460-20160630-51.pdf",
+   "source_title": "生井知子「志賀直哉年譜考（十一）」（同志社女子大学）／「有島武郎年譜」p.842（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成） https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "志賀直哉"
+   ],
+   "others": [
+    "黒木三次"
+   ],
+   "from": "1907-06-29",
+   "to": "1907-06-29",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 麻布三河台（志賀家）",
+   "detail": "有島が午前に志賀を訪ねる",
+   "url": "https://dwcla.repo.nii.ac.jp/record/1448/files/AN10175460-20160630-51.pdf",
+   "source_title": "生井知子「志賀直哉年譜考（十一）」（同志社女子大学）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "武者小路実篤"
+   ],
+   "others": [
+    "志賀直温",
+    "田村寛貞"
+   ],
+   "from": "1907-09-09",
+   "to": "1907-09-09",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京",
+   "detail": "有島と武者小路が、志賀直哉の結婚について父の志賀直温と話し合う",
+   "url": "https://dwcla.repo.nii.ac.jp/record/1586/files/AN10175460-20170630-65.pdf",
+   "source_title": "生井知子「志賀直哉年譜考（十二）」（同志社女子大学）／「有島武郎年譜」p.842（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成） https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "志賀直哉"
+   ],
+   "others": [
+    "黒木三次"
+   ],
+   "from": "1907-09-22",
+   "to": "1907-09-22",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 麻布三河台（志賀家）",
+   "detail": "旅行から帰った志賀を、有島と黒木三次が待つ",
+   "url": "https://dwcla.repo.nii.ac.jp/record/1586/files/AN10175460-20170630-65.pdf",
+   "source_title": "生井知子「志賀直哉年譜考（十二）」（同志社女子大学）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "志賀直哉"
+   ],
+   "others": [],
+   "from": "1907-09-26",
+   "to": "1907-09-26",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京",
+   "detail": "有島が前日に手紙で知らせたうえで志賀と会い、結婚の相談に乗る",
+   "url": "https://dwcla.repo.nii.ac.jp/record/1586/files/AN10175460-20170630-65.pdf",
+   "source_title": "生井知子「志賀直哉年譜考（十二）」（同志社女子大学）／「有島武郎年譜」p.842（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成） https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "志賀直哉"
+   ],
+   "others": [],
+   "from": "1907-10-05",
+   "to": "1907-10-05",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 麻布三河台（志賀家）",
+   "detail": "有島が夜に志賀を訪ねる",
+   "url": "https://dwcla.repo.nii.ac.jp/record/1586/files/AN10175460-20170630-65.pdf",
+   "source_title": "生井知子「志賀直哉年譜考（十二）」（同志社女子大学）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "志賀直哉"
+   ],
+   "others": [],
+   "from": "1907-10-30",
+   "to": "1907-10-30",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 麻布三河台（志賀家）",
+   "detail": "有島が夜に志賀を訪ねる",
+   "url": "https://dwcla.repo.nii.ac.jp/record/1586/files/AN10175460-20170630-65.pdf",
+   "source_title": "生井知子「志賀直哉年譜考（十二）」（同志社女子大学）／「有島武郎年譜」p.842（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成） https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "志賀直哉",
+    "里見弴"
+   ],
+   "others": [
+    "木下利玄"
+   ],
+   "from": "1908-04",
+   "to": "1908-04",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "札幌",
+   "detail": "関西を旅行中の志賀、里見、木下利玄が送った葉書を、札幌の有島が受け取る",
+   "url": "https://dwcla.repo.nii.ac.jp/record/1644/files/AN10175460-20181010-89.pdf",
+   "source_title": "生井知子「志賀直哉年譜考（十三）」（同志社女子大学）",
+   "unverified": false,
+   "note": "受け取った日は4月2日頃",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "武者小路実篤"
+   ],
+   "others": [],
+   "from": "1908-06-29",
+   "to": "1908-07-11",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "札幌、旭川",
+   "detail": "武者小路が札幌の有島を訪ねて滞在する。7月6日には2人で上川地方へ旅行し、旭川に泊まる",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.844（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）／生井知子「志賀直哉年譜考（十三）」（同志社女子大学） https://dwcla.repo.nii.ac.jp/record/1644/files/AN10175460-20181010-89.pdf",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "里見弴"
+   ],
+   "others": [
+    "有島行郎"
+   ],
+   "from": "1909-08",
+   "to": "1909-08",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "北海道 狩太（有島農場）",
+   "detail": "有島が弟の里見弴と行郎を連れて、狩太の農場へ行く",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.845（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "志賀直哉",
+    "里見弴",
+    "島崎藤村"
+   ],
+   "others": [
+    "有島生馬",
+    "蒲原有明"
+   ],
+   "from": "1910-04-11",
+   "to": "1910-04-11",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京（有島生馬宅）",
+   "detail": "生馬の家に志賀、藤村、蒲原有明が来て、有島と里見も加わって話す。夜は蓄音機を聴く",
+   "url": "https://dwcla.repo.nii.ac.jp/record/2310/files/AN10175460-20220630-79.pdf",
+   "source_title": "生井知子「志賀直哉年譜考（十七）」（同志社女子大学）／「有島武郎年譜」p.846（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成） https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "志賀直哉"
+   ],
+   "others": [],
+   "from": "1910-11-25",
+   "to": "1910-11-25",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "有島が、軍隊への入営が近い志賀をいたわる手紙を書く",
+   "url": "https://dwcla.repo.nii.ac.jp/record/2000567/files/AN10175460-20230630-47.pdf",
+   "source_title": "生井知子「志賀直哉年譜考（十八）」（同志社女子大学）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "武者小路実篤"
+   ],
+   "others": [],
+   "from": "1911-04",
+   "to": "1911-04",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "有島が『白樺』に「『お目出度人』を読みて」を載せ、武者小路の小説を評する",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.847（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "有島は3月19日に原稿を読んだ",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "武者小路実篤"
+   ],
+   "others": [],
+   "from": "1911-05-05",
+   "to": "1911-06",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "札幌",
+   "detail": "武者小路が札幌の有島を再び訪ね、約1か月滞在する",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.847（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "終わりは「約1か月」からの計算とした",
+   "audit": "2026-12-26 人物追加：有島武郎",
+   "period_assumed": true
+  },
+  {
+   "people": [
+    "有島武郎",
+    "志賀直哉"
+   ],
+   "others": [
+    "有島生馬"
+   ],
+   "from": "1911-06-25",
+   "to": "1911-06-25",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京（有島生馬宅）",
+   "detail": "志賀が、武者小路から届いた手紙を有島に見せに行く",
+   "url": "https://dwcla.repo.nii.ac.jp/record/2000646/files/AN10175460-20240630-67.pdf",
+   "source_title": "生井知子「志賀直哉年譜考（十九）」（同志社女子大学）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "里見弴"
+   ],
+   "others": [],
+   "from": "1912-07-19",
+   "to": "1912-07-19",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "札幌",
+   "detail": "里見弴が両親とともに札幌の有島を訪ねる",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.848（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "志賀直哉"
+   ],
+   "others": [],
+   "from": "1912-09-02",
+   "to": "1912-09-02",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "志賀の「大津順吉」を読んだ有島が、感想を志賀に書き送る",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.848–849（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "志賀直哉"
+   ],
+   "others": [
+    "有島生馬"
+   ],
+   "from": "1912-10-28",
+   "to": "1912-10-28",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京（有島生馬宅）",
+   "detail": "生馬を訪ねて来た志賀と有島が会う",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.849（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "武者小路実篤"
+   ],
+   "others": [],
+   "from": "1913-09-26",
+   "to": "1913-09-26",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "武者小路が有島に、作品を書くことを勧める手紙を送る",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.850（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "日付は年譜の記載による。書いた日か届いた日かは記載がない",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "武者小路実篤"
+   ],
+   "others": [],
+   "from": "1915-04-24",
+   "to": "1915-04-24",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "神奈川 鵠沼",
+   "detail": "有島が武者小路を訪ねる",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.852（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "志賀直哉"
+   ],
+   "others": [
+    "柳宗悦",
+    "小泉鉄"
+   ],
+   "from": "1916-01-22",
+   "to": "1916-01-22",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 帝国ホテル",
+   "detail": "有島が音楽会で志賀、柳宗悦、小泉鉄に会う",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.852（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "正宗白鳥",
+    "島崎藤村"
+   ],
+   "others": [],
+   "from": "1917-11",
+   "to": "1917-12-20",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "有島、白鳥、藤村が、新聞『新愛知』の懸賞小説の選者を務める",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.856（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "3人が集まって選考した記述はない",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "武者小路実篤"
+   ],
+   "others": [],
+   "from": "1918-07",
+   "to": "1918-07",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "有島が『中央公論』に「武者小路兄へ」を載せ、新しき村の計画に意見を述べる",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.858–859（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "文章を書いたのは6月20日",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "里見弴"
+   ],
+   "others": [
+    "有島生馬",
+    "島村抱月",
+    "松井須磨子"
+   ],
+   "from": "1918-08-25",
+   "to": "1918-08-25",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 芸術倶楽部",
+   "detail": "有島が生馬、里見と芸術倶楽部を訪ね、島村抱月と松井須磨子に会う。10月には芸術座が有島の「死と其前後」を上演し、里見が演出に協力する",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.858（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "芥川龍之介"
+   ],
+   "others": [
+    "斎藤勇",
+    "加藤一夫",
+    "川路柳虹",
+    "富田砕花",
+    "白鳥省吾"
+   ],
+   "from": "1919-05-31",
+   "to": "1919-05-31",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京",
+   "detail": "詩人ホイットマンの生誕100年を記念する会に、有島と芥川がともに出席する。有島は詩を朗読する",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.861（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "正宗白鳥"
+   ],
+   "others": [
+    "厨川白村"
+   ],
+   "from": "1920-02-26",
+   "to": "1920-02-26",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "有島と白鳥が、大阪朝日新聞の懸賞小説の選者を務める",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.862（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "日付は有島が原稿を読み終えた日。集まって選考した記述はない",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "与謝野鉄幹"
+   ],
+   "others": [
+    "与謝野晶子"
+   ],
+   "from": "1920-06-12",
+   "to": "1920-06-12",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京（与謝野家）",
+   "detail": "有島が与謝野晶子を訪ね、夫妻と語り合う",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.863（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "志賀直哉"
+   ],
+   "others": [],
+   "from": "1921-03-15",
+   "to": "1921-03-15",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "有島が志賀に『荒絹』の礼状を書き、「暗夜行路」の執筆を励ます",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.865（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "里見弴"
+   ],
+   "others": [
+    "徳田秋声"
+   ],
+   "from": "1921-06-02",
+   "to": "1921-06-02",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 芝公園（紅葉館）",
+   "detail": "里見の「新樹」の上演を記念する会に、有島が出席する",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.866（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "武者小路実篤",
+    "志賀直哉"
+   ],
+   "others": [],
+   "from": "1922-01",
+   "to": "1922-01",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "有島と志賀が、新しき村を支援する『現代三十三人集』の編集に力を尽くす。有島と武者小路の友情が戻る",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.867（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "時期は1月中旬",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "与謝野鉄幹"
+   ],
+   "others": [],
+   "from": "1923-02-26",
+   "to": "1923-02-26",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京",
+   "detail": "有島が、鉄幹の50歳の誕生日を祝う晩餐会に出席する",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.871（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "高村光太郎"
+   ],
+   "others": [],
+   "from": "1923-03-01",
+   "to": "1923-03-01",
+   "kind": "会合",
+   "in_person": null,
+   "place": null,
+   "detail": "高村が、ブロンズの彫刻「手」を有島に贈る",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.871（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": true,
+   "note": "年譜は「同日」と書く。手渡したかどうかは記載がない",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "芥川龍之介",
+    "菊池寛",
+    "久米正雄"
+   ],
+   "others": [
+    "厨川白村"
+   ],
+   "from": "1923-05-13",
+   "to": "1923-05-13",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 慶應義塾大学",
+   "detail": "雑誌『女性改造』の文芸講演会で有島が講演する。終了後に芥川、菊池、久米、厨川白村らと会食する",
+   "url": "https://toyo.repo.nii.ac.jp/record/4129/files/Dthesis_088-4_OCR.pdf",
+   "source_title": "「有島武郎年譜」p.872（増子正一『有島武郎研究』東洋大学 博士論文に収録。山田昭夫と内田満の年譜をもとに作成）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：有島武郎"
+  },
+  {
+   "people": [
+    "有島武郎",
+    "吉川英治"
+   ],
+   "others": [],
+   "from": "1923-05",
+   "to": "1923-05",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 麹町（有島家）",
+   "detail": "東京毎夕新聞の記者だった吉川が、初めての取材で有島を訪ねる。有島は談話の筆記を直し、子どもの写真を渡す",
+   "url": "https://www.aozora.gr.jp/cards/001562/card55252.html",
+   "source_title": "吉川英治「折々の記」（青空文庫）／吉川英治「年譜」（青空文庫） https://www.aozora.gr.jp/cards/001562/card54152.html",
+   "unverified": true,
+   "note": "時期は吉川の回想の「有島が没する十日ほど前」による。吉川の年譜は1922年の項に書く",
+   "audit": "2026-12-26 人物追加：有島武郎",
+   "period_assumed": true
   }
  ],
  "coverage": {
@@ -19346,6 +20087,7 @@
   "吉井勇": "33件",
   "松岡譲": "青空文庫の公開作品の本文で「松岡」を検索し、漱石山房記念館のブログと館報、大学の論文で補った。松岡の日記と書簡は未読",
   "小川未明": "17件。坪内逍遥と鈴木三重吉との交流が多い",
-  "新美南吉": "交流を確かめられた相手は、北原白秋、鈴木三重吉、高村光太郎、草野心平の4人である。宮沢賢治とは会っていない（新美南吉記念館「南吉Q&A」）"
+  "新美南吉": "交流を確かめられた相手は、北原白秋、鈴木三重吉、高村光太郎、草野心平の4人である。宮沢賢治とは会っていない（新美南吉記念館「南吉Q&A」）",
+  "有島武郎": "38件。志賀直哉と武者小路実篤との交流が多い"
  }
 }
