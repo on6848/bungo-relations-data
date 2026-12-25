@@ -743,6 +743,17 @@
      "source_title": "新宿区「文士達」",
      "unverified": false,
      "note": "松山創刊の『ホトトギス』に参加し翌年引き継いで東京に移転（新宿区）"
+    },
+    {
+     "name": "鈴木三重吉",
+     "role": "常連",
+     "from": "1906-05",
+     "to": "1916-10",
+     "url": "https://www.library.city.hiroshima.jp/akaitori/ryakunen/index.html",
+     "source_title": "広島市立中央図書館「鈴木三重吉略年譜」／広島市立中央図書館「「赤い鳥」・鈴木三重吉関係 所蔵資料目録」 https://www.library.city.hiroshima.jp/akaitori/toukan/img/mokuroku.pdf ／高浜虚子「漱石氏と私」（青空文庫） https://www.aozora.gr.jp/cards/001310/card47741.html",
+     "unverified": false,
+     "note": "漱石の紹介で「千鳥」（1906年5月）を発表した。「山彦」「烏物語」「小猫」「女」「牧場の出来事」が続く。期間は最初と最後の掲載",
+     "audit": "2026-12-26 人物追加：鈴木三重吉"
     }
    ]
   },
@@ -812,6 +823,17 @@
      "unverified": false,
      "note": "開始は既存の芥川の行と同じ。小宮は芥川・久米が常連になったのを1915年秋頃、筑摩書房の年譜は1915年12月と書く。終わりは漱石の没日",
      "audit": "2026-12-25 人物追加：久米正雄"
+    },
+    {
+     "name": "鈴木三重吉",
+     "role": "会員",
+     "from": "1906-10",
+     "to": "1916-12-09",
+     "url": "https://www.aozora.gr.jp/cards/001884/card58010.html",
+     "source_title": "小宮豊隆「知られざる漱石」（青空文庫）／コトバンク「木曜会」 https://kotobank.jp/word/木曜会-1427441 ／広島市立中央図書館「鈴木三重吉略年譜」 https://www.library.city.hiroshima.jp/akaitori/ryakunen/index.html",
+     "unverified": false,
+     "note": "面会日を決めるよう漱石に勧めたのは三重吉だと、小宮豊隆が書く。終わりは漱石の没日",
+     "audit": "2026-12-26 人物追加：鈴木三重吉"
     }
    ]
   },
@@ -1497,7 +1519,7 @@
      "in_list": true,
      "role": "常連",
      "from": "1918",
-     "to": null,
+     "to": "1933-04",
      "url": "https://www.ndl.go.jp/portrait/datas/6081/",
      "source_title": "国立国会図書館「近代日本人の肖像」北原白秋",
      "unverified": false,
@@ -1508,7 +1530,7 @@
      "in_list": true,
      "role": "常連",
      "from": "1918-07",
-     "to": "1921-01",
+     "to": "1921-02",
      "url": "https://kotobank.jp/word/赤い鳥-24233",
      "source_title": "コトバンク「赤い鳥」ブリタニカ国際大百科事典 小項目事典・改訂新版 世界大百科事典・百科事典マイペディア／青空文庫「蜘蛛の糸」（図書カードNo.92）「アグニの神」（No.15）",
      "unverified": false,
@@ -1516,32 +1538,21 @@
      "audit": "2026-12-21 修正：unverified を外し、from・to を掲載作品の年月に"
     },
     {
-     "name": "鈴木三重吉",
-     "in_list": false,
-     "role": "主宰",
-     "from": "1918-07",
-     "to": "1936-08",
-     "url": "https://kotobank.jp/word/赤い鳥-24233",
-     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「赤い鳥」",
-     "unverified": false,
-     "note": ""
-    },
-    {
      "name": "島崎藤村",
      "in_list": true,
      "role": "常連",
      "from": "1918-07",
-     "to": null,
+     "to": "1923-08",
      "url": "https://kotobank.jp/word/赤い鳥-24233",
      "source_title": "コトバンク「赤い鳥」改訂新版 世界大百科事典・山川 日本史小辞典・旺文社日本史事典・百科事典マイペディア",
-     "unverified": true,
+     "unverified": false,
      "note": "世界大百科「島崎藤村…ら当時，文壇で活躍していた人たちを執筆に動員」、旺文社「北原白秋・島崎藤村・小川未明らの寄稿を得て」。同人ではなく創刊時からの執筆者。寄稿の回数・期間は未確認",
      "audit": "2026-12-21 追加"
     },
     {
      "name": "森鷗外",
      "in_list": true,
-     "role": "常連",
+     "role": "賛同者",
      "from": "1918-07",
      "to": null,
      "url": "https://kotobank.jp/word/赤い鳥-24233",
@@ -1554,13 +1565,100 @@
      "name": "泉鏡花",
      "role": "賛同作家",
      "from": "1918-07",
-     "to": "1918-07",
+     "to": "1918-10",
      "url": "https://swu.repo.nii.ac.jp/records/4812",
      "source_title": "吉田昌志「泉鏡花「年譜」補訂（四）」（昭和女子大学『学苑』821号、2009年3月）",
      "unverified": false,
      "note": "創刊号の「標榜語」に賛同する作家として名があり、童謡「あの紫は」を寄せた。創刊号のほかの寄稿は未確認",
-     "audit": "2026-12-25 人物追加：泉鏡花",
-     "period_assumed": true
+     "audit": "2026-12-25 人物追加：泉鏡花"
+    },
+    {
+     "name": "鈴木三重吉",
+     "role": "主宰",
+     "from": "1918-07",
+     "to": "1936-06-27",
+     "url": "https://kotobank.jp/word/赤い鳥-24233",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「赤い鳥」／広島市立中央図書館「鈴木三重吉略年譜」 https://www.library.city.hiroshima.jp/akaitori/ryakunen/index.html",
+     "unverified": false,
+     "note": "1929年3月に休刊し、1931年1月に復刊した。終わりは三重吉の死による。雑誌は8月号で終刊した",
+     "audit": "2026-12-26 人物追加：鈴木三重吉"
+    },
+    {
+     "name": "菊池寛",
+     "role": "寄稿者",
+     "from": "1919-04",
+     "to": "1923-01",
+     "url": "https://www.library.city.hiroshima.jp/akaitori/sakuin/index.html",
+     "source_title": "広島市立中央図書館「赤い鳥」作家索引",
+     "unverified": false,
+     "note": "索引に載る最初と最後の作品の号",
+     "audit": "2026-12-26 人物追加：鈴木三重吉"
+    },
+    {
+     "name": "佐藤春夫",
+     "role": "寄稿者",
+     "from": "1918-09",
+     "to": "1923-07",
+     "url": "https://www.library.city.hiroshima.jp/akaitori/sakuin/index.html",
+     "source_title": "広島市立中央図書館「赤い鳥」作家索引",
+     "unverified": false,
+     "note": "索引に載る最初と最後の作品の号",
+     "audit": "2026-12-26 人物追加：鈴木三重吉"
+    },
+    {
+     "name": "久米正雄",
+     "role": "寄稿者",
+     "from": "1919-01",
+     "to": "1921-09",
+     "url": "https://www.library.city.hiroshima.jp/akaitori/sakuin/index.html",
+     "source_title": "広島市立中央図書館「赤い鳥」作家索引",
+     "unverified": false,
+     "note": "索引に載る最初と最後の作品の号",
+     "audit": "2026-12-26 人物追加：鈴木三重吉"
+    },
+    {
+     "name": "室生犀星",
+     "role": "寄稿者",
+     "from": "1920-12",
+     "to": "1924-09",
+     "url": "https://www.library.city.hiroshima.jp/akaitori/sakuin/index.html",
+     "source_title": "広島市立中央図書館「赤い鳥」作家索引",
+     "unverified": false,
+     "note": "1920年12月、1921年10月、1924年9月の3回",
+     "audit": "2026-12-26 人物追加：鈴木三重吉"
+    },
+    {
+     "name": "谷崎潤一郎",
+     "role": "寄稿者",
+     "from": "1918-08",
+     "to": "1918-08",
+     "url": "https://www.library.city.hiroshima.jp/akaitori/sakuin/index.html",
+     "source_title": "広島市立中央図書館「赤い鳥」作家索引",
+     "unverified": false,
+     "note": "「敵討」の1編",
+     "audit": "2026-12-26 人物追加：鈴木三重吉"
+    },
+    {
+     "name": "井伏鱒二",
+     "role": "寄稿者",
+     "from": "1931-06",
+     "to": "1931-06",
+     "url": "https://www.library.city.hiroshima.jp/akaitori/sakuin/index.html",
+     "source_title": "広島市立中央図書館「赤い鳥」作家索引",
+     "unverified": false,
+     "note": "「ばかぞろひ」の1編",
+     "audit": "2026-12-26 人物追加：鈴木三重吉"
+    },
+    {
+     "name": "大岡昇平",
+     "role": "投稿者",
+     "from": "1919-07",
+     "to": "1920-03",
+     "url": "https://www.library.city.hiroshima.jp/akaitori/sakuin/index.html",
+     "source_title": "広島市立中央図書館「赤い鳥」作家索引",
+     "unverified": false,
+     "note": "大向小学校の5年生の頃、児童詩を3回投稿した",
+     "audit": "2026-12-26 人物追加：鈴木三重吉"
     }
    ]
   },
@@ -7046,6 +7144,7 @@
   "織田作之助": "関西大学の展観目録の略年譜、大阪府立中之島図書館「織田文庫」の書簡目録・雑誌目録、コトバンクの人物の項、斎藤理生の論文、青空文庫の織田の全作品",
   "横光利一": "『街』『塔』『文藝春秋』『文芸時代』『文学』『文学界』の同人。『詩と詩論』『作品』『詩・現実』は参加や執筆の記述のみで、同人とする記述は未確認",
   "斎藤茂吉": "5件（『馬酔木』『アララギ』、観潮楼歌会など）",
-  "中島敦": "コトバンクの各事典（20世紀日本人名事典は「同人雑誌には属さずに創作」とする）、山下真史の講演録、陳佳敏の年譜を調べた。『文学界』は作品の掲載のみで、同人とする記述はない"
+  "中島敦": "コトバンクの各事典（20世紀日本人名事典は「同人雑誌には属さずに創作」とする）、山下真史の講演録、陳佳敏の年譜を調べた。『文学界』は作品の掲載のみで、同人とする記述はない",
+  "鈴木三重吉": "コトバンク「鈴木三重吉」「赤い鳥」「木曜会」「ホトトギス」、広島市立中央図書館の略年譜と「赤い鳥」作家索引、青空文庫の本文、大学の論文を確認。九日会、日本童話協会、童話作家協会は、三重吉の所属の記述が見つからず追加しない"
  }
 }
