@@ -1369,6 +1369,22 @@
    "unverified": false,
    "note": "終わりは茂吉の没日",
    "audit": "2026-12-25 人物追加：斎藤茂吉"
+  },
+  {
+   "master": "与謝野鉄幹",
+   "master_in_list": false,
+   "disciple": "高村光太郎",
+   "disciple_in_list": true,
+   "from": "1900",
+   "to": "1935-03-26",
+   "end_kind": "記載なし",
+   "what": "新詩社に入り、与謝野寛（鉄幹）から短歌の添削を受ける",
+   "url": "https://www.aozora.gr.jp/cards/001168/card46378.html",
+   "source_title": "高村光太郎「美術学校時代」（青空文庫。「新詩社に入社したが与謝野先生の添削は大へんなもの」）／コトバンク 20世紀日本人名事典「与謝野鉄幹」 https://kotobank.jp/word/与謝野鉄幹-22118",
+   "unverified": false,
+   "note": "終わりは鉄幹の没日とした。添削を受けた期間の終わりは記載がない",
+   "audit": "2026-12-25 人物追加：高村光太郎",
+   "period_assumed": true
   }
  ],
  "coverage": {

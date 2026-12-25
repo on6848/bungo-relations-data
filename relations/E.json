@@ -1561,6 +1561,32 @@
    "unverified": false,
    "note": "対象に深く入り込み、自己と一つになって写す「実相観入」を唱えた",
    "audit": "2026-12-25 人物追加：斎藤茂吉"
+  },
+  {
+   "name": "高村光太郎",
+   "school": "明星派",
+   "from": "1900",
+   "to": "1908-11",
+   "from_basis": "新詩社に入る（1900年）",
+   "to_basis": "『明星』の廃刊",
+   "url": "https://kotobank.jp/word/高村光太郎",
+   "source_title": "コトバンク 旺文社日本史事典「高村光太郎」（明星派・白樺派に参加）／高村光太郎「美術学校時代」（青空文庫） https://www.aozora.gr.jp/cards/001168/card46378.html",
+   "unverified": false,
+   "note": "1906年から1909年までは欧米に滞在した",
+   "audit": "2026-12-25 人物追加：高村光太郎"
+  },
+  {
+   "name": "高村光太郎",
+   "school": "白樺派",
+   "from": "1910",
+   "to": null,
+   "from_basis": "『白樺』の創刊と、寄稿の始まり",
+   "to_basis": null,
+   "url": "https://kotobank.jp/word/高村光太郎",
+   "source_title": "コトバンク 旺文社日本史事典・百科事典マイペディア「高村光太郎」（白樺派）／米山禎一「「絵画の約束」論争」（『台大日本語文研究』第10期、2005年） https://scholars.lib.ntu.edu.tw/bitstreams/c9012788-7529-42b2-a7b7-86c0fe61fd82/download",
+   "unverified": false,
+   "note": "『白樺』の同人ではない",
+   "audit": "2026-12-25 人物追加：高村光太郎"
   }
  ],
  "conflicts": [

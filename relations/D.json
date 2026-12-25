@@ -4025,6 +4025,40 @@
      "audit": "2026-12-25 人物追加：中島敦"
     }
    ]
+  },
+  {
+   "org": "東京美術学校",
+   "org_kind": "学校",
+   "from": null,
+   "to": null,
+   "url": "https://gacma.geidai.ac.jp/archives/100yh_fas02_122.pdf",
+   "source_title": "『東京芸術大学百年史 東京美術学校篇 第二巻』",
+   "note": "現在の東京芸術大学美術学部",
+   "audit": "2026-12-25 人物追加：高村光太郎",
+   "members": [
+    {
+     "name": "高村光太郎",
+     "role": "学生",
+     "from": "1897-09",
+     "to": "1902",
+     "url": "https://www.aozora.gr.jp/cards/001168/card46378.html",
+     "source_title": "高村光太郎「美術学校時代」（青空文庫。1897年9月に入学）／コトバンク 日本大百科全書(ニッポニカ)「高村光太郎」（1902年に彫刻科を卒業） https://kotobank.jp/word/高村光太郎",
+     "unverified": false,
+     "note": "在学中に、美学を教えた森鷗外の講義を聴いた",
+     "audit": "2026-12-25 人物追加：高村光太郎"
+    },
+    {
+     "name": "高村光太郎",
+     "role": "学生",
+     "from": "1902",
+     "to": "1906-02",
+     "url": "https://gacma.geidai.ac.jp/archives/100yh_fas02_122.pdf",
+     "source_title": "『東京芸術大学百年史 東京美術学校篇 第二巻』／高村光太郎「美術学校時代」（青空文庫） https://www.aozora.gr.jp/cards/001168/card46378.html／コトバンク 日本大百科全書(ニッポニカ)「高村光太郎」 https://kotobank.jp/word/高村光太郎",
+     "unverified": false,
+     "note": "彫刻科の研究科に残り、1905年に西洋画科へ入り直した。終わりは渡米の月で、『東京芸術大学百年史』は渡米を1906年3月と書く",
+     "audit": "2026-12-25 人物追加：高村光太郎"
+    }
+   ]
   }
  ],
  "coverage": {
