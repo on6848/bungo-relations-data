@@ -149,6 +149,17 @@
      "unverified": true,
      "note": "法科から和文学科に転科、1890年退学は日本大百科全書で確認。入学1888年は未確認 監査：ニッポニカ「帝国大学に進学、法科から和文学科に転科したが…翌1890年には退学」で在籍は確かめた。入学1888年は出典で確かめられず unverified のまま。",
      "audit": "2026-12-21 修正：再確認、入学年は未確認のまま"
+    },
+    {
+     "name": "小泉八雲",
+     "role": "教員",
+     "from": "1896-09-02",
+     "to": "1897-06",
+     "url": "https://www.hearn-museum-matsue.jp/hearn.html",
+     "source_title": "小泉八雲記念館「小泉八雲の生涯」／東京大学文書館「小泉八雲のすがた」 https://www.u-tokyo.ac.jp/adm/history/09_k039_j.html",
+     "unverified": false,
+     "note": "文科大学の講師として英文学を講じた。終わりは大学の改称",
+     "audit": "2026-12-26 人物追加：小泉八雲"
     }
    ]
   },
@@ -166,7 +177,7 @@
      "url": "https://kotobank.jp/word/夏目漱石",
      "source_title": "コトバンク 日本大百科全書（ニッポニカ）「夏目漱石」（年譜）",
      "unverified": false,
-     "note": "英文科講師（小泉八雲の後任）。1907年に教職を全て辞し朝日新聞社へ（新宿区の解説 https://www.city.shinjuku.lg.jp/kanko/file03_01_00035.html でも明治40年に一切の教職を辞したと記載）"
+     "note": "英文科講師（小泉八雲の後任の一人）。1907年に教職を全て辞し朝日新聞社へ（新宿区の解説 https://www.city.shinjuku.lg.jp/kanko/file03_01_00035.html でも明治40年に一切の教職を辞したと記載）"
     },
     {
      "name": "芥川龍之介",
@@ -429,6 +440,28 @@
      "unverified": false,
      "note": "経済学部経済学科。20世紀日本人名事典は卒業を1935年とする",
      "audit": "2026-12-26 人物追加：檀一雄"
+    },
+    {
+     "name": "小泉八雲",
+     "role": "教員",
+     "from": "1897-06",
+     "to": "1903-03-31",
+     "url": "https://www.hearn-museum-matsue.jp/hearn.html",
+     "source_title": "小泉八雲記念館「小泉八雲の生涯」／東京大学文書館「小泉八雲のすがた」 https://www.u-tokyo.ac.jp/adm/history/09_k039_j.html",
+     "unverified": false,
+     "note": "文科大学の講師として英文学を講じた。後任の講師は夏目漱石、上田敏、アーサー・ロイドである。始まりは大学の改称",
+     "audit": "2026-12-26 人物追加：小泉八雲"
+    },
+    {
+     "name": "松岡譲",
+     "role": "学生",
+     "from": "1914",
+     "to": "1917-07",
+     "url": "https://soseki-museum.jp/site/wp-content/uploads/2020/01/%E6%BC%B1%E7%9F%B3%E5%B1%B1%E6%88%BF%E8%A8%98%E5%BF%B5%E9%A4%A8%E3%81%9F%E3%82%99%E3%82%88%E3%82%8A%E7%AC%AC4%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C2%E5%B9%B47%E6%9C%8815%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+     "source_title": "関口安義「越後の哲学者 松岡譲―人と作品―」（新宿区立漱石山房記念館『漱石山房記念館だより』第4号、2020年7月、4頁）／長岡市立図書館『図書館の窓から』第164号（2019年春） https://www.lib.city.nagaoka.niigata.jp/wysiwyg/file/download/35/288",
+     "unverified": false,
+     "note": "文科大学。1914年に選科へ入り、翌年から哲学科の本科に在籍した",
+     "audit": "2026-12-26 人物追加：松岡譲"
     }
    ]
   },
@@ -520,19 +553,6 @@
      "audit": "2026-12-25 人物追加：久米正雄"
     },
     {
-     "name": "松岡譲",
-     "in_list": false,
-     "role": "学生",
-     "from": "1910-09",
-     "to": "1913",
-     "url": "https://dl.ndl.go.jp/pid/13324192",
-     "source_title": "『久米正雄：人と作品』（郡山青年会議所、1991年）年譜（国立国会図書館デジタルコレクション）",
-     "unverified": false,
-     "note": "久米の同級として記載。卒業は未確認。",
-     "audit": "2026-12-25 人物追加：久米正雄",
-     "period_assumed": true
-    },
-    {
      "name": "堀辰雄",
      "role": "学生",
      "from": "1921-04",
@@ -564,13 +584,24 @@
      "unverified": false,
      "note": "文科甲類。1927年の夏に肋膜炎にかかり、1年間休学した。『校友会雑誌』に1927年から1930年まで小説を発表し、1929年4月に文芸部の委員になった",
      "audit": "2026-12-25 人物追加：中島敦"
+    },
+    {
+     "name": "松岡譲",
+     "role": "学生",
+     "from": "1910-09",
+     "to": "1914-07",
+     "url": "https://soseki-museum.jp/site/wp-content/uploads/2020/01/%E6%BC%B1%E7%9F%B3%E5%B1%B1%E6%88%BF%E8%A8%98%E5%BF%B5%E9%A4%A8%E3%81%9F%E3%82%99%E3%82%88%E3%82%8A%E7%AC%AC4%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C2%E5%B9%B47%E6%9C%8815%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+     "source_title": "関口安義「越後の哲学者 松岡譲―人と作品―」（新宿区立漱石山房記念館『漱石山房記念館だより』第4号、2020年7月、4頁）",
+     "unverified": false,
+     "note": "第一部乙類。芥川龍之介・菊池寛・久米正雄・成瀬正一と同級だった。1913年5月に休学し、1914年7月に出席日数の不足で落第した",
+     "audit": "2026-12-26 人物追加：松岡譲"
     }
    ]
   },
   {
    "org": "第五高等学校",
    "org_kind": "学校",
-   "note": "熊本",
+   "note": "熊本。1894年9月に第五高等中学校から改称",
    "members": [
     {
      "name": "夏目漱石",
@@ -594,6 +625,17 @@
      "source_title": "コトバンク 日本大百科全書（ニッポニカ）「萩原朔太郎」",
      "unverified": false,
      "note": "英文科。1907年入学、1年で退学"
+    },
+    {
+     "name": "小泉八雲",
+     "role": "教員",
+     "from": "1891-11",
+     "to": "1894-10",
+     "url": "https://www.hearn-museum-matsue.jp/hearn.html",
+     "source_title": "小泉八雲記念館「小泉八雲の生涯」／熊本大学学術リポジトリ「附録 第五高等学校外国人教師履歴」 https://kumadai.repo.nii.ac.jp/record/23236/files/2_appendix.pdf",
+     "unverified": false,
+     "note": "英語とラテン語を教えた。校名は1894年9月まで第五高等中学校である。終わりは熊本を離れた月",
+     "audit": "2026-12-26 人物追加：小泉八雲"
     }
    ]
   },
@@ -795,6 +837,17 @@
      "note": "文科に入り、坪内逍遥と大西祝の講義を聞いた。欠席が多かった。やめた時期は未確認",
      "audit": "2026-12-26 人物追加：高浜虚子",
      "period_assumed": true
+    },
+    {
+     "name": "小川未明",
+     "role": "学生",
+     "from": "1901-04",
+     "to": "1902-09",
+     "url": "https://www.city.joetsu.niigata.jp/site/mimei-bungakukan/ogawa-mimei-about-2.html",
+     "source_title": "上越市「小川未明について」（年譜）／小川未明文学館『小川未明文学館館報』第6号 https://www.city.joetsu.niigata.jp/uploaded/attachment/101049.pdf",
+     "unverified": false,
+     "note": "英文哲学科に入る。1902年9月に早稲田大学と改称する",
+     "audit": "2026-12-26 人物追加：小川未明"
     }
    ]
   },
@@ -903,6 +956,39 @@
      "unverified": false,
      "note": "文学科高等予科から英文科へ進み、卒業した。同級に北原白秋と土岐善麿がいた",
      "audit": "2026-12-26 人物追加：若山牧水"
+    },
+    {
+     "name": "小泉八雲",
+     "role": "教員",
+     "from": "1904-03-09",
+     "to": "1904-09-26",
+     "url": "https://waseda.repo.nii.ac.jp/record/5439/files/Kokubungakukenkyu_164_NakajimaK.pdf",
+     "source_title": "中島国彦「作家出発期の小川未明」（『国文学研究』164）／小泉八雲記念館「小泉八雲の生涯」 https://www.hearn-museum-matsue.jp/hearn.html ／早稲田大学歴史館「小泉八雲と早稲田の関係」 https://www.waseda.jp/culture/archives/other/2025/10/07/6599/",
+     "unverified": false,
+     "note": "文学科で英文学を講じた。始まりは最初の授業の日。在職のまま没した",
+     "audit": "2026-12-26 人物追加：小泉八雲"
+    },
+    {
+     "name": "吉井勇",
+     "role": "学生",
+     "from": "1905-04",
+     "to": "1908-06",
+     "url": "https://waseda.repo.nii.ac.jp/record/67265/files/WasedaDaigakuTosyokanKiyou_69_08.pdf",
+     "source_title": "松尾亜子「早稲田大学図書館所蔵 吉井勇主宰詩歌文芸雑誌『相聞』・『スバル』の自筆原稿コレクション」（『早稲田大学図書館紀要』69、2022年）",
+     "unverified": false,
+     "note": "高等予科文科に入り、1907年9月に政治経済科へ移り、中退した。自筆年譜は入学を1908年と記し、若山牧水と知り合ったと書く",
+     "audit": "人物追加：吉井勇"
+    },
+    {
+     "name": "小川未明",
+     "role": "学生",
+     "from": "1902-09",
+     "to": "1905-07",
+     "url": "https://www.city.joetsu.niigata.jp/site/mimei-bungakukan/ogawa-mimei-about-2.html",
+     "source_title": "上越市「小川未明について」（年譜）／上越市「小川未明」 https://www.city.joetsu.niigata.jp/uploaded/attachment/92339.pdf／中島国彦「作家出発期の小川未明」（『国文学研究』164） https://waseda.repo.nii.ac.jp/record/5439/files/Kokubungakukenkyu_164_NakajimaK.pdf",
+     "unverified": false,
+     "note": "英文科に移り、卒業する。卒業論文は「ラフカディオ・ハーンを論ず」",
+     "audit": "2026-12-26 人物追加：小川未明"
     }
    ]
   },
@@ -1263,6 +1349,18 @@
      "unverified": false,
      "note": "尾崎紅葉（1889年12月入社）・坪内逍遥と同じ時期に在籍した",
      "audit": "2026-12-25 人物追加：幸田露伴"
+    },
+    {
+     "name": "小川未明",
+     "role": "社員",
+     "from": "1907",
+     "to": "1908",
+     "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/101049.pdf",
+     "source_title": "小川未明文学館『小川未明文学館館報』第6号／増井真琴『小川未明の総合的再考』（北海道大学 博士論文、2019年） https://hdl.handle.net/2115/74469／コトバンク 改訂新版 世界大百科事典「小川未明」 https://kotobank.jp/word/小川未明-17719",
+     "unverified": false,
+     "note": "社会部の夜勤の記者。入社と退社の年は分からない。期間は、早稲田文学社と文光堂に勤めた時期の間とした",
+     "audit": "2026-12-26 人物追加：小川未明",
+     "period_assumed": true
     }
    ]
   },
@@ -1935,7 +2033,7 @@
   {
    "org": "東京府立第一中学校",
    "org_kind": "学校",
-   "note": "現・東京都立日比谷高等学校。本人「青春物語」は、同級に吉井勇がいた筈と書き、「三中」に分かれた側の出身に芥川龍之介・久保田万太郎を挙げる",
+   "note": "現・東京都立日比谷高等学校。本人「青春物語」は、同級に吉井勇（1903年に攻玉社中学校へ転校）がいた筈と書き、「三中」に分かれた側の出身に芥川龍之介・久保田万太郎を挙げる",
    "audit": "2026-12-25 人物追加：谷崎潤一郎",
    "members": [
     {
@@ -1973,6 +2071,17 @@
      "unverified": false,
      "note": "家計のため約1年で退学した。月は未確認",
      "audit": "2026-12-25 人物追加：幸田露伴"
+    },
+    {
+     "name": "吉井勇",
+     "role": "学生",
+     "from": "1900-04",
+     "to": "1903-03",
+     "url": "https://dl.ndl.go.jp/pid/1230904",
+     "source_title": "「吉井勇年譜」（自筆。『短歌文学全集 吉井勇篇』第一書房、1937年）",
+     "unverified": false,
+     "note": "4年への進級で落第し、攻玉社中学校へ移った",
+     "audit": "人物追加：吉井勇"
     }
    ]
   },
@@ -1999,7 +2108,7 @@
   {
    "org": "熊本洋学校",
    "org_kind": "学校",
-   "note": "1871年に熊本藩が創立、1876年8月に廃校（ニッポニカ「熊本洋学校」 https://kotobank.jp/word/熊本洋学校-485002）。教師は L.L.ジェーンズ。",
+   "note": "1871年に熊本藩が創立、1876年8月に廃校（ニッポニカ「熊本洋学校」 https://kotobank.jp/word/熊本洋学校-485002）。教師は L.L.ジェーンズ。ブリタニカ「徳冨蘆花」は蘆花も熊本洋学校を経てと書く",
    "audit": "2026-12-25 人物追加：徳富蘇峰",
    "members": [
     {
@@ -2013,6 +2122,17 @@
      "unverified": false,
      "note": "1873年に一度入学し、年少のためまもなく退学（蘇峰会の年譜、記念館の略年譜は明治6年入学）。再入学の月は出典にない。終わりは廃校・上京の月",
      "audit": "2026-12-25 人物追加：徳富蘇峰"
+    },
+    {
+     "name": "徳富蘆花",
+     "role": "学生",
+     "from": null,
+     "to": "1876-08",
+     "url": "https://kotobank.jp/word/徳冨蘆花",
+     "source_title": "コトバンク「徳冨蘆花」ブリタニカ国際大百科事典（熊本洋学校、同志社英学校を経て大江義塾に学ぶ）",
+     "unverified": true,
+     "note": "廃校の時に7歳であり、ほかの出典に在籍の記述はない。終わりは廃校の月",
+     "audit": "2026-12-26 人物追加：徳富蘆花"
     }
    ]
   },
@@ -2053,13 +2173,35 @@
      "unverified": false,
      "note": "入学の時期は出典で違う（河野 10月ころ、蘇峰会の年譜 秋、古稀記念帖の年譜 冬）。1879年に神戸で『七一雑報』の編集を手伝った期間がある（蘇峰会の年譜）",
      "audit": "2026-12-25 人物追加：徳富蘇峰"
+    },
+    {
+     "name": "徳富蘆花",
+     "role": "学生",
+     "from": "1878-08",
+     "to": "1880",
+     "url": "https://kotobank.jp/word/徳冨蘆花",
+     "source_title": "コトバンク「徳冨蘆花」20世紀日本人名事典（明治11年同志社に入る。明治13年中退）／蘇峰会「年譜」（明治11年8月、弟を連れて新島襄に入門させる） http://sohoukai.com/soho_nenpu.html ／徳富猪一郎『蘇峰自伝』（中央公論社、1935年。国立国会図書館デジタルコレクション。次世代デジタルライブラリーの全文テキストで読んだ）（コマ61） https://dl.ndl.go.jp/pid/1236758",
+     "unverified": false,
+     "note": "退学の月は書かれていない",
+     "audit": "2026-12-26 人物追加：徳富蘆花"
+    },
+    {
+     "name": "徳富蘆花",
+     "role": "学生",
+     "from": "1886-06",
+     "to": "1887-12",
+     "url": "https://dl.ndl.go.jp/pid/1069447",
+     "source_title": "前田河広一郎『蘆花伝』（興風館、1947年。国立国会図書館デジタルコレクション。次世代デジタルライブラリーの全文テキストで読んだ）（コマ103、107、112）",
+     "unverified": false,
+     "note": "始まりは今治から京都へ移った月、終わりは1887年12月16日に京都を離れた月",
+     "audit": "2026-12-26 人物追加：徳富蘆花"
     }
    ]
   },
   {
    "org": "大江義塾",
    "org_kind": "学校",
-   "note": "蘇峰が熊本の大江村の自宅に開いた私塾（1882-03〜1886-09）。ほかの塾生：宮崎滔天",
+   "note": "蘇峰が熊本の大江村の自宅に開いた私塾（1882-03〜1886-09）。弟の蘆花がここで学んだ（ブリタニカ「徳冨蘆花」）。ほかの塾生：宮崎滔天",
    "audit": "2026-12-25 人物追加：徳富蘇峰",
    "members": [
     {
@@ -2073,6 +2215,18 @@
      "unverified": false,
      "note": "20世紀日本人名事典・新訂 政治家人名事典は開塾を「明治14年」と書き、ニッポニカ・世界大百科・ブリタニカ・蘇峰会の年譜（1882年）と違う",
      "audit": "2026-12-25 人物追加：徳富蘇峰"
+    },
+    {
+     "name": "徳富蘆花",
+     "role": "学生",
+     "from": "1882-03",
+     "to": "1885-03",
+     "url": "https://kotobank.jp/word/徳冨蘆花",
+     "source_title": "コトバンク「徳冨蘆花」ブリタニカ国際大百科事典（大江義塾に学ぶ）／前田河広一郎『蘆花伝』（興風館、1947年。国立国会図書館デジタルコレクション。次世代デジタルライブラリーの全文テキストで読んだ）（コマ78〜80、99） https://dl.ndl.go.jp/pid/1069447",
+     "unverified": false,
+     "note": "兄の蘇峰が開いた塾。始まりは開塾の月、終わりは今治へ移った月を置いた",
+     "audit": "2026-12-26 人物追加：徳富蘆花",
+     "period_assumed": true
     }
    ]
   },
@@ -2128,6 +2282,17 @@
      "unverified": false,
      "note": "「国民文学」欄を作り、編集した。『ホトトギス』に専念するため退社した",
      "audit": "2026-12-26 人物追加：高浜虚子"
+    },
+    {
+     "name": "徳富蘆花",
+     "role": "社員",
+     "from": "1890-02-01",
+     "to": "1903-01",
+     "url": "https://dl.ndl.go.jp/pid/1069447",
+     "source_title": "前田河広一郎『蘆花伝』（興風館、1947年。国立国会図書館デジタルコレクション。次世代デジタルライブラリーの全文テキストで読んだ）（コマ133、217〜218）／徳富猪一郎『蘇峰自伝』（中央公論社、1935年。国立国会図書館デジタルコレクション。次世代デジタルライブラリーの全文テキストで読んだ）（コマ145。創刊当時の社員の写真に健次郎の名がある） https://dl.ndl.go.jp/pid/1236758 ／『蘆花全集 第20巻 書簡集』（蘆花全集刊行会、1930年。国立国会図書館デジタルコレクション。次世代デジタルライブラリーの全文テキストで読んだ）（コマ40〜57。国民新聞社の徳富健二郎として出した手紙） https://dl.ndl.go.jp/pid/1883566",
+     "unverified": false,
+     "note": "外国電報の翻訳を担当し、のちに『不如帰』『思出の記』『黒潮』を連載した。終わりは、1902年12月28日に告別の辞を蘇峰に示し、翌1903年の正月に新聞との関係が切れたという『蘆花伝』の記述による。1912〜13年にも小説を寄稿した",
+     "audit": "2026-12-26 人物追加：徳富蘆花"
     }
    ]
   },
@@ -3806,6 +3971,17 @@
      "unverified": false,
      "note": "専修科仏語を修了した",
      "audit": "2026-12-25 人物追加：中原中也"
+    },
+    {
+     "name": "新美南吉",
+     "role": "学生",
+     "from": "1932-04",
+     "to": "1936-03-16",
+     "url": "https://www.nankichi.gr.jp/Nankichi/syogai2.html",
+     "source_title": "新美南吉記念館「新美南吉の生涯（もっと詳しく）」／東京外国語大学 TUFS Today「新美南吉の日記にみる東京外語生活」 https://www.tufs.ac.jp/tufstoday/topics/tufsfeatured/18011601.html",
+     "unverified": false,
+     "note": "英語部文科に学び、卒業した",
+     "audit": "2026-12-26 人物追加：新美南吉"
     }
    ]
   },
@@ -5032,6 +5208,424 @@
      "audit": "2026-12-26 人物追加：草野心平"
     }
    ]
+  },
+  {
+   "org": "シンシナティ・エンクワイアラー社",
+   "org_kind": "新聞社",
+   "note": "アメリカ・オハイオ州シンシナティの新聞社",
+   "audit": "2026-12-26 人物追加：小泉八雲",
+   "members": [
+    {
+     "name": "小泉八雲",
+     "role": "社員",
+     "from": "1874",
+     "to": "1875-07",
+     "url": "https://www.hearn-museum-matsue.jp/hearn.html",
+     "source_title": "小泉八雲記念館「小泉八雲の生涯」",
+     "unverified": false,
+     "note": "正式の社員となり、事件記者として名をあげた。寄稿は1872年に始まる",
+     "audit": "2026-12-26 人物追加：小泉八雲"
+    }
+   ]
+  },
+  {
+   "org": "シンシナティ・コマーシャル社",
+   "org_kind": "新聞社",
+   "note": "アメリカ・オハイオ州シンシナティの新聞社",
+   "audit": "2026-12-26 人物追加：小泉八雲",
+   "members": [
+    {
+     "name": "小泉八雲",
+     "role": "社員",
+     "from": "1875-07",
+     "to": "1877",
+     "url": "https://www.hearn-museum-matsue.jp/hearn.html",
+     "source_title": "小泉八雲記念館「小泉八雲の生涯」",
+     "unverified": false,
+     "note": "退職した後は通信員となり、ニューオーリンズへ移った。入社の月は、前の新聞社を離れた月を置いた",
+     "period_assumed": true,
+     "audit": "2026-12-26 人物追加：小泉八雲"
+    }
+   ]
+  },
+  {
+   "org": "デイリー・シティ・アイテム社",
+   "org_kind": "新聞社",
+   "note": "アメリカ・ルイジアナ州ニューオーリンズの新聞社",
+   "audit": "2026-12-26 人物追加：小泉八雲",
+   "members": [
+    {
+     "name": "小泉八雲",
+     "role": "社員",
+     "from": "1878",
+     "to": "1881-12",
+     "url": "https://www.hearn-museum-matsue.jp/hearn.html",
+     "source_title": "小泉八雲記念館「小泉八雲の生涯」",
+     "unverified": false,
+     "note": "準編集者を務めた。始まりは『アイテム』紙で執筆した年、終わりは次の新聞社へ移った月を置いた",
+     "period_assumed": true,
+     "audit": "2026-12-26 人物追加：小泉八雲"
+    }
+   ]
+  },
+  {
+   "org": "タイムズ＝デモクラット社",
+   "org_kind": "新聞社",
+   "note": "アメリカ・ルイジアナ州ニューオーリンズの新聞社",
+   "audit": "2026-12-26 人物追加：小泉八雲",
+   "members": [
+    {
+     "name": "小泉八雲",
+     "role": "社員",
+     "from": "1881-12",
+     "to": "1887-05-31",
+     "url": "https://www.hearn-museum-matsue.jp/hearn.html",
+     "source_title": "小泉八雲記念館「小泉八雲の生涯」",
+     "unverified": false,
+     "note": "文芸部長として迎えられ、自由な題材で執筆した",
+     "audit": "2026-12-26 人物追加：小泉八雲"
+    }
+   ]
+  },
+  {
+   "org": "島根県尋常中学校",
+   "org_kind": "学校",
+   "note": "松江にあった中学校。後の松江中学校",
+   "audit": "2026-12-26 人物追加：小泉八雲",
+   "members": [
+    {
+     "name": "小泉八雲",
+     "role": "教員",
+     "from": "1890-09-02",
+     "to": "1891-11-15",
+     "url": "https://ir.lib.shimane-u.ac.jp/5983/files/7183",
+     "source_title": "高瀬彰典「教育者としての小泉八雲」（『島根大学教育学部紀要』39、2006年）／小泉八雲記念館「小泉八雲の生涯」 https://www.hearn-museum-matsue.jp/hearn.html",
+     "unverified": false,
+     "note": "英語を教えた。教頭の西田千太郎と親しく交わった。終わりは松江を発った日",
+     "audit": "2026-12-26 人物追加：小泉八雲"
+    }
+   ]
+  },
+  {
+   "org": "島根県尋常師範学校",
+   "org_kind": "学校",
+   "note": "松江にあった師範学校。後の島根大学教育学部",
+   "audit": "2026-12-26 人物追加：小泉八雲",
+   "members": [
+    {
+     "name": "小泉八雲",
+     "role": "教員",
+     "from": "1890-09-02",
+     "to": "1891-11-15",
+     "url": "https://ir.lib.shimane-u.ac.jp/5983/files/7183",
+     "source_title": "高瀬彰典「教育者としての小泉八雲」（『島根大学教育学部紀要』39、2006年）／小泉八雲記念館「小泉八雲の生涯」 https://www.hearn-museum-matsue.jp/hearn.html",
+     "unverified": false,
+     "note": "尋常中学校とあわせて英語を教えた。終わりは松江を発った日",
+     "audit": "2026-12-26 人物追加：小泉八雲"
+    }
+   ]
+  },
+  {
+   "org": "神戸クロニクル社",
+   "org_kind": "新聞社",
+   "note": "神戸の英字新聞の会社",
+   "audit": "2026-12-26 人物追加：小泉八雲",
+   "members": [
+    {
+     "name": "小泉八雲",
+     "role": "社員",
+     "from": "1894-10",
+     "to": "1895-01-30",
+     "url": "https://www.hearn-museum-matsue.jp/hearn.html",
+     "source_title": "小泉八雲記念館「小泉八雲の生涯」／コトバンク 日本大百科全書(ニッポニカ)・20世紀日本人名事典「小泉八雲」 https://kotobank.jp/word/小泉八雲-61282",
+     "unverified": false,
+     "note": "論説記者を務めた",
+     "audit": "2026-12-26 人物追加：小泉八雲"
+    }
+   ]
+  },
+  {
+   "org": "熊本英学校",
+   "org_kind": "学校",
+   "note": "1888年9月に熊本英語学会が改称した学校。海老名弾正が校長を務めた",
+   "audit": "2026-12-26 人物追加：徳富蘆花",
+   "members": [
+    {
+     "name": "徳富蘆花",
+     "role": "教員",
+     "from": "1888-02",
+     "to": "1889-05",
+     "url": "https://dl.ndl.go.jp/pid/1069447",
+     "source_title": "前田河広一郎『蘆花伝』（興風館、1947年。国立国会図書館デジタルコレクション。次世代デジタルライブラリーの全文テキストで読んだ）（コマ112、116、130。教授や事務を助けた人として徳冨健次郎の名を挙げる）",
+     "unverified": false,
+     "note": "改称前の熊本英語学会の時期を含む。始まりは熊本に戻った月、終わりは上京の月を置いた",
+     "audit": "2026-12-26 人物追加：徳富蘆花",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "黒潮社",
+   "org_kind": "出版社",
+   "note": "蘆花が『黒潮』第1篇を自費で出すために設けた発行所",
+   "audit": "2026-12-26 人物追加：徳富蘆花",
+   "members": [
+    {
+     "name": "徳富蘆花",
+     "role": "社主",
+     "from": "1903-02",
+     "to": null,
+     "url": "https://dl.ndl.go.jp/pid/1069447",
+     "source_title": "前田河広一郎『蘆花伝』（興風館、1947年。国立国会図書館デジタルコレクション。次世代デジタルライブラリーの全文テキストで読んだ）（コマ217〜221。発行は明治36年2月27日）／くまもと文学・歴史館の企画展資料目録（2018年。『黒潮 第一』黒潮社 1903年） https://www2.library.pref.kumamoto.jp/wysiwyg/file/download/132/546",
+     "unverified": false,
+     "note": "活動を終えた時期は確かめていない",
+     "audit": "2026-12-26 人物追加：徳富蘆花"
+    }
+   ]
+  },
+  {
+   "org": "攻玉社中学校",
+   "org_kind": "学校",
+   "from": null,
+   "to": null,
+   "url": "https://dl.ndl.go.jp/pid/1230904",
+   "source_title": "「吉井勇年譜」（自筆。『短歌文学全集 吉井勇篇』第一書房、1937年）",
+   "note": "東京の芝新銭座にあった中学校",
+   "members": [
+    {
+     "name": "吉井勇",
+     "role": "学生",
+     "from": "1903-04",
+     "to": "1905-03",
+     "url": "https://dl.ndl.go.jp/pid/1230904",
+     "source_title": "「吉井勇年譜」（自筆。『短歌文学全集 吉井勇篇』第一書房、1937年）",
+     "unverified": false,
+     "note": "始まりと終わりの月は学年の区切りとした。1905年に卒業した",
+     "period_assumed": true
+    }
+   ],
+   "audit": "人物追加：吉井勇"
+  },
+  {
+   "org": "新潟県立長岡中学校",
+   "org_kind": "学校",
+   "note": "現・新潟県立長岡高等学校",
+   "members": [
+    {
+     "name": "松岡譲",
+     "role": "学生",
+     "from": "1904",
+     "to": "1909-03",
+     "url": "https://www.lib.city.nagaoka.niigata.jp/wysiwyg/file/download/35/288",
+     "source_title": "長岡市立図書館『図書館の窓から』第164号（2019年春）／新宿区立漱石山房記念館「越後の哲学者 松岡譲 その1」 https://soseki-museum.jp/blog/blog_other/5046/",
+     "unverified": false,
+     "note": "堀口大學と5年間同級だった",
+     "audit": "2026-12-26 人物追加：松岡譲"
+    },
+    {
+     "name": "堀口大學",
+     "in_list": false,
+     "role": "学生",
+     "from": "1904",
+     "to": "1909-03",
+     "url": "https://www.lib.city.nagaoka.niigata.jp/wysiwyg/file/download/35/288",
+     "source_title": "長岡市立図書館『図書館の窓から』第164号（2019年春）",
+     "unverified": false,
+     "note": "松岡譲と5年間同級だった",
+     "audit": "2026-12-26 人物追加：松岡譲"
+    }
+   ],
+   "audit": "2026-12-26 人物追加：松岡譲"
+  },
+  {
+   "org": "中頸城尋常中学校（高田中学校）",
+   "org_kind": "学校",
+   "note": "現在の新潟県立高田高等学校。同窓に相馬御風がいる",
+   "audit": "2026-12-26 人物追加：小川未明",
+   "url": "https://www.city.joetsu.niigata.jp/site/mimei-bungakukan/ogawa-mimei-about-2.html",
+   "source_title": "上越市「小川未明について」（年譜）／小川未明文学館『小川未明文学館館報』第10号 https://www.city.joetsu.niigata.jp/uploaded/attachment/117546.pdf",
+   "members": [
+    {
+     "name": "小川未明",
+     "role": "学生",
+     "from": "1895-04",
+     "to": "1901",
+     "url": "https://www.city.joetsu.niigata.jp/site/mimei-bungakukan/ogawa-mimei-about-2.html",
+     "source_title": "上越市「小川未明について」（年譜）／小川未明文学館『小川未明文学館館報』第10号 https://www.city.joetsu.niigata.jp/uploaded/attachment/117546.pdf／コトバンク 日本大百科全書(ニッポニカ)「小川未明」 https://kotobank.jp/word/小川未明-17719",
+     "unverified": false,
+     "note": "数学が苦手で落第をくり返し、4年生で中退する。相馬御風と知り合う",
+     "audit": "2026-12-26 人物追加：小川未明"
+    }
+   ]
+  },
+  {
+   "org": "早稲田文学社",
+   "org_kind": "出版社",
+   "note": "雑誌『早稲田文学』の発行所",
+   "audit": "2026-12-26 人物追加：小川未明",
+   "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/101049.pdf",
+   "source_title": "小川未明文学館『小川未明文学館館報』第6号／上越市「小川未明」 https://www.city.joetsu.niigata.jp/uploaded/attachment/92339.pdf",
+   "members": [
+    {
+     "name": "小川未明",
+     "role": "社員",
+     "from": "1906-06",
+     "to": "1907",
+     "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/101049.pdf",
+     "source_title": "小川未明文学館『小川未明文学館館報』第6号／上越市「小川未明」 https://www.city.joetsu.niigata.jp/uploaded/attachment/92339.pdf／増井真琴『小川未明の総合的再考』（北海道大学 博士論文、2019年） https://hdl.handle.net/2115/74469",
+     "unverified": false,
+     "note": "島村抱月の下で、雑誌『少年文庫』を編集する。退社の月は分からない。終わりは読売新聞社に移った時期の見込みによる",
+     "audit": "2026-12-26 人物追加：小川未明",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "文光堂",
+   "org_kind": "出版社",
+   "note": "雑誌『秀才文壇』の発行所",
+   "audit": "2026-12-26 人物追加：小川未明",
+   "url": "https://hdl.handle.net/2115/74469",
+   "source_title": "増井真琴『小川未明の総合的再考』（北海道大学 博士論文、2019年）／小川未明文学館『小川未明文学館館報』第6号 https://www.city.joetsu.niigata.jp/uploaded/attachment/101049.pdf",
+   "members": [
+    {
+     "name": "小川未明",
+     "role": "社員",
+     "from": "1908",
+     "to": "1910-07",
+     "url": "https://hdl.handle.net/2115/74469",
+     "source_title": "増井真琴『小川未明の総合的再考』（北海道大学 博士論文、2019年）／小川未明文学館『小川未明文学館館報』第6号 https://www.city.joetsu.niigata.jp/uploaded/attachment/101049.pdf",
+     "unverified": false,
+     "note": "『秀才文壇』を編集する。入社の月は分からない。文学館の館報は、1909年に全ての勤めを辞めたとする",
+     "audit": "2026-12-26 人物追加：小川未明",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "半田第二尋常小学校",
+   "org_kind": "学校",
+   "note": "愛知県半田町岩滑の小学校。現在の半田市立岩滑小学校",
+   "members": [
+    {
+     "name": "新美南吉",
+     "role": "学生",
+     "from": "1920-04",
+     "to": "1926-03",
+     "url": "https://www.nankichi.gr.jp/Nankichi/syogai.html",
+     "source_title": "新美南吉記念館「新美南吉の生涯」年表／新美南吉記念館「新美南吉の生涯（もっと詳しく）」 https://www.nankichi.gr.jp/Nankichi/syogai2.html",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-26 人物追加：新美南吉"
+    },
+    {
+     "name": "新美南吉",
+     "role": "教員",
+     "from": "1931-04",
+     "to": "1931-08",
+     "url": "https://www.nankichi.gr.jp/Nankichi/syogai.html",
+     "source_title": "新美南吉記念館「新美南吉の生涯」年表／新美南吉記念館「新美南吉の生涯（もっと詳しく）」 https://www.nankichi.gr.jp/Nankichi/syogai2.html",
+     "unverified": false,
+     "note": "代用教員として2年生を受け持った",
+     "audit": "2026-12-26 人物追加：新美南吉"
+    }
+   ],
+   "audit": "2026-12-26 人物追加：新美南吉"
+  },
+  {
+   "org": "半田中学校",
+   "org_kind": "学校",
+   "note": "愛知県半田町の旧制中学校。現在の愛知県立半田高等学校",
+   "members": [
+    {
+     "name": "新美南吉",
+     "role": "学生",
+     "from": "1926-04",
+     "to": "1931-03",
+     "url": "https://www.nankichi.gr.jp/Nankichi/syogai2.html",
+     "source_title": "新美南吉記念館「新美南吉の生涯（もっと詳しく）」／東京外国語大学 TUFS Today「新美南吉の日記にみる東京外語生活」 https://www.tufs.ac.jp/tufstoday/topics/tufsfeatured/18011601.html",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-26 人物追加：新美南吉"
+    }
+   ],
+   "audit": "2026-12-26 人物追加：新美南吉"
+  },
+  {
+   "org": "東京土産品協会",
+   "org_kind": "団体",
+   "note": "東京商工会議所の中に置かれ、東京の土産品を海外に紹介した団体",
+   "members": [
+    {
+     "name": "新美南吉",
+     "role": "職員",
+     "from": "1936",
+     "to": "1936-11",
+     "url": "https://www.nankichi.gr.jp/Nankichi/syogai.html",
+     "source_title": "新美南吉記念館「新美南吉の生涯」年表／新美南吉記念館「あなたの町の南吉」 https://www.nankichi.gr.jp/Nankichi/city-nankichi.html",
+     "unverified": false,
+     "note": "パンフレットの英訳などをした。就職の月は確かめられない。10月に喀血し、11月に帰郷した",
+     "audit": "2026-12-26 人物追加：新美南吉"
+    }
+   ],
+   "audit": "2026-12-26 人物追加：新美南吉"
+  },
+  {
+   "org": "河和第一尋常高等小学校",
+   "org_kind": "学校",
+   "note": "愛知県知多郡河和町の小学校。現在の美浜町立河和小学校",
+   "members": [
+    {
+     "name": "新美南吉",
+     "role": "教員",
+     "from": "1937-04",
+     "to": "1937-07-31",
+     "url": "https://www.nankichi.gr.jp/Nankichi/syogai2.html",
+     "source_title": "新美南吉記念館「新美南吉の生涯（もっと詳しく）」／新美南吉記念館「新美南吉の生涯」年表 https://www.nankichi.gr.jp/Nankichi/syogai.html",
+     "unverified": false,
+     "note": "代用教員として4年生を受け持った",
+     "audit": "2026-12-26 人物追加：新美南吉"
+    }
+   ],
+   "audit": "2026-12-26 人物追加：新美南吉"
+  },
+  {
+   "org": "杉治商会",
+   "org_kind": "会社",
+   "note": "愛知県半田町にあった飼料の会社",
+   "members": [
+    {
+     "name": "新美南吉",
+     "role": "社員",
+     "from": "1937-09-01",
+     "to": "1938-03",
+     "url": "https://www.nankichi.gr.jp/Nankichi/syogai2.html",
+     "source_title": "新美南吉記念館「新美南吉の生涯（もっと詳しく）」／新美南吉記念館「新美南吉の生涯」年表 https://www.nankichi.gr.jp/Nankichi/syogai.html",
+     "unverified": false,
+     "note": "鴉根山の畜禽研究所に住み込んで勤め、12月7日に本社へ移った。退職の日は確かめられず、終わりは安城高等女学校に移る前の月とした",
+     "audit": "2026-12-26 人物追加：新美南吉"
+    }
+   ],
+   "audit": "2026-12-26 人物追加：新美南吉"
+  },
+  {
+   "org": "安城高等女学校",
+   "org_kind": "学校",
+   "note": "現在の愛知県立安城高等学校",
+   "members": [
+    {
+     "name": "新美南吉",
+     "role": "教員",
+     "from": "1938-04",
+     "to": "1943-02",
+     "url": "https://www.nankichi.gr.jp/Nankichi/syogai2.html",
+     "source_title": "新美南吉記念館「新美南吉の生涯（もっと詳しく）」／新美南吉記念館「新美南吉の生涯」年表 https://www.nankichi.gr.jp/Nankichi/syogai.html／都築久義「教師新美南吉論」（『愛知淑徳大学国語国文』21号、1998年） https://aska-r.repo.nii.ac.jp/record/5839/files/0005021199803035049.pdf",
+     "unverified": false,
+     "note": "英語・国語・農業を教えた。病気のため退職した",
+     "audit": "2026-12-26 人物追加：新美南吉"
+    }
+   ],
+   "audit": "2026-12-26 人物追加：新美南吉"
   }
  ],
  "coverage": {
@@ -5090,7 +5684,13 @@
   "若山牧水": "3件。学校は延岡中学校と早稲田大学、勤務先は中央新聞社",
   "与謝野鉄幹": "3件。徳山女学校、慶應義塾、文化学院。横浜高等女学校でも短歌を教えた",
   "高浜虚子": "8件。学校は松山の中学校、三高、二高、東京専門学校、勤務先は万朝報社、俳書堂、国民新聞社",
-  "草野心平": "8件。学校3、勤務先4、客員1"
+  "草野心平": "8件。学校3、勤務先4、客員1",
+  "小泉八雲": "アメリカの新聞社4、日本の学校・大学6（帝国大学の改称の前後を分けて数える）、神戸の新聞社1",
+  "徳富蘆花": "学校4（同志社英学校は2回に分ける）、新聞社1、出版社1。1885年3月から1886年6月までは今治の教会で伝道を手伝った",
+  "吉井勇": "3件",
+  "松岡譲": "コトバンク「松岡譲」、長岡市立図書館、漱石山房記念館を確認。文筆のほかに勤務先の記述は見つからない",
+  "小川未明": "6件。学校は高田中学校、東京専門学校、早稲田大学。勤務先は早稲田文学社、読売新聞社、文光堂",
+  "新美南吉": "新美南吉記念館の年表と東京外国語大学の資料で、学校と勤め先の7か所を確かめた。『哈爾賓日日新聞』は寄稿のみで、社員ではない"
  },
  "moved_to_H": [
   {

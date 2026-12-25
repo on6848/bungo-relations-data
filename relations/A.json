@@ -298,6 +298,17 @@
      "unverified": false,
      "note": "筆名は篁砕雨。1906年から1909年までは欧米に滞在した。終わりは『明星』の廃刊",
      "audit": "2026-12-25 人物追加：高村光太郎"
+    },
+    {
+     "name": "吉井勇",
+     "role": "同人",
+     "from": "1905",
+     "to": "1908-01",
+     "url": "https://dl.ndl.go.jp/pid/1230904",
+     "source_title": "「吉井勇年譜」（自筆。『短歌文学全集 吉井勇篇』第一書房、1937年）／松尾亜子「早稲田大学図書館所蔵 吉井勇主宰詩歌文芸雑誌『相聞』・『スバル』の自筆原稿コレクション」（『早稲田大学図書館紀要』69、2022年） https://waseda.repo.nii.ac.jp/record/67265/files/WasedaDaigakuTosyokanKiyou_69_08.pdf",
+     "unverified": false,
+     "note": "1905年に与謝野鉄幹へ手紙を送って加わり、1908年1月に北原白秋、木下杢太郎らと脱退した",
+     "audit": "人物追加：吉井勇"
     }
    ]
   },
@@ -377,6 +388,18 @@
      "note": "アララギの側から加わった。終わりは歌会の終わりとした",
      "audit": "2026-12-25 人物追加：斎藤茂吉",
      "period_assumed": true
+    },
+    {
+     "name": "吉井勇",
+     "role": "会員",
+     "from": "1908",
+     "to": "1910-04",
+     "url": "https://dl.ndl.go.jp/pid/1230904",
+     "source_title": "「吉井勇年譜」（自筆。『短歌文学全集 吉井勇篇』第一書房、1937年）／吉井勇「斎藤茂吉の死を悲しむ」（青空文庫） https://www.aozora.gr.jp/cards/001497/files/60885_74951.html",
+     "unverified": false,
+     "note": "この会で佐佐木信綱、伊藤左千夫、斎藤茂吉らを知った。始まりは年譜の記す年、終わりは会の終わりとした",
+     "period_assumed": true,
+     "audit": "人物追加：吉井勇"
     }
    ]
   },
@@ -519,15 +542,14 @@
     },
     {
      "name": "松岡譲",
-     "in_list": false,
      "role": "同人",
      "from": "1914-02",
      "to": "1914-09",
      "url": "https://kotobank.jp/word/新思潮-81854",
-     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「新思潮」",
+     "source_title": "コトバンク「新思潮」百科事典マイペディア・ブリタニカ国際大百科事典・山川 日本史小辞典／長岡市立図書館『図書館の窓から』第164号（2019年春） https://www.lib.city.nagaoka.niigata.jp/wysiwyg/file/download/35/288",
      "unverified": false,
-     "note": "",
-     "audit": "2026-12-25 人物追加：久米正雄"
+     "note": "作家としての出発は第3次からである",
+     "audit": "2026-12-26 人物追加：松岡譲"
     }
    ]
   },
@@ -575,15 +597,14 @@
     },
     {
      "name": "松岡譲",
-     "in_list": false,
      "role": "同人",
      "from": "1916-02",
      "to": "1917-03",
-     "url": "https://kotobank.jp/word/新思潮-81854",
-     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「新思潮」",
+     "url": "https://soseki-museum.jp/blog/blog_other/5070/",
+     "source_title": "新宿区立漱石山房記念館「越後の哲学者 松岡譲 その2」／長岡市立図書館『図書館の窓から』第164号（2019年春） https://www.lib.city.nagaoka.niigata.jp/wysiwyg/file/download/35/288",
      "unverified": false,
-     "note": "",
-     "audit": "2026-12-25 人物追加：久米正雄"
+     "note": "同人は松岡・久米正雄・芥川龍之介・成瀬正一・菊池寛の5人",
+     "audit": "2026-12-26 人物追加：松岡譲"
     }
    ]
   },
@@ -758,10 +779,10 @@
    "group": "木曜会（漱石山房）",
    "kind": "会",
    "from": "1906",
-   "to": null,
+   "to": "1916-11-16",
    "url": "https://kotobank.jp/word/木曜会-1427441",
    "source_title": "コトバンク 世界大百科事典（旧版）内「夏目漱石」の言及",
-   "note": "漱石が門下生のため木曜日を面会日とした会。1906年に始まり漱石の死の直前まで続いた",
+   "note": "漱石が門下生のため木曜日を面会日とした会。最後の会は1916年11月16日（小宮豊隆「知られざる漱石」）",
    "members": [
     {
      "name": "夏目漱石",
@@ -778,13 +799,12 @@
      "name": "芥川龍之介",
      "in_list": true,
      "role": "会員",
-     "from": "1915-12",
+     "from": "1915-11-18",
      "to": "1916-12-09",
      "url": "https://kotobank.jp/word/芥川龍之介-14504",
-     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「芥川龍之介」／コトバンク 世界大百科事典（旧版）内「夏目漱石」の言及",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「芥川龍之介」／コトバンク 世界大百科事典（旧版）内「夏目漱石」の言及／新宿区立漱石山房記念館『漱石山房記念館だより』第12号4頁（1915年11月18日、林原耕三の紹介で初訪問）",
      "unverified": false,
-     "note": "1915年末から漱石に師事（ニッポニカ）。晩年の木曜会に芥川・久米正雄・松岡譲が加わった（世界大百科旧版）。開始月は「末」を12月とした｜参加は出典で確かめた。始まりの時期のみ置き値（2026-12-20、パンの会と同じ扱いにそろえた）",
-     "period_assumed": true
+     "note": "始まりは漱石山房を初めて訪ねた日、終わりは漱石の没日"
     },
     {
      "name": "菊池寛",
@@ -813,12 +833,12 @@
      "name": "久米正雄",
      "in_list": true,
      "role": "会員",
-     "from": "1915-12",
+     "from": "1915-11-18",
      "to": "1916-12-09",
      "url": "https://kotobank.jp/word/木曜会-1427441",
-     "source_title": "コトバンク「木曜会」／ニッポニカ「久米正雄」 https://kotobank.jp/word/久米正雄-16504 ／小宮豊隆「知られざる漱石」（青空文庫） https://www.aozora.gr.jp/cards/001884/card58010.html",
+     "source_title": "コトバンク「木曜会」／ニッポニカ「久米正雄」 https://kotobank.jp/word/久米正雄-16504 ／小宮豊隆「知られざる漱石」（青空文庫） https://www.aozora.gr.jp/cards/001884/card58010.html／新宿区立漱石山房記念館『漱石山房記念館だより』第12号4頁（1915年11月18日、林原耕三の紹介で初訪問）",
      "unverified": false,
-     "note": "開始は既存の芥川の行と同じ。小宮は芥川・久米が常連になったのを1915年秋頃、筑摩書房の年譜は1915年12月と書く。終わりは漱石の没日",
+     "note": "始まりは漱石山房を初めて訪ねた日、終わりは漱石の没日",
      "audit": "2026-12-25 人物追加：久米正雄"
     },
     {
@@ -843,6 +863,17 @@
      "note": "面会日を木曜と決めた最初の会に出た。1910年に鎌倉へ移ってからは漱石の家を長く訪ねなかったため、終わりにこの年を置いた",
      "audit": "2026-12-26 人物追加：高浜虚子",
      "period_assumed": true
+    },
+    {
+     "name": "松岡譲",
+     "role": "常連",
+     "from": "1915-12-02",
+     "to": "1916-12-09",
+     "url": "https://soseki-museum.jp/site/wp-content/uploads/2020/01/%E6%BC%B1%E7%9F%B3%E5%B1%B1%E6%88%BF%E8%A8%98%E5%BF%B5%E9%A4%A8%E3%81%9F%E3%82%99%E3%82%88%E3%82%8A%E7%AC%AC4%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C2%E5%B9%B47%E6%9C%8815%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+     "source_title": "関口安義「越後の哲学者 松岡譲―人と作品―」（新宿区立漱石山房記念館『漱石山房記念館だより』第4号、2020年7月、4頁）",
+     "unverified": false,
+     "note": "1915年12月2日に久米正雄に誘われて初めて出席し、以後は毎週出席した。最後の木曜会は1916年11月16日（小宮豊隆「知られざる漱石」）。終わりは漱石の没日",
+     "audit": "2026-12-26 人物追加：松岡譲"
     }
    ]
   },
@@ -923,6 +954,18 @@
      "unverified": false,
      "note": "1909年の帰国後に加わった。1910年の例会と大会に出席した記録がある",
      "audit": "2026-12-25 人物追加：高村光太郎"
+    },
+    {
+     "name": "吉井勇",
+     "role": "会員",
+     "from": "1908-12",
+     "to": "1912",
+     "url": "https://kotobank.jp/word/吉井勇-22121",
+     "source_title": "コトバンク「吉井勇」／北原白秋「雪と花火余言」（青空文庫） https://www.aozora.gr.jp/cards/000106/files/55753_60813.html",
+     "unverified": false,
+     "note": "最初の会を石井柏亭、北原白秋、木下杢太郎らと開いた。期間は会の期間とした",
+     "period_assumed": true,
+     "audit": "人物追加：吉井勇"
     }
    ]
   },
@@ -994,14 +1037,13 @@
     },
     {
      "name": "吉井勇",
-     "in_list": false,
      "role": "同人",
      "from": "1909-01",
      "to": "1913-12",
      "url": "https://kotobank.jp/word/スバル-84610",
      "source_title": "コトバンク 改訂新版 世界大百科事典「スバル」",
      "unverified": false,
-     "note": "中心同人"
+     "note": "中心同人 創刊の時に平野万里、石川啄木と交代で編集した"
     },
     {
      "name": "佐藤春夫",
@@ -1540,10 +1582,10 @@
    "group": "『赤い鳥』",
    "kind": "同人誌",
    "from": "1918-07",
-   "to": "1936-08",
+   "to": "1936-10",
    "url": "https://kotobank.jp/word/赤い鳥-24233",
    "source_title": "コトバンク 日本大百科全書(ニッポニカ)「赤い鳥」",
-   "note": "鈴木三重吉主宰の童話雑誌（同人誌ではない）。1918年7月創刊、1936年8月まで196冊",
+   "note": "鈴木三重吉主宰の童話雑誌（同人誌ではない）。1918年7月創刊、1936年8月まで196冊 終刊は1936年10月の鈴木三重吉追悼号",
    "members": [
     {
      "name": "北原白秋",
@@ -1690,6 +1732,28 @@
      "unverified": false,
      "note": "大向小学校の5年生の頃、児童詩を3回投稿した",
      "audit": "2026-12-26 人物追加：鈴木三重吉"
+    },
+    {
+     "name": "小川未明",
+     "role": "常連",
+     "from": "1918-08",
+     "to": "1929-01",
+     "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/178708.pdf",
+     "source_title": "小川未明文学館『小川未明文学館館報』第13号／小川未明文学館『小川未明文学館館報』第15号 https://www.city.joetsu.niigata.jp/uploaded/attachment/244809.pdf／コトバンク 日本大百科全書(ニッポニカ)「赤い鳥」 https://kotobank.jp/word/赤い鳥-24233",
+     "unverified": false,
+     "note": "詩2編と童話約40編を載せる。1936年10月の三重吉の追悼号にも「谷間の四十雀」を寄せる",
+     "audit": "2026-12-26 人物追加：小川未明"
+    },
+    {
+     "name": "新美南吉",
+     "role": "投稿者",
+     "from": "1931-05",
+     "to": "1933-04",
+     "url": "https://www.library.city.hiroshima.jp/akaitori/sakuin/index.html",
+     "source_title": "広島市立中央図書館「赤い鳥」作家索引／新美南吉記念館「新美南吉の生涯」年表 https://www.nankichi.gr.jp/Nankichi/syogai.html／中野区立図書館「第10回 中野区ゆかりの著作者紹介 巽聖歌と新美南吉」（2013年） https://library.city.tokyo-nakano.lg.jp/lib/files/yukari10.pdf",
+     "unverified": false,
+     "note": "同人ではない。童話4編と童謡23編が採られた。白秋が三重吉と決別した後、投稿をやめた",
+     "audit": "2026-12-26 人物追加：新美南吉"
     }
    ]
   },
@@ -2050,6 +2114,18 @@
      "note": "事典は参加の始まりと終わりの年を書かない。from は第2次の復刊、to は第2次の休刊を置いた。確かめられた掲載は『何処へ』（1908年1〜4月、世界大百科（旧版）「何処へ」）と、青空文庫の図書カードにある「母と子」（1916年7月）「避病院」（1916年10月）。田山花袋・島崎藤村と同じ扱い",
      "audit": "2026-12-25 人物追加：正宗白鳥",
      "period_assumed": true
+    },
+    {
+     "name": "小川未明",
+     "role": "常連",
+     "from": "1906-01",
+     "to": "1927-12",
+     "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/117546.pdf",
+     "source_title": "小川未明文学館『小川未明文学館館報』第10号／コトバンク 精選版 日本国語大辞典・ブリタニカ国際大百科事典「早稲田文学」 https://kotobank.jp/word/早稲田文学-154113／小川未明文学館『小川未明文学館館報』第6号 https://www.city.joetsu.niigata.jp/uploaded/attachment/101049.pdf",
+     "unverified": false,
+     "note": "創刊号に「乞食」を載せ、60編以上を寄せる。1912年に同誌から「推讃の辞」を受ける。終わりは第2次の休刊による",
+     "audit": "2026-12-26 人物追加：小川未明",
+     "period_assumed": true
     }
    ],
    "audit": "2026-12-21 追加"
@@ -2217,6 +2293,17 @@
      "unverified": false,
      "note": "始まりの月は世界大百科事典・山川が1月、蘇峰会の年譜と世界大百科事典の人物の項が2月（『国民之友』創刊の月）。終わりは 1933（ニッポニカ・精選版）を採った。1929（旺文社・ブリタニカ）、1945（山川）とする事典もある。",
      "audit": "2026-12-25 人物追加：徳富蘇峰"
+    },
+    {
+     "name": "徳富蘆花",
+     "role": "社員",
+     "from": "1889-05",
+     "to": "1903-01",
+     "url": "https://kotobank.jp/word/徳冨蘆花",
+     "source_title": "コトバンク「徳冨蘆花」ブリタニカ国際大百科事典（1889年上京し民友社に入社）・日本人名大辞典（「黒潮」で兄と対立し民友社を去る）／前田河広一郎『蘆花伝』（興風館、1947年。国立国会図書館デジタルコレクション。次世代デジタルライブラリーの全文テキストで読んだ）（コマ130、217〜218） https://dl.ndl.go.jp/pid/1069447",
+     "unverified": false,
+     "note": "始まりは本人の回想が書く上京の月。終わりは、1902年12月28日に告別の辞を蘇峰に示し、翌1903年の正月に新聞との関係が切れたという『蘆花伝』の記述による",
+     "audit": "2026-12-26 人物追加：徳富蘆花"
     }
    ],
    "audit": "2026-12-21 追加"
@@ -3451,7 +3538,7 @@
    "to": "1898-08",
    "url": "https://kotobank.jp/word/国民之友-64285",
    "source_title": "コトバンク「国民之友」精選版 日本国語大辞典（明治20年2月創刊、同31年8月終刊。全372冊）・ブリタニカ国際大百科事典・改訂新版 世界大百科事典・日本大百科全書",
-   "note": "民友社の総合雑誌（同人誌ではないが kind の語彙に合わせた）。ブリタニカは文芸欄「藻塩草」の執筆者として「森鴎外，尾崎紅葉，幸田露伴，坪内逍遙，森田思軒，二葉亭四迷，山田美妙，徳冨蘆花，宮崎湖処子，国木田独歩ら明治20年代の文学者を網羅」と名を挙げる。寄稿が F にのみある樋口一葉（わかれ道、1896-01）は事典の執筆者の列に名がなく入れていない。ほかの人物：山田美妙・徳富蘆花、二葉亭四迷、森田思軒、宮崎湖処子、山路愛山、内田魯庵、北村透谷",
+   "note": "民友社の総合雑誌（同人誌ではないが kind の語彙に合わせた）。ブリタニカは文芸欄「藻塩草」の執筆者として「森鴎外，尾崎紅葉，幸田露伴，坪内逍遙，森田思軒，二葉亭四迷，山田美妙，徳冨蘆花，宮崎湖処子，国木田独歩ら明治20年代の文学者を網羅」と名を挙げる。寄稿が F にのみある樋口一葉（わかれ道、1896-01）は事典の執筆者の列に名がなく入れていない。ほかの人物：山田美妙、二葉亭四迷、森田思軒、宮崎湖処子、山路愛山、内田魯庵、北村透谷",
    "audit": "2026-12-25 人物追加：徳富蘇峰",
    "members": [
     {
@@ -3528,6 +3615,18 @@
      "unverified": false,
      "note": "小説『一口剣』（1890年）を発表した。終わりは雑誌の廃刊を置いた仮の値",
      "audit": "2026-12-25 人物追加：幸田露伴",
+     "period_assumed": true
+    },
+    {
+     "name": "徳富蘆花",
+     "role": "常連",
+     "from": "1889",
+     "to": "1898-08",
+     "url": "https://kotobank.jp/word/国民之友-64285",
+     "source_title": "コトバンク「国民之友」ブリタニカ国際大百科事典（文芸欄「藻塩草」の執筆者に徳冨蘆花）／平石岳の博士論文（同志社大学） https://doshisha.repo.nii.ac.jp/record/1584/files/zk1055.pdf",
+     "unverified": false,
+     "note": "始まりは民友社に入った年、終わりは雑誌の廃刊の月を置いた",
+     "audit": "2026-12-26 人物追加：徳富蘆花",
      "period_assumed": true
     }
    ]
@@ -5310,7 +5409,6 @@
     },
     {
      "name": "吉井勇",
-     "in_list": false,
      "role": "同人",
      "from": "1919-11",
      "to": "1922-06",
@@ -5369,7 +5467,6 @@
     },
     {
      "name": "吉井勇",
-     "in_list": false,
      "role": "会員",
      "from": "1919-01",
      "to": null,
@@ -5455,7 +5552,6 @@
     },
     {
      "name": "吉井勇",
-     "in_list": false,
      "role": "同人",
      "from": "1924-01",
      "to": "1925-06",
@@ -6667,7 +6763,6 @@
     },
     {
      "name": "吉井勇",
-     "in_list": false,
      "role": "同人",
      "from": "1917",
      "to": "1917-11",
@@ -8000,6 +8095,657 @@
      "period_assumed": true
     }
    ]
+  },
+  {
+   "group": "『新紀元』（新紀元社）",
+   "kind": "同人誌",
+   "url": "https://kotobank.jp/word/新紀元",
+   "source_title": "コトバンク「新紀元」百科事典マイペディア／石川三四郎「浪」（青空文庫） https://www.aozora.gr.jp/cards/001170/card46172.html",
+   "note": "石川三四郎・木下尚江・安部磯雄らキリスト教社会主義者が1905年11月に創刊した月刊誌。1906年に終刊",
+   "audit": "2026-12-26 人物追加：徳富蘆花",
+   "from": "1905-11",
+   "to": "1906",
+   "members": [
+    {
+     "name": "徳富蘆花",
+     "role": "同人",
+     "from": "1905-11",
+     "to": "1906-03",
+     "url": "https://www.aozora.gr.jp/cards/001170/card46172.html",
+     "source_title": "石川三四郎「浪」（青空文庫。蘆花を同人の一人として書く）／前田河広一郎『蘆花伝』（興風館、1947年。国立国会図書館デジタルコレクション。次世代デジタルライブラリーの全文テキストで読んだ）（コマ245、257〜258） https://dl.ndl.go.jp/pid/1069447",
+     "unverified": false,
+     "note": "『黒潮』第2篇や「懺悔」「山上より」を寄せた。終わりは1906年4月4日に巡礼の旅へ出る前の月を置いた",
+     "audit": "2026-12-26 人物追加：徳富蘆花",
+     "period_assumed": true
+    },
+    {
+     "name": "石川三四郎",
+     "in_list": false,
+     "role": "同人",
+     "from": "1905-11",
+     "to": "1906",
+     "url": "https://kotobank.jp/word/新紀元",
+     "source_title": "コトバンク「新紀元」百科事典マイペディア",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-26 人物追加：徳富蘆花"
+    },
+    {
+     "name": "木下尚江",
+     "in_list": false,
+     "role": "同人",
+     "from": "1905-11",
+     "to": "1906",
+     "url": "https://kotobank.jp/word/新紀元",
+     "source_title": "コトバンク「新紀元」百科事典マイペディア",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-26 人物追加：徳富蘆花"
+    },
+    {
+     "name": "安部磯雄",
+     "in_list": false,
+     "role": "同人",
+     "from": "1905-11",
+     "to": "1906",
+     "url": "https://kotobank.jp/word/新紀元",
+     "source_title": "コトバンク「新紀元」百科事典マイペディア",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-26 人物追加：徳富蘆花"
+    }
+   ]
+  },
+  {
+   "group": "末日会",
+   "kind": "会",
+   "from": "1918-01-31",
+   "to": "1918-08",
+   "url": "https://swu.repo.nii.ac.jp/records/6885",
+   "source_title": "吉田昌志「泉鏡花「年譜」補訂（十九）」（昭和女子大学『学苑』）（『読売新聞』1918年8月11日の田中純の記事を引用）",
+   "note": "大山郁夫、生田長江、室伏高信、田中純が起こした、社会問題を話し合う会。奇数月に東洋軒で開いた。終わりは、活動を記した記事の月とした",
+   "members": [
+    {
+     "name": "吉井勇",
+     "role": "常連",
+     "from": "1918-01-31",
+     "to": "1918-08",
+     "url": "https://swu.repo.nii.ac.jp/records/6885",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十九）」（昭和女子大学『学苑』）",
+     "unverified": false,
+     "note": "毎回出席する人として名が挙がる。期間は会の期間とした",
+     "period_assumed": true
+    },
+    {
+     "name": "里見弴",
+     "role": "常連",
+     "from": "1918-01-31",
+     "to": "1918-08",
+     "url": "https://swu.repo.nii.ac.jp/records/6885",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十九）」（昭和女子大学『学苑』）",
+     "unverified": false,
+     "note": "毎回出席する人として名が挙がる。期間は会の期間とした",
+     "period_assumed": true
+    },
+    {
+     "name": "与謝野鉄幹",
+     "role": "常連",
+     "from": "1918-01-31",
+     "to": "1918-08",
+     "url": "https://swu.repo.nii.ac.jp/records/6885",
+     "source_title": "吉田昌志「泉鏡花「年譜」補訂（十九）」（昭和女子大学『学苑』）",
+     "unverified": false,
+     "note": "毎回出席する人として名が挙がる。期間は会の期間とした",
+     "period_assumed": true
+    }
+   ],
+   "audit": "人物追加：吉井勇"
+  },
+  {
+   "group": "『文芸復興』",
+   "kind": "同人誌",
+   "from": "1914-06",
+   "to": "1914-07",
+   "url": "https://waseda.repo.nii.ac.jp/record/67265/files/WasedaDaigakuTosyokanKiyou_69_08.pdf",
+   "source_title": "松尾亜子「早稲田大学図書館所蔵 吉井勇主宰詩歌文芸雑誌『相聞』・『スバル』の自筆原稿コレクション」（『早稲田大学図書館紀要』69、2022年）",
+   "note": "中沢臨川、小山内薫と創刊し、第2号で終わった",
+   "members": [
+    {
+     "name": "吉井勇",
+     "role": "主宰",
+     "from": "1914-06",
+     "to": "1914-07",
+     "url": "https://waseda.repo.nii.ac.jp/record/67265/files/WasedaDaigakuTosyokanKiyou_69_08.pdf",
+     "source_title": "松尾亜子「早稲田大学図書館所蔵 吉井勇主宰詩歌文芸雑誌『相聞』・『スバル』の自筆原稿コレクション」（『早稲田大学図書館紀要』69、2022年）",
+     "unverified": false,
+     "note": "編集兼発行人"
+    },
+    {
+     "name": "中沢臨川",
+     "in_list": false,
+     "role": "同人",
+     "from": "1914-06",
+     "to": "1914-07",
+     "url": "https://waseda.repo.nii.ac.jp/record/67265/files/WasedaDaigakuTosyokanKiyou_69_08.pdf",
+     "source_title": "松尾亜子「早稲田大学図書館所蔵 吉井勇主宰詩歌文芸雑誌『相聞』・『スバル』の自筆原稿コレクション」（『早稲田大学図書館紀要』69、2022年）",
+     "unverified": false,
+     "note": "創刊者"
+    },
+    {
+     "name": "小山内薫",
+     "in_list": false,
+     "role": "同人",
+     "from": "1914-06",
+     "to": "1914-07",
+     "url": "https://waseda.repo.nii.ac.jp/record/67265/files/WasedaDaigakuTosyokanKiyou_69_08.pdf",
+     "source_title": "松尾亜子「早稲田大学図書館所蔵 吉井勇主宰詩歌文芸雑誌『相聞』・『スバル』の自筆原稿コレクション」（『早稲田大学図書館紀要』69、2022年）",
+     "unverified": false,
+     "note": "創刊者"
+    }
+   ],
+   "audit": "人物追加：吉井勇"
+  },
+  {
+   "group": "湘南詩社（湘南新詩社）",
+   "kind": "結社",
+   "from": "1914-05",
+   "to": null,
+   "url": "https://dl.ndl.go.jp/pid/1230904",
+   "source_title": "「吉井勇年譜」（自筆。『短歌文学全集 吉井勇篇』第一書房、1937年）／松尾亜子「早稲田大学図書館所蔵 吉井勇主宰詩歌文芸雑誌『相聞』・『スバル』の自筆原稿コレクション」（『早稲田大学図書館紀要』69、2022年） https://waseda.repo.nii.ac.jp/record/67265/files/WasedaDaigakuTosyokanKiyou_69_08.pdf",
+   "note": "鎌倉坂ノ下で起こした短歌の結社。会員の歌は『三田文学』に載せた。終わりは未確認",
+   "members": [
+    {
+     "name": "吉井勇",
+     "role": "主宰",
+     "from": "1914-05",
+     "to": null,
+     "url": "https://dl.ndl.go.jp/pid/1230904",
+     "source_title": "「吉井勇年譜」（自筆。『短歌文学全集 吉井勇篇』第一書房、1937年）／松尾亜子「早稲田大学図書館所蔵 吉井勇主宰詩歌文芸雑誌『相聞』・『スバル』の自筆原稿コレクション」（『早稲田大学図書館紀要』69、2022年） https://waseda.repo.nii.ac.jp/record/67265/files/WasedaDaigakuTosyokanKiyou_69_08.pdf",
+     "unverified": false,
+     "note": "会員の歌を添削した。終わりは未確認"
+    }
+   ],
+   "audit": "人物追加：吉井勇"
+  },
+  {
+   "group": "『相聞』・『スバル』（第2次）",
+   "kind": "結社",
+   "from": "1929-06",
+   "to": "1932-07",
+   "url": "https://dl.ndl.go.jp/pid/1230904",
+   "source_title": "「吉井勇年譜」（自筆。『短歌文学全集 吉井勇篇』第一書房、1937年）／松尾亜子「早稲田大学図書館所蔵 吉井勇主宰詩歌文芸雑誌『相聞』・『スバル』の自筆原稿コレクション」（『早稲田大学図書館紀要』69、2022年） https://waseda.repo.nii.ac.jp/record/67265/files/WasedaDaigakuTosyokanKiyou_69_08.pdf",
+   "note": "吉井勇が主宰した詩歌文芸雑誌。1930年1月に『相聞』を『スバル』と改題した。1932年7月に休刊した",
+   "members": [
+    {
+     "name": "吉井勇",
+     "role": "主宰",
+     "from": "1929-06",
+     "to": "1932-07",
+     "url": "https://dl.ndl.go.jp/pid/1230904",
+     "source_title": "「吉井勇年譜」（自筆。『短歌文学全集 吉井勇篇』第一書房、1937年）／松尾亜子「早稲田大学図書館所蔵 吉井勇主宰詩歌文芸雑誌『相聞』・『スバル』の自筆原稿コレクション」（『早稲田大学図書館紀要』69、2022年） https://waseda.repo.nii.ac.jp/record/67265/files/WasedaDaigakuTosyokanKiyou_69_08.pdf",
+     "unverified": false,
+     "note": ""
+    },
+    {
+     "name": "中原綾子",
+     "in_list": false,
+     "role": "同人",
+     "from": "1929-06",
+     "to": "1932-07",
+     "url": "https://waseda.repo.nii.ac.jp/record/67265/files/WasedaDaigakuTosyokanKiyou_69_08.pdf",
+     "source_title": "松尾亜子「早稲田大学図書館所蔵 吉井勇主宰詩歌文芸雑誌『相聞』・『スバル』の自筆原稿コレクション」（『早稲田大学図書館紀要』69、2022年）",
+     "unverified": false,
+     "note": "期間は雑誌の期間とした",
+     "period_assumed": true
+    },
+    {
+     "name": "榛礼吉",
+     "in_list": false,
+     "role": "同人",
+     "from": "1929-06",
+     "to": "1932-07",
+     "url": "https://waseda.repo.nii.ac.jp/record/67265/files/WasedaDaigakuTosyokanKiyou_69_08.pdf",
+     "source_title": "松尾亜子「早稲田大学図書館所蔵 吉井勇主宰詩歌文芸雑誌『相聞』・『スバル』の自筆原稿コレクション」（『早稲田大学図書館紀要』69、2022年）",
+     "unverified": false,
+     "note": "期間は雑誌の期間とした",
+     "period_assumed": true
+    },
+    {
+     "name": "西村酔香",
+     "in_list": false,
+     "role": "同人",
+     "from": "1929-06",
+     "to": "1932-07",
+     "url": "https://waseda.repo.nii.ac.jp/record/67265/files/WasedaDaigakuTosyokanKiyou_69_08.pdf",
+     "source_title": "松尾亜子「早稲田大学図書館所蔵 吉井勇主宰詩歌文芸雑誌『相聞』・『スバル』の自筆原稿コレクション」（『早稲田大学図書館紀要』69、2022年）",
+     "unverified": false,
+     "note": "期間は雑誌の期間とした",
+     "period_assumed": true
+    }
+   ],
+   "audit": "人物追加：吉井勇"
+  },
+  {
+   "group": "九日会",
+   "kind": "会",
+   "from": "1917-01-09",
+   "to": "1936-04",
+   "url": "https://soseki-museum.jp/site/wp-content/uploads/2020/01/%E6%BC%B1%E7%9F%B3%E5%B1%B1%E6%88%BF%E8%A8%98%E5%BF%B5%E9%A4%A8%E3%81%A0%E3%82%88%E3%82%8A%E7%AC%AC13%E5%8F%B7%EF%BC%88%E4%BB%A4%E5%92%8C5%E5%B9%B48%E6%9C%8815%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+   "source_title": "新宿区立漱石山房記念館『漱石山房記念館だより』第13号（2023年8月、6頁）",
+   "note": "漱石の没後、門下生が月命日の9日に集まった会。1917年1月9日の第1回から1936年4月まで開催の記録が残る",
+   "members": [
+    {
+     "name": "松岡譲",
+     "role": "会員",
+     "from": "1917-01-09",
+     "to": "1936-04",
+     "url": "https://soseki-museum.jp/blog/blog_soseki/9187/",
+     "source_title": "新宿区立漱石山房記念館「ああ漱石山房」（1923年12月9日の第78回例会を記した松岡譲の「九日会手帳」）",
+     "unverified": false,
+     "note": "「九日会手帳」に第78回（1923年12月9日）の例会を記録した。第1回と最後の回への出席は未確認で、期間は会の記録の始めと終わりを置いた",
+     "period_assumed": true,
+     "audit": "2026-12-26 人物追加：松岡譲"
+    },
+    {
+     "name": "芥川龍之介",
+     "role": "出席者",
+     "from": "1917-01-09",
+     "to": "1917-01-09",
+     "url": "https://readyfor.jp/projects/soseki-library/announcements/118615",
+     "source_title": "東北大学附属図書館 九日会の写真の解説（神奈川近代文学館蔵の写真）",
+     "unverified": false,
+     "note": "第1回の写真に写る。その後の出席は未確認",
+     "audit": "2026-12-26 人物追加：松岡譲"
+    },
+    {
+     "name": "久米正雄",
+     "role": "出席者",
+     "from": "1917-01-09",
+     "to": "1917-01-09",
+     "url": "https://readyfor.jp/projects/soseki-library/announcements/118615",
+     "source_title": "東北大学附属図書館 九日会の写真の解説（神奈川近代文学館蔵の写真）",
+     "unverified": false,
+     "note": "第1回の写真に写る。その後の出席は未確認",
+     "audit": "2026-12-26 人物追加：松岡譲"
+    },
+    {
+     "name": "小宮豊隆",
+     "in_list": false,
+     "role": "出席者",
+     "from": "1917-01-09",
+     "to": "1917-01-09",
+     "url": "https://readyfor.jp/projects/soseki-library/announcements/118615",
+     "source_title": "東北大学附属図書館 九日会の写真の解説（神奈川近代文学館蔵の写真）",
+     "unverified": false,
+     "note": "第1回の写真に写る。その後の出席は未確認",
+     "audit": "2026-12-26 人物追加：松岡譲"
+    }
+   ],
+   "audit": "2026-12-26 人物追加：松岡譲"
+  },
+  {
+   "group": "読書研究会（坪内逍遥の自宅）",
+   "kind": "会",
+   "from": "1903-05",
+   "to": "1905-07",
+   "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/244810.pdf",
+   "source_title": "小川未明文学館『小川未明文学館館報』第16号／小川未明文学館『小川未明文学館館報』第10号 https://www.city.joetsu.niigata.jp/uploaded/attachment/117546.pdf",
+   "note": "坪内逍遥が毎月、自宅で開いた研究会。始まりは未明が加わった時期、終わりは記念写真の年月である",
+   "audit": "2026-12-26 人物追加：小川未明",
+   "members": [
+    {
+     "name": "坪内逍遥",
+     "role": "主宰",
+     "from": "1903-05",
+     "to": "1905-07",
+     "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/244810.pdf",
+     "source_title": "小川未明文学館『小川未明文学館館報』第16号",
+     "unverified": false,
+     "note": "始まりと終わりは、未明の参加が分かる範囲による",
+     "audit": "2026-12-26 人物追加：小川未明",
+     "period_assumed": true
+    },
+    {
+     "name": "小川未明",
+     "role": "会員",
+     "from": "1903-05",
+     "to": "1905-07",
+     "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/244810.pdf",
+     "source_title": "小川未明文学館『小川未明文学館館報』第16号／小川未明文学館『小川未明文学館館報』第10号 https://www.city.joetsu.niigata.jp/uploaded/attachment/117546.pdf",
+     "unverified": false,
+     "note": "終わりは、1905年7月の記念写真による",
+     "audit": "2026-12-26 人物追加：小川未明",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "青鳥会",
+   "kind": "会",
+   "from": "1908",
+   "to": null,
+   "url": "https://www.city.joetsu.niigata.jp/site/mimei-bungakukan/ogawa-mimei-about-2.html",
+   "source_title": "上越市「小川未明について」（年譜）／小川未明文学館『小川未明文学館館報』第14号 https://www.city.joetsu.niigata.jp/uploaded/attachment/182833.pdf",
+   "note": "新ロマンチシズムの文学を研究する会。早稲田の学生が主力となり、互いの創作を批評した。会名はメーテルリンクの「青い鳥」による。終わりの記載はない",
+   "audit": "2026-12-26 人物追加：小川未明",
+   "members": [
+    {
+     "name": "小川未明",
+     "role": "主宰",
+     "from": "1908",
+     "to": null,
+     "url": "https://www.city.joetsu.niigata.jp/site/mimei-bungakukan/ogawa-mimei-about-2.html",
+     "source_title": "上越市「小川未明について」（年譜）／小川未明文学館『小川未明文学館館報』第14号 https://www.city.joetsu.niigata.jp/uploaded/attachment/182833.pdf",
+     "unverified": false,
+     "note": "会をつくり、名前を付ける。1919年に雑誌『黒煙』の母体となる",
+     "audit": "2026-12-26 人物追加：小川未明"
+    },
+    {
+     "name": "坪田譲治",
+     "in_list": false,
+     "role": "会員",
+     "from": null,
+     "to": null,
+     "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/182833.pdf",
+     "source_title": "小川未明文学館『小川未明文学館館報』第14号／小川未明文学館『小川未明文学館館報』第15号 https://www.city.joetsu.niigata.jp/uploaded/attachment/244809.pdf",
+     "unverified": false,
+     "note": "参加した年は分からない",
+     "audit": "2026-12-26 人物追加：小川未明"
+    },
+    {
+     "name": "浜田広介",
+     "in_list": false,
+     "role": "会員",
+     "from": null,
+     "to": null,
+     "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/182833.pdf",
+     "source_title": "小川未明文学館『小川未明文学館館報』第14号",
+     "unverified": false,
+     "note": "参加した年は分からない",
+     "audit": "2026-12-26 人物追加：小川未明"
+    }
+   ]
+  },
+  {
+   "group": "『黒煙』",
+   "kind": "同人誌",
+   "from": "1919-03",
+   "to": null,
+   "url": "https://www.city.joetsu.niigata.jp/site/mimei-bungakukan/ogawa-mimei-about-2.html",
+   "source_title": "上越市「小川未明について」（年譜）／増井真琴『小川未明の総合的再考』（北海道大学 博士論文、2019年） https://hdl.handle.net/2115/74469",
+   "note": "青鳥会を母体とする労働文学の雑誌。新井紀一、内藤辰雄らが参加した。終わりは確かめていない",
+   "audit": "2026-12-26 人物追加：小川未明",
+   "members": [
+    {
+     "name": "小川未明",
+     "role": "顧問",
+     "from": "1919-03",
+     "to": null,
+     "url": "https://hdl.handle.net/2115/74469",
+     "source_title": "増井真琴『小川未明の総合的再考』（北海道大学 博士論文、2019年）／上越市「小川未明について」（年譜） https://www.city.joetsu.niigata.jp/site/mimei-bungakukan/ogawa-mimei-about-2.html",
+     "unverified": false,
+     "note": "雑誌を起こし、顧問を務める",
+     "audit": "2026-12-26 人物追加：小川未明"
+    }
+   ]
+  },
+  {
+   "group": "『おとぎの世界』",
+   "kind": "同人誌",
+   "from": "1919-04",
+   "to": null,
+   "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/244809.pdf",
+   "source_title": "小川未明文学館『小川未明文学館館報』第15号／上越市「小川未明について」（年譜） https://www.city.joetsu.niigata.jp/site/mimei-bungakukan/ogawa-mimei-about-2.html",
+   "note": "文光堂の童話雑誌（同人誌ではない）。3年で44冊を出した",
+   "audit": "2026-12-26 人物追加：小川未明",
+   "members": [
+    {
+     "name": "小川未明",
+     "role": "監修",
+     "from": "1919-04",
+     "to": "1919-09",
+     "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/244809.pdf",
+     "source_title": "小川未明文学館『小川未明文学館館報』第15号／上越市「小川未明について」（年譜） https://www.city.joetsu.niigata.jp/site/mimei-bungakukan/ogawa-mimei-about-2.html",
+     "unverified": false,
+     "note": "創刊号から6号まで監修する",
+     "audit": "2026-12-26 人物追加：小川未明"
+    }
+   ]
+  },
+  {
+   "group": "日本社会主義同盟",
+   "kind": "会",
+   "from": "1920-12-09",
+   "to": "1921-05-28",
+   "url": "https://kotobank.jp/word/日本社会主義同盟-1193034",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典「日本社会主義同盟」／増井真琴『小川未明の総合的再考』（北海道大学 博士論文、2019年） https://hdl.handle.net/2115/74469",
+   "note": "社会主義者、労働組合、学生団体が集まった組織。1920年8月に準備会ができ、12月に創立した。翌年5月28日に解散を命じられた",
+   "audit": "2026-12-26 人物追加：小川未明",
+   "members": [
+    {
+     "name": "小川未明",
+     "role": "発起人",
+     "from": "1920-08",
+     "to": "1921-05-28",
+     "url": "https://kotobank.jp/word/日本社会主義同盟-1193034",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典「日本社会主義同盟」／増井真琴『小川未明の総合的再考』（北海道大学 博士論文、2019年） https://hdl.handle.net/2115/74469",
+     "unverified": false,
+     "note": "機関誌『社会主義』の編集委員も務める。始まりは準備会ができた月による",
+     "audit": "2026-12-26 人物追加：小川未明",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "日本プロレタリア文芸連盟",
+   "kind": "会",
+   "from": "1925",
+   "to": null,
+   "url": "https://hdl.handle.net/2115/74469",
+   "source_title": "増井真琴『小川未明の総合的再考』（北海道大学 博士論文、2019年）",
+   "note": "プロレタリア文学の団体",
+   "audit": "2026-12-26 人物追加：小川未明",
+   "members": [
+    {
+     "name": "小川未明",
+     "role": "会員",
+     "from": "1925",
+     "to": "1926",
+     "url": "https://hdl.handle.net/2115/74469",
+     "source_title": "増井真琴『小川未明の総合的再考』（北海道大学 博士論文、2019年）",
+     "unverified": false,
+     "note": "設立に加わり、翌年、アナキズム系の作家と共に退けられる",
+     "audit": "2026-12-26 人物追加：小川未明"
+    }
+   ]
+  },
+  {
+   "group": "新興童話作家連盟",
+   "kind": "会",
+   "from": "1928",
+   "to": null,
+   "url": "https://hdl.handle.net/2115/74469",
+   "source_title": "増井真琴『小川未明の総合的再考』（北海道大学 博士論文、2019年）",
+   "note": "プロレタリア児童文学の団体",
+   "audit": "2026-12-26 人物追加：小川未明",
+   "members": [
+    {
+     "name": "小川未明",
+     "role": "会員",
+     "from": "1928",
+     "to": "1928",
+     "url": "https://hdl.handle.net/2115/74469",
+     "source_title": "増井真琴『小川未明の総合的再考』（北海道大学 博士論文、2019年）",
+     "unverified": false,
+     "note": "発足してすぐに脱退する",
+     "audit": "2026-12-26 人物追加：小川未明",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "『お話の木』",
+   "kind": "同人誌",
+   "from": "1937-05",
+   "to": "1938-07",
+   "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/244809.pdf",
+   "source_title": "小川未明文学館『小川未明文学館館報』第15号／小川未明文学館『小川未明文学館館報』第6号 https://www.city.joetsu.niigata.jp/uploaded/attachment/101049.pdf／増井真琴『小川未明の総合的再考』（北海道大学 博士論文、2019年） https://hdl.handle.net/2115/74469",
+   "note": "子供研究社の童話雑誌（同人誌ではない）。全9冊。奈街三郎と柴野民三が編集した",
+   "audit": "2026-12-26 人物追加：小川未明",
+   "members": [
+    {
+     "name": "小川未明",
+     "role": "主宰",
+     "from": "1937-05",
+     "to": "1938-07",
+     "url": "https://www.city.joetsu.niigata.jp/uploaded/attachment/244809.pdf",
+     "source_title": "小川未明文学館『小川未明文学館館報』第15号／小川未明文学館『小川未明文学館館報』第6号 https://www.city.joetsu.niigata.jp/uploaded/attachment/101049.pdf",
+     "unverified": false,
+     "note": "誌名を付け、毎号に童話を載せる",
+     "audit": "2026-12-26 人物追加：小川未明"
+    },
+    {
+     "name": "北原白秋",
+     "role": "選者",
+     "from": "1937-05",
+     "to": "1938-07",
+     "url": "https://hdl.handle.net/2115/74469",
+     "source_title": "増井真琴『小川未明の総合的再考』（北海道大学 博士論文、2019年）",
+     "unverified": false,
+     "note": "読者が送った童謡と自由詩を選ぶ。担当した号は確かめていない",
+     "audit": "2026-12-26 人物追加：小川未明",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "『乳樹』『チチノキ』（乳樹社）",
+   "kind": "同人誌",
+   "from": "1930-02-26",
+   "to": "1935-05-13",
+   "url": "https://aska-r.repo.nii.ac.jp/record/5881/files/0005025200203187201.pdf",
+   "source_title": "青木文美「《新資料紹介》回覧雑誌「棕梠（櫚）」」（『愛知淑徳大学国語国文』25号、2002年）注1／中野区立図書館「第10回 中野区ゆかりの著作者紹介 巽聖歌と新美南吉」（2013年） https://library.city.tokyo-nakano.lg.jp/lib/files/yukari10.pdf",
+   "note": "北原白秋の門下の巽聖歌と与田凖一らが創刊した童謡の同人誌。初めの誌名は『乳樹』で、5冊目の後に『チチノキ』と改めた。全19冊",
+   "members": [
+    {
+     "name": "新美南吉",
+     "role": "同人",
+     "from": "1931-09",
+     "to": "1935-05-13",
+     "url": "https://www.nankichi.gr.jp/Nankichi/syogai.html",
+     "source_title": "新美南吉記念館「新美南吉の生涯」年表／中野区立図書館「第10回 中野区ゆかりの著作者紹介 巽聖歌と新美南吉」（2013年） https://library.city.tokyo-nakano.lg.jp/lib/files/yukari10.pdf／コトバンク「新美南吉」改訂新版 世界大百科事典 https://kotobank.jp/word/新美南吉／青木文美「《新資料紹介》回覧雑誌「棕梠（櫚）」」（『愛知淑徳大学国語国文』25号、2002年）注1 https://aska-r.repo.nii.ac.jp/record/5881/files/0005025200203187201.pdf",
+     "unverified": false,
+     "note": "終わりは雑誌の終刊による。1932年8月の第14冊に、巽聖歌と共訳した「ミルン童謡抄」が載る",
+     "audit": "2026-12-26 人物追加：新美南吉"
+    },
+    {
+     "name": "北原白秋",
+     "role": "指導者",
+     "from": "1930-02-26",
+     "to": "1935-05-13",
+     "url": "https://library.city.tokyo-nakano.lg.jp/lib/files/yukari10.pdf",
+     "source_title": "中野区立図書館「第10回 中野区ゆかりの著作者紹介 巽聖歌と新美南吉」（2013年）／東京外国語大学 TUFS Today「新美南吉の日記にみる東京外語生活」 https://www.tufs.ac.jp/tufstoday/topics/tufsfeatured/18011601.html",
+     "unverified": false,
+     "note": "同人ではない。創刊を勧め、同人を指導した。期間は雑誌の創刊から終刊までとした",
+     "audit": "2026-12-26 人物追加：新美南吉",
+     "period_assumed": true
+    },
+    {
+     "name": "巽聖歌",
+     "in_list": false,
+     "role": "同人",
+     "from": "1930-02-26",
+     "to": "1935-05-13",
+     "url": "https://aska-r.repo.nii.ac.jp/record/5881/files/0005025200203187201.pdf",
+     "source_title": "青木文美「《新資料紹介》回覧雑誌「棕梠（櫚）」」（『愛知淑徳大学国語国文』25号、2002年）注1／中野区立図書館「第10回 中野区ゆかりの著作者紹介 巽聖歌と新美南吉」（2013年） https://library.city.tokyo-nakano.lg.jp/lib/files/yukari10.pdf",
+     "unverified": false,
+     "note": "創刊した1人",
+     "audit": "2026-12-26 人物追加：新美南吉"
+    },
+    {
+     "name": "与田凖一",
+     "in_list": false,
+     "role": "同人",
+     "from": "1930-02-26",
+     "to": "1935-05-13",
+     "url": "https://aska-r.repo.nii.ac.jp/record/5881/files/0005025200203187201.pdf",
+     "source_title": "青木文美「《新資料紹介》回覧雑誌「棕梠（櫚）」」（『愛知淑徳大学国語国文』25号、2002年）注1／中野区立図書館「第10回 中野区ゆかりの著作者紹介 巽聖歌と新美南吉」（2013年） https://library.city.tokyo-nakano.lg.jp/lib/files/yukari10.pdf",
+     "unverified": false,
+     "note": "創刊した1人",
+     "audit": "2026-12-26 人物追加：新美南吉"
+    }
+   ],
+   "audit": "2026-12-26 人物追加：新美南吉"
+  },
+  {
+   "group": "『オリオン』",
+   "kind": "同人誌",
+   "from": "1929",
+   "to": null,
+   "url": "https://www.nankichi.gr.jp/Nankichi/syogai.html",
+   "source_title": "新美南吉記念館「新美南吉の生涯」年表／新美南吉記念館「新美南吉の生涯（もっと詳しく）」 https://www.nankichi.gr.jp/Nankichi/syogai2.html",
+   "note": "岩滑の若者たちが出したガリ版刷りの同人誌。終刊の時期は確かめられない",
+   "members": [
+    {
+     "name": "新美南吉",
+     "role": "同人",
+     "from": "1929",
+     "to": null,
+     "url": "https://www.nankichi.gr.jp/Nankichi/syogai.html",
+     "source_title": "新美南吉記念館「新美南吉の生涯」年表／新美南吉記念館「新美南吉の生涯（もっと詳しく）」 https://www.nankichi.gr.jp/Nankichi/syogai2.html／コトバンク「新美南吉」改訂新版 世界大百科事典 https://kotobank.jp/word/新美南吉",
+     "unverified": false,
+     "note": "半田中学校の生徒であった。終了の記載なし",
+     "audit": "2026-12-26 人物追加：新美南吉"
+    }
+   ],
+   "audit": "2026-12-26 人物追加：新美南吉"
+  },
+  {
+   "group": "回覧誌『風媒花』",
+   "kind": "同人誌",
+   "from": "1933",
+   "to": null,
+   "url": "https://library.city.tokyo-nakano.lg.jp/lib/files/yukari10.pdf",
+   "source_title": "中野区立図書館「第10回 中野区ゆかりの著作者紹介 巽聖歌と新美南吉」（2013年）",
+   "note": "『赤い鳥』に投稿した3人が自筆の原稿を持ち寄った回覧誌。終わりの時期は確かめられない",
+   "members": [
+    {
+     "name": "新美南吉",
+     "role": "同人",
+     "from": "1933",
+     "to": null,
+     "url": "https://library.city.tokyo-nakano.lg.jp/lib/files/yukari10.pdf",
+     "source_title": "中野区立図書館「第10回 中野区ゆかりの著作者紹介 巽聖歌と新美南吉」（2013年）",
+     "unverified": false,
+     "note": "誌名を付けた。終了の記載なし",
+     "audit": "2026-12-26 人物追加：新美南吉"
+    },
+    {
+     "name": "高麗弥助",
+     "in_list": false,
+     "role": "同人",
+     "from": "1933",
+     "to": null,
+     "url": "https://library.city.tokyo-nakano.lg.jp/lib/files/yukari10.pdf",
+     "source_title": "中野区立図書館「第10回 中野区ゆかりの著作者紹介 巽聖歌と新美南吉」（2013年）",
+     "unverified": false,
+     "note": "終了の記載なし",
+     "audit": "2026-12-26 人物追加：新美南吉"
+    },
+    {
+     "name": "真田亀久代",
+     "in_list": false,
+     "role": "同人",
+     "from": "1933",
+     "to": null,
+     "url": "https://library.city.tokyo-nakano.lg.jp/lib/files/yukari10.pdf",
+     "source_title": "中野区立図書館「第10回 中野区ゆかりの著作者紹介 巽聖歌と新美南吉」（2013年）",
+     "unverified": false,
+     "note": "終了の記載なし",
+     "audit": "2026-12-26 人物追加：新美南吉"
+    }
+   ],
+   "audit": "2026-12-26 人物追加：新美南吉"
   }
  ],
  "coverage": {
@@ -8013,7 +8759,7 @@
   "島崎藤村": "あり（文学界で一葉と重なる、龍土会は参加時期が未確認）／監査：龍土会の参加は事典本文で確認（期間は未確認）。『早稲田文学』第2次・『赤い鳥』を追加（未確認つき）",
   "樋口一葉": "あり（文学界は客員格の常連、萩の舎）／監査：新しい結社はなし",
   "永井荷風": "あり（三田文学）。パンの会とスバルは未確認／監査：『スバル』は協力者として確認（期間未確認）。『屋上庭園』（白秋と重なる、寄稿回数未確認）を追加",
-  "北原白秋": "あり（新詩社、観潮楼歌会、パンの会、スバル、朱欒、地上巡礼・ARS、赤い鳥）／監査：『三田文学』荷風主幹期の執筆者、『屋上庭園』、詩話会（1921脱退、朔太郎・犀星と重なる）を追加。地上巡礼・ARS の犀星・朔太郎は確認済みに",
+  "北原白秋": "あり（新詩社、観潮楼歌会、パンの会、スバル、朱欒、地上巡礼・ARS、赤い鳥）／監査：『三田文学』荷風主幹期の執筆者、『屋上庭園』、詩話会（1921脱退、朔太郎・犀星と重なる）を追加。地上巡礼・ARS の犀星・朔太郎は確認済みに。追加：『お話の木』の選者（小川未明の項）",
   "石川啄木": "あり（新詩社、観潮楼歌会、スバル）／監査：新しい結社はなし（新詩社・観潮楼歌会・スバル・パンの会）",
   "萩原朔太郎": "あり（人魚詩社、感情で犀星と重なる）。朱欒は1回の掲載のみのため入れていない。日本浪曼派の同人であることは確かめられず入れていない／監査：『四季』第2次（1935〜、犀星と重なる）、詩話会（1917-11〜1926-10）、新詩社の社友（年未確認）を追加。地上巡礼・ARS を確認済みに。日本浪曼派の同人は事典の同人一覧に名がなく今回も追加しない。『驢馬』への寄稿は1回（F-2）のため入れない",
   "菊池寛": "あり（第3次・第4次新思潮、文藝春秋で芥川と重なる）。木曜会は未確認／監査：木曜会は再調査でも未確認。『赤い鳥』に2作（F-2）あるが事典が執筆者に挙げていないため入れない。文芸家協会は職能団体で対象外とした",
@@ -8058,6 +8804,12 @@
   "若山牧水": "車前草社、北斗会、『創作』（創作社）、『詩歌時代』の4件。新詩社、パンの会、観潮楼歌会への参加を書く資料はない",
   "与謝野鉄幹": "5件。あさ香社、新詩会、『スバル』、第2次『明星』、『冬柏』。新詩社の主宰と観潮楼歌会への参加もある",
   "高浜虚子": "子規庵の句会、山会、木曜会の3件。『ホトトギス』の主宰は1898年10月に始まる",
-  "草野心平": "『学校』『歴程』『黄鳥』『亜細亜』の4件。"
+  "草野心平": "『学校』『歴程』『黄鳥』『亜細亜』の4件。",
+  "小泉八雲": "0件。日本大百科全書・20世紀日本人名事典・ブリタニカ国際大百科事典の項、小泉八雲記念館の年譜、日本大百科全書「帝国文学」に、日本の結社・同人誌・会への参加の記述はない",
+  "徳富蘆花": "民友社、『国民之友』、『新紀元』の3件。出典はコトバンク収録の事典、石川三四郎「浪」、前田河広一郎『蘆花伝』",
+  "吉井勇": "7件を追加。『スバル』『人間』国民文芸会『演劇新潮』覚春会は登録済み",
+  "松岡譲": "コトバンク「松岡譲」「新思潮」「木曜会」、漱石山房記念館のブログと館報、長岡市立図書館の館報を確認",
+  "小川未明": "10件。『早稲田文学』と『赤い鳥』の常連で、青鳥会と『お話の木』を主宰した",
+  "新美南吉": "新美南吉記念館の年表、中野区立図書館、東京外国語大学、日野市郷土資料館、コトバンクの8事典を確認。『チチノキ』『オリオン』『風媒花』の同人、『赤い鳥』の投稿者である"
  }
 }
