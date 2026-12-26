@@ -1149,6 +1149,17 @@
      "unverified": false,
      "note": "留学から帰って講師となり、のちに英文学科の教務主任と教授を務めた。芸術座を始めた1913年に辞めた。月は確かめられない",
      "audit": "2026-12-26 人物追加：島村抱月"
+    },
+    {
+     "name": "石川淳",
+     "role": "教員",
+     "from": "1953-04",
+     "to": "1955-03",
+     "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+     "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」／世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」 https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+     "unverified": false,
+     "note": "政経学部のフランス語の非常勤講師。初めての授業は1953年4月22日である",
+     "audit": "2026-12-26 人物追加：石川淳"
     }
    ]
   },
@@ -1281,6 +1292,29 @@
      "unverified": false,
      "note": "創立者。1858年10月（旧暦）に江戸に着いて塾を開いた。1868年4月に慶應義塾と名づけ、1871年3月に三田へ移した。終わりは没日",
      "audit": "2026-12-26 人物追加：福沢諭吉"
+    },
+    {
+     "name": "石川淳",
+     "role": "学生",
+     "from": "1916-04",
+     "to": "1916",
+     "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+     "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」",
+     "unverified": false,
+     "note": "文科に入り、半年で退学した",
+     "audit": "2026-12-26 人物追加：石川淳"
+    },
+    {
+     "name": "石川淳",
+     "role": "教員",
+     "from": "1923-09",
+     "to": "1924-03",
+     "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+     "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」",
+     "unverified": false,
+     "note": "慶應義塾仏語会の講師。始まりは、年譜が関東大震災のあとに続けて書くため9月を置いた",
+     "audit": "2026-12-26 人物追加：石川淳",
+     "period_assumed": true
     }
    ]
   },
@@ -4390,6 +4424,17 @@
      "unverified": false,
      "note": "ロシア語の教授である。辞職して大陸へ渡った",
      "audit": "2026-12-26 人物追加：二葉亭四迷"
+    },
+    {
+     "name": "石川淳",
+     "role": "学生",
+     "from": "1917-04",
+     "to": "1920-03",
+     "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+     "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」／コトバンク 20世紀日本人名事典「石川淳」 https://kotobank.jp/word/石川淳-1053099",
+     "unverified": false,
+     "note": "仏語部を卒業した",
+     "audit": "2026-12-26 人物追加：石川淳"
     }
    ]
   },
@@ -5050,6 +5095,17 @@
      "unverified": false,
      "note": "文科乙類",
      "audit": "2026-12-26 人物追加：檀一雄"
+    },
+    {
+     "name": "石川淳",
+     "role": "教員",
+     "from": "1924-04",
+     "to": "1926-03",
+     "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+     "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」／コトバンク 世界大百科事典・20世紀日本人名事典「石川淳」 https://kotobank.jp/word/石川淳-1053099",
+     "unverified": false,
+     "note": "フランス語の講師。1925年の2学期までで休職し、1926年3月に退職した。世界大百科事典は、着任の翌年に辞任したと書く",
+     "audit": "2026-12-26 人物追加：石川淳"
     }
    ]
   },
@@ -7849,6 +7905,25 @@
      "period_assumed": true
     }
    ]
+  },
+  {
+   "org": "日本銀行",
+   "org_kind": "会社",
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳",
+   "members": [
+    {
+     "name": "石川淳",
+     "role": "社員",
+     "from": "1920",
+     "to": "1920",
+     "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+     "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」",
+     "unverified": false,
+     "note": "東京外国語学校を卒業して勤め、すぐに辞めた。月は確かめられない",
+     "audit": "2026-12-26 人物追加：石川淳"
+    }
+   ]
   }
  ],
  "coverage": {
@@ -7933,7 +8008,8 @@
   "立原道造": "学校4つと石本建築事務所。種田・安藤論文の略歴、みすず書房の著者紹介、石本建築事務所の公式サイトによる",
   "伊藤整": "8校・社",
   "中村草田男": "5つの学校・大学に5件",
-  "岸田國士": "8件。陸軍の学校、東京帝国大学、明治大学、大政翼賛会など"
+  "岸田國士": "8件。陸軍の学校、東京帝国大学、明治大学、大政翼賛会など",
+  "石川淳": "6件。海軍に関わる勤めと、1945年に勤めた厚生省の外郭団体は、名称と期間を確かめられない"
  },
  "moved_to_H": [
   {

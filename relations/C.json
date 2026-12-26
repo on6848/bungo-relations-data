@@ -4999,10 +4999,10 @@
     "川端康成",
     "三島由紀夫",
     "井上靖",
-    "石川達三"
+    "石川達三",
+    "石川淳"
    ],
    "others": [
-    "石川淳",
     "瀧井孝作",
     "中村光夫",
     "永井龍男",
@@ -5203,11 +5203,10 @@
    "people": [
     "安部公房",
     "川端康成",
-    "三島由紀夫"
-   ],
-   "others": [
+    "三島由紀夫",
     "石川淳"
    ],
+   "others": [],
    "from": "1967-02-28",
    "to": "1967-02-28",
    "kind": "会合",
@@ -5244,11 +5243,10 @@
    "people": [
     "安部公房",
     "川端康成",
-    "三島由紀夫"
-   ],
-   "others": [
+    "三島由紀夫",
     "石川淳"
    ],
+   "others": [],
    "from": "1967-05",
    "to": "1967-05",
    "kind": "会合",
@@ -10765,7 +10763,8 @@
     "川端康成",
     "室生犀星",
     "佐藤春夫",
-    "三好達治"
+    "三好達治",
+    "石川淳"
    ],
    "others": [
     "中野重治",
@@ -25751,6 +25750,1613 @@
    "unverified": false,
    "note": "日付は掲載号の月。相談した月日と、会ったか手紙かは確かめられない",
    "audit": "2026-12-26 人物追加：岸田國士"
+  },
+  {
+   "people": [
+    "石川淳",
+    "松岡譲"
+   ],
+   "others": [
+    "高橋邦太郎"
+   ],
+   "from": "1912",
+   "to": "1916",
+   "kind": "訪問",
+   "in_person": true,
+   "place": null,
+   "detail": "京華中学の生徒だった石川が、友人の高橋邦太郎と、『新思潮』の松岡譲を訪ねる",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」",
+   "unverified": false,
+   "note": "訪ねた日は確かめられない。期間は中学に在学した時期とした",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1923-07",
+   "to": "1923-07",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "石川が、犀星や『日本詩人』の詩人たちと知り合う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」",
+   "unverified": false,
+   "note": "日と場所は確かめられない",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "坂口安吾"
+   ],
+   "others": [
+    "若園清太郎",
+    "高見順",
+    "井上友一郎"
+   ],
+   "from": "1941-11-03",
+   "to": "1941-11-03",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座 レストラン「エーワン」",
+   "detail": "若園清太郎の出版記念会で、石川と安吾が知り合う",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（七北数人）／世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」 https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+   "unverified": false,
+   "note": "高見順、井上友一郎ら約20人が集まった",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "太宰治"
+   ],
+   "others": [],
+   "from": "1944",
+   "to": "1944",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "石川と太宰が親しく交わる",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」／松本和也「戦後メディアにおける〈無頼派〉の形成」（『太宰治スタディーズ』2、2008年） https://hdl.handle.net/11094/102887",
+   "unverified": false,
+   "note": "会った日と場所は確かめられない。石川は、太宰と言葉を交わした場面を「太宰治昇天」（『新潮』1948年7月号）に書いた",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "坂口安吾"
+   ],
+   "others": [
+    "若園清太郎"
+   ],
+   "from": "1944",
+   "to": "1944",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座の国民酒場",
+   "detail": "若園清太郎を交え、石川と安吾が国民酒場で語り合う",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（七北数人）／坂口安吾「ちかごろの酒の話」（青空文庫） https://www.aozora.gr.jp/cards/001095/card42865.html／坂口安吾「世に出るまで」（青空文庫） https://www.aozora.gr.jp/cards/001095/card60569.html",
+   "unverified": false,
+   "note": "5月以降のことである。石川は警防団の服装で来た",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1946-12",
+   "to": "1946-12",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座 酒場「ルパン」",
+   "detail": "新年号の小説を書き上げた石川が、安吾のいる席に加わる。織田作之助が喀血したと聞く",
+   "url": "https://www.aozora.gr.jp/cards/001095/card42921.html",
+   "source_title": "坂口安吾「反スタイルの記」（青空文庫）",
+   "unverified": false,
+   "note": "日は確かめられない。織田はこの席にいない",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "坂口安吾"
+   ],
+   "others": [
+    "辰野隆",
+    "林房雄",
+    "田村泰次郎",
+    "清水崑"
+   ],
+   "from": "1947",
+   "to": "1947",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "『ろまねすく』の同人となった石川と安吾が、打ち合わせを兼ねた懇親会に出る",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（七北数人）",
+   "unverified": false,
+   "note": "盛夏の頃である。太宰治が出席したかは、確かめられない",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1949-02",
+   "to": "1949-02",
+   "kind": "訪問",
+   "in_person": true,
+   "place": null,
+   "detail": "発病した安吾を石川が見舞い、早く入院するよう勧める",
+   "url": "https://www.aozora.gr.jp/cards/001095/card43156.html",
+   "source_title": "坂口安吾「精神病覚え書」（青空文庫）",
+   "unverified": false,
+   "note": "日は確かめられない。入院は2月23日である",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "坂口安吾"
+   ],
+   "others": [
+    "菅原国隆"
+   ],
+   "from": "1949-02-23",
+   "to": "1949-02-23",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京大学附属病院 神経科",
+   "detail": "安吾の入院に、石川と新潮社の菅原国隆が付き添う",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（七北数人）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "坂口安吾",
+    "檀一雄"
+   ],
+   "others": [],
+   "from": "1949-08",
+   "to": "1949-08",
+   "kind": "訪問",
+   "in_person": true,
+   "place": null,
+   "detail": "安吾の妻の電報を受け、石川と檀が駆けつける",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（七北数人）／坂口安吾「麻薬・自殺・宗教」（青空文庫） https://www.aozora.gr.jp/cards/001095/card43172.html／坂口安吾「わが精神の周囲」（青空文庫） https://www.aozora.gr.jp/cards/001095/card43168.html",
+   "unverified": false,
+   "note": "日は確かめられない。二人が同時に居合わせたかは明記がない",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "三島由紀夫"
+   ],
+   "others": [],
+   "from": "1950-01-09",
+   "to": "1950-01-09",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座「はせ川」",
+   "detail": "石川が、三島と初めて会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "1月10日の日記に「昨夜」とある",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "安部公房"
+   ],
+   "others": [],
+   "from": "1950-01-27",
+   "to": "1950-01-27",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "石川の家（東京・高輪）",
+   "detail": "安部が石川を訪ね、小説が書けないと語る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "安部の名は、この日の日記に初めて出る。1954年2月までの日記に、来訪や同席が何度も書かれている",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "檀一雄"
+   ],
+   "others": [
+    "木山捷平",
+    "八木岡英治"
+   ],
+   "from": "1950-02-21",
+   "to": "1950-02-21",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座「はせ川」",
+   "detail": "作品社で会った石川、檀、木山捷平らが、酒を飲む",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "安部公房"
+   ],
+   "others": [],
+   "from": "1950-03-05",
+   "to": "1950-03-05",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "石川の家（東京・高輪）",
+   "detail": "安部が「壁」の草稿206枚を石川に預ける",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "安部公房"
+   ],
+   "others": [],
+   "from": "1950-03-10",
+   "to": "1950-03-10",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・神田、九段",
+   "detail": "石川が『群像』の編集者に安部を紹介する手紙を書き、「壁」の掲載を頼む",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "三島由紀夫"
+   ],
+   "others": [],
+   "from": "1950-04-07",
+   "to": "1950-04-07",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "石川が、酒場で三島と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "三好達治"
+   ],
+   "others": [],
+   "from": "1950-04-11",
+   "to": "1950-04-11",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座「はせ川」",
+   "detail": "石川が三好達治と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "三好の名は、この日の日記に初めて出る。1954年2月まで、酒席での同席が何度も書かれている",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "坂口安吾"
+   ],
+   "others": [
+    "菅原国隆"
+   ],
+   "from": "1950-04-13",
+   "to": "1950-04-14",
+   "kind": "会合",
+   "in_person": true,
+   "place": "静岡県 伊東",
+   "detail": "熱海の大火から逃れた石川が、伊東駅で安吾夫妻に会い、翌日も伊東でともに過ごす",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」／坂口安吾「熱海復興」（青空文庫） https://www.aozora.gr.jp/cards/001095/card43178.html",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "檀一雄"
+   ],
+   "others": [],
+   "from": "1950-04-17",
+   "to": "1950-04-17",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座「はせ川」",
+   "detail": "石川と檀が酒を飲み、檀が『リツ子・その死』を贈る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "三島由紀夫"
+   ],
+   "others": [],
+   "from": "1950-05-11",
+   "to": "1950-05-11",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座「はせ川」",
+   "detail": "石川が三島と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "三島は6月に『燈台』と『怪物』を石川に贈った",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "井伏鱒二"
+   ],
+   "others": [],
+   "from": "1950-05-29",
+   "to": "1950-05-29",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座「はせ川」",
+   "detail": "石川が井伏と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "井伏の名は、この日の日記に初めて出る。6月12日、16日、30日にも会っている",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "三好達治",
+    "大岡昇平"
+   ],
+   "others": [],
+   "from": "1950-05-31",
+   "to": "1950-05-31",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座「はせ川」",
+   "detail": "石川が、三好と大岡に会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "檀一雄"
+   ],
+   "others": [],
+   "from": "1950-06-21",
+   "to": "1950-06-21",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座「はせ川」",
+   "detail": "石川が太宰治の全集の続刊を引き受け、檀と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "続刊は作品社から出す計画であった",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "坂口安吾"
+   ],
+   "others": [
+    "菅原国隆"
+   ],
+   "from": "1950-06-26",
+   "to": "1950-06-26",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座「はせ川」",
+   "detail": "石川の飲む席に、安吾と菅原国隆が来る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "井伏鱒二"
+   ],
+   "others": [],
+   "from": "1950-06-28",
+   "to": "1950-06-28",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・美術倶楽部",
+   "detail": "石川が、井伏鱒二の会に出る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "三島由紀夫"
+   ],
+   "others": [],
+   "from": "1950-07-06",
+   "to": "1950-07-06",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・文藝春秋社",
+   "detail": "『文学界』主催のビールの会で、石川が三島と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "坂口安吾"
+   ],
+   "others": [
+    "林芙美子"
+   ],
+   "from": "1950-07-24",
+   "to": "1950-07-24",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・小岩 東京パレス",
+   "detail": "「安吾巷談」の取材に行く安吾と林芙美子に、石川が同行する",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」／坂口安吾「田園ハレム」（青空文庫） https://www.aozora.gr.jp/cards/001095/card43180.html",
+   "unverified": false,
+   "note": "安吾は「田園ハレム」（『文藝春秋』1950年9月号）に書いた",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "安部公房",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1950-07-27",
+   "to": "1950-07-27",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座「はせ川」",
+   "detail": "石川が安部を伴って酒場に行き、安吾と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "三島由紀夫"
+   ],
+   "others": [],
+   "from": "1950-07-31",
+   "to": "1950-07-31",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座「はせ川」",
+   "detail": "石川が三島と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "三好達治",
+    "井伏鱒二"
+   ],
+   "others": [
+    "河上徹太郎"
+   ],
+   "from": "1950-08-22",
+   "to": "1950-08-22",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座「はせ川」",
+   "detail": "石川が、井伏、三好、河上徹太郎と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "坂口安吾",
+    "檀一雄"
+   ],
+   "others": [],
+   "from": "1950-09-15",
+   "to": "1950-09-15",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座",
+   "detail": "石川、安吾、檀が、数軒の酒場を回る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "翌日の日記に「昨十五日夜」とある",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "小林秀雄",
+    "三好達治",
+    "井伏鱒二"
+   ],
+   "others": [
+    "河盛好蔵",
+    "永井龍男"
+   ],
+   "from": "1950-09-16",
+   "to": "1950-09-16",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・新橋",
+   "detail": "俳優座の公演を観た石川が、小林、三好、井伏らと酒を飲む",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "岸田國士"
+   ],
+   "others": [],
+   "from": "1950-11-08",
+   "to": "1950-11-08",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "岸田が著書『道遠からん』を石川に贈る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "日記の9月19日に、岸田の紹介を受けた新潟の三条の筆師が石川を訪ねたとある。二人が会った記述はない",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1950-11-02",
+   "to": "1950-11-02",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・三越劇場",
+   "detail": "岸田國士作「道遠からん」の公演で、石川が安吾夫妻と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "井伏鱒二"
+   ],
+   "others": [],
+   "from": "1950-11-13",
+   "to": "1950-11-13",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・牛込「双葉荘」",
+   "detail": "執筆のために泊まっていた石川が、井伏と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1951-01-31",
+   "to": "1951-01-31",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座「はせ川」",
+   "detail": "石川が文藝春秋社で安吾と会い、ともに酒を飲む",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1951-02-08",
+   "to": "1951-02-08",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・新橋「若竹」",
+   "detail": "石川が小林と会い、ともに酒を飲む",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "翌日の日記に「昨夜」とある。3月31日にも同じ店で会った",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "草野心平"
+   ],
+   "others": [],
+   "from": "1951-03-17",
+   "to": "1951-03-17",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・新宿",
+   "detail": "石川が、洋書を買いに行った新宿で草野と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "安部公房"
+   ],
+   "others": [
+    "埴谷雄高",
+    "野間宏",
+    "花田清輝",
+    "椎名麟三",
+    "佐々木基一"
+   ],
+   "from": "1951-04-07",
+   "to": "1951-04-07",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・東中野「モナミ」",
+   "detail": "石川が、安部の戦後文学賞の授賞式に出る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "第2回の賞である",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "安部公房"
+   ],
+   "others": [],
+   "from": "1951-05-03",
+   "to": "1951-05-03",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "石川が、安部の『壁』に寄せる序文を書く",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」／世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」 https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+   "unverified": false,
+   "note": "『壁』は5月に月曜書房から刊行された。安部は5月19日付の手紙を石川に送った（『安部公房全集 3』）",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "安部公房"
+   ],
+   "others": [],
+   "from": "1951-08-07",
+   "to": "1951-08-07",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "石川の家（東京・高輪）",
+   "detail": "芥川賞を受けた安部が石川を訪ね、雑誌『文藝』が二人の写真を撮る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1951-08-31",
+   "to": "1951-08-31",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・文藝春秋社",
+   "detail": "石川が、疲れた様子の安吾と、短い言葉を交わす",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "大岡昇平"
+   ],
+   "others": [
+    "加藤周一",
+    "今日出海",
+    "池島信平"
+   ],
+   "from": "1951-09-10",
+   "to": "1951-09-10",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座、新宿",
+   "detail": "石川、大岡、加藤周一、今日出海らが酒場を回る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "翌日の日記に「昨夜」とある",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "安部公房"
+   ],
+   "others": [
+    "佐々木基一",
+    "野間宏",
+    "岡本太郎"
+   ],
+   "from": "1951-09-15",
+   "to": "1951-09-15",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・東中野「モナミ」",
+   "detail": "近代文学社が開いた、安部の芥川賞受賞の祝賀会に、石川が出る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1951-10-08",
+   "to": "1951-10-08",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・芝西久保巴町 玉井大閑堂",
+   "detail": "文藝春秋社で会った石川と川端が、古美術商で書画を見る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "坂口安吾"
+   ],
+   "others": [
+    "大井広介"
+   ],
+   "from": "1951-10-12",
+   "to": "1951-10-12",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京・代々木 大井広介の家",
+   "detail": "石川が、大井の家に身を寄せている安吾を訪ねる",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」／坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（七北数人） https://ango-museum.jp/history/chronology/",
+   "unverified": false,
+   "note": "安吾は檀一雄とともに大井の家に来た。日記に檀の名はない",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "三好達治"
+   ],
+   "others": [
+    "中野重治",
+    "吉川幸次郎",
+    "桑原武夫"
+   ],
+   "from": "1951-10-17",
+   "to": "1951-10-17",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座「はせ川」",
+   "detail": "石川が、吉川幸次郎、桑原武夫、三好、中野と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "翌日の日記に「昨夜」とある",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "小林秀雄"
+   ],
+   "others": [
+    "河上徹太郎",
+    "今日出海",
+    "中村光夫",
+    "福田恆存",
+    "神西清"
+   ],
+   "from": "1952-01-04",
+   "to": "1952-01-04",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・新橋「若竹」",
+   "detail": "石川が、小林、河上徹太郎、今日出海、中村光夫らと酒を飲む",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1952-02-28",
+   "to": "1952-02-28",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・新橋「若竹」",
+   "detail": "石川が堀口と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "堀口は11月に訳詩集『月下の一群』を石川に贈った",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "小林秀雄",
+    "三好達治"
+   ],
+   "others": [
+    "青山二郎"
+   ],
+   "from": "1952-03-10",
+   "to": "1952-03-10",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・新橋「若竹」",
+   "detail": "石川が、小林、三好、青山二郎と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "小林秀雄",
+    "堀口大學"
+   ],
+   "others": [
+    "今日出海",
+    "青山二郎"
+   ],
+   "from": "1952-03-26",
+   "to": "1952-03-26",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・新橋「若竹」",
+   "detail": "石川が、小林、堀口、今日出海、青山二郎と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1952-03-28",
+   "to": "1952-03-28",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座",
+   "detail": "歌舞伎座の文藝春秋三十年記念祭を観た帰りに、石川が川端と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "三島由紀夫"
+   ],
+   "others": [],
+   "from": "1952-05-11",
+   "to": "1952-05-11",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座",
+   "detail": "石川が、ヨーロッパから前の朝に帰国した三島と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "三島由紀夫"
+   ],
+   "others": [],
+   "from": "1952-05-16",
+   "to": "1952-05-16",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・三田伊皿子",
+   "detail": "三島の帰国の歓迎会に、石川が出る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "翌日の日記に「昨夜」とある。翌日の日付は5月17日で、曜日の記載と合わない",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1952-05-30",
+   "to": "1952-05-30",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・日活会館",
+   "detail": "川端ら6人のための会に、石川が出る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "堀辰雄"
+   ],
+   "others": [],
+   "from": "1952-06-15",
+   "to": "1952-06-15",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "信州追分で療養する堀が石川に便りを送り、石川が俳句で応える",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "6月16日の日記に「昨日」とある。二人が会った記述はない",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "井伏鱒二"
+   ],
+   "others": [
+    "河盛好蔵"
+   ],
+   "from": "1952-07-15",
+   "to": "1952-07-15",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座、日本橋",
+   "detail": "石川が、井伏、河盛好蔵と会い、すし屋で酒を飲む",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "この日、小林秀雄から『ゴッホの手紙』が届いた",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "三好達治"
+   ],
+   "others": [],
+   "from": "1952-07-26",
+   "to": "1952-07-26",
+   "kind": "会合",
+   "in_person": true,
+   "place": "石川の家（東京・高輪）",
+   "detail": "石川が、家の前まで伴った三好に、萩原朔太郎の色紙を贈る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1952-08-20",
+   "to": "1952-08-20",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・千駄ヶ谷「梅茶屋」",
+   "detail": "石川と小林が対談「現代文学の諸問題」を行う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」／世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」 https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+   "unverified": false,
+   "note": "『群像』1952年10月号に載った",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1952-09-27",
+   "to": "1952-09-27",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "川端が、石濤の画巻について石川に手紙を送る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "川端康成"
+   ],
+   "others": [],
+   "from": "1952-10-01",
+   "to": "1952-10-01",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・帝国劇場",
+   "detail": "コルトーのピアノ演奏会で、石川が川端と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "川端は1953年3月に著書『再婚者』を石川に贈った",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "檀一雄"
+   ],
+   "others": [],
+   "from": "1952-10-29",
+   "to": "1952-10-29",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座、牛込",
+   "detail": "石川が檀と会い、草野心平の酒場などを回る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "草野がその場にいたかは、記述がない",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "井伏鱒二"
+   ],
+   "others": [],
+   "from": "1952-11-17",
+   "to": "1952-11-17",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・新宿「ととや」",
+   "detail": "石川が井伏と会い、酒を飲む",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "小林秀雄"
+   ],
+   "others": [],
+   "from": "1952-11-20",
+   "to": "1952-11-20",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・帝国劇場",
+   "detail": "文藝春秋祭で、石川が小林と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "永井荷風"
+   ],
+   "others": [],
+   "from": "1952-12-22",
+   "to": "1952-12-22",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座「マンハッタン」",
+   "detail": "石川が、荷風と初めて会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」／世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）山口俊雄「「石川淳日記」一九五二年～五四年分について」 https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl02.pdf",
+   "unverified": false,
+   "note": "荷風の日記『断腸亭日乗』も、この夜に同じ店へ行ったと書く。交わした言葉の記録はない",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "井伏鱒二",
+    "三好達治"
+   ],
+   "others": [
+    "河上徹太郎",
+    "河盛好蔵"
+   ],
+   "from": "1953-01-28",
+   "to": "1953-01-28",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座「よし田」",
+   "detail": "河上徹太郎のそばの会に招かれ、石川、三好、井伏らが集まる",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "三好達治",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1953-05-12",
+   "to": "1953-05-12",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・新橋「若竹」",
+   "detail": "文藝春秋の句会を終えた石川と三好が、堀口と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "この日の午後、石川は映画の試写会で井伏鱒二とも会った",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "堀口大學"
+   ],
+   "others": [],
+   "from": "1953-06-02",
+   "to": "1953-06-02",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京会館",
+   "detail": "新潮社が開いた堀口のためのパーティーに、石川が出る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "三好達治"
+   ],
+   "others": [
+    "桑原武夫",
+    "生島遼一"
+   ],
+   "from": "1953-06-13",
+   "to": "1953-06-13",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・新橋「若竹」",
+   "detail": "講演を終えた石川が、三好、桑原武夫、生島遼一と酒を飲む",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1953-07",
+   "to": "1953-07",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "石川の小説集『鷹』の帯に、安吾が推薦文を書く",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（七北数人）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "坂口安吾"
+   ],
+   "others": [
+    "東郷青児",
+    "福永武彦"
+   ],
+   "from": "1953-07-20",
+   "to": "1953-07-20",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座 文春クラブ",
+   "detail": "石川が、安吾、東郷青児、福永武彦と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "大岡昇平"
+   ],
+   "others": [
+    "生島遼一"
+   ],
+   "from": "1953-08-11",
+   "to": "1953-08-16",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "長野県 志賀高原",
+   "detail": "志賀高原ホテルに滞在する石川のもとに大岡が来て、将棋をさす",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」／世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」 https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "大岡昇平",
+    "三好達治"
+   ],
+   "others": [],
+   "from": "1953-08-19",
+   "to": "1953-08-21",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "長野県 志賀高原",
+   "detail": "石川、大岡、三好が、同じホテルで酒を飲み、将棋をさし、山に登る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」／世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」 https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "小林秀雄"
+   ],
+   "others": [
+    "白洲正子"
+   ],
+   "from": "1954-01-16",
+   "to": "1954-01-16",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・日本橋「すし春」",
+   "detail": "石川が、小林、白洲正子と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "安部公房"
+   ],
+   "others": [
+    "高橋新吉",
+    "山之口貘"
+   ],
+   "from": "1954-02-06",
+   "to": "1954-02-06",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "石川の家（東京・杉並）、池袋",
+   "detail": "安部が石川を訪ねて『飢餓同盟』を贈り、二人で沖縄料理店に行く",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "三好達治"
+   ],
+   "others": [],
+   "from": "1954-02-23",
+   "to": "1954-02-23",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・銀座 文春クラブ",
+   "detail": "石川が三好と会う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "石川の日記で、三好と会ったことが確かめられる最後の日である",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "坂口安吾"
+   ],
+   "others": [],
+   "from": "1954-10",
+   "to": "1954-10",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "石川と安吾の往復書簡が『新潮』に載る",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（七北数人）／世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」 https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+   "unverified": false,
+   "note": "手紙の日付は確かめられず、掲載の月とした",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "安部公房"
+   ],
+   "others": [],
+   "from": "1955-06",
+   "to": "1955-06",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "安部の戯曲「どれい狩り」のプログラムに、石川が「安部君について」を書く",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」／世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」 https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "unverified": false,
+   "note": "俳優座の公演である",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "安部公房"
+   ],
+   "others": [
+    "江川卓",
+    "木村浩"
+   ],
+   "from": "1964-08",
+   "to": "1964-10",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "ソ連",
+   "detail": "石川、安部、江川卓、木村浩が、ソ連を訪ねる",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」",
+   "unverified": false,
+   "note": "石川は東ドイツ、チェコ、パリを回り、10月末に帰国した。安部がどこまで同行したかは、年譜に記述がない。終わりは石川の帰国の月とした",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "大江健三郎"
+   ],
+   "others": [
+    "奥野健男"
+   ],
+   "from": "1965-07-03",
+   "to": "1965-07-03",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "NHKのラジオ番組「作家と作品 石川淳」で、大江と奥野健男が石川の文学を語る",
+   "url": "https://jwu.repo.nii.ac.jp/records/2598",
+   "source_title": "山口俊雄「ラジオ・テレビと石川淳」（日本女子大学学術情報リポジトリ）／世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」 https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+   "unverified": false,
+   "note": "石川はインタビューと自作の朗読で出演し、大江とは同席していない。世田谷文学館の年譜は1966年7月3日とする",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "安部公房"
+   ],
+   "others": [],
+   "from": "1965-12",
+   "to": "1965-12",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "石川の家（東京・初台）",
+   "detail": "石川と安部が、庭で写真に写る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」",
+   "unverified": false,
+   "note": "日は確かめられない",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "三島由紀夫"
+   ],
+   "others": [],
+   "from": "1968-09",
+   "to": "1968-09",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "石川と三島が対談「肉体の運動 精神の運動」を行う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」／新潮社『決定版 三島由紀夫全集 40』の目次 https://www.shinchosha.co.jp/book/642580/",
+   "unverified": false,
+   "note": "『文學界』1968年9月号に載った。行った日は確かめられず、掲載の月とした",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "三島由紀夫"
+   ],
+   "others": [],
+   "from": "1970",
+   "to": "1970",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "石川と三島が対談「破裂のために集中する」を行う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」／新潮社『決定版 三島由紀夫全集 40』の目次 https://www.shinchosha.co.jp/book/642580/",
+   "unverified": false,
+   "note": "『中央公論』1970年12月号に載った。行った日は確かめられない",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "安部公房"
+   ],
+   "others": [],
+   "from": "1977-01",
+   "to": "1977-01",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "石川と安部が対談「言葉・文化・政治」を行う",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl05.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳 年譜」／国立国会図書館デジタルコレクション『波』1977年1月号の目次 https://dl.ndl.go.jp/pid/3362444",
+   "unverified": false,
+   "note": "『波』1977年1月号に載った。行った日は確かめられず、掲載の月とした",
+   "audit": "2026-12-26 人物追加：石川淳"
   }
  ],
  "coverage": {
@@ -25836,6 +27442,7 @@
   "立原道造": "堀辰雄、室生犀星との面会と書簡を中心とする。北原白秋を訪ねた年月、萩原朔太郎と会った日は未確認",
   "伊藤整": "29件。川端康成が最も多い",
   "中村草田男": "6件。高浜虚子が4件、草野心平が1件、大岡昇平が1件",
-  "岸田國士": "18件"
+  "岸田國士": "18件",
+  "石川淳": "86件（坂口安吾19、安部公房13、三好達治12、三島由紀夫9、井伏鱒二8、小林秀雄8、檀一雄6、川端康成5、大岡昇平4、堀口大學4、中野重治3、松岡譲1、室生犀星1、太宰治1、岸田國士1、草野心平1、堀辰雄1、永井荷風1、大江健三郎1）。日記の1950年1月〜1954年8月は、面会の日が確かめられる。ほかの時期は年譜による"
  }
 }
