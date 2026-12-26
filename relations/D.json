@@ -7222,6 +7222,233 @@
      "period_assumed": true
     }
    ]
+  },
+  {
+   "org": "泉野小学校（長野県諏訪郡）",
+   "org_kind": "学校",
+   "note": "",
+   "audit": "2026-12-26 人物追加：島木赤彦",
+   "members": [
+    {
+     "name": "島木赤彦",
+     "role": "教員",
+     "from": "1890-10",
+     "to": "1891-05",
+     "url": "https://tsukuba.repo.nii.ac.jp/record/56660/files/JLL_1-57.pdf",
+     "source_title": "桑原隆「西尾実国語教育論の探究（その1）」（『日本語と日本文学』1、筑波大学）の略年譜／宮川康雄「島木赤彦：修学時代」（信州大学『人文科学論集』23） https://soar-ir.repo.nii.ac.jp/record/1043/files/Humanities_23-14.pdf",
+     "unverified": false,
+     "note": "授業生（傭教員）",
+     "audit": "2026-12-26 人物追加：島木赤彦"
+    }
+   ]
+  },
+  {
+   "org": "玉川小学校（長野県諏訪郡）",
+   "org_kind": "学校",
+   "note": "のちの玉川尋常高等小学校",
+   "audit": "2026-12-26 人物追加：島木赤彦",
+   "members": [
+    {
+     "name": "島木赤彦",
+     "role": "教員",
+     "from": "1891-12",
+     "to": "1892",
+     "url": "https://tsukuba.repo.nii.ac.jp/record/56660/files/JLL_1-57.pdf",
+     "source_title": "桑原隆「西尾実国語教育論の探究（その1）」（『日本語と日本文学』1、筑波大学）の略年譜／宮川康雄「島木赤彦：修学時代」（信州大学『人文科学論集』23） https://soar-ir.repo.nii.ac.jp/record/1043/files/Humanities_23-14.pdf",
+     "unverified": false,
+     "note": "代用教員。終わりは、次の学校へ移った年とした",
+     "audit": "2026-12-26 人物追加：島木赤彦",
+     "period_assumed": true
+    },
+    {
+     "name": "島木赤彦",
+     "role": "教員",
+     "from": "1900-05",
+     "to": "1904",
+     "url": "https://tsukuba.repo.nii.ac.jp/record/56660/files/JLL_1-57.pdf",
+     "source_title": "桑原隆「西尾実国語教育論の探究（その1）」（『日本語と日本文学』1、筑波大学）の略年譜／宮川康雄「島木赤彦における子規」（信州大学『人文科学論集』11） https://soar-ir.repo.nii.ac.jp/record/1202/files/Humanities_11-13.pdf",
+     "unverified": false,
+     "note": "訓導。金原省吾を教えた。離任の月は未確認",
+     "audit": "2026-12-26 人物追加：島木赤彦"
+    },
+    {
+     "name": "島木赤彦",
+     "role": "教員",
+     "from": "1911-04",
+     "to": "1912-06",
+     "url": "https://tsukuba.repo.nii.ac.jp/record/56660/files/JLL_1-57.pdf",
+     "source_title": "桑原隆「西尾実国語教育論の探究（その1）」（『日本語と日本文学』1、筑波大学）の略年譜",
+     "unverified": false,
+     "note": "校長。土田耕平が代用教員として勤めた。終わりは諏訪郡視学に就いた月",
+     "audit": "2026-12-26 人物追加：島木赤彦"
+    }
+   ]
+  },
+  {
+   "org": "南大塩小学校 古田支校（長野県諏訪郡）",
+   "org_kind": "学校",
+   "note": "",
+   "audit": "2026-12-26 人物追加：島木赤彦",
+   "members": [
+    {
+     "name": "島木赤彦",
+     "role": "教員",
+     "from": "1892",
+     "to": "1894-03",
+     "url": "https://tsukuba.repo.nii.ac.jp/record/56660/files/JLL_1-57.pdf",
+     "source_title": "桑原隆「西尾実国語教育論の探究（その1）」（『日本語と日本文学』1、筑波大学）の略年譜／宮川康雄「島木赤彦：修学時代」（信州大学『人文科学論集』23） https://soar-ir.repo.nii.ac.jp/record/1043/files/Humanities_23-14.pdf",
+     "unverified": false,
+     "note": "代用教員。始まりの月は未確認",
+     "audit": "2026-12-26 人物追加：島木赤彦"
+    }
+   ]
+  },
+  {
+   "org": "長野県尋常師範学校",
+   "org_kind": "学校",
+   "note": "長野市",
+   "audit": "2026-12-26 人物追加：島木赤彦",
+   "members": [
+    {
+     "name": "島木赤彦",
+     "role": "学生",
+     "from": "1894-04",
+     "to": "1898-03-26",
+     "url": "https://tsukuba.repo.nii.ac.jp/record/56660/files/JLL_1-57.pdf",
+     "source_title": "桑原隆「西尾実国語教育論の探究（その1）」（『日本語と日本文学』1、筑波大学）の略年譜／宮川康雄「島木赤彦：修学時代」（信州大学『人文科学論集』23） https://soar-ir.repo.nii.ac.jp/record/1043/files/Humanities_23-14.pdf",
+     "unverified": false,
+     "note": "同級生に太田水穂がいる",
+     "audit": "2026-12-26 人物追加：島木赤彦"
+    },
+    {
+     "name": "太田水穂",
+     "role": "学生",
+     "from": "1894",
+     "to": "1898",
+     "url": "https://kotobank.jp/word/太田水穂-17546",
+     "source_title": "コトバンク 20世紀日本人名事典・日本大百科全書(ニッポニカ)「太田水穂」／宮川康雄「島木赤彦：修学時代」（信州大学『人文科学論集』23） https://soar-ir.repo.nii.ac.jp/record/1043/files/Humanities_23-14.pdf／塩尻市「島木赤彦」 https://www.city.shiojiri.lg.jp/soshiki/64/3836.html",
+     "unverified": false,
+     "note": "赤彦の同級生。入学の年は赤彦の入学年に合わせた",
+     "audit": "2026-12-26 人物追加：島木赤彦",
+     "in_list": false,
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "池田尋常高等小学校（長野県北安曇郡）",
+   "org_kind": "学校",
+   "note": "",
+   "audit": "2026-12-26 人物追加：島木赤彦",
+   "members": [
+    {
+     "name": "島木赤彦",
+     "role": "教員",
+     "from": "1898-04-03",
+     "to": "1900-05",
+     "url": "https://tsukuba.repo.nii.ac.jp/record/56660/files/JLL_1-57.pdf",
+     "source_title": "桑原隆「西尾実国語教育論の探究（その1）」（『日本語と日本文学』1、筑波大学）の略年譜",
+     "unverified": false,
+     "note": "訓導。終わりは玉川小学校へ移った月",
+     "audit": "2026-12-26 人物追加：島木赤彦"
+    }
+   ]
+  },
+  {
+   "org": "高島尋常小学校・諏訪高等小学校（長野県上諏訪町）",
+   "org_kind": "学校",
+   "note": "",
+   "audit": "2026-12-26 人物追加：島木赤彦",
+   "members": [
+    {
+     "name": "島木赤彦",
+     "role": "教員",
+     "from": "1904",
+     "to": "1908-03",
+     "url": "https://tsukuba.repo.nii.ac.jp/record/56660/files/JLL_1-57.pdf",
+     "source_title": "桑原隆「西尾実国語教育論の探究（その1）」（『日本語と日本文学』1、筑波大学）の略年譜／宮川康雄「島木赤彦における子規」（信州大学『人文科学論集』11） https://soar-ir.repo.nii.ac.jp/record/1202/files/Humanities_11-13.pdf",
+     "unverified": false,
+     "note": "諏訪補習女学校を兼ねて担当した。始まりの月は未確認",
+     "audit": "2026-12-26 人物追加：島木赤彦"
+    }
+   ]
+  },
+  {
+   "org": "広丘尋常高等小学校（長野県東筑摩郡）",
+   "org_kind": "学校",
+   "note": "塩尻市立広丘小学校の前身",
+   "audit": "2026-12-26 人物追加：島木赤彦",
+   "members": [
+    {
+     "name": "島木赤彦",
+     "role": "教員",
+     "from": "1909-02",
+     "to": "1911-04",
+     "url": "https://tsukuba.repo.nii.ac.jp/record/56660/files/JLL_1-57.pdf",
+     "source_title": "桑原隆「西尾実国語教育論の探究（その1）」（『日本語と日本文学』1、筑波大学）の略年譜／塩尻市「島木赤彦」 https://www.city.shiojiri.lg.jp/soshiki/64/3836.html",
+     "unverified": false,
+     "note": "校長。広丘歌会を開いた。終わりは玉川小学校の校長に就いた月",
+     "audit": "2026-12-26 人物追加：島木赤彦"
+    }
+   ]
+  },
+  {
+   "org": "長野県諏訪郡役所",
+   "org_kind": "官庁・軍",
+   "note": "",
+   "audit": "2026-12-26 人物追加：島木赤彦",
+   "members": [
+    {
+     "name": "島木赤彦",
+     "role": "諏訪郡視学",
+     "from": "1912-06",
+     "to": "1914-03",
+     "url": "https://tsukuba.repo.nii.ac.jp/record/56660/files/JLL_1-57.pdf",
+     "source_title": "桑原隆「西尾実国語教育論の探究（その1）」（『日本語と日本文学』1、筑波大学）の略年譜",
+     "unverified": false,
+     "note": "辞職して翌月に上京した",
+     "audit": "2026-12-26 人物追加：島木赤彦"
+    }
+   ]
+  },
+  {
+   "org": "淑徳高等女学校（東京）",
+   "org_kind": "学校",
+   "note": "",
+   "audit": "2026-12-26 人物追加：島木赤彦",
+   "members": [
+    {
+     "name": "島木赤彦",
+     "role": "教員",
+     "from": "1914-04",
+     "to": "1917",
+     "url": "https://tsukuba.repo.nii.ac.jp/record/56660/files/JLL_1-57.pdf",
+     "source_title": "桑原隆「西尾実国語教育論の探究（その1）」（『日本語と日本文学』1、筑波大学）の略年譜",
+     "unverified": false,
+     "note": "国語・漢文の非常勤講師。始まりは上京の月とした。1917年9月に西尾実が後任となった",
+     "audit": "2026-12-26 人物追加：島木赤彦",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "信濃教育会",
+   "org_kind": "勤務先",
+   "note": "教員向けの雑誌『信濃教育』を発行した",
+   "audit": "2026-12-26 人物追加：島木赤彦",
+   "members": [
+    {
+     "name": "島木赤彦",
+     "role": "『信濃教育』編集主任",
+     "from": "1917-07",
+     "to": "1920-03",
+     "url": "https://tsukuba.repo.nii.ac.jp/record/56660/files/JLL_1-57.pdf",
+     "source_title": "桑原隆「西尾実国語教育論の探究（その1）」（『日本語と日本文学』1、筑波大学）の略年譜／宮川康雄「『氷魚』期の赤彦」（信州大学『人文科学論集』12） https://soar-ir.repo.nii.ac.jp/record/1189/files/Humanities_12-14.pdf／宮川康雄「大正九年・十年の赤彦」（信州大学『人文科学論集』13） https://soar-ir.repo.nii.ac.jp/record/1174/files/Humanities_13-14.pdf／塩尻市「島木赤彦」 https://www.city.shiojiri.lg.jp/soshiki/64/3836.html",
+     "unverified": false,
+     "note": "毎月、教育論を発表した",
+     "audit": "2026-12-26 人物追加：島木赤彦"
+    }
+   ]
   }
  ],
  "coverage": {
@@ -7301,7 +7528,8 @@
   "島村抱月": "8つの学校・新聞社・出版社に9件",
   "山村暮鳥": "7件。小学校、神学校、日本聖公会、兵役",
   "横溝正史": "5組織。",
-  "与謝野晶子": "3件。堺女学校、文化学院、横浜高等女学校"
+  "与謝野晶子": "3件。堺女学校、文化学院、横浜高等女学校",
+  "島木赤彦": "桑原隆の論文の略年譜、宮川康雄の論文、塩尻市の解説で確認。新聞の短歌欄の選者は社員ではないため加えていない"
  },
  "moved_to_H": [
   {

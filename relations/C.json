@@ -13093,8 +13093,8 @@
    "others": [
     "前田夕暮",
     "阿部次郎",
-    "島木赤彦",
-    "中村憲吉"
+    "中村憲吉",
+    "島木赤彦"
    ],
    "from": "1911-02",
    "to": "1917-01",
@@ -13256,10 +13256,10 @@
   {
    "people": [
     "芥川龍之介",
-    "斎藤茂吉"
+    "斎藤茂吉",
+    "島木赤彦"
    ],
    "others": [
-    "島木赤彦",
     "平福百穂",
     "藤沢古実"
    ],
@@ -24019,6 +24019,332 @@
    "unverified": false,
    "note": "",
    "audit": "2026-12-26 人物追加：与謝野晶子"
+  },
+  {
+   "people": [
+    "島木赤彦",
+    "正岡子規"
+   ],
+   "others": [],
+   "from": "1900",
+   "to": "1900",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "",
+   "detail": "赤彦が新聞『日本』に投稿した短歌が、子規の選に入る",
+   "url": "https://kotobank.jp/word/島木赤彦-18445",
+   "source_title": "コトバンク 改訂新版 世界大百科事典「島木赤彦」／宮川康雄「島木赤彦における子規」（信州大学『人文科学論集』11） https://soar-ir.repo.nii.ac.jp/record/1202/files/Humanities_11-13.pdf",
+   "unverified": false,
+   "note": "2人は会っていない",
+   "audit": "2026-12-26 人物追加：島木赤彦"
+  },
+  {
+   "people": [
+    "島木赤彦",
+    "斎藤茂吉"
+   ],
+   "others": [],
+   "from": "1916-11",
+   "to": "1916-12",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京",
+   "detail": "病中の赤彦を茂吉が見舞い、薬を処方する",
+   "url": "https://soar-ir.repo.nii.ac.jp/record/1189/files/Humanities_12-14.pdf",
+   "source_title": "宮川康雄「『氷魚』期の赤彦」（信州大学『人文科学論集』12）",
+   "unverified": false,
+   "note": "日は未確認",
+   "audit": "2026-12-26 人物追加：島木赤彦"
+  },
+  {
+   "people": [
+    "島木赤彦",
+    "与謝野鉄幹"
+   ],
+   "others": [],
+   "from": "1919-10",
+   "to": "1919-10",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 三田（慶應義塾図書館）",
+   "detail": "三田短歌会の講演会で、鉄幹に続いて赤彦が万葉集の系統を講演する",
+   "url": "https://soar-ir.repo.nii.ac.jp/record/1189/files/Humanities_12-14.pdf",
+   "source_title": "宮川康雄「『氷魚』期の赤彦」（信州大学『人文科学論集』12）／宮川康雄「大正十一年の赤彦」（信州大学『人文科学論集』18） https://soar-ir.repo.nii.ac.jp/record/1102/files/Humanities_18-09.pdf",
+   "unverified": false,
+   "note": "日は未確認。2人が言葉を交わしたとする記述はない",
+   "audit": "2026-12-26 人物追加：島木赤彦"
+  },
+  {
+   "people": [
+    "島木赤彦",
+    "斎藤茂吉"
+   ],
+   "others": [],
+   "from": "1919-04-15",
+   "to": "1919-04-15",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 茂吉宅",
+   "detail": "『アララギ』の編集同人が集まり、伊藤左千夫の七回忌の記念事業を決める",
+   "url": "https://soar-ir.repo.nii.ac.jp/record/1189/files/Humanities_12-14.pdf",
+   "source_title": "宮川康雄「『氷魚』期の赤彦」（信州大学『人文科学論集』12）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：島木赤彦"
+  },
+  {
+   "people": [
+    "島木赤彦",
+    "芥川龍之介"
+   ],
+   "others": [],
+   "from": "1920-07-19",
+   "to": "1920-07-19",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "",
+   "detail": "赤彦が、『アララギ』を評価した芥川の「短歌雑感」に礼状を書き、歌集『氷魚』を贈る",
+   "url": "https://soar-ir.repo.nii.ac.jp/record/1174/files/Humanities_13-14.pdf",
+   "source_title": "宮川康雄「大正九年・十年の赤彦」（信州大学『人文科学論集』13）",
+   "unverified": false,
+   "note": "「短歌雑感」は『短歌雑誌』1920年6・7月合併号に載る",
+   "audit": "2026-12-26 人物追加：島木赤彦"
+  },
+  {
+   "people": [
+    "島木赤彦",
+    "斎藤茂吉"
+   ],
+   "others": [
+    "土橋青村"
+   ],
+   "from": "1920-07-24",
+   "to": "1920-07-27",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "長崎、雲仙",
+   "detail": "赤彦が療養中の茂吉を長崎に見舞い、26日に雲仙へ同行して一泊する",
+   "url": "https://www.aozora.gr.jp/cards/001059/card56884.html",
+   "source_title": "斎藤茂吉「つゆじも」（青空文庫）／宮川康雄「大正九年・十年の赤彦」（信州大学『人文科学論集』13） https://soar-ir.repo.nii.ac.jp/record/1174/files/Humanities_13-14.pdf",
+   "unverified": false,
+   "note": "赤彦は27日に雲仙を離れた",
+   "audit": "2026-12-26 人物追加：島木赤彦"
+  },
+  {
+   "people": [
+    "島木赤彦",
+    "森鷗外"
+   ],
+   "others": [],
+   "from": "1920-10",
+   "to": "1921-11",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "",
+   "detail": "赤彦が編集する『アララギ』に、鷗外が「霞亭生涯の末一年」を連載する",
+   "url": "https://soar-ir.repo.nii.ac.jp/record/1102/files/Humanities_18-09.pdf",
+   "source_title": "宮川康雄「大正十一年の赤彦」（信州大学『人文科学論集』18）",
+   "unverified": false,
+   "note": "鷗外と会った日は確かめられない",
+   "audit": "2026-12-26 人物追加：島木赤彦"
+  },
+  {
+   "people": [
+    "島木赤彦",
+    "斎藤茂吉"
+   ],
+   "others": [],
+   "from": "1921-08",
+   "to": "1921-08",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "長野県 富士見、下諏訪",
+   "detail": "赤彦が富士見に滞在する茂吉を訪ね、茂吉が赤彦の家に一泊する",
+   "url": "https://soar-ir.repo.nii.ac.jp/record/1174/files/Humanities_13-14.pdf",
+   "source_title": "宮川康雄「大正九年・十年の赤彦」（信州大学『人文科学論集』13）／斎藤茂吉「島木赤彦臨終記」（『改造』1926年5月、青空文庫） https://www.aozora.gr.jp/cards/001059/files/43500_17414.html",
+   "unverified": false,
+   "note": "宿泊の日は未確認。茂吉は「大正十年の夏」と書く。月は富士見の滞在に合わせた",
+   "audit": "2026-12-26 人物追加：島木赤彦",
+   "period_assumed": true
+  },
+  {
+   "people": [
+    "島木赤彦",
+    "斎藤茂吉"
+   ],
+   "others": [],
+   "from": "1921-09-03",
+   "to": "1921-09-04",
+   "kind": "会合",
+   "in_person": true,
+   "place": "長野県 上諏訪（温泉寺）、富士見",
+   "detail": "温泉寺で茂吉の洋行の送別会を開き、その後富士見の別荘に泊まる",
+   "url": "https://soar-ir.repo.nii.ac.jp/record/1174/files/Humanities_13-14.pdf",
+   "source_title": "宮川康雄「大正九年・十年の赤彦」（信州大学『人文科学論集』13）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：島木赤彦"
+  },
+  {
+   "people": [
+    "島木赤彦",
+    "斎藤茂吉"
+   ],
+   "others": [
+    "平福百穂"
+   ],
+   "from": "1921-10-27",
+   "to": "1921-10-28",
+   "kind": "会合",
+   "in_person": true,
+   "place": "横浜",
+   "detail": "ヨーロッパへ留学する茂吉を、赤彦が横浜で見送る",
+   "url": "https://soar-ir.repo.nii.ac.jp/record/1174/files/Humanities_13-14.pdf",
+   "source_title": "宮川康雄「大正九年・十年の赤彦」（信州大学『人文科学論集』13）",
+   "unverified": false,
+   "note": "宮川は見送りを27日とし、小泉博明「斎藤茂吉と欧州留学（1）」は出帆を28日とする。百穂は船上の写真に赤彦、茂吉と写る（小泉）",
+   "audit": "2026-12-26 人物追加：島木赤彦"
+  },
+  {
+   "people": [
+    "島木赤彦",
+    "斎藤茂吉"
+   ],
+   "others": [],
+   "from": "1922-07-10",
+   "to": "1922-07-10",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "",
+   "detail": "赤彦が留学中の茂吉に手紙を送り、森鷗外の死を知らせる",
+   "url": "https://soar-ir.repo.nii.ac.jp/record/1102/files/Humanities_18-09.pdf",
+   "source_title": "宮川康雄「大正十一年の赤彦」（信州大学『人文科学論集』18）",
+   "unverified": false,
+   "note": "6月23日から7月10日までの手紙のうち、鷗外の没日（7月9日）の後の手紙の日付",
+   "audit": "2026-12-26 人物追加：島木赤彦"
+  },
+  {
+   "people": [
+    "島木赤彦",
+    "森鷗外"
+   ],
+   "others": [],
+   "from": "1922-07-09",
+   "to": "1922-07-09",
+   "kind": "訪問",
+   "in_person": false,
+   "place": "東京 千駄木（鷗外邸）",
+   "detail": "赤彦が鷗外の重態を聞いて訪ねるが、鷗外は既に亡くなっていた",
+   "url": "https://soar-ir.repo.nii.ac.jp/record/1102/files/Humanities_18-09.pdf",
+   "source_title": "宮川康雄「大正十一年の赤彦」（信州大学『人文科学論集』18）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：島木赤彦"
+  },
+  {
+   "people": [
+    "島木赤彦",
+    "森鷗外"
+   ],
+   "others": [
+    "古泉千樫"
+   ],
+   "from": "1922-07-12",
+   "to": "1922-07-12",
+   "kind": "葬儀",
+   "in_person": false,
+   "place": "東京（谷中斎場）",
+   "detail": "赤彦が古泉千樫とともに、アララギを代表して鷗外の葬儀に参列する",
+   "url": "https://soar-ir.repo.nii.ac.jp/record/1102/files/Humanities_18-09.pdf",
+   "source_title": "宮川康雄「大正十一年の赤彦」（信州大学『人文科学論集』18）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：島木赤彦"
+  },
+  {
+   "people": [
+    "島木赤彦",
+    "北原白秋"
+   ],
+   "others": [],
+   "from": "1923",
+   "to": "1924-04",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "",
+   "detail": "赤彦と白秋が短歌をめぐって論争する",
+   "url": "https://www.aozora.gr.jp/cards/001059/files/60757_74404.html",
+   "source_title": "斎藤茂吉「北原白秋君を弔ふ」（青空文庫）",
+   "unverified": true,
+   "note": "茂吉は、論争を『日光』の創刊（1924年4月）より前と書く。始まりの年は確かめられず、置き値とした",
+   "audit": "2026-12-26 人物追加：島木赤彦",
+   "period_assumed": true
+  },
+  {
+   "people": [
+    "島木赤彦",
+    "斎藤茂吉"
+   ],
+   "others": [],
+   "from": "1924",
+   "to": "1924",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "",
+   "detail": "赤彦がミュンヘンの茂吉に、『日光』の創刊で同人が去ったことを手紙で伝える",
+   "url": "https://www.aozora.gr.jp/cards/001059/files/60757_74404.html",
+   "source_title": "斎藤茂吉「北原白秋君を弔ふ」（青空文庫）",
+   "unverified": false,
+   "note": "月日は未確認",
+   "audit": "2026-12-26 人物追加：島木赤彦"
+  },
+  {
+   "people": [
+    "島木赤彦",
+    "斎藤茂吉"
+   ],
+   "others": [
+    "土屋文明",
+    "中村憲吉",
+    "平福百穂",
+    "岩波茂雄",
+    "藤沢古実"
+   ],
+   "from": "1926-03-22",
+   "to": "1926-03-23",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "長野県 下諏訪（赤彦宅）",
+   "detail": "茂吉が土屋文明、中村憲吉、平福百穂らと赤彦を見舞う",
+   "url": "https://www.aozora.gr.jp/cards/001059/files/43500_17414.html",
+   "source_title": "斎藤茂吉「島木赤彦臨終記」（『改造』1926年5月、青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：島木赤彦"
+  },
+  {
+   "people": [
+    "島木赤彦",
+    "斎藤茂吉"
+   ],
+   "others": [
+    "岡麓",
+    "岩波茂雄",
+    "藤沢古実",
+    "今井邦子",
+    "築地藤子"
+   ],
+   "from": "1926-03-26",
+   "to": "1926-03-27",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "長野県 下諏訪（赤彦宅）",
+   "detail": "茂吉が再び赤彦を訪ね、27日の臨終に立ち会う",
+   "url": "https://www.aozora.gr.jp/cards/001059/files/43500_17414.html",
+   "source_title": "斎藤茂吉「島木赤彦臨終記」（『改造』1926年5月、青空文庫）",
+   "unverified": false,
+   "note": "茂吉はこの経過を「島木赤彦臨終記」に書いた",
+   "audit": "2026-12-26 人物追加：島木赤彦"
   }
  ],
  "coverage": {
@@ -24099,6 +24425,7 @@
   "島村抱月": "11件。このほかに、抱月が加わる項目が5件ある",
   "山村暮鳥": "9件。公開されている暮鳥の詩集と自伝、青空文庫、大学の論文を調べた",
   "横溝正史": "江戸川乱歩、谷崎潤一郎、坂口安吾（誌上）。ほかの人物との面会・書簡の記述は確かめられない",
-  "与謝野晶子": "15件。このほかに、晶子が加わる既存の行が7件ある"
+  "与謝野晶子": "15件。このほかに、晶子が加わる既存の行が7件ある",
+  "島木赤彦": "事典（コトバンク）、宮川康雄の論文9件、桑原隆の論文の略年譜、斎藤茂吉と芥川龍之介の回想（青空文庫）で確認。全集の書簡と年譜は未確認"
  }
 }
