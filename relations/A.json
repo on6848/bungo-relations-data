@@ -104,9 +104,8 @@
     },
     {
      "name": "伊藤左千夫",
-     "in_list": false,
      "role": "会員",
-     "from": "1900",
+     "from": "1900-01",
      "to": null,
      "url": "https://kotobank.jp/word/根岸短歌会-111171",
      "source_title": "コトバンク 日本大百科全書(ニッポニカ)「根岸短歌会」",
@@ -463,10 +462,9 @@
     },
     {
      "name": "伊藤左千夫",
-     "in_list": false,
      "role": "会員",
      "from": "1907-03",
-     "to": "1910-04",
+     "to": "1909-04",
      "url": "https://kotobank.jp/word/観潮楼歌会-1520817",
      "source_title": "コトバンク 日本大百科全書(ニッポニカ)「観潮楼歌会」",
      "unverified": false,
@@ -923,6 +921,17 @@
      "unverified": false,
      "note": "1943年以降は投句をやめた。1946年に離れて『萬緑』を創刊した",
      "audit": "2026-12-26 人物追加：中村草田男"
+    },
+    {
+     "name": "伊藤左千夫",
+     "role": "常連",
+     "from": "1905-05",
+     "to": null,
+     "url": "https://shotoku.repo.nii.ac.jp/record/1343/files/KJ00000110028.pdf",
+     "source_title": "貞光威「左千夫の初期写生文―歌・俳の場―」（『聖徳学園岐阜教育大学紀要』）／貞光威「伊藤左千夫 人脈考（上）」（『聖徳学園岐阜教育大学国語国文学』、1985年） https://shotoku.repo.nii.ac.jp/record/1736/files/KJ00000078068.pdf／森鷗外「伊藤左千夫年譜稿」（1913年11月、青空文庫） https://www.aozora.gr.jp/cards/000129/card58127.html",
+     "unverified": false,
+     "note": "「千本松原」（1905年5月）、「野菊の墓」（1906年1月）、「隣の嫁」などを発表した。小説だけで13編にのぼる。終わりの号は未確認",
+     "audit": "2026-12-26 人物追加：伊藤左千夫"
     }
    ]
   },
@@ -7828,7 +7837,6 @@
    "members": [
     {
      "name": "伊藤左千夫",
-     "in_list": false,
      "role": "主宰",
      "from": "1903-06",
      "to": "1908-01",
@@ -7875,7 +7883,6 @@
    "members": [
     {
      "name": "伊藤左千夫",
-     "in_list": false,
      "role": "主宰",
      "from": "1908-10",
      "to": "1913-07-30",
@@ -8849,6 +8856,17 @@
      "note": "虚子は、坂本四方太、寒川鼠骨、碧梧桐を主な出席者に挙げる。始まりは会の始まりの年とした。終了の記載なし",
      "audit": "2026-12-26 人物追加：河東碧梧桐",
      "period_assumed": true
+    },
+    {
+     "name": "伊藤左千夫",
+     "role": "会員",
+     "from": "1901-04",
+     "to": null,
+     "url": "https://shotoku.repo.nii.ac.jp/record/1343/files/KJ00000110028.pdf",
+     "source_title": "貞光威「左千夫の初期写生文―歌・俳の場―」（『聖徳学園岐阜教育大学紀要』）／山武市「伊藤左千夫について」 https://www.city.sammu.lg.jp/kyouiku/bunkazai-rekishi/siryoukan/page001450.html／貞光威「伊藤左千夫 人脈考（上）」（『聖徳学園岐阜教育大学国語国文学』、1985年） https://shotoku.repo.nii.ac.jp/record/1736/files/KJ00000078068.pdf",
+     "unverified": false,
+     "note": "1901年4月29日の会に出席した。子規の没後も出席を続け、1903年4月18日には本所の自宅で会を開いた。終わりの時期は未確認",
+     "audit": "2026-12-26 人物追加：伊藤左千夫"
     }
    ]
   },
@@ -12352,6 +12370,17 @@
      "unverified": false,
      "note": "創刊者。前身は1902年の暮れに組織したつばな会",
      "audit": "2026-12-26 人物追加：島木赤彦"
+    },
+    {
+     "name": "伊藤左千夫",
+     "role": "常連",
+     "from": "1904-02",
+     "to": "1909-09",
+     "url": "https://shotoku.repo.nii.ac.jp/record/1389/files/KJ00000110074.pdf",
+     "source_title": "貞光威「「アカネ」と「アララギ」対立の行方―左千夫・赤彦書簡を通して見た―」（『聖徳学園岐阜教育大学紀要』、1983年）",
+     "unverified": false,
+     "note": "1904年2月の号に寄稿し、短歌の選も担当した。終わりは『アララギ』との合併",
+     "audit": "2026-12-26 人物追加：伊藤左千夫"
     }
    ]
   },
@@ -13549,6 +13578,124 @@
      "audit": "2026-12-26 人物追加：筒井康隆"
     }
    ]
+  },
+  {
+   "group": "『アカネ』",
+   "kind": "同人誌",
+   "from": "1908-02-06",
+   "to": "1909-07",
+   "url": "https://www.city.sammu.lg.jp/kyouiku/bunkazai-rekishi/siryoukan/page008968.html",
+   "source_title": "山武市「「馬酔木」終刊「アカネ」創刊」／貞光威「「アカネ」と「アララギ」対立の行方―左千夫・赤彦書簡を通して見た―」（『聖徳学園岐阜教育大学紀要』、1983年） https://shotoku.repo.nii.ac.jp/record/1389/files/KJ00000110074.pdf",
+   "note": "『馬酔木』の後を継いだ根岸短歌会の雑誌。三井甲之が編集した",
+   "audit": "2026-12-26 人物追加：伊藤左千夫",
+   "members": [
+    {
+     "name": "三井甲之",
+     "role": "主宰",
+     "from": "1908-02-06",
+     "to": "1909-07",
+     "url": "https://www.city.sammu.lg.jp/kyouiku/bunkazai-rekishi/siryoukan/page008968.html",
+     "source_title": "山武市「「馬酔木」終刊「アカネ」創刊」／貞光威「「アカネ」と「アララギ」対立の行方―左千夫・赤彦書簡を通して見た―」（『聖徳学園岐阜教育大学紀要』、1983年） https://shotoku.repo.nii.ac.jp/record/1389/files/KJ00000110074.pdf",
+     "unverified": false,
+     "note": "編集と発行を担当した",
+     "audit": "2026-12-26 人物追加：伊藤左千夫",
+     "in_list": false
+    },
+    {
+     "name": "伊藤左千夫",
+     "role": "同人",
+     "from": "1908-02-06",
+     "to": "1908-05",
+     "url": "https://www.city.sammu.lg.jp/kyouiku/bunkazai-rekishi/siryoukan/page008968.html",
+     "source_title": "山武市「「馬酔木」終刊「アカネ」創刊」／貞光威「「アカネ」と「アララギ」対立の行方―左千夫・赤彦書簡を通して見た―」（『聖徳学園岐阜教育大学紀要』、1983年） https://shotoku.repo.nii.ac.jp/record/1389/files/KJ00000110074.pdf",
+     "unverified": false,
+     "note": "誌名を付け、短歌の選を担当した。1908年5月の4号を最後に離れた",
+     "audit": "2026-12-26 人物追加：伊藤左千夫"
+    },
+    {
+     "name": "島木赤彦",
+     "role": "会員",
+     "from": "1908-02",
+     "to": "1908-05",
+     "url": "https://shotoku.repo.nii.ac.jp/record/1389/files/KJ00000110074.pdf",
+     "source_title": "貞光威「「アカネ」と「アララギ」対立の行方―左千夫・赤彦書簡を通して見た―」（『聖徳学園岐阜教育大学紀要』、1983年）",
+     "unverified": false,
+     "note": "1908年5月の4号を最後に作品を載せなくなった",
+     "audit": "2026-12-26 人物追加：伊藤左千夫"
+    },
+    {
+     "name": "斎藤茂吉",
+     "role": "会員",
+     "from": "1908-02",
+     "to": "1908-10",
+     "url": "https://shotoku.repo.nii.ac.jp/record/1760/files/KJ00000078092.pdf",
+     "source_title": "貞光威「茂吉の見た左千夫―継承と反発と―」（『聖徳学園岐阜教育大学国語国文学』、1989年）",
+     "unverified": false,
+     "note": "創刊号に「赤」12首を発表した。終わりは『アララギ』へ移った月とした。作品が載ったのは創刊号だけである",
+     "audit": "2026-12-26 人物追加：伊藤左千夫",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "新仏教同志会（『新仏教』）",
+   "kind": "会",
+   "from": "1899",
+   "to": null,
+   "url": "https://shotoku.repo.nii.ac.jp/record/1736/files/KJ00000078068.pdf",
+   "source_title": "貞光威「伊藤左千夫 人脈考（上）」（『聖徳学園岐阜教育大学国語国文学』、1985年）",
+   "note": "仏教の改革を目指した会。初めの名は仏教清徒同志会。1900年7月から機関誌『新仏教』を出した。終わりの時期は未確認",
+   "audit": "2026-12-26 人物追加：伊藤左千夫",
+   "members": [
+    {
+     "name": "伊藤左千夫",
+     "role": "同人",
+     "from": "1903-04",
+     "to": "1913-07-30",
+     "url": "https://shotoku.repo.nii.ac.jp/record/1736/files/KJ00000078068.pdf",
+     "source_title": "貞光威「伊藤左千夫 人脈考（上）」（『聖徳学園岐阜教育大学国語国文学』、1985年）／山武市「伊藤左千夫について」 https://www.city.sammu.lg.jp/kyouiku/bunkazai-rekishi/siryoukan/page001450.html／森鷗外「伊藤左千夫年譜稿」（1913年11月、青空文庫） https://www.aozora.gr.jp/cards/000129/card58127.html",
+     "unverified": false,
+     "note": "1900年8月から『新仏教』に作品を載せ、1903年4月に編集員となった。生涯この会と関わったとあるため、終わりは没日とした",
+     "audit": "2026-12-26 人物追加：伊藤左千夫",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "桐の舎の月次歌会",
+   "kind": "会",
+   "from": "1897",
+   "to": null,
+   "url": "https://www.aozora.gr.jp/cards/000129/card58127.html",
+   "source_title": "森鷗外「伊藤左千夫年譜稿」（1913年11月、青空文庫）／山武市「伊藤左千夫について」 https://www.city.sammu.lg.jp/kyouiku/bunkazai-rekishi/siryoukan/page001450.html／貞光威「伊藤左千夫 人脈考（上）」（『聖徳学園岐阜教育大学国語国文学』、1985年） https://shotoku.repo.nii.ac.jp/record/1736/files/KJ00000078068.pdf",
+   "note": "関澄桂子が開いた旧派の歌会。始まりは左千夫が出席した年とした。終わりの時期は未確認",
+   "audit": "2026-12-26 人物追加：伊藤左千夫",
+   "members": [
+    {
+     "name": "伊藤左千夫",
+     "role": "会員",
+     "from": "1897",
+     "to": null,
+     "url": "https://www.aozora.gr.jp/cards/000129/card58127.html",
+     "source_title": "森鷗外「伊藤左千夫年譜稿」（1913年11月、青空文庫）／山武市「伊藤左千夫について」 https://www.city.sammu.lg.jp/kyouiku/bunkazai-rekishi/siryoukan/page001450.html／貞光威「伊藤左千夫 人脈考（上）」（『聖徳学園岐阜教育大学国語国文学』、1985年） https://shotoku.repo.nii.ac.jp/record/1736/files/KJ00000078068.pdf",
+     "unverified": false,
+     "note": "岡麓と知り合った。終わりの時期は未確認",
+     "audit": "2026-12-26 人物追加：伊藤左千夫"
+    },
+    {
+     "name": "岡麓",
+     "role": "会員",
+     "from": "1897",
+     "to": null,
+     "url": "https://www.aozora.gr.jp/cards/000129/card58127.html",
+     "source_title": "森鷗外「伊藤左千夫年譜稿」（1913年11月、青空文庫）／貞光威「伊藤左千夫 人脈考（上）」（『聖徳学園岐阜教育大学国語国文学』、1985年） https://shotoku.repo.nii.ac.jp/record/1736/files/KJ00000078068.pdf",
+     "unverified": false,
+     "note": "左千夫と同席した。始まりは左千夫が出席した年とした",
+     "audit": "2026-12-26 人物追加：伊藤左千夫",
+     "in_list": false,
+     "period_assumed": true
+    }
+   ]
   }
  ],
  "coverage": {
@@ -13638,6 +13785,7 @@
   "開高健": "7件。新日本文学会は、「パニック」の発表の記録のみで、入会の記述がない。政党と、商業誌『面白半分』の編集長は含めない",
   "直木三十五": "7件。新鷹会は、長谷川伸を中心とする会で、直木の参加の記述がない（コトバンク「長谷川伸」）",
   "森茉莉": "1件（『冬柏』）。コトバンクの6事典、高田夏子の論文の略歴、須田喜代次の論文に、ほかの結社・同人誌への参加の記述はない",
-  "筒井康隆": "1件（『NULL』）。日本SF作家クラブは団体として H に書いた"
+  "筒井康隆": "1件（『NULL』）。日本SF作家クラブは団体として H に書いた",
+  "伊藤左千夫": "山会、『ホトトギス』、『比牟呂』、『アカネ』、新仏教同志会、桐の舎の月次歌会の6項。貞光威の論文、山武市、森鷗外「伊藤左千夫年譜稿」で調べた"
  }
 }
