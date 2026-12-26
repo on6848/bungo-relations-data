@@ -901,6 +901,28 @@
      "note": "俳句、俳論、写生文を発表した。1903年ごろから虚子と対立し、誌面から遠ざかった。離れた年を明記した事典はない",
      "audit": "2026-12-26 人物追加：河東碧梧桐",
      "period_assumed": true
+    },
+    {
+     "name": "中村草田男",
+     "role": "常連",
+     "from": "1929-09",
+     "to": "1934",
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/52/view/6918",
+     "source_title": "『愛媛県史 文学』（愛媛県生涯学習センター「えひめの記憶」）／コトバンク 日本大百科全書(ニッポニカ)・ブリタニカ国際大百科事典・20世紀日本人名事典「中村草田男」 https://kotobank.jp/word/中村草田男-17090",
+     "unverified": false,
+     "note": "1929年9月から雑詠欄に投句した。1917年にも一度投句したが、入選しなかった",
+     "audit": "2026-12-26 人物追加：中村草田男"
+    },
+    {
+     "name": "中村草田男",
+     "role": "同人",
+     "from": "1934",
+     "to": "1946",
+     "url": "https://kotobank.jp/word/中村草田男-17090",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)・ブリタニカ国際大百科事典・20世紀日本人名事典「中村草田男」／元木幸一「俳句になったデューラー」（第45回現代俳句評論賞） https://gendaihaiku.gr.jp/wp/wp-content/uploads/2025/10/第45回現代俳句評論賞_俳句になったデューラー_元木幸一.pdf",
+     "unverified": false,
+     "note": "1943年以降は投句をやめた。1946年に離れて『萬緑』を創刊した",
+     "audit": "2026-12-26 人物追加：中村草田男"
     }
    ]
   },
@@ -12474,6 +12496,190 @@
      "audit": "2026-12-26 人物追加：伊藤整"
     }
    ]
+  },
+  {
+   "group": "東大俳句会",
+   "kind": "会",
+   "from": null,
+   "to": null,
+   "url": "https://kotobank.jp/word/中村草田男-17090",
+   "source_title": "コトバンク ブリタニカ国際大百科事典・20世紀日本人名事典「中村草田男」",
+   "note": "東京帝国大学の俳句会",
+   "audit": "2026-12-26 人物追加：中村草田男",
+   "members": [
+    {
+     "name": "中村草田男",
+     "role": "会員",
+     "from": "1929",
+     "to": null,
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/52/view/6918",
+     "source_title": "『愛媛県史 文学』（愛媛県生涯学習センター「えひめの記憶」）／愛媛人物博物館の人物紹介「中村草田男」（愛媛県生涯学習センター） https://i-manabi.jp/pdf/museum/121.pdf／コトバンク 日本大百科全書(ニッポニカ)・ブリタニカ国際大百科事典・20世紀日本人名事典「中村草田男」 https://kotobank.jp/word/中村草田男-17090",
+     "unverified": false,
+     "note": "高浜虚子の勧めで入った。会を離れた年を書いた資料はない",
+     "audit": "2026-12-26 人物追加：中村草田男"
+    },
+    {
+     "name": "水原秋桜子",
+     "role": "会員",
+     "from": null,
+     "to": null,
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/52/view/6918",
+     "source_title": "『愛媛県史 文学』（愛媛県生涯学習センター「えひめの記憶」）／コトバンク 日本大百科全書(ニッポニカ)「中村草田男」 https://kotobank.jp/word/中村草田男-17090",
+     "unverified": false,
+     "note": "草田男を指導した。入会と退会の年は未確認",
+     "audit": "2026-12-26 人物追加：中村草田男",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "高野素十",
+     "role": "会員",
+     "from": null,
+     "to": null,
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/52/view/6918",
+     "source_title": "『愛媛県史 文学』（愛媛県生涯学習センター「えひめの記憶」）",
+     "unverified": false,
+     "note": "草田男は会で素十を知った。入会と退会の年は未確認",
+     "audit": "2026-12-26 人物追加：中村草田男",
+     "period_assumed": true,
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "『楽天』（回覧雑誌）",
+   "kind": "同人誌",
+   "from": null,
+   "to": null,
+   "url": "https://i-manabi.jp/pdf/museum/121.pdf",
+   "source_title": "愛媛人物博物館の人物紹介「中村草田男」（愛媛県生涯学習センター）",
+   "note": "松山中学校の生徒の間で回覧された雑誌",
+   "audit": "2026-12-26 人物追加：中村草田男",
+   "members": [
+    {
+     "name": "中村草田男",
+     "role": "同人",
+     "from": "1914",
+     "to": "1921",
+     "url": "https://i-manabi.jp/pdf/museum/121.pdf",
+     "source_title": "愛媛人物博物館の人物紹介「中村草田男」（愛媛県生涯学習センター）／北杜駿「ハイクノミカタ」（『森の座』同人の署名記事） https://sectpoclit.com/shun-1/",
+     "unverified": false,
+     "note": "同人となり、俳句を載せた。期間は松山中学校の在学の年を置いた",
+     "audit": "2026-12-26 人物追加：中村草田男",
+     "period_assumed": true
+    },
+    {
+     "name": "伊丹万作",
+     "role": "同人",
+     "from": null,
+     "to": null,
+     "url": "https://i-manabi.jp/pdf/museum/121.pdf",
+     "source_title": "愛媛人物博物館の人物紹介「中村草田男」（愛媛県生涯学習センター）",
+     "unverified": false,
+     "note": "後の映画監督。生涯の友人となった",
+     "audit": "2026-12-26 人物追加：中村草田男",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "伊藤大輔",
+     "role": "同人",
+     "from": null,
+     "to": null,
+     "url": "https://i-manabi.jp/pdf/museum/121.pdf",
+     "source_title": "愛媛人物博物館の人物紹介「中村草田男」（愛媛県生涯学習センター）",
+     "unverified": false,
+     "note": "後の映画監督",
+     "audit": "2026-12-26 人物追加：中村草田男",
+     "period_assumed": true,
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "『萬緑』",
+   "kind": "結社",
+   "from": "1946-10-01",
+   "to": null,
+   "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/52/view/6918",
+   "source_title": "『愛媛県史 文学』（愛媛県生涯学習センター「えひめの記憶」）／コトバンク 改訂新版 世界大百科事典・ブリタニカ国際大百科事典「万緑」 https://kotobank.jp/word/万緑-118732",
+   "note": "俳句の月刊誌。誌名は草田男の第三句集による",
+   "audit": "2026-12-26 人物追加：中村草田男",
+   "members": [
+    {
+     "name": "中村草田男",
+     "role": "主宰",
+     "from": "1946-10-01",
+     "to": "1983-08-05",
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/52/view/6918",
+     "source_title": "『愛媛県史 文学』（愛媛県生涯学習センター「えひめの記憶」）／コトバンク 日本大百科全書(ニッポニカ)・ブリタニカ国際大百科事典・20世紀日本人名事典「中村草田男」 https://kotobank.jp/word/中村草田男-17090",
+     "unverified": false,
+     "note": "創刊から没するまで主宰した。1983年8月号は通巻403号である",
+     "audit": "2026-12-26 人物追加：中村草田男"
+    },
+    {
+     "name": "香西照雄",
+     "role": "同人",
+     "from": "1946-10",
+     "to": null,
+     "url": "https://kotobank.jp/word/香西照雄-1073915",
+     "source_title": "コトバンク 20世紀日本人名事典「香西照雄」",
+     "unverified": false,
+     "note": "創刊に加わった。のちに選者となった",
+     "audit": "2026-12-26 人物追加：中村草田男",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "『俳句』（松山の月刊誌）",
+   "kind": "同人誌",
+   "from": "1946-12-05",
+   "to": "1948-01-01",
+   "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/52/view/6918",
+   "source_title": "『愛媛県史 文学』（愛媛県生涯学習センター「えひめの記憶」）",
+   "note": "愛媛新聞社が印刷し、愛媛県にゆかりのある俳人が同人となった。6号で終わった",
+   "audit": "2026-12-26 人物追加：中村草田男",
+   "members": [
+    {
+     "name": "中村草田男",
+     "role": "同人",
+     "from": "1946-12-05",
+     "to": "1948-01-01",
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/52/view/6918",
+     "source_title": "『愛媛県史 文学』（愛媛県生涯学習センター「えひめの記憶」）",
+     "unverified": false,
+     "note": "創刊号の同人に名がある。期間は雑誌の創刊と終刊の日を置いた",
+     "audit": "2026-12-26 人物追加：中村草田男",
+     "period_assumed": true
+    },
+    {
+     "name": "石田波郷",
+     "role": "同人",
+     "from": "1946-12-05",
+     "to": "1948-01-01",
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/52/view/6918",
+     "source_title": "『愛媛県史 文学』（愛媛県生涯学習センター「えひめの記憶」）",
+     "unverified": false,
+     "note": "期間は雑誌の創刊と終刊の日を置いた",
+     "audit": "2026-12-26 人物追加：中村草田男",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "篠原梵",
+     "role": "同人",
+     "from": "1946-12-05",
+     "to": "1948-01-01",
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/52/view/6918",
+     "source_title": "『愛媛県史 文学』（愛媛県生涯学習センター「えひめの記憶」）",
+     "unverified": false,
+     "note": "期間は雑誌の創刊と終刊の日を置いた",
+     "audit": "2026-12-26 人物追加：中村草田男",
+     "period_assumed": true,
+     "in_list": false
+    }
+   ]
   }
  ],
  "coverage": {
@@ -12556,6 +12762,7 @@
   "与謝野晶子": "8件。『明星』、『スバル』、『青鞜』、『冬柏』などの所属を調べた。観潮楼歌会は1910年3月の出席のみのため、交流とした",
   "島木赤彦": "事典（コトバンク）、宮川康雄の論文9件、桑原隆の論文の略年譜、塩尻市の解説で確認。商業誌への寄稿と投稿は加えていない",
   "立原道造": "第2次『四季』の編集同人。在学中に短歌の『詩歌』と一高短歌会に加わり、『こかげ』『偽画』『未成年』を創刊した。『コギト』『文藝汎論』『椎の木』『作品』『日本浪曼派』は、同人とする記述がないため加えていない",
-  "伊藤整": "椎の木、文芸レビュー、新文学研究、新文芸時代、文学生活、文学者など10件。『詩と詩論』は寄稿者で、同人とする記述がない"
+  "伊藤整": "椎の木、文芸レビュー、新文学研究、新文芸時代、文学生活、文学者など10件。『詩と詩論』は寄稿者で、同人とする記述がない",
+  "中村草田男": "5つの雑誌・会に6件。『ホトトギス』、東大俳句会、『楽天』、『萬緑』、松山の『俳句』"
  }
 }

@@ -3664,6 +3664,17 @@
      "unverified": false,
      "note": "没後の1965年に勲四等瑞宝章を受ける",
      "audit": "2026-12-26 人物追加：三木露風"
+    },
+    {
+     "name": "中村草田男",
+     "role": "受章者",
+     "from": "1972",
+     "to": null,
+     "url": "https://kotobank.jp/word/中村草田男-17090",
+     "source_title": "コトバンク 20世紀日本人名事典「中村草田男」",
+     "unverified": false,
+     "note": "1974年に勲三等瑞宝章、1978年に『風船の使者』で芸術選奨文部大臣賞を受けた。没後に日本芸術院賞恩賜賞を受けた",
+     "audit": "2026-12-26 人物追加：中村草田男"
     }
    ]
   },
@@ -3880,6 +3891,98 @@
      "audit": "2026-12-26 人物追加：伊藤整"
     }
    ]
+  },
+  {
+   "org": "現代俳句協会",
+   "org_kind": "職能・親睦団体",
+   "from": "1947-09-01",
+   "to": null,
+   "url": "https://gendaihaiku.gr.jp/history2/",
+   "source_title": "現代俳句協会「現代俳句協会の歩み」",
+   "note": "俳人の団体。1947年9月1日に38名で設立された",
+   "audit": "2026-12-26 人物追加：中村草田男",
+   "members": [
+    {
+     "name": "中村草田男",
+     "role": "幹事",
+     "from": "1948-02-14",
+     "to": null,
+     "url": "https://gendaihaiku.gr.jp/history2/",
+     "source_title": "現代俳句協会「現代俳句協会の歩み」",
+     "unverified": false,
+     "note": "1947年の設立の会員に含まれるかは未確認。幹事を退いた年も未確認",
+     "audit": "2026-12-26 人物追加：中村草田男"
+    },
+    {
+     "name": "中村草田男",
+     "role": "幹事長",
+     "from": "1959-11-07",
+     "to": "1961-11",
+     "url": "https://gendaihaiku.gr.jp/history2/",
+     "source_title": "現代俳句協会「現代俳句協会の歩み」／北杜駿「ハイクノミカタ」（『森の座』同人の署名記事） https://sectpoclit.com/shun-6/",
+     "unverified": false,
+     "note": "俳人協会の設立の時に辞任した。愛媛人物博物館は就任を1960年とする",
+     "audit": "2026-12-26 人物追加：中村草田男"
+    }
+   ]
+  },
+  {
+   "org": "俳人協会",
+   "org_kind": "職能・親睦団体",
+   "from": "1961-11-16",
+   "to": null,
+   "url": "https://www.haijinkyokai.jp/60thanniversary/history/",
+   "source_title": "俳人協会「俳人協会の歩み」",
+   "note": "俳人の団体。現代俳句協会から分かれた",
+   "audit": "2026-12-26 人物追加：中村草田男",
+   "members": [
+    {
+     "name": "中村草田男",
+     "role": "会長",
+     "from": "1961-11-16",
+     "to": "1962-05-26",
+     "url": "https://www.haijinkyokai.jp/60thanniversary/history/",
+     "source_title": "俳人協会「俳人協会の歩み」／『俳人協会会報』第1号・第2号（1962年） https://www.haijinkyokai.jp/60thanniversary/no2-196207.pdf",
+     "unverified": false,
+     "note": "初代の会長。健康上の理由で辞任し、水原秋桜子が後任となった",
+     "audit": "2026-12-26 人物追加：中村草田男"
+    },
+    {
+     "name": "中村草田男",
+     "role": "顧問",
+     "from": null,
+     "to": "1983-08-05",
+     "url": "https://www.haijinkyokai.jp/60thanniversary/149-S5809b.pdf",
+     "source_title": "『俳句文学館』第149号（1983年9月）",
+     "unverified": false,
+     "note": "没した時に顧問であった。就任の年は未確認",
+     "audit": "2026-12-26 人物追加：中村草田男",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "朝日俳壇 選者（朝日新聞）",
+   "org_kind": "選考の組織",
+   "from": null,
+   "to": null,
+   "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/52/view/6918",
+   "source_title": "『愛媛県史 文学』（愛媛県生涯学習センター「えひめの記憶」）",
+   "note": "新聞の投句欄の選者",
+   "audit": "2026-12-26 人物追加：中村草田男",
+   "members": [
+    {
+     "name": "中村草田男",
+     "role": "選者",
+     "from": "1959",
+     "to": "1983-08-05",
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/52/view/6918",
+     "source_title": "『愛媛県史 文学』（愛媛県生涯学習センター「えひめの記憶」）／コトバンク 20世紀日本人名事典「中村草田男」 https://kotobank.jp/word/中村草田男-17090／北杜駿「ハイクノミカタ」（『森の座』同人の署名記事） https://sectpoclit.com/shun-6/",
+     "unverified": false,
+     "note": "高浜虚子の没後に、星野立子、石田波郷と選者になった。最後の選評は1983年8月7日付である。1956年からは東京新聞の俳壇の選者も務めた",
+     "audit": "2026-12-26 人物追加：中村草田男"
+    }
+   ]
   }
  ],
  "coverage": {
@@ -3963,6 +4066,7 @@
   "与謝野晶子": "2件。日本古典全集刊行会、婦人参政権獲得期成同盟会",
   "島木赤彦": "0件。事典（コトバンク）、宮川康雄の論文9件、桑原隆の論文の略年譜に、職能団体への所属、文学賞の選考、受賞の記述がない",
   "立原道造": "該当なし。コトバンク、国立国会図書館「近代日本人の肖像」、種田・安藤論文の略歴、みすず書房の著者紹介に、文学者や建築家の団体の役職と会員の記述はない。第1回中原中也賞（1939年）は受賞の記録である",
-  "伊藤整": "10団体"
+  "伊藤整": "10団体",
+  "中村草田男": "4つの団体に6件。現代俳句協会、俳人協会、朝日俳壇、紫綬褒章"
  }
 }

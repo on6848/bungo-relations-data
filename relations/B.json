@@ -1636,15 +1636,15 @@
    "master": "高浜虚子",
    "master_in_list": true,
    "disciple": "中村草田男",
-   "disciple_in_list": false,
+   "disciple_in_list": true,
    "from": "1929",
    "to": "1959-04-08",
    "end_kind": "師の死",
    "what": "俳句",
-   "url": "https://kotobank.jp/word/中村草田男",
+   "url": "https://kotobank.jp/word/中村草田男-17092",
    "source_title": "コトバンク 改訂新版 世界大百科事典・20世紀日本人名事典「中村草田男」",
    "unverified": false,
-   "note": "終わりは師の没日を置いた",
+   "note": "草田男は1946年に『ホトトギス』を離れたが、虚子が没する年まで毎年訪ねた（横澤放川「今月の草田男」 https://www.morinoza.com/kusatao ）。終わりは師の没日を置いた",
    "audit": "2026-12-26 人物追加：高浜虚子",
    "period_assumed": true
   },
@@ -2845,6 +2845,37 @@
    "note": "始まりは入学の年、終わりは卒業の月とした。卒業後も書簡のやりとりがある",
    "period_assumed": true,
    "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "master": "水原秋桜子",
+   "master_in_list": false,
+   "disciple": "中村草田男",
+   "disciple_in_list": true,
+   "from": "1929",
+   "to": null,
+   "end_kind": "記載なし",
+   "what": "俳句",
+   "url": "https://kotobank.jp/word/中村草田男-17090",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)・ブリタニカ国際大百科事典「中村草田男」／北杜駿「ハイクノミカタ」（『森の座』同人の署名記事） https://sectpoclit.com/shun-1/",
+   "unverified": false,
+   "note": "東大俳句会で指導を受けた。指導が終わった年を書いた資料はない",
+   "audit": "2026-12-26 人物追加：中村草田男"
+  },
+  {
+   "master": "中村草田男",
+   "master_in_list": true,
+   "disciple": "香西照雄",
+   "disciple_in_list": false,
+   "from": "1940",
+   "to": "1983-08-05",
+   "end_kind": "師の死",
+   "what": "俳句",
+   "url": "https://kotobank.jp/word/香西照雄-1073915",
+   "source_title": "コトバンク 20世紀日本人名事典「香西照雄」",
+   "unverified": false,
+   "note": "『萬緑』の創刊に加わり、著書『中村草田男』を書いた。終わりは師の没日を置いた",
+   "audit": "2026-12-26 人物追加：中村草田男",
+   "period_assumed": true
   }
  ],
  "coverage": {
@@ -2928,6 +2959,7 @@
   "与謝野晶子": "弟子6件。師の与謝野鉄幹と弟子の石川啄木は既存の行にある",
   "島木赤彦": "事典（コトバンク）と宮川康雄の論文で確認。",
   "立原道造": "堀辰雄、室生犀星、橘宗利を師とする。立原を師とする人物の記述は見つからない",
-  "伊藤整": "師事の記述なし。百田宗治は『椎の木』の主宰者、川端康成は作品を評価した先輩として書かれる"
+  "伊藤整": "師事の記述なし。百田宗治は『椎の木』の主宰者、川端康成は作品を評価した先輩として書かれる",
+  "中村草田男": "師は高浜虚子と水原秋桜子。弟子は香西照雄。虚子との師弟は1929年から1959年まで"
  }
 }
