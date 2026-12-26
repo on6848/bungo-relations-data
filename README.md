@@ -36,16 +36,16 @@ flowchart LR
 <!-- ファイル：sources.py が書く -->
 | ファイル | 内容 | 件数 |
 |---|---|---:|
-| `bungo-residences-v2.json` | 居住地・滞在（1835〜2023年）。人物ごとの元ファイルは `v2/` | 3,251件 |
+| `bungo-residences-v2.json` | 居住地・滞在（1829〜2023年）。人物ごとの元ファイルは `v2/` | 3,278件 |
 | `v2-additions/residence-fill-2026-12-22.json` | 住所が分からなかった期間を調べて埋めた記録（1 行目のファイルに統合済み） | 42件 |
 | `v2-additions/residence-fill-2026-12-25.json` | 住所が分からなかった期間を調べて埋めた記録（1 行目のファイルに統合済み） | 21件 |
-| `relations/A.json` | 結社・同人誌・会への所属 | 250の集まり・692件 |
-| `relations/B.json` | 師弟関係 | 155件 |
-| `relations/C.json` | 記録に残る交流（対面・書簡・誌上） | 1,162件 |
-| `relations/D.json` | 学校・勤務先への在籍 | 229の組織・410件 |
-| `relations/E.json` | 文学思潮・派（転向は期間を分ける） | 150件 |
+| `relations/A.json` | 結社・同人誌・会への所属 | 254の集まり・696件 |
+| `relations/B.json` | 師弟関係 | 160件 |
+| `relations/C.json` | 記録に残る交流（対面・書簡・誌上） | 1,163件 |
+| `relations/D.json` | 学校・勤務先への在籍 | 236の組織・417件 |
+| `relations/E.json` | 文学思潮・派（転向は期間を分ける） | 151件 |
 | `relations/H.json` | 文学者の団体・顕彰の組織・文学賞の選考委員会 | 60の団体・236件 |
-| `relations/F-*.json` | 作品の初出の雑誌・新聞と、事典が書く作品の思潮 | 17,388作品 |
+| `relations/F-*.json` | 作品の初出の雑誌・新聞と、事典が書く作品の思潮 | 17,461作品 |
 <!-- /ファイル -->
 
 各ファイルの欄の意味は、`v2/README.md`（居住地）と `relations/TASK.md`（関係・作品）に書いてある。
@@ -53,9 +53,9 @@ flowchart LR
 ## 対象の人物
 
 <!-- 人物：sources.py が書く -->
-生年の順に、76人である。
+生年の順に、77人である。
 
-福沢諭吉、小泉八雲、坪内逍遥、森鷗外、徳富蘇峰、二葉亭四迷、夏目漱石、幸田露伴、正岡子規、尾崎紅葉、山田美妙、徳富蘆花、国木田独歩、田山花袋、徳田秋声、島崎藤村、樋口一葉、与謝野鉄幹、河東碧梧桐、泉鏡花、高浜虚子、有島武郎、正宗白鳥、永井荷風、小川未明、金田一京助、斎藤茂吉、鈴木三重吉、種田山頭火、志賀直哉、高村光太郎、北原白秋、武者小路実篤、若山牧水、石川啄木、谷崎潤一郎、吉井勇、萩原朔太郎、里見弴、菊池寛、三木露風、室生犀星、松岡譲、久米正雄、堀口大學、芥川龍之介、佐藤春夫、吉川英治、葉山嘉樹、江戸川乱歩、宮沢賢治、井伏鱒二、横光利一、徳永直、川端康成、三好達治、梶井基次郎、小林秀雄、草野心平、小林多喜二、堀辰雄、石川達三、坂口安吾、中原中也、井上靖、大岡昇平、中島敦、太宰治、檀一雄、新美南吉、織田作之助、遠藤周作、安部公房、吉行淳之介、三島由紀夫、大江健三郎
+仮名垣魯文、福沢諭吉、小泉八雲、坪内逍遥、森鷗外、徳富蘇峰、二葉亭四迷、夏目漱石、幸田露伴、正岡子規、尾崎紅葉、山田美妙、徳富蘆花、国木田独歩、田山花袋、徳田秋声、島崎藤村、樋口一葉、与謝野鉄幹、河東碧梧桐、泉鏡花、高浜虚子、有島武郎、正宗白鳥、永井荷風、小川未明、金田一京助、斎藤茂吉、鈴木三重吉、種田山頭火、志賀直哉、高村光太郎、北原白秋、武者小路実篤、若山牧水、石川啄木、谷崎潤一郎、吉井勇、萩原朔太郎、里見弴、菊池寛、三木露風、室生犀星、松岡譲、久米正雄、堀口大學、芥川龍之介、佐藤春夫、吉川英治、葉山嘉樹、江戸川乱歩、宮沢賢治、井伏鱒二、横光利一、徳永直、川端康成、三好達治、梶井基次郎、小林秀雄、草野心平、小林多喜二、堀辰雄、石川達三、坂口安吾、中原中也、井上靖、大岡昇平、中島敦、太宰治、檀一雄、新美南吉、織田作之助、遠藤周作、安部公房、吉行淳之介、三島由紀夫、大江健三郎
 <!-- /人物 -->
 
 ## 出典サイト
@@ -65,17 +65,17 @@ flowchart LR
 <!-- 出典サイト：sources.py が書く -->
 | 出典の種類 | 主なサイト（記録の件数、上位5） | サイト数 | 記録の件数 |
 |---|---|---:|---:|
-| 国立国会図書館 | [国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/)（4,849）、[国立国会図書館サーチ](https://ndlsearch.ndl.go.jp/)（2,700）、[近代日本人の肖像ほか](https://www.ndl.go.jp/)（73）、[レファレンス協同データベース](https://crd.ndl.go.jp/)（17） | 4 | 7,578 |
-| 大学・研究論文 | [兵庫教育大学](https://hyogo-u.repo.nii.ac.jp/)（644）、[広島大学](https://hiroshima.repo.nii.ac.jp/)（526）、[早稲田大学](https://waseda.repo.nii.ac.jp/)（374）、[toyo.repo.nii.ac.jp](https://toyo.repo.nii.ac.jp/)（346）、[meiji.repo.nii.ac.jp](https://meiji.repo.nii.ac.jp/)（239） | 190 | 5,439 |
+| 国立国会図書館 | [国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/)（4,927）、[国立国会図書館サーチ](https://ndlsearch.ndl.go.jp/)（2,700）、[近代日本人の肖像ほか](https://www.ndl.go.jp/)（75）、[レファレンス協同データベース](https://crd.ndl.go.jp/)（17） | 4 | 7,656 |
+| 大学・研究論文 | [兵庫教育大学](https://hyogo-u.repo.nii.ac.jp/)（644）、[広島大学](https://hiroshima.repo.nii.ac.jp/)（526）、[早稲田大学](https://waseda.repo.nii.ac.jp/)（374）、[toyo.repo.nii.ac.jp](https://toyo.repo.nii.ac.jp/)（346）、[meiji.repo.nii.ac.jp](https://meiji.repo.nii.ac.jp/)（239） | 191 | 5,500 |
 | 文学館・記念館・顕彰団体 | [調布市武者小路実篤記念館](https://www.mushakoji.org/)（4,113）、[kanazawa-museum.jp](https://www.kanazawa-museum.jp/)（176）、[坂口安吾デジタルミュージアム](https://ango-museum.jp/)（171）、[蘇峰会](http://sohoukai.com/)（124）、[kanabun.or.jp](https://www.kanabun.or.jp/)（94） | 29 | 5,092 |
-| 著作の本文 | [青空文庫](https://www.aozora.gr.jp/)（4,208）、[ウィキソース](https://ja.wikisource.org/)（5） | 2 | 4,213 |
-| 事典 | [コトバンク](https://kotobank.jp/)（1,643） | 1 | 1,643 |
-| 自治体・国の機関 | [library.city.hiroshima.jp](https://www.library.city.hiroshima.jp/)（194）、[文京区](https://www.city.bunkyo.lg.jp/)（153）、[兵庫県立美術館](https://www.artm.pref.hyogo.jp/)（131）、[新宿区](https://www.city.shinjuku.lg.jp/)（94）、[新宿区立図書館](https://www.library.shinjuku.tokyo.jp/)（58） | 134 | 1,339 |
+| 著作の本文 | [青空文庫](https://www.aozora.gr.jp/)（4,210）、[ウィキソース](https://ja.wikisource.org/)（5） | 2 | 4,215 |
+| 事典 | [コトバンク](https://kotobank.jp/)（1,679） | 1 | 1,679 |
+| 自治体・国の機関 | [library.city.hiroshima.jp](https://www.library.city.hiroshima.jp/)（194）、[文京区](https://www.city.bunkyo.lg.jp/)（153）、[兵庫県立美術館](https://www.artm.pref.hyogo.jp/)（131）、[新宿区](https://www.city.shinjuku.lg.jp/)（94）、[新宿区立図書館](https://www.library.shinjuku.tokyo.jp/)（58） | 136 | 1,346 |
 | 新聞・出版社 | [講談社](https://www.kodansha.co.jp/)（191）、[新潮社](https://www.shinchosha.co.jp/)（62）、[双葉社 COLORFUL](https://colorful.futabanet.jp/)（24）、[文春オンライン](https://bunshun.jp/)（24）、[serai.jp](https://serai.jp/)（13） | 25 | 373 |
 | Wikipedia | [ウィキペディア日本語版](https://ja.wikipedia.org/)（303） | 1 | 303 |
-| その他 | [archive.org](https://archive.org/)（98）、[mokichi.or.jp](https://www.mokichi.or.jp/)（82）、[gutenberg.org](https://www.gutenberg.org/)（81）、[bokusui.jp](https://bokusui.jp/)（65）、[hofu-santoka.jp](https://hofu-santoka.jp/)（55） | 168 | 1,213 |
+| その他 | [archive.org](https://archive.org/)（98）、[mokichi.or.jp](https://www.mokichi.or.jp/)（82）、[gutenberg.org](https://www.gutenberg.org/)（81）、[bokusui.jp](https://bokusui.jp/)（65）、[hofu-santoka.jp](https://hofu-santoka.jp/)（55） | 169 | 1,214 |
 
-全23,444件の記録のうち、URL がウィキペディアのみの記録は70件（居住地70件）である。URL がなく書誌名のみを書いた記録は14件である。
+全23,562件の記録のうち、URL がウィキペディアのみの記録は70件（居住地70件）である。URL がなく書誌名のみを書いた記録は14件である。
 <!-- /出典サイト -->
 
 武者小路実篤記念館の件数が多いのは、同館が公開する作品の目録から、武者小路実篤の作品を1編ずつ収録したためである。
