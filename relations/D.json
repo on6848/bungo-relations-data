@@ -730,6 +730,18 @@
      "unverified": false,
      "note": "在学時は伊予尋常中学校。河東碧梧桐と同級",
      "audit": "2026-12-26 人物追加：高浜虚子"
+    },
+    {
+     "name": "河東碧梧桐",
+     "role": "学生",
+     "from": "1888",
+     "to": "1893",
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/57/view/7499",
+     "source_title": "愛媛県生涯学習センター『愛媛県史 人物』「河東碧梧桐」／コトバンク 20世紀日本人名事典「河東碧梧桐」 https://kotobank.jp/word/河東碧梧桐",
+     "unverified": false,
+     "note": "在学時は伊予尋常中学校。虚子と同級。終わりは三高に入った年とした。入学を1887年とする資料もある",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "period_assumed": true
     }
    ]
   },
@@ -3797,6 +3809,17 @@
      "unverified": false,
      "note": "復学したが、学制の改革で学校が解散した",
      "audit": "2026-12-26 人物追加：高浜虚子"
+    },
+    {
+     "name": "河東碧梧桐",
+     "role": "学生",
+     "from": "1893-09",
+     "to": "1894-07",
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/57/view/7499",
+     "source_title": "愛媛県生涯学習センター『愛媛県史 人物』「河東碧梧桐」／高浜虚子「子規居士と余」（青空文庫） https://www.aozora.gr.jp/cards/001310/card47740.html",
+     "unverified": false,
+     "note": "当時は第三高等中学校。学制の改革で二高へ移った",
+     "audit": "2026-12-26 人物追加：河東碧梧桐"
     }
    ]
   },
@@ -5187,6 +5210,17 @@
      "unverified": false,
      "note": "碧梧桐と共に第三高等中学校から移り、2、3か月で退学した",
      "audit": "2026-12-26 人物追加：高浜虚子"
+    },
+    {
+     "name": "河東碧梧桐",
+     "role": "学生",
+     "from": "1894-09",
+     "to": "1894",
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/57/view/7499",
+     "source_title": "愛媛県生涯学習センター『愛媛県史 人物』「河東碧梧桐」／高浜虚子「子規居士と余」（青空文庫） https://www.aozora.gr.jp/cards/001310/card47740.html",
+     "unverified": false,
+     "note": "虚子と共に移り、約3か月で退学した",
+     "audit": "2026-12-26 人物追加：河東碧梧桐"
     }
    ]
   },
@@ -6617,6 +6651,100 @@
      "audit": "2026-12-26 人物追加：福沢諭吉"
     }
    ]
+  },
+  {
+   "org": "日本新聞社",
+   "org_kind": "新聞社",
+   "note": "陸羯南の新聞『日本』を出した会社",
+   "audit": "2026-12-26 人物追加：河東碧梧桐",
+   "members": [
+    {
+     "name": "正岡子規",
+     "role": "社員",
+     "from": "1892-12-01",
+     "to": "1902-09-19",
+     "url": "https://toyo.repo.nii.ac.jp/record/10955/files/daigakuin55-B_095-120.pdf",
+     "source_title": "根本文子「正岡子規と中川四明」（東洋大学大学院紀要55）／愛媛県生涯学習センター『愛媛県史 文学』 https://www.i-manabi.jp/system/regionals/regionals/ecode:2/52/view/6915",
+     "unverified": false,
+     "note": "俳句欄を担当した。終わりは没日",
+     "audit": "2026-12-26 人物追加：河東碧梧桐"
+    },
+    {
+     "name": "河東碧梧桐",
+     "role": "俳句欄の選者",
+     "from": "1895",
+     "to": "1895",
+     "url": "https://kotobank.jp/word/河東碧梧桐",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「河東碧梧桐」／高浜虚子「子規居士と余」（青空文庫） https://www.aozora.gr.jp/cards/001310/card47740.html",
+     "unverified": false,
+     "note": "子規が日清戦争に従軍した間、虚子と共に選んだ",
+     "audit": "2026-12-26 人物追加：河東碧梧桐"
+    },
+    {
+     "name": "河東碧梧桐",
+     "role": "俳句欄の選者",
+     "from": "1902",
+     "to": "1906",
+     "url": "https://kotobank.jp/word/河東碧梧桐",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「河東碧梧桐」／内藤鳴雪「鳴雪自叙伝」（青空文庫） https://www.aozora.gr.jp/cards/000684/card4829.html",
+     "unverified": false,
+     "note": "子規の没後、赤木格堂の後を継いだ。三宅雪嶺らと共に退社した。終わりは『日本及日本人』に移る前の年とした",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "政教社",
+   "org_kind": "出版社",
+   "note": "雑誌『日本人』『日本及日本人』を出した団体",
+   "audit": "2026-12-26 人物追加：河東碧梧桐",
+   "members": [
+    {
+     "name": "河東碧梧桐",
+     "role": "『日本及日本人』俳句欄の選者",
+     "from": "1907",
+     "to": "1920-11",
+     "url": "https://kotobank.jp/word/日本及日本人",
+     "source_title": "コトバンク デジタル大辞泉・精選版 日本国語大辞典「日本及日本人」／内藤鳴雪「鳴雪自叙伝」（青空文庫） https://www.aozora.gr.jp/cards/000684/card4829.html／愛媛県生涯学習センター『愛媛県史 近代 下』「俳句・川柳」 https://www.i-manabi.jp/system/regionals/regionals/ecode:2/66/view/8321",
+     "unverified": false,
+     "note": "始まりは『日本及日本人』への改題の年とした。終わりは欧州旅行に出た月とした",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "period_assumed": true
+    },
+    {
+     "name": "河東碧梧桐",
+     "role": "『日本及日本人』俳句欄の選者",
+     "from": "1922-02",
+     "to": "1933-03-01",
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/66/view/8321",
+     "source_title": "愛媛県生涯学習センター『愛媛県史 近代 下』「俳句・川柳」",
+     "unverified": false,
+     "note": "欧州から戻り、選者に復した。1930年1月に欄名を「三昧俳句」に改めた。1933年3月1日号で俳壇を去ると発表した",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "大正日日新聞社",
+   "org_kind": "新聞社",
+   "note": "大阪の新聞社",
+   "audit": "2026-12-26 人物追加：河東碧梧桐",
+   "members": [
+    {
+     "name": "河東碧梧桐",
+     "role": "社会部長",
+     "from": "1919",
+     "to": "1920",
+     "url": "https://www.city.ashiya.lg.jp/kouhou/kensaku/h15/documents/20030815.pdf",
+     "source_title": "芦屋市『広報あしや』2003年8月15日号「芦屋ゆかりの人々⑧ 河東碧梧桐」／コトバンク 20世紀日本人名事典「河東碧梧桐」 https://kotobank.jp/word/河東碧梧桐",
+     "unverified": false,
+     "note": "招かれて芦屋に移った。新聞の解散後、1920年末に欧州へ発った",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "period_assumed": true
+    }
+   ]
   }
  ],
  "coverage": {
@@ -6690,7 +6818,8 @@
   "堀口大學": "コトバンクの各事典、長岡市立図書館、三田文学編集部、日本芸術院、日本ペンクラブ、神奈川近代文学館の年表、論文3本、青空文庫を調べた。",
   "種田山頭火": "5件。学校は周陽学舎、山口中学校、東京専門学校、早稲田大学。勤務先は東京市の一ツ橋図書館",
   "徳田秋声": "7件",
-  "福沢諭吉": "適塾、慶應義塾、時事新報社、江戸幕府の外国方の4件。慶應義塾で森鷗外（1892年に審美学を開講）と時期が重なる"
+  "福沢諭吉": "適塾、慶應義塾、時事新報社、江戸幕府の外国方の4件。慶應義塾で森鷗外（1892年に審美学を開講）と時期が重なる",
+  "河東碧梧桐": "9件（正岡子規の日本新聞社1件を含む）"
  },
  "moved_to_H": [
   {

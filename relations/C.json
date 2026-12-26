@@ -442,9 +442,14 @@
     "森鷗外",
     "夏目漱石",
     "正岡子規",
-    "高浜虚子"
+    "高浜虚子",
+    "河東碧梧桐"
    ],
-   "others": [],
+   "others": [
+    "内藤鳴雪",
+    "河東可全",
+    "五百木飄亭"
+   ],
    "from": "1896-01-03",
    "to": "1896-01-03",
    "kind": "会合",
@@ -16420,17 +16425,16 @@
   {
    "people": [
     "正岡子規",
-    "高浜虚子"
-   ],
-   "others": [
+    "高浜虚子",
     "河東碧梧桐"
    ],
+   "others": [],
    "from": "1891",
    "to": "1891",
    "kind": "会合",
    "in_person": true,
    "place": "松山",
-   "detail": "帰省した子規に会い、俳句の指導を受け、「虚子」の号をもらう",
+   "detail": "松山に帰省した子規に会い、俳句の指導を受ける。虚子は「虚子」の号をもらう",
    "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/57/view/7509",
    "source_title": "愛媛県生涯学習センター『愛媛県史 人物』「高浜虚子」／高浜虚子「子規居士と余」（青空文庫） https://www.aozora.gr.jp/cards/001310/card47740.html",
    "unverified": false,
@@ -16516,17 +16520,16 @@
   {
    "people": [
     "正岡子規",
-    "高浜虚子"
-   ],
-   "others": [
+    "高浜虚子",
     "河東碧梧桐"
    ],
+   "others": [],
    "from": "1894-12",
    "to": "1894-12",
    "kind": "同居",
    "in_person": true,
    "place": "東京 上根岸82番地",
-   "detail": "二高を退学して上京し、碧梧桐と共にしばらく子規の家に住む",
+   "detail": "虚子と碧梧桐が二高を退学して上京し、しばらく子規の家に住む",
    "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
    "source_title": "高浜虚子「子規居士と余」（青空文庫）",
    "unverified": false,
@@ -16536,7 +16539,8 @@
   {
    "people": [
     "正岡子規",
-    "高浜虚子"
+    "高浜虚子",
+    "河東碧梧桐"
    ],
    "others": [],
    "from": "1895-05-27",
@@ -16544,11 +16548,11 @@
    "kind": "訪問",
    "in_person": true,
    "place": "神戸病院",
-   "detail": "従軍の帰りに喀血して入院した子規を看護する",
+   "detail": "従軍の帰りに喀血して入院した子規を、虚子と碧梧桐が看護する",
    "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
    "source_title": "高浜虚子「子規居士と余」（青空文庫）",
    "unverified": false,
-   "note": "6月13日から7月5日までは松山に戻った",
+   "note": "6月13日から7月5日までは松山に戻った 碧梧桐も看護したことは、子規「くだもの」「病」による",
    "audit": "2026-12-26 人物追加：高浜虚子"
   },
   {
@@ -16720,11 +16724,11 @@
   {
    "people": [
     "正岡子規",
-    "高浜虚子"
+    "高浜虚子",
+    "河東碧梧桐"
    ],
    "others": [
     "内藤鳴雪",
-    "河東碧梧桐",
     "坂本四方太",
     "石井露月",
     "五百木飄亭",
@@ -22427,6 +22431,547 @@
    "unverified": true,
    "note": "掲載の年月日は未確認である。年は「瘠我慢の説」の発表の年とした",
    "audit": "2026-12-26 人物追加：福沢諭吉"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "河東碧梧桐"
+   ],
+   "others": [],
+   "from": "1889",
+   "to": "1889",
+   "kind": "会合",
+   "in_person": true,
+   "place": "松山",
+   "detail": "子規から野球を習う",
+   "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/57/view/7499",
+   "source_title": "愛媛県生涯学習センター『愛媛県史 人物』「河東碧梧桐」",
+   "unverified": false,
+   "note": "月日の記載なし",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "内藤鳴雪",
+    "五百木飄亭"
+   ],
+   "from": "1893-09",
+   "to": "1893",
+   "kind": "同居",
+   "in_person": true,
+   "place": "京都 吉田（虚桐庵）",
+   "detail": "三高に通い、下宿を共にする。下宿を虚桐庵と呼び、俳句の友が集まる",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "source_title": "高浜虚子「子規居士と余」（青空文庫）／愛媛県生涯学習センター『愛媛県史 人物』「河東碧梧桐」 https://www.i-manabi.jp/system/regionals/regionals/ecode:2/57/view/7499",
+   "unverified": false,
+   "note": "終わりは虚子が退学して上京した時期とした。鳴雪と飄亭は訪問者である",
+   "audit": "2026-12-26 人物追加：河東碧梧桐",
+   "period_assumed": true
+  },
+  {
+   "people": [
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "寒川鼠骨"
+   ],
+   "from": "1894-06",
+   "to": "1894-07",
+   "kind": "同居",
+   "in_person": true,
+   "place": "京都 吉田（虚桐庵）",
+   "detail": "虚子が三高に戻り、碧梧桐と鼠骨の住む下宿に入る",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "source_title": "高浜虚子「子規居士と余」（青空文庫）",
+   "unverified": false,
+   "note": "終わりは夏休みに松山へ帰る前とした",
+   "audit": "2026-12-26 人物追加：河東碧梧桐",
+   "period_assumed": true
+  },
+  {
+   "people": [
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "坂本四方太",
+    "大谷繞石"
+   ],
+   "from": "1894-09",
+   "to": "1894",
+   "kind": "同居",
+   "in_person": true,
+   "place": "仙台 新町47番地",
+   "detail": "二高に移り、銭湯の裏座敷を2人で借りる。四方太と繞石に俳句の手ほどきをする",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "source_title": "高浜虚子「子規居士と余」（青空文庫）",
+   "unverified": false,
+   "note": "約3か月で共に退学した。四方太と繞石は訪問者である",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [],
+   "from": "1895",
+   "to": "1895",
+   "kind": "同居",
+   "in_person": true,
+   "place": "東京 本郷龍岡町",
+   "detail": "下宿を共にし、従軍した子規に代わって『日本』の俳句を選ぶ",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "source_title": "高浜虚子「子規居士と余」（青空文庫）／愛媛県生涯学習センター『愛媛県史 文学』 https://www.i-manabi.jp/system/regionals/regionals/ecode:2/52/view/6915",
+   "unverified": false,
+   "note": "文京区の資料は、碧梧桐の龍岡町の居住を1895年1月からとする。同居の終わりの月は記載なし",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "内藤鳴雪",
+    "藤野古白"
+   ],
+   "from": "1895",
+   "to": "1895",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 大学病院",
+   "detail": "入院した藤野古白を看護する",
+   "url": "https://www.aozora.gr.jp/cards/000684/card4829.html",
+   "source_title": "内藤鳴雪「鳴雪自叙伝」（青空文庫）／高浜虚子「子規居士と余」（青空文庫） https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "unverified": false,
+   "note": "桜が満開のころ。月日の記載なし",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "内藤鳴雪",
+    "五城",
+    "森々"
+   ],
+   "from": "1895",
+   "to": "1895",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 下戸塚（虚子の家）",
+   "detail": "集まって句会を開く",
+   "url": "https://www.aozora.gr.jp/cards/001310/card51837.html",
+   "source_title": "高浜虚子「五百句」（青空文庫）",
+   "unverified": false,
+   "note": "虚子が下戸塚に移った1895年8月より後。月日の記載なし",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "内藤鳴雪",
+    "佐藤紅緑"
+   ],
+   "from": "1896-03-16",
+   "to": "1896-03-16",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 上根岸（子規庵）",
+   "detail": "夜に子規を訪ね、小さな句会を開く",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "source_title": "高浜虚子「子規居士と余」（青空文庫）",
+   "unverified": false,
+   "note": "日付は、翌日付の子規の手紙に「きのう」とあることによる",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "森鷗外",
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "内藤鳴雪",
+    "石井露月",
+    "把栗",
+    "秋竹"
+   ],
+   "from": "1896",
+   "to": "1896",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 上根岸（子規庵）",
+   "detail": "鷗外の加わった句会で、落水や鐘などの題で句を作る",
+   "url": "https://toyo.repo.nii.ac.jp/record/9085/files/daigakuin53-B_063-085.pdf",
+   "source_title": "根本文子「明治三十年前後に於ける鷗外の俳句作風」（東洋大学大学院紀要53）",
+   "unverified": false,
+   "note": "秋の会。月日の記載なし",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "内藤鳴雪",
+    "五城",
+    "墨水",
+    "麦人"
+   ],
+   "from": "1899-09-25",
+   "to": "1899-09-25",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 猿楽町（虚子の家）",
+   "detail": "虚子庵の例会に出る",
+   "url": "https://www.aozora.gr.jp/cards/001310/card51837.html",
+   "source_title": "高浜虚子「五百句」（青空文庫）／高浜虚子「漱石氏と私」（青空文庫） https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "unverified": false,
+   "note": "場所は発行所の所在による",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "河東碧梧桐"
+   ],
+   "others": [],
+   "from": "1901-06-12",
+   "to": "1901-06-12",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 上根岸（子規庵）",
+   "detail": "子規を訪ね、謡曲「清経」「蟻通」を謡う",
+   "url": "https://www.aozora.gr.jp/cards/000305/card1897.html",
+   "source_title": "正岡子規「墨汁一滴」（青空文庫）",
+   "unverified": false,
+   "note": "日付は「墨汁一滴」の記事の日付による",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "伊藤左千夫",
+    "寒川鼠骨"
+   ],
+   "from": "1902",
+   "to": "1902",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 上根岸（子規庵）",
+   "detail": "一日交代で子規の介抱に通い、話し相手になる",
+   "url": "https://www.aozora.gr.jp/cards/000305/card50388.html",
+   "source_title": "正岡子規「病牀苦語」（青空文庫）",
+   "unverified": false,
+   "note": "始まりの月日の記載なし",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "寒川鼠骨"
+   ],
+   "from": "1902-05-08",
+   "to": "1902-05-08",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 上根岸（子規庵）",
+   "detail": "早朝から看護し、画本を共に見て、夜は謡曲「殺生石」を謡う",
+   "url": "https://www.aozora.gr.jp/cards/000305/card43537.html",
+   "source_title": "正岡子規「病牀六尺」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "内藤鳴雪",
+    "佐藤紅緑"
+   ],
+   "from": "1902-06-20",
+   "to": "1902-06-20",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 上根岸（子規庵）",
+   "detail": "子規の枕元に集まり、蕪村の句集を読み合う",
+   "url": "https://www.aozora.gr.jp/cards/000305/card43537.html",
+   "source_title": "正岡子規「病牀六尺」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "寒川鼠骨",
+    "伊藤左千夫",
+    "香取秀真",
+    "長塚節"
+   ],
+   "from": "1902-09-13",
+   "to": "1902-09-13",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 上根岸（子規庵）",
+   "detail": "病状の重い子規を見舞い、夜遅くまで付き添う",
+   "url": "https://www.aozora.gr.jp/cards/000305/card50382.html",
+   "source_title": "正岡子規「九月十四日の朝」（青空文庫）",
+   "unverified": false,
+   "note": "日付は「九月十四日の朝」に昨夜とあることによる",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "正岡子規",
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "内藤鳴雪",
+    "寒川鼠骨"
+   ],
+   "from": "1902-09-19",
+   "to": "1902-09",
+   "kind": "葬儀",
+   "in_person": true,
+   "place": "東京 上根岸・田端（大龍寺）",
+   "detail": "碧梧桐が虚子の知らせで子規の家に駆けつける。鳴雪と大龍寺の墓地を下見する",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "source_title": "高浜虚子「子規居士と余」（青空文庫）／内藤鳴雪「鳴雪自叙伝」（青空文庫） https://www.aozora.gr.jp/cards/000684/card4829.html",
+   "unverified": false,
+   "note": "埋葬の日の記載なし",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [],
+   "from": "1903",
+   "to": "1903",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "『ホトトギス』",
+   "detail": "俳句についての考えが分かれ、誌上で対立する",
+   "url": "https://kotobank.jp/word/ほととぎす-3169996",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典「ホトトギス」／コトバンク 20世紀日本人名事典「河東碧梧桐」 https://kotobank.jp/word/河東碧梧桐",
+   "unverified": false,
+   "note": "年は、対立の始まりを1903年ごろとする事典による",
+   "audit": "2026-12-26 人物追加：河東碧梧桐",
+   "period_assumed": true
+  },
+  {
+   "people": [
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "小沢碧童"
+   ],
+   "from": "1903-05-25",
+   "to": "1903-05-25",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京（虚子の家）",
+   "detail": "虚子庵の例会に出る",
+   "url": "https://www.aozora.gr.jp/cards/001310/card51837.html",
+   "source_title": "高浜虚子「五百句」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "内藤鳴雪",
+    "小沢碧童"
+   ],
+   "from": "1905-07-23",
+   "to": "1905-07-23",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 浅草（白泉寺）",
+   "detail": "白泉寺の例会で句を作る",
+   "url": "https://www.aozora.gr.jp/cards/001310/card51837.html",
+   "source_title": "高浜虚子「五百句」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "内藤鳴雪",
+    "大須賀乙字"
+   ],
+   "from": "1906-01-06",
+   "to": "1906-01-06",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 三河島（喜楽園）",
+   "detail": "俳人の新年会に出る",
+   "url": "https://www.aozora.gr.jp/cards/001310/card51837.html",
+   "source_title": "高浜虚子「五百句」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "内藤鳴雪",
+    "大谷句仏",
+    "喜谷六花",
+    "大須賀乙字",
+    "小沢碧童"
+   ],
+   "from": "1906-05-30",
+   "to": "1906-05-30",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京（碧梧桐の家）",
+   "detail": "大谷句仏の来訪を機に、碧梧桐の家で句会を開く",
+   "url": "https://www.aozora.gr.jp/cards/001310/card51837.html",
+   "source_title": "高浜虚子「五百句」（青空文庫）",
+   "unverified": false,
+   "note": "虚子は会者の一覧に名がないが、この会の句を句集に収める",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [],
+   "from": "1906-06-19",
+   "to": "1906-06-19",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 星ヶ岡茶寮",
+   "detail": "全国旅行に出る碧梧桐の送別の句会を開く",
+   "url": "https://www.aozora.gr.jp/cards/001310/card51837.html",
+   "source_title": "高浜虚子「五百句」（青空文庫）",
+   "unverified": false,
+   "note": "漱石は、送別会に出られなかったと8月3日付の葉書で虚子に伝えた",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "夏目漱石",
+    "河東碧梧桐"
+   ],
+   "others": [],
+   "from": "1906",
+   "to": "1906",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "",
+   "detail": "碧梧桐が漱石の「趣味の遺伝」を批評する。漱石は虚子への手紙で、その評に触れる",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "source_title": "高浜虚子「漱石氏と私」（青空文庫）",
+   "unverified": false,
+   "note": "批評の載った媒体と月日は未確認",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "久米正雄",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "湯浅十枢",
+    "西村雪人"
+   ],
+   "from": "1906-10-06",
+   "to": "1906-10-11",
+   "kind": "会合",
+   "in_person": true,
+   "place": "福島 郡山",
+   "detail": "郡山を訪れた碧梧桐が、群峰吟社の人々と句会を開く。中学生の久米も郡山で碧梧桐に接する",
+   "url": "https://hosei.ecats-library.jp/da/repository/00009933/nbs_67_shioya.pdf",
+   "source_title": "塩谷郁夫「子規と漱石の百年」（『日本文学誌要』67）",
+   "unverified": true,
+   "note": "句会は10月6日から11日の滞在中。久米が会った日の記載はなく、滞在の期間を置いた",
+   "audit": "2026-12-26 人物追加：河東碧梧桐",
+   "period_assumed": true
+  },
+  {
+   "people": [
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [
+    "宝生新",
+    "池内信嘉"
+   ],
+   "from": "1914-05",
+   "to": "1914-05",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "東京→松山",
+   "detail": "能を催すため、共に松山へ帰省する",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47741.html",
+   "source_title": "高浜虚子「漱石氏と私」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
+  },
+  {
+   "people": [
+    "高浜虚子",
+    "河東碧梧桐"
+   ],
+   "others": [],
+   "from": "1937-03-20",
+   "to": "1937-03-20",
+   "kind": "誌上",
+   "in_person": false,
+   "place": "『日本及日本人』",
+   "detail": "虚子が碧梧桐の追悼号に「たとふれば独楽のはぢける如くなり」の句を寄せる",
+   "url": "https://www.aozora.gr.jp/cards/001310/card51838.html",
+   "source_title": "高浜虚子「五百五十句」（青空文庫）",
+   "unverified": false,
+   "note": "碧梧桐は1937年2月1日に没した",
+   "audit": "2026-12-26 人物追加：河東碧梧桐"
   }
  ],
  "coverage": {
@@ -22501,6 +23046,7 @@
   "堀口大學": "コトバンクの各事典、長岡市立図書館、三田文学編集部、日本芸術院、日本ペンクラブ、神奈川近代文学館の年表、論文3本、青空文庫を調べた。吉井勇、三好達治、堀辰雄、川端康成、横光利一との面会や書簡の日付は見つからない",
   "種田山頭火": "1件。坪内逍遥の講義を受けた。",
   "徳田秋声": "44件。尾崎紅葉、泉鏡花、島崎藤村、田山花袋との交流が多い",
-  "福沢諭吉": "徳富蘇峰との4件（うち2件は年月が未確認）。ほかの人物との面会や書簡の記述は確かめられない"
+  "福沢諭吉": "徳富蘇峰との4件（うち2件は年月が未確認）。ほかの人物との面会や書簡の記述は確かめられない",
+  "河東碧梧桐": "27件。相手は正岡子規、高浜虚子、夏目漱石、森鷗外、久米正雄"
  }
 }

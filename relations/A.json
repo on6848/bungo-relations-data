@@ -855,6 +855,18 @@
      "unverified": false,
      "note": "漱石の紹介で「千鳥」（1906年5月）を発表した。「山彦」「烏物語」「小猫」「女」「牧場の出来事」が続く。期間は最初と最後の掲載",
      "audit": "2026-12-26 人物追加：鈴木三重吉"
+    },
+    {
+     "name": "河東碧梧桐",
+     "role": "同人",
+     "from": "1897",
+     "to": "1903",
+     "url": "https://kotobank.jp/word/ほととぎす-3169996",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典「ホトトギス」／コトバンク 20世紀日本人名事典「河東碧梧桐」 https://kotobank.jp/word/河東碧梧桐",
+     "unverified": false,
+     "note": "俳句、俳論、写生文を発表した。1903年ごろから虚子と対立し、誌面から遠ざかった。離れた年を明記した事典はない",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "period_assumed": true
     }
    ]
   },
@@ -8314,6 +8326,18 @@
      "note": "1893年春に上京して小会に出た。1899年9月10日の根岸庵例会にも出句した。京都・仙台に住んだ時期を含む",
      "audit": "2026-12-26 人物追加：高浜虚子",
      "period_assumed": true
+    },
+    {
+     "name": "河東碧梧桐",
+     "role": "会員",
+     "from": "1896-01-03",
+     "to": "1899",
+     "url": "https://toyo.repo.nii.ac.jp/record/9085/files/daigakuin53-B_063-085.pdf",
+     "source_title": "根本文子「明治三十年前後に於ける鷗外の俳句作風」（東洋大学大学院紀要53）／高浜虚子「子規居士と余」（青空文庫） https://www.aozora.gr.jp/cards/001310/card47740.html",
+     "unverified": false,
+     "note": "1896年1月3日の発句始、同年3月、同年秋の会に出た。終わりは会の終わりの年とした",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "period_assumed": true
     }
    ]
   },
@@ -8348,6 +8372,18 @@
      "unverified": false,
      "note": "1904年12月の会に漱石の原稿を持参した。終わりの時期は未確認",
      "audit": "2026-12-26 人物追加：高浜虚子",
+     "period_assumed": true
+    },
+    {
+     "name": "河東碧梧桐",
+     "role": "会員",
+     "from": "1900",
+     "to": null,
+     "url": "https://www.aozora.gr.jp/cards/001310/card47741.html",
+     "source_title": "高浜虚子「漱石氏と私」（青空文庫）",
+     "unverified": false,
+     "note": "虚子は、坂本四方太、寒川鼠骨、碧梧桐を主な出席者に挙げる。始まりは会の始まりの年とした。終了の記載なし",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
      "period_assumed": true
     }
    ]
@@ -10359,15 +10395,14 @@
     },
     {
      "name": "河東碧梧桐",
-     "role": "創刊の協力者",
+     "role": "同人",
      "from": "1911-04",
      "to": "1913",
      "url": "https://kotobank.jp/word/層雲-89123",
      "source_title": "コトバンク ブリタニカ国際大百科事典・精選版 日本国語大辞典「層雲」／コトバンク 20世紀日本人名事典「荻原井泉水」 https://kotobank.jp/word/荻原井泉水-17728",
      "unverified": false,
-     "note": "井泉水と創刊に加わり、季題についての意見の違いから離れた。1913年に別れたとする事典による",
-     "audit": "2026-12-26 人物追加：種田山頭火",
-     "in_list": false
+     "note": "井泉水と創刊に加わり、季題についての意見の違いから離れた。1913年に別れたとする事典による。離れた年を1914年（ブリタニカ「層雲」）、1915年ごろ（『愛媛県史 近代 下』）とする資料もある",
+     "audit": "2026-12-26 人物追加：種田山頭火"
     },
     {
      "name": "尾崎放哉",
@@ -10872,6 +10907,326 @@
      "audit": "2026-12-26 人物追加：福沢諭吉"
     }
    ]
+  },
+  {
+   "group": "『同窓学誌』（伊予尋常中学校の回覧雑誌）",
+   "kind": "同人誌",
+   "from": "1888",
+   "to": null,
+   "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/57/view/7499",
+   "source_title": "愛媛県生涯学習センター『愛媛県史 人物』「河東碧梧桐」",
+   "note": "同級生が書き写して回覧した雑誌。始まりは2人が同級になった年とした。終わりの記載なし",
+   "audit": "2026-12-26 人物追加：河東碧梧桐",
+   "members": [
+    {
+     "name": "河東碧梧桐",
+     "role": "同人",
+     "from": "1888",
+     "to": null,
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/57/view/7499",
+     "source_title": "愛媛県生涯学習センター『愛媛県史 人物』「河東碧梧桐」",
+     "unverified": false,
+     "note": "中学の同級生と回覧した。終了の記載なし",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "period_assumed": true
+    },
+    {
+     "name": "高浜虚子",
+     "role": "同人",
+     "from": "1888",
+     "to": null,
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/57/view/7499",
+     "source_title": "愛媛県生涯学習センター『愛媛県史 人物』「河東碧梧桐」",
+     "unverified": false,
+     "note": "碧梧桐と回覧した。終了の記載なし",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "松山俳句会",
+   "kind": "会",
+   "from": "1891",
+   "to": null,
+   "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/57/view/7499",
+   "source_title": "愛媛県生涯学習センター『愛媛県史 人物』「河東碧梧桐」／愛媛県生涯学習センター『愛媛県史 近代 上』 https://www.i-manabi.jp/system/regionals/regionals/ecode:2/65/view/8269",
+   "note": "松山の中学生が結成した俳句の会。子規が指導した。終わりの記載なし",
+   "audit": "2026-12-26 人物追加：河東碧梧桐",
+   "members": [
+    {
+     "name": "河東碧梧桐",
+     "role": "会員",
+     "from": "1891",
+     "to": null,
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/57/view/7499",
+     "source_title": "愛媛県生涯学習センター『愛媛県史 人物』「河東碧梧桐」／愛媛県生涯学習センター『愛媛県史 近代 上』 https://www.i-manabi.jp/system/regionals/regionals/ecode:2/65/view/8269",
+     "unverified": false,
+     "note": "虚子らと結成した。終了の記載なし",
+     "audit": "2026-12-26 人物追加：河東碧梧桐"
+    },
+    {
+     "name": "高浜虚子",
+     "role": "会員",
+     "from": "1891",
+     "to": null,
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/57/view/7499",
+     "source_title": "愛媛県生涯学習センター『愛媛県史 人物』「河東碧梧桐」／愛媛県生涯学習センター『愛媛県史 近代 上』 https://www.i-manabi.jp/system/regionals/regionals/ecode:2/65/view/8269",
+     "unverified": false,
+     "note": "碧梧桐らと結成した。終了の記載なし",
+     "audit": "2026-12-26 人物追加：河東碧梧桐"
+    },
+    {
+     "name": "正岡子規",
+     "role": "指導",
+     "from": "1891",
+     "to": null,
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/57/view/7499",
+     "source_title": "愛媛県生涯学習センター『愛媛県史 人物』「河東碧梧桐」／愛媛県生涯学習センター『愛媛県史 近代 上』 https://www.i-manabi.jp/system/regionals/regionals/ecode:2/65/view/8269",
+     "unverified": false,
+     "note": "中学生の会を指導した。終了の記載なし",
+     "audit": "2026-12-26 人物追加：河東碧梧桐"
+    }
+   ]
+  },
+  {
+   "group": "無声会（京都の回覧雑誌）",
+   "kind": "会",
+   "from": "1893-09",
+   "to": "1893",
+   "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+   "source_title": "高浜虚子「子規居士と余」（青空文庫）",
+   "note": "虚子が京都で組織した会。会員は碧梧桐、虚子、大谷繞石ら9人。期間は2人が京都で同宿した時期とした",
+   "audit": "2026-12-26 人物追加：河東碧梧桐",
+   "members": [
+    {
+     "name": "河東碧梧桐",
+     "role": "会員",
+     "from": "1893-09",
+     "to": "1893",
+     "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+     "source_title": "高浜虚子「子規居士と余」（青空文庫）",
+     "unverified": false,
+     "note": "期間は虚子と同宿した時期とした",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "period_assumed": true
+    },
+    {
+     "name": "高浜虚子",
+     "role": "主宰",
+     "from": "1893-09",
+     "to": "1893",
+     "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+     "source_title": "高浜虚子「子規居士と余」（青空文庫）",
+     "unverified": false,
+     "note": "会を組織した。期間は碧梧桐と同宿した時期とした",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "period_assumed": true
+    },
+    {
+     "name": "大谷繞石",
+     "role": "会員",
+     "from": "1893-09",
+     "to": "1893",
+     "url": "https://www.aozora.gr.jp/cards/001310/card47740.html",
+     "source_title": "高浜虚子「子規居士と余」（青空文庫）",
+     "unverified": false,
+     "note": "期間は会の期間とした",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "period_assumed": true,
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "俳三昧",
+   "kind": "会",
+   "from": "1905",
+   "to": null,
+   "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/65/view/8269",
+   "source_title": "愛媛県生涯学習センター『愛媛県史 近代 上』／愛媛県生涯学習センター『愛媛県史 文学』 https://www.i-manabi.jp/system/regionals/regionals/ecode:2/52/view/6915",
+   "note": "碧梧桐の一派が続けた俳句の勉強会。虚子の一派の俳諧散心と並び立った。終わりの記載なし",
+   "audit": "2026-12-26 人物追加：河東碧梧桐",
+   "members": [
+    {
+     "name": "河東碧梧桐",
+     "role": "主宰",
+     "from": "1905",
+     "to": null,
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/65/view/8269",
+     "source_title": "愛媛県生涯学習センター『愛媛県史 近代 上』／愛媛県生涯学習センター『愛媛県史 文学』 https://www.i-manabi.jp/system/regionals/regionals/ecode:2/52/view/6915",
+     "unverified": false,
+     "note": "終了の記載なし",
+     "audit": "2026-12-26 人物追加：河東碧梧桐"
+    },
+    {
+     "name": "喜谷六花",
+     "role": "同人",
+     "from": null,
+     "to": null,
+     "url": "https://kotobank.jp/word/喜谷六花",
+     "source_title": "コトバンク 20世紀日本人名事典「喜谷六花」",
+     "unverified": true,
+     "note": "期間の記載なし",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "in_list": false
+    },
+    {
+     "name": "滝井孝作",
+     "role": "会員",
+     "from": "1914",
+     "to": null,
+     "url": "https://kotobank.jp/word/滝井孝作",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「滝井孝作」",
+     "unverified": false,
+     "note": "上京して碧梧桐の一派の俳人と共に参加した。終了の記載なし",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "『海紅』",
+   "kind": "結社",
+   "from": "1915-03",
+   "to": "1959-06",
+   "url": "https://kotobank.jp/word/海紅",
+   "source_title": "コトバンク 精選版 日本国語大辞典・日本大百科全書(ニッポニカ)「海紅」",
+   "note": "自由律俳句の雑誌と結社。塩谷鵜平の『壬子集』を合併して創刊した",
+   "audit": "2026-12-26 人物追加：河東碧梧桐",
+   "members": [
+    {
+     "name": "河東碧梧桐",
+     "role": "主宰",
+     "from": "1915-03",
+     "to": "1922",
+     "url": "https://kotobank.jp/word/海紅",
+     "source_title": "コトバンク 精選版 日本国語大辞典・日本大百科全書(ニッポニカ)「海紅」／愛媛県生涯学習センター『愛媛県史 近代 下』「俳句・川柳」 https://www.i-manabi.jp/system/regionals/regionals/ecode:2/66/view/8321",
+     "unverified": false,
+     "note": "1922年末に離れた",
+     "audit": "2026-12-26 人物追加：河東碧梧桐"
+    },
+    {
+     "name": "中塚一碧楼",
+     "role": "編集・主宰",
+     "from": "1915-03",
+     "to": null,
+     "url": "https://kotobank.jp/word/中塚一碧楼",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)・20世紀日本人名事典「中塚一碧楼」／コトバンク 精選版 日本国語大辞典・日本大百科全書(ニッポニカ)「海紅」 https://kotobank.jp/word/海紅",
+     "unverified": false,
+     "note": "1922年から主宰した。終了の記載なし",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "in_list": false
+    },
+    {
+     "name": "滝井孝作",
+     "role": "編集",
+     "from": "1915-03",
+     "to": null,
+     "url": "https://kotobank.jp/word/海紅",
+     "source_title": "コトバンク 精選版 日本国語大辞典・日本大百科全書(ニッポニカ)「海紅」／コトバンク 改訂新版 世界大百科事典「滝井孝作」 https://kotobank.jp/word/滝井孝作",
+     "unverified": false,
+     "note": "俳号は折柴。編集を助けた。のちに離れたが、年の記載なし",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "in_list": false
+    },
+    {
+     "name": "小沢碧童",
+     "role": "同人",
+     "from": null,
+     "to": null,
+     "url": "https://kotobank.jp/word/海紅",
+     "source_title": "コトバンク 精選版 日本国語大辞典・日本大百科全書(ニッポニカ)「海紅」／コトバンク 20世紀日本人名事典・日本人名大辞典+Plus「小沢碧童」 https://kotobank.jp/word/小沢碧童",
+     "unverified": true,
+     "note": "期間の記載なし",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "in_list": false
+    },
+    {
+     "name": "大須賀乙字",
+     "role": "同人",
+     "from": "1915",
+     "to": "1915",
+     "url": "https://kotobank.jp/word/海紅",
+     "source_title": "コトバンク 精選版 日本国語大辞典・日本大百科全書(ニッポニカ)「海紅」／コトバンク 日本大百科全書(ニッポニカ)「大須賀乙字」 https://kotobank.jp/word/大須賀乙字／コトバンク 改訂新版 世界大百科事典・20世紀日本人名事典「大須賀乙字」 https://kotobank.jp/word/大須賀乙字",
+     "unverified": false,
+     "note": "一時参加した。1915年に碧梧桐と別れた",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "喜谷六花",
+     "role": "同人",
+     "from": null,
+     "to": null,
+     "url": "https://kotobank.jp/word/喜谷六花",
+     "source_title": "コトバンク 20世紀日本人名事典「喜谷六花」",
+     "unverified": true,
+     "note": "1932年秋から再び活動した。始まりの記載なし",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "in_list": false
+    },
+    {
+     "name": "塩谷鵜平",
+     "role": "同人",
+     "from": "1915-03",
+     "to": null,
+     "url": "https://kotobank.jp/word/海紅",
+     "source_title": "コトバンク 精選版 日本国語大辞典・日本大百科全書(ニッポニカ)「海紅」",
+     "unverified": false,
+     "note": "『壬子集』を合併した。終了の記載なし",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "『三昧』",
+   "kind": "結社",
+   "from": "1925-03",
+   "to": "1932",
+   "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/66/view/8321",
+   "source_title": "愛媛県生涯学習センター『愛媛県史 近代 下』「俳句・川柳」",
+   "note": "碧梧桐の個人誌『碧』と風間直得の『東京俳三昧稿』を合わせた俳句雑誌。1932年に『紀元』と改題した。改題を1933年とする事典もある",
+   "audit": "2026-12-26 人物追加：河東碧梧桐",
+   "members": [
+    {
+     "name": "河東碧梧桐",
+     "role": "主宰",
+     "from": "1925-03",
+     "to": "1932",
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/66/view/8321",
+     "source_title": "愛媛県生涯学習センター『愛媛県史 近代 下』「俳句・川柳」／コトバンク 20世紀日本人名事典「河東碧梧桐」 https://kotobank.jp/word/河東碧梧桐",
+     "unverified": false,
+     "note": "俳壇を退き、改題後は風間直得が主宰した",
+     "audit": "2026-12-26 人物追加：河東碧梧桐"
+    },
+    {
+     "name": "風間直得",
+     "role": "同人",
+     "from": "1925-03",
+     "to": "1932",
+     "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/66/view/8321",
+     "source_title": "愛媛県生涯学習センター『愛媛県史 近代 下』「俳句・川柳」／コトバンク 20世紀日本人名事典「風間直得」 https://kotobank.jp/word/風間直得",
+     "unverified": false,
+     "note": "改題後の『紀元』を主宰した",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "in_list": false
+    },
+    {
+     "name": "小沢碧童",
+     "role": "同人",
+     "from": null,
+     "to": null,
+     "url": "https://kotobank.jp/word/小沢碧童",
+     "source_title": "コトバンク 20世紀日本人名事典・日本人名大辞典+Plus「小沢碧童」",
+     "unverified": true,
+     "note": "期間の記載なし",
+     "audit": "2026-12-26 人物追加：河東碧梧桐",
+     "in_list": false
+    }
+   ]
   }
  ],
  "coverage": {
@@ -10945,6 +11300,7 @@
   "堀口大學": "コトバンクの各事典、長岡市立図書館、三田文学編集部、日本芸術院、日本ペンクラブ、神奈川近代文学館の年表、論文3本、青空文庫を調べた。『詩と詩論』、『明星』（第2次）、『冬柏』の同人とする記述は見つからない",
   "種田山頭火": "7件。防府の文芸誌と俳句の会、『層雲』、熊本の三八九の会、松山の柿の会",
   "徳田秋声": "11件。記念館の記事と館報、鏡花の年譜の補訂、事典を調べた。俳句結社の秋声会（1895年〜）の会員とする記述はない",
-  "福沢諭吉": "明六社、三田演説会、交詢社の3件。"
+  "福沢諭吉": "明六社、三田演説会、交詢社の3件。",
+  "河東碧梧桐": "24件（9つの集まり。ほかの会員を含む）。『層雲』の所属は既にある"
  }
 }
