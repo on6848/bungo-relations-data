@@ -381,6 +381,17 @@
      "unverified": false,
      "note": "入社は『明星』の終刊（1908年11月）の後である。終わりの記載はない",
      "audit": "2026-12-26 人物追加：堀口大學"
+    },
+    {
+     "name": "与謝野晶子",
+     "role": "同人",
+     "from": "1900-04",
+     "to": "1908-11",
+     "url": "https://www.yosanoakiko-club.com/html/history.html",
+     "source_title": "与謝野晶子倶楽部「与謝野晶子について」年譜／コトバンク 日本大百科全書(ニッポニカ)「与謝野晶子」 https://kotobank.jp/word/与謝野晶子-22117",
+     "unverified": false,
+     "note": "1900年4月に社友となり、『明星』第2号から短歌を載せた。終わりは『明星』の終刊",
+     "audit": "2026-12-26 人物追加：与謝野晶子"
     }
    ]
   },
@@ -1211,6 +1222,18 @@
      "unverified": false,
      "note": "1910年に永井荷風が『スバル』への寄稿に触れている。始まりはこの年、終わりは終刊の時期を置いた。初めて載った号は未確認",
      "audit": "2026-12-26 人物追加：堀口大學",
+     "period_assumed": true
+    },
+    {
+     "name": "与謝野晶子",
+     "role": "同人",
+     "from": "1909-01",
+     "to": "1913-12",
+     "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/27195/mgsl053_047.pdf",
+     "source_title": "清水康次「『白樺』に先行する芸術運動」（『大阪大学大学院文学研究科紀要』第53巻、2013年）／コトバンク「与謝野晶子」 https://kotobank.jp/word/与謝野晶子-22117",
+     "unverified": false,
+     "note": "創刊の予告に「内部執筆者」として名が載る。寄稿の終わりは確かめられないため、雑誌の期間を置いた",
+     "audit": "2026-12-26 人物追加：与謝野晶子",
      "period_assumed": true
     }
    ]
@@ -8312,13 +8335,51 @@
      "note": "創刊号から「古い手帳から」を寄せ、「奈良五十首」も載せた。終わりは没日",
      "audit": "2026-12-26 人物追加：与謝野鉄幹",
      "period_assumed": true
+    },
+    {
+     "name": "与謝野晶子",
+     "role": "同人",
+     "from": "1921-11",
+     "to": "1927-04",
+     "url": "https://www.yosanoakiko-club.com/html/history.html",
+     "source_title": "与謝野晶子倶楽部「与謝野晶子について」年譜／コトバンク ブリタニカ国際大百科事典「明星」 https://kotobank.jp/word/明星-24435",
+     "unverified": false,
+     "note": "主宰は与謝野鉄幹である。期間は雑誌の刊行期間とした",
+     "audit": "2026-12-26 人物追加：与謝野晶子",
+     "period_assumed": true
+    },
+    {
+     "name": "中原綾子",
+     "role": "同人",
+     "from": "1921-11",
+     "to": "1927-04",
+     "url": "https://kotobank.jp/word/中原綾子-17302",
+     "source_title": "コトバンク 20世紀日本人名事典「中原綾子」",
+     "unverified": false,
+     "note": "第2次『明星』で活躍した。期間は雑誌の刊行期間とした",
+     "audit": "2026-12-26 人物追加：与謝野晶子",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "深尾須磨子",
+     "role": "同人",
+     "from": "1921-11",
+     "to": "1927-04",
+     "url": "https://kotobank.jp/word/深尾須磨子-123721",
+     "source_title": "コトバンク 改訂新版 世界大百科事典・日本人名大辞典「深尾須磨子」",
+     "unverified": false,
+     "note": "第2次『明星』に参加した。期間は雑誌の刊行期間とした",
+     "audit": "2026-12-26 人物追加：与謝野晶子",
+     "period_assumed": true,
+     "in_list": false
     }
    ]
   },
   {
    "group": "『冬柏』",
    "kind": "同人誌",
-   "from": "1930",
+   "from": "1930-03",
    "to": "1952",
    "url": "https://kotobank.jp/word/新詩社-81847",
    "source_title": "コトバンク ブリタニカ国際大百科事典「新詩社」／コトバンク 改訂新版 世界大百科事典「与謝野鉄幹」 https://kotobank.jp/word/与謝野鉄幹-22118",
@@ -8328,13 +8389,24 @@
     {
      "name": "与謝野鉄幹",
      "role": "主宰",
-     "from": "1930",
+     "from": "1930-03",
      "to": "1935-03-26",
      "url": "https://kotobank.jp/word/与謝野鉄幹-22118",
      "source_title": "コトバンク 改訂新版 世界大百科事典「与謝野鉄幹」／コトバンク 20世紀日本人名事典「平野万里」 https://kotobank.jp/word/平野万里-14821",
      "unverified": false,
      "note": "終わりは没日",
      "audit": "2026-12-26 人物追加：与謝野鉄幹"
+    },
+    {
+     "name": "与謝野晶子",
+     "role": "主宰",
+     "from": "1930-03",
+     "to": "1942-05-29",
+     "url": "https://www.fujishuppan.co.jp/wordpress/wp-content/uploads/2017/09/touhaku.pdf",
+     "source_title": "不二出版『冬柏』復刻版の案内（「与謝野寛・晶子＝主宰」）／与謝野晶子倶楽部 年譜 https://www.yosanoakiko-club.com/html/history.html",
+     "unverified": false,
+     "note": "与謝野鉄幹とともに創刊した。鉄幹の没後も続けた。終わりは没日",
+     "audit": "2026-12-26 人物追加：与謝野晶子"
     }
    ]
   },
@@ -11745,6 +11817,173 @@
      "period_assumed": true
     }
    ]
+  },
+  {
+   "group": "堺敷島会",
+   "kind": "会",
+   "from": "1896-05",
+   "to": null,
+   "url": "https://www.yosanoakiko-club.com/html/history.html",
+   "source_title": "与謝野晶子倶楽部「与謝野晶子について」年譜",
+   "note": "堺の旧派の歌の会。始まりは晶子が入会した月を置いた。会の結成と終わりは確かめられない",
+   "audit": "2026-12-26 人物追加：与謝野晶子",
+   "members": [
+    {
+     "name": "与謝野晶子",
+     "role": "会員",
+     "from": "1896-05",
+     "to": null,
+     "url": "https://www.yosanoakiko-club.com/html/history.html",
+     "source_title": "与謝野晶子倶楽部「与謝野晶子について」年譜",
+     "unverified": false,
+     "note": "『堺敷島会歌集』に短歌を載せた。終了の記載なし",
+     "audit": "2026-12-26 人物追加：与謝野晶子"
+    }
+   ]
+  },
+  {
+   "group": "関西青年文学会（浪華青年文学会）・『よしあし草』",
+   "kind": "結社",
+   "from": "1897-07",
+   "to": null,
+   "url": "https://www.yosanoakiko-club.com/html/history.html",
+   "source_title": "与謝野晶子倶楽部「与謝野晶子について」年譜",
+   "note": "1897年7月に浪華青年文学会として結成し、1899年2月に関西青年文学会と改称した。機関誌『よしあし草』は、のちに『関西文学』となった。終了の記載なし",
+   "audit": "2026-12-26 人物追加：与謝野晶子",
+   "members": [
+    {
+     "name": "与謝野晶子",
+     "role": "会員",
+     "from": "1899-02",
+     "to": null,
+     "url": "https://www.yosanoakiko-club.com/html/history.html",
+     "source_title": "与謝野晶子倶楽部「与謝野晶子について」年譜／コトバンク 日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典「与謝野晶子」 https://kotobank.jp/word/与謝野晶子-22117",
+     "unverified": false,
+     "note": "堺支会に入会し、新体詩と短歌を発表した。終了の記載なし",
+     "audit": "2026-12-26 人物追加：与謝野晶子"
+    },
+    {
+     "name": "河井酔茗",
+     "role": "中心人物",
+     "from": "1897-07",
+     "to": null,
+     "url": "https://www.yosanoakiko-club.com/html/history.html",
+     "source_title": "与謝野晶子倶楽部「与謝野晶子について」年譜",
+     "unverified": false,
+     "note": "会の結成の中心となった。終了の記載なし",
+     "audit": "2026-12-26 人物追加：与謝野晶子",
+     "in_list": false
+    },
+    {
+     "name": "河野鉄南",
+     "role": "中心人物",
+     "from": "1897-07",
+     "to": null,
+     "url": "https://www.yosanoakiko-club.com/html/history.html",
+     "source_title": "与謝野晶子倶楽部「与謝野晶子について」年譜",
+     "unverified": false,
+     "note": "会の結成の中心となった。終了の記載なし",
+     "audit": "2026-12-26 人物追加：与謝野晶子",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "閨秀文学会",
+   "kind": "会",
+   "from": "1907-06",
+   "to": null,
+   "url": "https://kotobank.jp/word/生田長江-15539",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)・20世紀日本人名事典「生田長江」",
+   "note": "生田長江、馬場孤蝶、森田草平らが女性に文学を講義した会。始まりは晶子が講師を引き受けた月とした。終了の記載なし",
+   "audit": "2026-12-26 人物追加：与謝野晶子",
+   "members": [
+    {
+     "name": "与謝野晶子",
+     "role": "会員",
+     "from": "1907-06",
+     "to": null,
+     "url": "https://www.yosanoakiko-club.com/html/history.html",
+     "source_title": "与謝野晶子倶楽部「与謝野晶子について」年譜",
+     "unverified": false,
+     "note": "講師を引き受けた。終了の記載なし",
+     "audit": "2026-12-26 人物追加：与謝野晶子"
+    },
+    {
+     "name": "生田長江",
+     "role": "主宰",
+     "from": "1907-06",
+     "to": null,
+     "url": "https://kotobank.jp/word/生田長江-15539",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)・20世紀日本人名事典「生田長江」",
+     "unverified": false,
+     "note": "会を結成した。終了の記載なし",
+     "audit": "2026-12-26 人物追加：与謝野晶子",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "馬場孤蝶",
+     "role": "会員",
+     "from": "1907-06",
+     "to": null,
+     "url": "https://www.yosanoakiko-club.com/html/history.html",
+     "source_title": "与謝野晶子倶楽部「与謝野晶子について」年譜",
+     "unverified": false,
+     "note": "講師を務めた。終了の記載なし",
+     "audit": "2026-12-26 人物追加：与謝野晶子",
+     "in_list": false
+    },
+    {
+     "name": "平塚らいてう",
+     "role": "会員",
+     "from": "1907-06",
+     "to": null,
+     "url": "https://kotobank.jp/word/平塚らいてう-121576",
+     "source_title": "コトバンク 20世紀日本人名事典「平塚らいてう」",
+     "unverified": false,
+     "note": "受講した。月は会の始まりとした。終了の記載なし",
+     "audit": "2026-12-26 人物追加：与謝野晶子",
+     "period_assumed": true,
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "青鞜社・『青鞜』",
+   "kind": "結社",
+   "from": "1911-09",
+   "to": "1916-02",
+   "url": "https://kotobank.jp/word/青鞜-86272",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)・山川 日本史小辞典「青鞜」",
+   "note": "平塚らいてうらが始めた女性の文芸雑誌。6巻52冊を刊行した",
+   "audit": "2026-12-26 人物追加：与謝野晶子",
+   "members": [
+    {
+     "name": "与謝野晶子",
+     "role": "賛助員",
+     "from": "1911-09",
+     "to": "1916-02",
+     "url": "https://kotobank.jp/word/青鞜-86272",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)・山川 日本史小辞典「青鞜」／与謝野晶子倶楽部「与謝野晶子について」年譜 https://www.yosanoakiko-club.com/html/history.html",
+     "unverified": false,
+     "note": "創刊号の巻頭に詩を寄せた。終わりは確かめられないため、雑誌の終刊を置いた",
+     "audit": "2026-12-26 人物追加：与謝野晶子",
+     "period_assumed": true
+    },
+    {
+     "name": "平塚らいてう",
+     "role": "主宰",
+     "from": "1911-09",
+     "to": null,
+     "url": "https://kotobank.jp/word/青鞜-86272",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)・山川 日本史小辞典「青鞜」",
+     "unverified": false,
+     "note": "創刊の中心となった。編集はのちに伊藤野枝に移った。移った月は確かめられない",
+     "audit": "2026-12-26 人物追加：与謝野晶子",
+     "in_list": false
+    }
+   ]
   }
  ],
  "coverage": {
@@ -11823,6 +12062,7 @@
   "仮名垣魯文": "粋狂連、『絵新聞日本地』、『魯文珍報』、いろは連の4件。",
   "島村抱月": "4件。龍土会、早稲田詩社、イプセン会は、参加を書いた資料がない",
   "山村暮鳥": "10件。自伝、いわき総合図書館の略年表、竹本寛秋と飛高隆夫の論文、コトバンクを調べた。",
-  "横溝正史": "探偵趣味の会。土曜会は出席の記録がなく加えていない"
+  "横溝正史": "探偵趣味の会。土曜会は出席の記録がなく加えていない",
+  "与謝野晶子": "8件。『明星』、『スバル』、『青鞜』、『冬柏』などの所属を調べた。観潮楼歌会は1910年3月の出席のみのため、交流とした"
  }
 }
