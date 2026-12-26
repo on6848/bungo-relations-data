@@ -6657,6 +6657,17 @@
      "unverified": false,
      "note": "入社と退社の月は確かめられない",
      "audit": "2026-12-26 人物追加：徳田秋声"
+    },
+    {
+     "name": "横溝正史",
+     "role": "社員",
+     "from": "1926-09",
+     "to": "1932",
+     "url": "https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl04.pdf",
+     "source_title": "「横溝正史 略年譜」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年）／コトバンク「横溝正史」20世紀日本人名事典・日本大百科全書(ニッポニカ)ほか https://kotobank.jp/word/横溝正史",
+     "unverified": false,
+     "note": "『新青年』の編集に加わり、1927年3月に編集長となる。1928年10月に『文芸倶楽部』、1932年3月に『探偵小説』の編集長に移り、同年の夏に退社した。『新青年』の編集長となった年を1928年、『探偵小説』へ移った年を1931年とする事典もある",
+     "audit": "2026-12-26 人物追加：横溝正史"
     }
    ]
   },
@@ -7077,6 +7088,98 @@
      "audit": "2026-12-26 人物追加：山村暮鳥"
     }
    ]
+  },
+  {
+   "org": "東川崎尋常小学校（神戸市）",
+   "org_kind": "学校",
+   "from": "1909",
+   "to": "1915",
+   "url": "https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl04.pdf",
+   "source_title": "「横溝正史 略年譜」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年）",
+   "note": "",
+   "audit": "2026-12-26 人物追加：横溝正史",
+   "members": [
+    {
+     "name": "横溝正史",
+     "role": "学生",
+     "from": "1909",
+     "to": "1915",
+     "url": "https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl04.pdf",
+     "source_title": "「横溝正史 略年譜」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年）",
+     "unverified": false,
+     "note": "入学と卒業の月は未確認",
+     "audit": "2026-12-26 人物追加：横溝正史"
+    }
+   ]
+  },
+  {
+   "org": "兵庫県立第二神戸中学校",
+   "org_kind": "学校",
+   "from": "1915",
+   "to": "1920",
+   "url": "https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl04.pdf",
+   "source_title": "「横溝正史 略年譜」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年）／兵庫県広報誌『ごこく』2014年冬号 https://web.pref.hyogo.lg.jp/gokoku/gokoku2014fuyu/HTML/index31.html",
+   "note": "神戸二中と略す",
+   "audit": "2026-12-26 人物追加：横溝正史",
+   "members": [
+    {
+     "name": "横溝正史",
+     "role": "学生",
+     "from": "1915",
+     "to": "1920",
+     "url": "https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl04.pdf",
+     "source_title": "「横溝正史 略年譜」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年）／兵庫県広報誌『ごこく』2014年冬号 https://web.pref.hyogo.lg.jp/gokoku/gokoku2014fuyu/HTML/index31.html",
+     "unverified": false,
+     "note": "入学と卒業の月は未確認",
+     "audit": "2026-12-26 人物追加：横溝正史"
+    }
+   ]
+  },
+  {
+   "org": "第一銀行 神戸支店",
+   "org_kind": "銀行",
+   "from": "1920",
+   "to": "1921",
+   "url": "https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl04.pdf",
+   "source_title": "「横溝正史 略年譜」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年）／兵庫県広報誌『ごこく』2014年冬号 https://web.pref.hyogo.lg.jp/gokoku/gokoku2014fuyu/HTML/index31.html",
+   "note": "",
+   "audit": "2026-12-26 人物追加：横溝正史",
+   "members": [
+    {
+     "name": "横溝正史",
+     "role": "社員",
+     "from": "1920",
+     "to": "1921",
+     "url": "https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl04.pdf",
+     "source_title": "「横溝正史 略年譜」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年）／兵庫県広報誌『ごこく』2014年冬号 https://web.pref.hyogo.lg.jp/gokoku/gokoku2014fuyu/HTML/index31.html",
+     "unverified": false,
+     "note": "神戸二中を卒業して勤め、約1年で退いた。月は未確認",
+     "audit": "2026-12-26 人物追加：横溝正史"
+    }
+   ]
+  },
+  {
+   "org": "大阪薬学専門学校",
+   "org_kind": "学校",
+   "from": "1921-04",
+   "to": "1924-03",
+   "url": "https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl04.pdf",
+   "source_title": "「横溝正史 略年譜」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年）／コトバンク「横溝正史」20世紀日本人名事典・日本大百科全書(ニッポニカ)ほか https://kotobank.jp/word/横溝正史",
+   "note": "後の大阪大学",
+   "audit": "2026-12-26 人物追加：横溝正史",
+   "members": [
+    {
+     "name": "横溝正史",
+     "role": "学生",
+     "from": "1921-04",
+     "to": "1924-03",
+     "url": "https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl04.pdf",
+     "source_title": "「横溝正史 略年譜」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年）／コトバンク「横溝正史」20世紀日本人名事典・日本大百科全書(ニッポニカ)ほか https://kotobank.jp/word/横溝正史",
+     "unverified": false,
+     "note": "在学中に『新青年』へ投稿した",
+     "audit": "2026-12-26 人物追加：横溝正史"
+    }
+   ]
   }
  ],
  "coverage": {
@@ -7154,7 +7257,8 @@
   "河東碧梧桐": "9件（正岡子規の日本新聞社1件を含む）",
   "仮名垣魯文": "神奈川県庁、横浜毎日新聞会社、仮名読新聞社、歌舞伎新報社、いろは新聞社、毎夕社（今日新聞）、東京絵入新聞社の7件。学校に通った記述はない。",
   "島村抱月": "8つの学校・新聞社・出版社に9件",
-  "山村暮鳥": "7件。小学校、神学校、日本聖公会、兵役"
+  "山村暮鳥": "7件。小学校、神学校、日本聖公会、兵役",
+  "横溝正史": "5組織。"
  },
  "moved_to_H": [
   {

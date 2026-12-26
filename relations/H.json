@@ -2975,6 +2975,18 @@
      "note": "社団法人の初代理事長。退いた時期は未確認",
      "audit": "2026-12-25 人物追加：江戸川乱歩",
      "period_assumed": true
+    },
+    {
+     "name": "横溝正史",
+     "role": "会員",
+     "from": "1947",
+     "to": null,
+     "url": "http://www.mystery.or.jp/prize/detail/10011",
+     "source_title": "日本推理作家協会「日本推理作家協会賞」選考経過／日本推理作家協会「日本推理作家協会賞」選考経過 http://www.mystery.or.jp/prize/detail/10021",
+     "unverified": false,
+     "note": "1947年12月の時点で探偵作家クラブ賞の詮衡委員に選ばれ、1949年2月には在京幹事として選考に加わった。入会の月と終わりの時期は未確認",
+     "audit": "2026-12-26 人物追加：横溝正史",
+     "period_assumed": true
     }
    ]
   },
@@ -2998,6 +3010,50 @@
      "unverified": false,
      "note": "第1回から第7回、第10回、第11回の選考に加わり、第15回の選評を書いた。ほかの回は未確認",
      "audit": "2026-12-25 人物追加：江戸川乱歩"
+    },
+    {
+     "name": "横溝正史",
+     "role": "選考委員",
+     "from": "1947-12",
+     "to": "1949-02",
+     "url": "http://www.mystery.or.jp/prize/detail/10011",
+     "source_title": "日本推理作家協会「日本推理作家協会賞」選考経過／日本推理作家協会「日本推理作家協会賞」選考経過 http://www.mystery.or.jp/prize/detail/10021",
+     "unverified": false,
+     "note": "第1回の詮衡委員に選ばれ、第2回は1949年2月13日の幹事会に出席した",
+     "audit": "2026-12-26 人物追加：横溝正史"
+    },
+    {
+     "name": "横溝正史",
+     "role": "選考委員",
+     "from": "1952",
+     "to": "1952",
+     "url": "http://www.mystery.or.jp/prize/detail/10051",
+     "source_title": "日本推理作家協会「日本推理作家協会賞」選考経過",
+     "unverified": false,
+     "note": "第5回の委員。病気のため会を欠席した",
+     "audit": "2026-12-26 人物追加：横溝正史"
+    },
+    {
+     "name": "横溝正史",
+     "role": "選考委員",
+     "from": "1963-04",
+     "to": "1963-04",
+     "url": "http://www.mystery.or.jp/prize/detail/10161",
+     "source_title": "日本推理作家協会「日本推理作家協会賞」選考経過",
+     "unverified": false,
+     "note": "第16回。1963年4月6日の選考委員会に加わった",
+     "audit": "2026-12-26 人物追加：横溝正史"
+    },
+    {
+     "name": "横溝正史",
+     "role": "選考委員",
+     "from": "1975",
+     "to": "1976-03",
+     "url": "http://www.mystery.or.jp/prize/detail/10281",
+     "source_title": "日本推理作家協会「日本推理作家協会賞」選考経過／日本推理作家協会「日本推理作家協会賞」選考経過 http://www.mystery.or.jp/prize/detail/10291",
+     "unverified": false,
+     "note": "第28回は書面で回答し、第29回は1976年3月30日の選考委員会に出席した",
+     "audit": "2026-12-26 人物追加：横溝正史"
     }
    ]
   },
@@ -3021,6 +3077,17 @@
      "unverified": false,
      "note": "第10回（1964年）は病中のため中島河太郎が代わって出席した",
      "audit": "2026-12-25 人物追加：江戸川乱歩"
+    },
+    {
+     "name": "横溝正史",
+     "role": "選考委員",
+     "from": "1969",
+     "to": "1971-07",
+     "url": "http://www.mystery.or.jp/prize/detail/20151",
+     "source_title": "日本推理作家協会「江戸川乱歩賞」選考経過／日本推理作家協会「江戸川乱歩賞」選考経過 http://www.mystery.or.jp/prize/detail/20161／日本推理作家協会「江戸川乱歩賞」選考経過 http://www.mystery.or.jp/prize/detail/20171",
+     "unverified": false,
+     "note": "第15回から第17回までの選考委員会に出席した。ほかの回は未確認",
+     "audit": "2026-12-26 人物追加：横溝正史"
     }
    ]
   },
@@ -3551,6 +3618,54 @@
      "in_list": false
     }
    ]
+  },
+  {
+   "org": "捕物作家クラブ",
+   "org_kind": "職能・親睦団体",
+   "from": "1949-07-07",
+   "to": null,
+   "url": "https://www.rikkyo.ac.jp/research/institute/rampo/qo9edr0000007xzr-att/mknpps000001bo6d.pdf",
+   "source_title": "立教大学江戸川乱歩記念大衆文化研究センター WEB展示「捕物帳の作家たち 捕物作家クラブ展」／豊島区立郷土資料館『かたりべ』127号（2018年） https://www.city.toshima.lg.jp/documents/8036/kataribe127.pdf",
+   "note": "捕物小説の作家らの親睦団体。会長は野村胡堂。後に日本作家クラブと改称した",
+   "audit": "2026-12-26 人物追加：横溝正史",
+   "members": [
+    {
+     "name": "横溝正史",
+     "role": "発起人・会員",
+     "from": "1949-07-07",
+     "to": null,
+     "url": "https://www.rikkyo.ac.jp/research/institute/rampo/qo9edr0000007xzr-att/mknpps000001bo6d.pdf",
+     "source_title": "立教大学江戸川乱歩記念大衆文化研究センター WEB展示「捕物帳の作家たち 捕物作家クラブ展」／豊島区立郷土資料館『かたりべ』127号（2018年） https://www.city.toshima.lg.jp/documents/8036/kataribe127.pdf",
+     "unverified": false,
+     "note": "終わりの時期は未確認",
+     "audit": "2026-12-26 人物追加：横溝正史",
+     "period_assumed": true
+    },
+    {
+     "name": "江戸川乱歩",
+     "role": "発起人",
+     "from": "1949-07-07",
+     "to": null,
+     "url": "https://www.rikkyo.ac.jp/research/institute/rampo/qo9edr0000007xzr-att/mknpps000001bo6d.pdf",
+     "source_title": "立教大学江戸川乱歩記念大衆文化研究センター WEB展示「捕物帳の作家たち 捕物作家クラブ展」／豊島区立郷土資料館『かたりべ』127号（2018年） https://www.city.toshima.lg.jp/documents/8036/kataribe127.pdf",
+     "unverified": false,
+     "note": "創立を思い立ち、横溝らと発起人として奔走した。終わりの時期は未確認",
+     "audit": "2026-12-26 人物追加：横溝正史",
+     "period_assumed": true
+    },
+    {
+     "name": "吉川英治",
+     "role": "会員",
+     "from": "1949-07-07",
+     "to": null,
+     "url": "https://www.rikkyo.ac.jp/research/institute/rampo/qo9edr0000007xzr-att/mknpps000001bo6d.pdf",
+     "source_title": "立教大学江戸川乱歩記念大衆文化研究センター WEB展示「捕物帳の作家たち 捕物作家クラブ展」",
+     "unverified": false,
+     "note": "創立に賛同した作家として名が挙がる。入会の月と終わりの時期は未確認",
+     "audit": "2026-12-26 人物追加：横溝正史",
+     "period_assumed": true
+    }
+   ]
   }
  ],
  "coverage": {
@@ -3629,6 +3744,7 @@
   "河東碧梧桐": "0件。コトバンクの各事典、『愛媛県史』、国立国会図書館「近代日本人の肖像」、虚子・子規・鳴雪の回想に、文学者の団体、選考委員、受賞の記述はない",
   "仮名垣魯文": "0件。コトバンクの各事典、国立国会図書館「近代日本人の肖像」、『かな反古』、『私の見た明治文壇』、国文学研究資料館の展示目録に、文学者の団体や顕彰の記述はない",
   "島村抱月": "0件。コトバンクの各事典、『早稲田大学百年史』第1巻・第2巻、「現代文藝百家小伝」を調べたが、作家の団体や選考委員の記述はなかった",
-  "山村暮鳥": "0件。コトバンク、いわき総合図書館の略年表、竹本寛秋の論文に、職能団体への所属と受賞の記述はない"
+  "山村暮鳥": "0件。コトバンク、いわき総合図書館の略年表、竹本寛秋の論文に、職能団体への所属と受賞の記述はない",
+  "横溝正史": "4団体"
  }
 }

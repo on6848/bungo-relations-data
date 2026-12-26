@@ -15505,7 +15505,7 @@
    "url": "https://rikkyo.repo.nii.ac.jp/record/2002214/files/BD1807335X_07.pdf",
    "source_title": "「江戸川乱歩旧蔵「戦時下資料」からみる乱歩の戦時下」（立教大学学術リポジトリ）／「江戸川乱歩旧蔵「戦時下資料」関連資料目録・解題」『大衆文化』35号 https://rikkyo.repo.nii.ac.jp/record/2003125/files/AA12321845_35_04.pdf",
    "unverified": false,
-   "note": "『探偵小説四十年』の「探偵小説行脚」の章による。橋本関雪が没した1945年2月より後で、年月日は未確認",
+   "note": "『探偵小説四十年』の「探偵小説行脚」の章による。橋本関雪が没した1945年2月より後で、年月日は未確認 乱歩は面会の様子を横溝正史への書簡に書いた（永井敦子の論文）",
    "audit": "2026-12-25 人物追加：江戸川乱歩"
   },
   {
@@ -23387,6 +23387,375 @@
    "unverified": false,
    "note": "2人の面会の記述はない",
    "audit": "2026-12-26 人物追加：山村暮鳥"
+  },
+  {
+   "people": [
+    "江戸川乱歩",
+    "横溝正史"
+   ],
+   "others": [
+    "西田政治"
+   ],
+   "from": "1925-04",
+   "to": "1925-04",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "二人が初めて会う。横溝は西田政治とともに探偵趣味の会に加わる",
+   "url": "https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl04.pdf",
+   "source_title": "「横溝正史 略年譜」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年）",
+   "unverified": false,
+   "note": "日と場所は未確認",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "江戸川乱歩",
+    "横溝正史"
+   ],
+   "others": [],
+   "from": "1925",
+   "to": "1926",
+   "kind": "書簡（期間）",
+   "in_person": false,
+   "place": null,
+   "detail": "横溝が乱歩に多くの手紙を送る。手紙は乱歩がまとめ、書簡集として残る",
+   "url": "https://rikkyo.repo.nii.ac.jp/record/16487/files/AA12252913_06_03.pdf",
+   "source_title": "永井敦子「「妖しの世界への誘い―谷崎・乱歩・横溝」展を開催して」『センター通信』6号（立教大学江戸川乱歩記念大衆文化研究センター、2012年）",
+   "unverified": false,
+   "note": "大正14年から15年までの手紙。通数と各書簡の日付は未確認",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "江戸川乱歩",
+    "横溝正史"
+   ],
+   "others": [],
+   "from": "1925-11",
+   "to": "1925-11",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "東京",
+   "detail": "乱歩と横溝がともに上京し、探偵作家や翻訳家を紹介される",
+   "url": "https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl04.pdf",
+   "source_title": "「横溝正史 略年譜」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年）／石川巧「活字との密約：『貼雑年譜』に見る乱歩の雑誌偏愛」『立教大学日本文学』127号 https://rikkyo.repo.nii.ac.jp/record/22131/files/AN0024904X_127_05.pdf",
+   "unverified": false,
+   "note": "日は未確認",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "江戸川乱歩",
+    "横溝正史"
+   ],
+   "others": [],
+   "from": "1926",
+   "to": "1926",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "乱歩が電報で横溝を東京に呼ぶ",
+   "url": "https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl01.pdf",
+   "source_title": "野本瑠美インタビュー「父と娘の日記からたどる、横溝正史の面影」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年）／「横溝正史 略年譜」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年） https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl04.pdf／サライ.jp（小学館）の横溝正史の記事 https://serai.jp/hobby/297694",
+   "unverified": false,
+   "note": "電報の月日は未確認",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "江戸川乱歩",
+    "横溝正史"
+   ],
+   "others": [],
+   "from": "1926-09-24",
+   "to": "1926-09-24",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 読売新聞社講堂",
+   "detail": "探偵作家が演じた寸劇「ユリエ殺し」で、乱歩が巡査、横溝が撃たれる観客の役を務める",
+   "url": "https://rikkyo.repo.nii.ac.jp/record/22002/files/AA12321845_16_11.pdf",
+   "source_title": "後藤隆基「大正末期から昭和初期における探偵小説と演劇の交差：江戸川乱歩宛長谷川伸書簡群を視座として」『大衆文化』16号（2017年）",
+   "unverified": false,
+   "note": "〈講演と映画と探偵寸劇の会〉の演目",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "江戸川乱歩",
+    "横溝正史"
+   ],
+   "others": [],
+   "from": "1935-08-07",
+   "to": "1935-08-09",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "長野県 上諏訪",
+   "detail": "探偵小説の選集の件で、二人が手紙を交わす",
+   "url": "https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl02.pdf",
+   "source_title": "横溝正史日記の翻刻『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年）",
+   "unverified": false,
+   "note": "横溝の日記による。8月7日に乱歩の手紙が届いて返事を出し、8日にも手紙を書き、9日に履歴の問い合わせに答えた",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "江戸川乱歩",
+    "横溝正史"
+   ],
+   "others": [],
+   "from": "1937",
+   "to": "1937",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "乱歩が横溝の長編『真珠郎』に序文を寄せる",
+   "url": "https://rikkyo.repo.nii.ac.jp/record/16509/files/AA12252913_01_05.pdf",
+   "source_title": "落合教幸「江戸川乱歩と横溝正史―「本陣殺人事件」評を中心に―」『センター通信』（立教大学江戸川乱歩記念大衆文化研究センター、2007年）／「横溝正史 略年譜」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年） https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl04.pdf",
+   "unverified": false,
+   "note": "単行本は1937年4月に六人社から刊行された",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "江戸川乱歩",
+    "横溝正史"
+   ],
+   "others": [
+    "本位田準一"
+   ],
+   "from": "1937-07",
+   "to": "1937-07",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "長野県 上諏訪",
+   "detail": "乱歩が本位田準一と療養中の横溝を訪ね、2、3日滞在する",
+   "url": "https://rikkyo.repo.nii.ac.jp/record/2000808/files/AA12321845_28_04.pdf",
+   "source_title": "小松史生子「湖面の恋、湖底の泥」『大衆文化』28号（2023年）／「横溝正史 略年譜」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年） https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl04.pdf",
+   "unverified": false,
+   "note": "日は未確認",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "江戸川乱歩",
+    "横溝正史"
+   ],
+   "others": [],
+   "from": "1938",
+   "to": "1938",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "長野県 上諏訪",
+   "detail": "乱歩が諏訪大社の御柱大祭の見物を兼ねて横溝を訪ね、2泊する",
+   "url": "https://rikkyo.repo.nii.ac.jp/record/2000808/files/AA12321845_28_04.pdf",
+   "source_title": "小松史生子「湖面の恋、湖底の泥」『大衆文化』28号（2023年）／「横溝正史 略年譜」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年） https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl04.pdf",
+   "unverified": false,
+   "note": "月は出典で食い違う。乱歩の『探偵小説四十年』を引く論文は7月、世田谷文学館の略年譜は10月とする",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "江戸川乱歩",
+    "横溝正史"
+   ],
+   "others": [],
+   "from": "1946-05",
+   "to": "1946-05",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "乱歩が「本陣殺人事件」の感想を書き、アイリッシュの『ファントム・レディ』を貸すと約束する",
+   "url": "https://www.rikkyo.ac.jp/research/institute/rampo/qo9edr0000007xzr-att/mknpps000001kvr2.pdf",
+   "source_title": "立教大学江戸川乱歩記念大衆文化研究センター WEB展示資料",
+   "unverified": false,
+   "note": "本は5月24日に送った。書簡の控えは1946年5月3日から31日までのもの",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "江戸川乱歩",
+    "横溝正史"
+   ],
+   "others": [],
+   "from": "1947-01",
+   "to": "1947-01",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "乱歩が「本陣殺人事件」を論じた原稿を横溝に送り、発表の前に内容を伝える",
+   "url": "https://www.rikkyo.ac.jp/research/institute/rampo/qo9edr0000007xzr-att/mknpps000001kvr2.pdf",
+   "source_title": "立教大学江戸川乱歩記念大衆文化研究センター WEB展示資料",
+   "unverified": false,
+   "note": "書簡の控えは1947年1月8日から15日までのもの",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "江戸川乱歩",
+    "横溝正史"
+   ],
+   "others": [],
+   "from": "1947-02",
+   "to": "1947-03",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "乱歩が『宝石』に「「本陣殺人事件」を読む」を発表し、論理的な手法を評価しつつ犯人の描き方に不満を述べる",
+   "url": "https://www.rikkyo.ac.jp/research/institute/rampo/qo9edr0000007xzr-att/mknpps000001kvr2.pdf",
+   "source_title": "立教大学江戸川乱歩記念大衆文化研究センター WEB展示資料／落合教幸「江戸川乱歩と横溝正史―「本陣殺人事件」評を中心に―」『センター通信』（立教大学江戸川乱歩記念大衆文化研究センター、2007年） https://rikkyo.repo.nii.ac.jp/record/16509/files/AA12252913_01_05.pdf",
+   "unverified": false,
+   "note": "1947年2・3月合併号",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "江戸川乱歩",
+    "横溝正史"
+   ],
+   "others": [],
+   "from": "1947",
+   "to": "1947",
+   "kind": "書簡（期間）",
+   "in_person": false,
+   "place": null,
+   "detail": "「蝶々殺人事件」の映画化で、乱歩が疎開中の横溝に代わって打ち合わせを行い、手紙で報告と相談をする",
+   "url": "https://www.rikkyo.ac.jp/research/institute/rampo/qo9edr0000007xzr-att/mknpps000001kvr2.pdf",
+   "source_title": "立教大学江戸川乱歩記念大衆文化研究センター WEB展示資料",
+   "unverified": false,
+   "note": "映画「蝶々失踪事件」は1947年12月23日に公開された。各書簡の日付は未確認",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "江戸川乱歩",
+    "横溝正史"
+   ],
+   "others": [
+    "西田政治",
+    "鬼怒川浩"
+   ],
+   "from": "1947-11",
+   "to": "1947-11",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "岡山県 岡田村",
+   "detail": "乱歩が西田政治と疎開先の横溝を訪ね、最後の夜に3人で連句を巻く",
+   "url": "https://www.rikkyo.ac.jp/research/institute/rampo/qo9edr0000007xzr-att/mknpps000001kvr2.pdf",
+   "source_title": "立教大学江戸川乱歩記念大衆文化研究センター WEB展示資料／野本瑠美インタビュー「父と娘の日記からたどる、横溝正史の面影」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年） https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl01.pdf",
+   "unverified": false,
+   "note": "日は未確認。鬼怒川浩も写真に写る",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "江戸川乱歩",
+    "横溝正史"
+   ],
+   "others": [],
+   "from": "1948-01",
+   "to": "1948-10",
+   "kind": "書簡（期間）",
+   "in_person": false,
+   "place": null,
+   "detail": "横溝の日記に、乱歩との手紙のやり取りが続けて記される",
+   "url": "https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl02.pdf",
+   "source_title": "横溝正史日記の翻刻『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年）",
+   "unverified": false,
+   "note": "日記の翻刻に基づく。1月と10月は記載の範囲",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "江戸川乱歩",
+    "横溝正史"
+   ],
+   "others": [
+    "城昌幸"
+   ],
+   "from": "1949",
+   "to": "1949",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "乱歩が横溝と城昌幸に、捕物作家のクラブを作ることを勧める",
+   "url": "https://www.city.toshima.lg.jp/documents/8036/kataribe127.pdf",
+   "source_title": "豊島区立郷土資料館『かたりべ』127号（2018年）",
+   "unverified": true,
+   "note": "乱歩が1949年3月22日付で野村胡堂に送った書簡より前のこと。勧めた手段と月日は未確認",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "江戸川乱歩",
+    "横溝正史"
+   ],
+   "others": [],
+   "from": "1950-01-13",
+   "to": "1950-01-13",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 成城",
+   "detail": "乱歩が横溝の家を訪ねる",
+   "url": "https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl01.pdf",
+   "source_title": "野本瑠美インタビュー「父と娘の日記からたどる、横溝正史の面影」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年）",
+   "unverified": false,
+   "note": "日付は当時の日記による",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "谷崎潤一郎",
+    "横溝正史"
+   ],
+   "others": [],
+   "from": "1937-04",
+   "to": "1937-04",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "谷崎が横溝の長編『真珠郎』の題字を書く",
+   "url": "https://rikkyo.repo.nii.ac.jp/record/16487/files/AA12252913_06_03.pdf",
+   "source_title": "永井敦子「「妖しの世界への誘い―谷崎・乱歩・横溝」展を開催して」『センター通信』6号（立教大学江戸川乱歩記念大衆文化研究センター、2012年）／「横溝正史 略年譜」『世田谷文学館収蔵資料〈調査と探究〉03 横溝正史／海野十三』（世田谷文学館、2026年） https://setabun.or.jp/collection/publication_collection/pdf/research_no03_dl04.pdf",
+   "unverified": false,
+   "note": "年月は単行本の刊行の月（六人社）。書いた日は未確認",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "坂口安吾",
+    "横溝正史"
+   ],
+   "others": [],
+   "from": "1947-08-25",
+   "to": "1947-08-26",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "安吾が『東京新聞』の「推理小説について」で、横溝の「蝶々殺人事件」を論じる",
+   "url": "https://www.aozora.gr.jp/cards/001095/card42874.html",
+   "source_title": "坂口安吾「推理小説について」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：横溝正史"
+  },
+  {
+   "people": [
+    "坂口安吾",
+    "横溝正史"
+   ],
+   "others": [],
+   "from": "1950-04",
+   "to": "1950-04",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "安吾が『新潮』の「推理小説論」で、横溝の作品を論じる",
+   "url": "https://www.aozora.gr.jp/cards/001095/card43189.html",
+   "source_title": "坂口安吾「推理小説論」（青空文庫）",
+   "unverified": false,
+   "note": "『新潮』第47巻第4号",
+   "audit": "2026-12-26 人物追加：横溝正史"
   }
  ],
  "coverage": {
@@ -23465,6 +23834,7 @@
   "河東碧梧桐": "27件。相手は正岡子規、高浜虚子、夏目漱石、森鷗外、久米正雄",
   "仮名垣魯文": "福沢諭吉の名を自序に書いた1件のみ。対面と書簡は、事典、『かな反古』、『私の見た明治文壇』、国文学研究資料館の展示目録、青空文庫の検索に見つからない",
   "島村抱月": "11件。このほかに、抱月が加わる項目が5件ある",
-  "山村暮鳥": "9件。公開されている暮鳥の詩集と自伝、青空文庫、大学の論文を調べた"
+  "山村暮鳥": "9件。公開されている暮鳥の詩集と自伝、青空文庫、大学の論文を調べた",
+  "横溝正史": "江戸川乱歩、谷崎潤一郎、坂口安吾（誌上）。ほかの人物との面会・書簡の記述は確かめられない"
  }
 }
