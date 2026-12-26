@@ -29,8 +29,8 @@ def check(k, where, r, names):
     if dated(r) and r.get('from') and r.get('to') and yr(r['to'], True) < yr(r['from']): errors.append(f'{k} {where}：to が from より前')
     if not r.get('unverified') and not (r.get('url') or r.get('source_title')): errors.append(f'{k} {where}：出典なし')
 
-def usable(r):   # 図に使う条件：開始の日付があり、日付の形式が正しく、出典で確かめてある
-    return bool(r.get('from')) and dated(r) and not r.get('unverified') and bool(r.get('url') or r.get('source_title'))
+def usable(r):   # 図に使う条件：開始の日付があり、日付の形式が正しく、出典で確かめてある。時期がおおよそのもの（date_approx）は使わない
+    return bool(r.get('from')) and dated(r) and not r.get('unverified') and not r.get('date_approx') and bool(r.get('url') or r.get('source_title'))
 
 def load(k):
     f = f'{HERE}/{k}.json'
