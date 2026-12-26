@@ -3577,6 +3577,18 @@
      "unverified": true,
      "note": "創刊（1933年10月）の後に、横光利一、藤沢桓夫、村山知義らと同人に加わった。加わった年月と離れた年月の記載はない",
      "audit": "2026-12-26 人物追加：里見弴"
+    },
+    {
+     "name": "岸田國士",
+     "role": "同人",
+     "from": "1937-02",
+     "to": null,
+     "url": "https://www.aozora.gr.jp/cards/001154/card44452.html",
+     "source_title": "岸田國士「文学界後記」（『文学界』1937年2月号。青空文庫）",
+     "unverified": false,
+     "note": "「文学界後記」を編輯当番として書き、同人の考えを述べた。始まりはこの号の月で、同人となった月と離れた月は確かめられない",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
     }
    ]
   },
@@ -3769,6 +3781,18 @@
      "unverified": false,
      "note": "創刊の同人14人の一人",
      "audit": "2026-12-25 人物追加：横光利一"
+    },
+    {
+     "name": "岸田國士",
+     "role": "同人",
+     "from": "1924",
+     "to": "1927-05",
+     "url": "https://www.aozora.gr.jp/cards/001154/card44748.html",
+     "source_title": "岸田國士「横光君といふ人」（『文学界』1948年4月号。青空文庫）／岸田國士「『文壇波動調』欄記事」（『文芸時代』1924年12月号。青空文庫） https://www.aozora.gr.jp/cards/001154/card44333.html／コトバンク 日本大百科全書(ニッポニカ)「文芸時代」 https://kotobank.jp/word/文芸時代-128411",
+     "unverified": false,
+     "note": "創刊の後に菅忠雄の誘いで同人となった。1924年12月号から「文壇波動調」欄に書いた。終わりは雑誌の終刊とした",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
     }
    ]
   },
@@ -6066,6 +6090,18 @@
      "note": "創刊時の同人。終わりは第1次の終刊",
      "audit": "2026-12-25 人物追加：久米正雄",
      "period_assumed": true
+    },
+    {
+     "name": "岸田國士",
+     "role": "常連",
+     "from": "1924-03",
+     "to": "1925-06",
+     "url": "https://www.aozora.gr.jp/cards/001154/card44449.html",
+     "source_title": "岸田國士「芝居と僕」（『劇作』1937年1〜9月。青空文庫）／コトバンク 改訂新版 世界大百科事典「演劇新潮」 https://kotobank.jp/word/演劇新潮-1150136",
+     "unverified": false,
+     "note": "同人ではない。3月号の「古い玩具」が最初の戯曲の発表で、4月号からは匿名の雑文も書いた。終わりは雑誌の終刊とした",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
     }
    ]
   },
@@ -6523,6 +6559,79 @@
      "unverified": false,
      "note": "第1回の観劇の後の雑談に加わった。終了の記載なし",
      "audit": "2026-12-25 人物追加：三好達治"
+    },
+    {
+     "name": "岸田國士",
+     "role": "主宰",
+     "from": "1950-08-01",
+     "to": "1954-03-05",
+     "url": "https://tsukuba.repo.nii.ac.jp/record/5170/files/5.pdf",
+     "source_title": "野知幸「「詩劇」の試み―「マチネ・ポエティク」、「雲の会」と三島由紀夫「邯鄲」」（筑波大学）／岸田國士「雲の会」（『文学界』1950年11月号。青空文庫） https://www.aozora.gr.jp/cards/001154/card44823.html",
+     "unverified": false,
+     "note": "福田恆存、三島由紀夫とともに提唱した",
+     "audit": "2026-12-26 人物追加：岸田國士"
+    },
+    {
+     "name": "三島由紀夫",
+     "role": "主宰",
+     "from": "1950-08-01",
+     "to": "1954-03-05",
+     "url": "https://tsukuba.repo.nii.ac.jp/record/5170/files/5.pdf",
+     "source_title": "野知幸「「詩劇」の試み―「マチネ・ポエティク」、「雲の会」と三島由紀夫「邯鄲」」（筑波大学）",
+     "unverified": false,
+     "note": "岸田、福田恆存とともに提唱した。終わりは会の終わりとした",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
+    },
+    {
+     "name": "大岡昇平",
+     "role": "会員",
+     "from": "1951-05",
+     "to": null,
+     "url": "https://tsukuba.repo.nii.ac.jp/record/5170/files/5.pdf",
+     "source_title": "野知幸「「詩劇」の試み―「マチネ・ポエティク」、「雲の会」と三島由紀夫「邯鄲」」（筑波大学）",
+     "unverified": false,
+     "note": "1951年の雑誌『演劇』創刊号の会員名簿に名がある。入会した月は確かめられない",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
+    },
+    {
+     "name": "坂口安吾",
+     "role": "会員",
+     "from": "1951-05",
+     "to": null,
+     "url": "https://tsukuba.repo.nii.ac.jp/record/5170/files/5.pdf",
+     "source_title": "野知幸「「詩劇」の試み―「マチネ・ポエティク」、「雲の会」と三島由紀夫「邯鄲」」（筑波大学）",
+     "unverified": false,
+     "note": "1951年の雑誌『演劇』創刊号の会員名簿に名がある。入会した月は確かめられない",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
+    },
+    {
+     "name": "石川淳",
+     "role": "会員",
+     "from": "1951-05",
+     "to": null,
+     "url": "https://tsukuba.repo.nii.ac.jp/record/5170/files/5.pdf",
+     "source_title": "野知幸「「詩劇」の試み―「マチネ・ポエティク」、「雲の会」と三島由紀夫「邯鄲」」（筑波大学）",
+     "unverified": false,
+     "note": "1951年の雑誌『演劇』創刊号の会員名簿に名がある。入会した月は確かめられない",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "福田恆存",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1950-08-01",
+     "to": "1954-03-05",
+     "url": "https://tsukuba.repo.nii.ac.jp/record/5170/files/5.pdf",
+     "source_title": "野知幸「「詩劇」の試み―「マチネ・ポエティク」、「雲の会」と三島由紀夫「邯鄲」」（筑波大学）",
+     "unverified": false,
+     "note": "岸田、三島とともに提唱した。終わりは会の終わりとした",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
     }
    ]
   },
@@ -7614,6 +7723,17 @@
      "unverified": false,
      "note": "シナリオ「狂つた一頁」を書く。終了の記載なし",
      "audit": "2026-12-25 人物追加：横光利一"
+    },
+    {
+     "name": "岸田國士",
+     "role": "同人",
+     "from": "1926",
+     "to": null,
+     "url": "https://waseda.repo.nii.ac.jp/record/16500/files/Honbun-6435.pdf",
+     "source_title": "李聖傑「川端康成の「魔界」に関する研究」（早稲田大学 博士学位論文、2013年）資料四「川端康成の年譜」／十重田裕一「横光利一における大正・昭和期メディアと文学の研究」（早稲田大学 博士学位論文、2010年） https://waseda.repo.nii.ac.jp/record/1102/files/Honbun-5471.pdf",
+     "unverified": false,
+     "note": "川端康成、横光利一、片岡鉄兵らと加わった。聯盟の終わりは確かめられない",
+     "audit": "2026-12-26 人物追加：岸田國士"
     }
    ]
   },
@@ -12680,6 +12800,419 @@
      "in_list": false
     }
    ]
+  },
+  {
+   "group": "新劇協会",
+   "kind": "会",
+   "from": "1919",
+   "to": "1929",
+   "url": "https://kotobank.jp/word/新劇協会-168105",
+   "source_title": "コトバンク ブリタニカ「新劇協会」",
+   "note": "畑中蓼坡が主宰した劇団。1926年から一時期、文藝春秋社が経営した",
+   "audit": "2026-12-26 人物追加：岸田國士",
+   "members": [
+    {
+     "name": "岸田國士",
+     "role": "同人",
+     "from": "1926-10",
+     "to": "1927",
+     "url": "https://www.aozora.gr.jp/cards/001154/card44390.html",
+     "source_title": "岸田國士「新劇協会の更生について」（『読売新聞』1926年10月14日。青空文庫）／岸田國士「岩田豊雄と私」（文学座パンフレット、1953年12月。青空文庫） https://www.aozora.gr.jp/cards/001154/card44854.html／岸田國士「新劇衰微の兆」（『読売新聞』1928年1月27日。青空文庫） https://www.aozora.gr.jp/cards/001154/card44542.html",
+     "unverified": false,
+     "note": "菊池寛と畑中蓼坡の誘いで指導に加わり、演出も担当した。1928年1月の文章には、すでに手を引いたとある",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
+    },
+    {
+     "name": "菊池寛",
+     "role": "主宰",
+     "from": "1926-10",
+     "to": null,
+     "url": "https://www.aozora.gr.jp/cards/001154/card44390.html",
+     "source_title": "岸田國士「新劇協会の更生について」（『読売新聞』1926年10月14日。青空文庫）／岸田國士「岩田豊雄と私」（文学座パンフレット、1953年12月。青空文庫） https://www.aozora.gr.jp/cards/001154/card44854.html／コトバンク ブリタニカ「新劇協会」 https://kotobank.jp/word/新劇協会-168105",
+     "unverified": false,
+     "note": "文藝春秋社の経営とし、岸田、関口次郎、高田保に指導を頼んだ。経営から離れた時期は確かめられない",
+     "audit": "2026-12-26 人物追加：岸田國士"
+    },
+    {
+     "name": "横光利一",
+     "role": "同人",
+     "from": "1926",
+     "to": null,
+     "url": "https://www.aozora.gr.jp/cards/001154/card44854.html",
+     "source_title": "岸田國士「岩田豊雄と私」（文学座パンフレット、1953年12月。青空文庫）／岸田國士「横光君の印象」（『文芸往来』1949年3月号。青空文庫） https://www.aozora.gr.jp/cards/001154/card44756.html",
+     "unverified": false,
+     "note": "岸田の求めで協力し、菊池の戯曲「真似」を演出した。協力の終わりは確かめられない",
+     "audit": "2026-12-26 人物追加：岸田國士"
+    },
+    {
+     "name": "畑中蓼坡",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1919",
+     "to": "1929",
+     "url": "https://kotobank.jp/word/新劇協会-168105",
+     "source_title": "コトバンク ブリタニカ「新劇協会」",
+     "unverified": false,
+     "note": "創立者。1929年の追悼公演を最後に解散した",
+     "audit": "2026-12-26 人物追加：岸田國士"
+    },
+    {
+     "name": "岩田豊雄",
+     "in_list": false,
+     "role": "同人",
+     "from": "1927",
+     "to": null,
+     "url": "https://kotobank.jp/word/獅子文六-73252",
+     "source_title": "コトバンク 20世紀日本人名事典「獅子文六」／岸田國士「岩田豊雄と私」（青空文庫） https://www.aozora.gr.jp/cards/001154/card44854.html",
+     "unverified": false,
+     "note": "岸田の求めで協力し、「クノック」を演出した",
+     "audit": "2026-12-26 人物追加：岸田國士"
+    },
+    {
+     "name": "関口次郎",
+     "in_list": false,
+     "role": "同人",
+     "from": "1926",
+     "to": null,
+     "url": "https://www.aozora.gr.jp/cards/001154/card44854.html",
+     "source_title": "岸田國士「岩田豊雄と私」（文学座パンフレット、1953年12月。青空文庫）",
+     "unverified": false,
+     "note": "岸田、高田保とともに指導を頼まれた",
+     "audit": "2026-12-26 人物追加：岸田國士"
+    },
+    {
+     "name": "高田保",
+     "in_list": false,
+     "role": "同人",
+     "from": "1926",
+     "to": null,
+     "url": "https://www.aozora.gr.jp/cards/001154/card44854.html",
+     "source_title": "岸田國士「岩田豊雄と私」（文学座パンフレット、1953年12月。青空文庫）",
+     "unverified": false,
+     "note": "岸田、関口次郎とともに指導を頼まれた",
+     "audit": "2026-12-26 人物追加：岸田國士"
+    }
+   ]
+  },
+  {
+   "group": "新劇研究所",
+   "kind": "会",
+   "from": "1928",
+   "to": null,
+   "url": "https://kotobank.jp/word/獅子文六-73252",
+   "source_title": "コトバンク 20世紀日本人名事典「獅子文六」／コトバンク 20世紀日本人名事典「関口次郎」 https://kotobank.jp/word/関口次郎-1084907",
+   "note": "新劇協会の研究生を引き継いだ俳優の養成所。1年で解散したとされる。設立を1927年とする事典もある",
+   "audit": "2026-12-26 人物追加：岸田國士",
+   "members": [
+    {
+     "name": "岸田國士",
+     "role": "主宰",
+     "from": "1928",
+     "to": null,
+     "url": "https://www.aozora.gr.jp/cards/001154/card44854.html",
+     "source_title": "岸田國士「岩田豊雄と私」（文学座パンフレット、1953年12月。青空文庫）／岸田國士「新劇衰微の兆」（『読売新聞』1928年1月27日。青空文庫） https://www.aozora.gr.jp/cards/001154/card44542.html／コトバンク 20世紀日本人名事典「獅子文六」 https://kotobank.jp/word/獅子文六-73252",
+     "unverified": false,
+     "note": "岩田豊雄、関口次郎と研究生を引き受けた。解散の月は確かめられない",
+     "audit": "2026-12-26 人物追加：岸田國士"
+    },
+    {
+     "name": "岩田豊雄",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1928",
+     "to": null,
+     "url": "https://kotobank.jp/word/獅子文六-73252",
+     "source_title": "コトバンク 20世紀日本人名事典「獅子文六」",
+     "unverified": false,
+     "note": "岸田、関口と研究生を引き受けた",
+     "audit": "2026-12-26 人物追加：岸田國士"
+    },
+    {
+     "name": "関口次郎",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1928",
+     "to": null,
+     "url": "https://kotobank.jp/word/関口次郎-1084907",
+     "source_title": "コトバンク 20世紀日本人名事典「関口次郎」",
+     "unverified": false,
+     "note": "岸田、岩田と研究生を引き受けた。この事典は設立を1927年とする",
+     "audit": "2026-12-26 人物追加：岸田國士"
+    }
+   ]
+  },
+  {
+   "group": "『悲劇喜劇』（第1次）",
+   "kind": "同人誌",
+   "from": "1928-10",
+   "to": "1929-07",
+   "url": "https://kotobank.jp/word/悲劇喜劇-119442",
+   "source_title": "コトバンク ブリタニカ「悲劇喜劇」",
+   "note": "第一書房の発行。1929年7月の第10号で終わった。1947年創刊の同じ題の雑誌は別の雑誌である",
+   "audit": "2026-12-26 人物追加：岸田國士",
+   "members": [
+    {
+     "name": "岸田國士",
+     "role": "主宰",
+     "from": "1928-10",
+     "to": "1929-07",
+     "url": "https://kotobank.jp/word/悲劇喜劇-119442",
+     "source_title": "コトバンク ブリタニカ・改訂新版 世界大百科事典「悲劇喜劇」",
+     "unverified": false,
+     "note": "編集の責任者",
+     "audit": "2026-12-26 人物追加：岸田國士"
+    },
+    {
+     "name": "阪中正夫",
+     "in_list": false,
+     "role": "編集",
+     "from": "1928-10",
+     "to": "1929-07",
+     "url": "https://kotobank.jp/word/悲劇喜劇-119442",
+     "source_title": "コトバンク ブリタニカ「悲劇喜劇」",
+     "unverified": false,
+     "note": "編集の助手",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
+    },
+    {
+     "name": "中村正常",
+     "in_list": false,
+     "role": "編集",
+     "from": "1928-10",
+     "to": "1929-07",
+     "url": "https://kotobank.jp/word/悲劇喜劇-119442",
+     "source_title": "コトバンク ブリタニカ「悲劇喜劇」",
+     "unverified": false,
+     "note": "編集の助手",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "『劇作』（第1次）",
+   "kind": "同人誌",
+   "from": "1932-03",
+   "to": "1940-12",
+   "url": "https://kotobank.jp/word/劇作-168173",
+   "source_title": "コトバンク ブリタニカ「劇作」",
+   "note": "白水社の発行。阪中正夫が中心となって始め、新しい劇作家を育てた",
+   "audit": "2026-12-26 人物追加：岸田國士",
+   "members": [
+    {
+     "name": "岸田國士",
+     "role": "相談役",
+     "from": "1932-03",
+     "to": "1940-12",
+     "url": "https://kotobank.jp/word/劇作-168173",
+     "source_title": "コトバンク ブリタニカ「劇作」／岸田國士「劇作と私」（青空文庫） https://www.aozora.gr.jp/cards/001154/card44649.html",
+     "unverified": false,
+     "note": "岩田豊雄とともに相談役となった。本人は、創刊に直接の力は貸さず、陰から応援したと書く。終わりは雑誌の終刊とした",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
+    },
+    {
+     "name": "阪中正夫",
+     "in_list": false,
+     "role": "同人",
+     "from": "1932-03",
+     "to": "1940-12",
+     "url": "https://kotobank.jp/word/阪中正夫-1077508",
+     "source_title": "コトバンク「阪中正夫」／コトバンク ブリタニカ「劇作」 https://kotobank.jp/word/劇作-168173",
+     "unverified": false,
+     "note": "創刊を呼びかけた。終わりは雑誌の終刊とした",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
+    },
+    {
+     "name": "田中千禾夫",
+     "in_list": false,
+     "role": "同人",
+     "from": "1932-03",
+     "to": "1940-12",
+     "url": "https://kotobank.jp/word/田中千禾夫-93839",
+     "source_title": "コトバンク「田中千禾夫」／コトバンク ブリタニカ「劇作」 https://kotobank.jp/word/劇作-168173",
+     "unverified": false,
+     "note": "創刊同人。「おふくろ」を載せた。終わりは雑誌の終刊とした",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
+    },
+    {
+     "name": "小山祐士",
+     "in_list": false,
+     "role": "同人",
+     "from": "1932-03",
+     "to": "1940-12",
+     "url": "https://kotobank.jp/word/小山祐士-66357",
+     "source_title": "コトバンク「小山祐士」／コトバンク ブリタニカ「劇作」 https://kotobank.jp/word/劇作-168173",
+     "unverified": false,
+     "note": "創刊同人。終わりは雑誌の終刊とした",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
+    },
+    {
+     "name": "内村直也",
+     "in_list": false,
+     "role": "同人",
+     "from": "1932-03",
+     "to": "1940-12",
+     "url": "https://kotobank.jp/word/内村直也-168218",
+     "source_title": "コトバンク「内村直也」／コトバンク ブリタニカ「劇作」 https://kotobank.jp/word/劇作-168173",
+     "unverified": false,
+     "note": "創刊同人。「秋水嶺」を載せた。終わりは雑誌の終刊とした",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
+    },
+    {
+     "name": "菅原卓",
+     "in_list": false,
+     "role": "同人",
+     "from": "1932-03",
+     "to": "1940-12",
+     "url": "https://kotobank.jp/word/菅原卓-1083553",
+     "source_title": "コトバンク「菅原卓」／コトバンク ブリタニカ「劇作」 https://kotobank.jp/word/劇作-168173",
+     "unverified": false,
+     "note": "創刊同人。終わりは雑誌の終刊とした",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
+    },
+    {
+     "name": "川口一郎",
+     "in_list": false,
+     "role": "同人",
+     "from": "1932-03",
+     "to": "1940-12",
+     "url": "https://kotobank.jp/word/川口一郎-1067699",
+     "source_title": "コトバンク「川口一郎」／コトバンク ブリタニカ「劇作」 https://kotobank.jp/word/劇作-168173",
+     "unverified": false,
+     "note": "創刊の年に同人となり、「二十六番館」を載せた。終わりは雑誌の終刊とした",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "築地座",
+   "kind": "会",
+   "from": "1932-02",
+   "to": "1935",
+   "url": "https://kotobank.jp/word/友田恭助-105951",
+   "source_title": "コトバンク 世界大百科事典「友田恭助」／コトバンク 日本大百科全書(ニッポニカ)「文学座」 https://kotobank.jp/word/文学座-128323",
+   "note": "友田恭助と田村秋子の夫妻が作った劇団",
+   "audit": "2026-12-26 人物追加：岸田國士",
+   "members": [
+    {
+     "name": "岸田國士",
+     "role": "同人",
+     "from": "1932-02",
+     "to": "1935",
+     "url": "https://www.aozora.gr.jp/cards/001154/card44464.html",
+     "source_title": "岸田國士「戦死した友田恭助氏」（『報知新聞』1937年10月9日。青空文庫）／コトバンク 精選版 日本国語大辞典・日本大百科全書(ニッポニカ)「岸田国士」 https://kotobank.jp/word/岸田国士-16084",
+     "unverified": false,
+     "note": "友田夫妻らと集まって結成したと書く。「牛山ホテル」が上演された。終わりは劇団の解散とした",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
+    },
+    {
+     "name": "友田恭助",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1932-02",
+     "to": "1935",
+     "url": "https://kotobank.jp/word/友田恭助-105951",
+     "source_title": "コトバンク 世界大百科事典「友田恭助」",
+     "unverified": false,
+     "note": "田村秋子とともに結成した",
+     "audit": "2026-12-26 人物追加：岸田國士"
+    },
+    {
+     "name": "田村秋子",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1932-02",
+     "to": "1935",
+     "url": "https://kotobank.jp/word/友田恭助-105951",
+     "source_title": "コトバンク 世界大百科事典「友田恭助」",
+     "unverified": false,
+     "note": "友田恭助とともに結成した",
+     "audit": "2026-12-26 人物追加：岸田國士"
+    },
+    {
+     "name": "久保田万太郎",
+     "in_list": false,
+     "role": "同人",
+     "from": "1932",
+     "to": "1935",
+     "url": "https://kotobank.jp/word/久保田万太郎-16487",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「久保田万太郎」",
+     "unverified": false,
+     "note": "演出を引き受けた。終わりは劇団の解散とした",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "文学座",
+   "kind": "会",
+   "from": "1937-09",
+   "to": null,
+   "url": "https://kotobank.jp/word/文学座-128323",
+   "source_title": "コトバンク 日本大百科全書(ニッポニカ)・デジタル大辞泉・精選版 日本国語大辞典「文学座」",
+   "note": "岸田、岩田豊雄、久保田万太郎の3人が幹事となって作った劇団",
+   "audit": "2026-12-26 人物追加：岸田國士",
+   "members": [
+    {
+     "name": "岸田國士",
+     "role": "主宰",
+     "from": "1937-09",
+     "to": null,
+     "url": "https://www.aozora.gr.jp/cards/001154/card44610.html",
+     "source_title": "岸田國士「文学座第一回試演に際して」（1938年。青空文庫）／岸田國士「十年の足跡」（文学座パンフレット、1948年1月。青空文庫） https://www.aozora.gr.jp/cards/001154/card44744.html／コトバンク 日本大百科全書(ニッポニカ)「文学座」 https://kotobank.jp/word/文学座-128323",
+     "unverified": false,
+     "note": "幹事。3人が6か月ごとに交代で責任者を務めた。比較的早く責任者の地位を退いたと書くが、その年は確かめられない",
+     "audit": "2026-12-26 人物追加：岸田國士"
+    },
+    {
+     "name": "岩田豊雄",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1937-09",
+     "to": null,
+     "url": "https://kotobank.jp/word/文学座-128323",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)・デジタル大辞泉・精選版 日本国語大辞典「文学座」",
+     "unverified": false,
+     "note": "幹事",
+     "audit": "2026-12-26 人物追加：岸田國士"
+    },
+    {
+     "name": "久保田万太郎",
+     "in_list": false,
+     "role": "主宰",
+     "from": "1937-09",
+     "to": null,
+     "url": "https://kotobank.jp/word/文学座-128323",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)・デジタル大辞泉・精選版 日本国語大辞典「文学座」",
+     "unverified": false,
+     "note": "幹事",
+     "audit": "2026-12-26 人物追加：岸田國士"
+    },
+    {
+     "name": "森本薫",
+     "in_list": false,
+     "role": "同人",
+     "from": "1941",
+     "to": "1946-10-06",
+     "url": "https://kotobank.jp/word/森本薫-142935",
+     "source_title": "コトバンク ブリタニカ「森本薫」",
+     "unverified": false,
+     "note": "座付きの作者。終わりは没日",
+     "audit": "2026-12-26 人物追加：岸田國士",
+     "period_assumed": true
+    }
+   ]
   }
  ],
  "coverage": {
@@ -12763,6 +13296,7 @@
   "島木赤彦": "事典（コトバンク）、宮川康雄の論文9件、桑原隆の論文の略年譜、塩尻市の解説で確認。商業誌への寄稿と投稿は加えていない",
   "立原道造": "第2次『四季』の編集同人。在学中に短歌の『詩歌』と一高短歌会に加わり、『こかげ』『偽画』『未成年』を創刊した。『コギト』『文藝汎論』『椎の木』『作品』『日本浪曼派』は、同人とする記述がないため加えていない",
   "伊藤整": "椎の木、文芸レビュー、新文学研究、新文芸時代、文学生活、文学者など10件。『詩と詩論』は寄稿者で、同人とする記述がない",
-  "中村草田男": "5つの雑誌・会に6件。『ホトトギス』、東大俳句会、『楽天』、『萬緑』、松山の『俳句』"
+  "中村草田男": "5つの雑誌・会に6件。『ホトトギス』、東大俳句会、『楽天』、『萬緑』、松山の『俳句』",
+  "岸田國士": "11件。演劇の団体と雑誌、『文芸時代』、『文学界』、雲の会"
  }
 }
