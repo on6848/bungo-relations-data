@@ -8291,6 +8291,25 @@
      "audit": "2026-12-26 人物追加：森茉莉"
     }
    ]
+  },
+  {
+   "org": "渋民尋常高等小学校（岩手県）",
+   "org_kind": "学校",
+   "note": "",
+   "audit": "2026-12-26 石川啄木の勤め先の不足分",
+   "members": [
+    {
+     "name": "石川啄木",
+     "role": "教員",
+     "from": "1906-04",
+     "to": "1907-04",
+     "url": "https://www.library.city.aomori.aomori.jp/aomoricity_history/trivia/201-/206.pdf",
+     "source_title": "青森市民図書館 歴史資料室の資料（第206回）",
+     "unverified": false,
+     "note": "代用教員。資料は、明治39年4月に代用教員となり、翌年4月に免職されたと書く",
+     "audit": "2026-12-26 石川啄木の勤め先の不足分"
+    }
+   ]
   }
  ],
  "coverage": {

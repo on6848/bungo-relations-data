@@ -41,8 +41,8 @@ flowchart LR
 | `v2-additions/residence-fill-2026-12-25.json` | 住所が分からなかった期間を調べて埋めた記録（1 行目のファイルに統合済み） | 21件 |
 | `relations/A.json` | 結社・同人誌・会への所属 | 301の集まり・837件 |
 | `relations/B.json` | 師弟関係 | 199件 |
-| `relations/C.json` | 記録に残る交流（対面・書簡・誌上） | 1,440件 |
-| `relations/D.json` | 学校・勤務先への在籍 | 287の組織・503件 |
+| `relations/C.json` | 記録に残る交流（対面・書簡・誌上） | 1,467件 |
+| `relations/D.json` | 学校・勤務先への在籍 | 288の組織・504件 |
 | `relations/E.json` | 文学思潮・派（転向は期間を分ける） | 169件 |
 | `relations/H.json` | 文学者の団体・顕彰の組織・文学賞の選考委員会 | 73の団体・290件 |
 | `relations/F-*.json` | 作品の初出の雑誌・新聞と、事典が書く作品の思潮 | 20,598作品 |
@@ -66,16 +66,16 @@ flowchart LR
 | 出典の種類 | 主なサイト（記録の件数、上位5） | サイト数 | 記録の件数 |
 |---|---|---:|---:|
 | 国立国会図書館 | [国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/)（5,725）、[国立国会図書館サーチ](https://ndlsearch.ndl.go.jp/)（3,866）、[近代日本人の肖像ほか](https://www.ndl.go.jp/)（78）、[レファレンス協同データベース](https://crd.ndl.go.jp/)（45） | 4 | 9,643 |
-| 大学・研究論文 | [兵庫教育大学](https://hyogo-u.repo.nii.ac.jp/)（645）、[広島大学](https://hiroshima.repo.nii.ac.jp/)（533）、[早稲田大学](https://waseda.repo.nii.ac.jp/)（477）、[toyo.repo.nii.ac.jp](https://toyo.repo.nii.ac.jp/)（349）、[jstage.jst.go.jp](https://www.jstage.jst.go.jp/)（301） | 207 | 6,536 |
-| 文学館・記念館・顕彰団体 | [調布市武者小路実篤記念館](https://www.mushakoji.org/)（4,113）、[坂口安吾デジタルミュージアム](https://ango-museum.jp/)（185）、[kanazawa-museum.jp](https://www.kanazawa-museum.jp/)（178）、[setabun.or.jp](https://www.setabun.or.jp/)（155）、[kanabun.or.jp](https://www.kanabun.or.jp/)（136） | 29 | 5,303 |
-| 著作の本文 | [青空文庫](https://www.aozora.gr.jp/)（4,996）、[ウィキソース](https://ja.wikisource.org/)（5） | 2 | 5,001 |
-| 事典 | [コトバンク](https://kotobank.jp/)（1,886） | 1 | 1,886 |
-| 自治体・国の機関 | [library.city.hiroshima.jp](https://www.library.city.hiroshima.jp/)（194）、[文京区](https://www.city.bunkyo.lg.jp/)（168）、[兵庫県立美術館](https://www.artm.pref.hyogo.jp/)（142）、[新宿区](https://www.city.shinjuku.lg.jp/)（95）、[新宿区立図書館](https://www.library.shinjuku.tokyo.jp/)（76） | 153 | 1,511 |
-| 新聞・出版社 | [講談社](https://www.kodansha.co.jp/)（192）、[新潮社](https://www.shinchosha.co.jp/)（72）、[文春オンライン](https://bunshun.jp/)（28）、[双葉社 COLORFUL](https://colorful.futabanet.jp/)（24）、[本の話（文藝春秋）](https://books.bunshun.jp/)（17） | 25 | 399 |
+| 大学・研究論文 | [兵庫教育大学](https://hyogo-u.repo.nii.ac.jp/)（645）、[広島大学](https://hiroshima.repo.nii.ac.jp/)（533）、[早稲田大学](https://waseda.repo.nii.ac.jp/)（478）、[toyo.repo.nii.ac.jp](https://toyo.repo.nii.ac.jp/)（350）、[jstage.jst.go.jp](https://www.jstage.jst.go.jp/)（303） | 208 | 6,553 |
+| 文学館・記念館・顕彰団体 | [調布市武者小路実篤記念館](https://www.mushakoji.org/)（4,113）、[坂口安吾デジタルミュージアム](https://ango-museum.jp/)（185）、[kanazawa-museum.jp](https://www.kanazawa-museum.jp/)（178）、[setabun.or.jp](https://www.setabun.or.jp/)（155）、[kanabun.or.jp](https://www.kanabun.or.jp/)（136） | 29 | 5,304 |
+| 著作の本文 | [青空文庫](https://www.aozora.gr.jp/)（5,006）、[ウィキソース](https://ja.wikisource.org/)（5） | 2 | 5,011 |
+| 事典 | [コトバンク](https://kotobank.jp/)（1,884） | 1 | 1,884 |
+| 自治体・国の機関 | [library.city.hiroshima.jp](https://www.library.city.hiroshima.jp/)（194）、[文京区](https://www.city.bunkyo.lg.jp/)（169）、[兵庫県立美術館](https://www.artm.pref.hyogo.jp/)（142）、[新宿区](https://www.city.shinjuku.lg.jp/)（92）、[新宿区立図書館](https://www.library.shinjuku.tokyo.jp/)（76） | 153 | 1,512 |
+| 新聞・出版社 | [講談社](https://www.kodansha.co.jp/)（193）、[新潮社](https://www.shinchosha.co.jp/)（72）、[文春オンライン](https://bunshun.jp/)（28）、[双葉社 COLORFUL](https://colorful.futabanet.jp/)（24）、[本の話（文藝春秋）](https://books.bunshun.jp/)（17） | 25 | 400 |
 | Wikipedia | [ウィキペディア日本語版](https://ja.wikipedia.org/)（303） | 1 | 303 |
-| その他 | [archive.org](https://archive.org/)（98）、[mokichi.or.jp](https://www.mokichi.or.jp/)（82）、[gutenberg.org](https://www.gutenberg.org/)（81）、[bokusui.jp](https://bokusui.jp/)（65）、[bungaku-report.com](https://bungaku-report.com/)（57） | 234 | 1,579 |
+| その他 | [archive.org](https://archive.org/)（98）、[mokichi.or.jp](https://www.mokichi.or.jp/)（82）、[gutenberg.org](https://www.gutenberg.org/)（81）、[bokusui.jp](https://bokusui.jp/)（65）、[bungaku-report.com](https://bungaku-report.com/)（57） | 236 | 1,585 |
 
-全27,869件の記録のうち、URL がウィキペディアのみの記録は70件（居住地70件）である。URL がなく書誌名のみを書いた記録は14件である。
+全27,897件の記録のうち、URL がウィキペディアのみの記録は70件（居住地70件）である。URL がなく書誌名のみを書いた記録は14件である。
 <!-- /出典サイト -->
 
 武者小路実篤記念館の件数が多いのは、同館が公開する作品の目録から、武者小路実篤の作品を1編ずつ収録したためである。
