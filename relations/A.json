@@ -1223,6 +1223,18 @@
      "source_title": "コトバンク 改訂新版 世界大百科事典「早稲田文学」",
      "unverified": false,
      "note": "編集者"
+    },
+    {
+     "name": "島村抱月",
+     "role": "記者",
+     "from": "1894",
+     "to": "1898-10",
+     "url": "https://www.eco.nihon-u.ac.jp/center/cgs/pdf/cgs_wp-202102.pdf",
+     "source_title": "「現代文藝百家小伝」（『新潮』1910年1月。日本大学経済学部 CGS Working Paper No.2021-02 に収録）／コトバンク 日本大百科全書(ニッポニカ)「早稲田文学」 https://kotobank.jp/word/早稲田文学-154113／コトバンク 改訂新版 世界大百科事典「島村抱月」 https://kotobank.jp/word/島村抱月-75181",
+     "unverified": false,
+     "note": "東京専門学校を卒業したあと記者となり、評論を載せた。終わりは確かめられないため、雑誌の休刊を置いた",
+     "audit": "2026-12-26 人物追加：島村抱月",
+     "period_assumed": true
     }
    ]
   },
@@ -1248,14 +1260,13 @@
     },
     {
      "name": "島村抱月",
-     "in_list": false,
      "role": "主宰",
      "from": "1906-02",
-     "to": null,
+     "to": "1913",
      "url": "https://kotobank.jp/word/文芸協会-128408",
-     "source_title": "コトバンク 改訂新版 世界大百科事典「文芸協会」",
-     "unverified": true,
-     "note": "発足の中心。逍遥との対立で離れた時期は未確認"
+     "source_title": "コトバンク 改訂新版 世界大百科事典「文芸協会」／新宿区ゆかりの人物データベース「島村抱月」 https://www.library.shinjuku.tokyo.jp/database/jinbutuyukari/030/post29.html ／『早稲田大学百年史』第2巻 コマ613・623",
+     "unverified": false,
+     "note": "発足の中心となり、幹事と演劇研究所の講師を務めた。1913年に幹事を辞め、芸術座を作った"
     },
     {
      "name": "泉鏡花",
@@ -2256,7 +2267,6 @@
     },
     {
      "name": "島村抱月",
-     "in_list": false,
      "role": "主宰",
      "from": "1906-01",
      "to": null,
@@ -11320,6 +11330,197 @@
      "period_assumed": true
     }
    ]
+  },
+  {
+   "group": "『新著月刊』",
+   "kind": "同人誌",
+   "from": "1897",
+   "to": null,
+   "url": "https://kotobank.jp/word/後藤宙外-65504",
+   "source_title": "コトバンク 20世紀日本人名事典「後藤宙外」",
+   "note": "後藤宙外が1897年に創刊した文芸雑誌。終刊の時期は確かめられない",
+   "audit": "2026-12-26 人物追加：島村抱月",
+   "members": [
+    {
+     "name": "島村抱月",
+     "role": "記者",
+     "from": "1897",
+     "to": null,
+     "url": "https://www.eco.nihon-u.ac.jp/center/cgs/pdf/cgs_wp-202102.pdf",
+     "source_title": "「現代文藝百家小伝」（『新潮』1910年1月。日本大学経済学部 CGS Working Paper No.2021-02 に収録）／田山花袋「明治文学の概観」（青空文庫） https://www.aozora.gr.jp/cards/000214/card48960.html",
+     "unverified": false,
+     "note": "始まりは雑誌の創刊の年を置いた。終了の記載なし",
+     "audit": "2026-12-26 人物追加：島村抱月",
+     "period_assumed": true
+    },
+    {
+     "name": "後藤宙外",
+     "role": "主宰",
+     "from": "1897",
+     "to": null,
+     "url": "https://kotobank.jp/word/後藤宙外-65504",
+     "source_title": "コトバンク 20世紀日本人名事典「後藤宙外」",
+     "unverified": false,
+     "note": "1899年に春陽堂に入り、『新小説』の編集に移った。『新著月刊』を離れた時期は確かめられない",
+     "audit": "2026-12-26 人物追加：島村抱月",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "近松研究会",
+   "kind": "会",
+   "from": "1898",
+   "to": null,
+   "url": "https://kotobank.jp/word/東儀鉄笛-18973",
+   "source_title": "コトバンク 20世紀日本人名事典「東儀鉄笛」",
+   "note": "近松門左衛門の作品を研究した会。終了の記載なし",
+   "audit": "2026-12-26 人物追加：島村抱月",
+   "members": [
+    {
+     "name": "島村抱月",
+     "role": "会員",
+     "from": "1898",
+     "to": null,
+     "url": "https://kotobank.jp/word/東儀鉄笛-18973",
+     "source_title": "コトバンク 20世紀日本人名事典「東儀鉄笛」",
+     "unverified": false,
+     "note": "東儀鉄笛、土肥春曙らと会を作った。終了の記載なし",
+     "audit": "2026-12-26 人物追加：島村抱月"
+    },
+    {
+     "name": "東儀鉄笛",
+     "role": "会員",
+     "from": "1898",
+     "to": null,
+     "url": "https://kotobank.jp/word/東儀鉄笛-18973",
+     "source_title": "コトバンク 20世紀日本人名事典「東儀鉄笛」",
+     "unverified": false,
+     "note": "終了の記載なし",
+     "audit": "2026-12-26 人物追加：島村抱月",
+     "in_list": false
+    },
+    {
+     "name": "土肥春曙",
+     "role": "会員",
+     "from": "1898",
+     "to": null,
+     "url": "https://kotobank.jp/word/東儀鉄笛-18973",
+     "source_title": "コトバンク 20世紀日本人名事典「東儀鉄笛」",
+     "unverified": false,
+     "note": "終了の記載なし",
+     "audit": "2026-12-26 人物追加：島村抱月",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "芸術座（第1次）",
+   "kind": "会",
+   "from": "1913-07",
+   "to": "1919",
+   "url": "https://www.sumakomatsui.or.jp/dictionary/index.html",
+   "source_title": "松井須磨子協会「松井須磨子辞典」／コトバンク ブリタニカ国際大百科事典・精選版 日本国語大辞典「芸術座」 https://kotobank.jp/word/芸術座-58911",
+   "note": "文芸協会を離れた抱月と松井須磨子が作った新劇の劇団。1914年の『復活』が評判となった。抱月と須磨子が没し、1919年に解散した",
+   "audit": "2026-12-26 人物追加：島村抱月",
+   "members": [
+    {
+     "name": "島村抱月",
+     "role": "主宰",
+     "from": "1913-07",
+     "to": "1918-11-05",
+     "url": "https://www.sumakomatsui.or.jp/dictionary/index.html",
+     "source_title": "松井須磨子協会「松井須磨子辞典」／コトバンク ブリタニカ国際大百科事典・精選版 日本国語大辞典「芸術座」 https://kotobank.jp/word/芸術座-58911",
+     "unverified": false,
+     "note": "翻訳と演出を手がけた。終わりは没日",
+     "audit": "2026-12-26 人物追加：島村抱月"
+    },
+    {
+     "name": "松井須磨子",
+     "role": "同人",
+     "from": "1913-07",
+     "to": "1919-01",
+     "url": "https://www.sumakomatsui.or.jp/dictionary/index.html",
+     "source_title": "松井須磨子協会「松井須磨子辞典」／コトバンク ブリタニカ国際大百科事典・精選版 日本国語大辞典「芸術座」 https://kotobank.jp/word/芸術座-58911",
+     "unverified": false,
+     "note": "主演の女優",
+     "audit": "2026-12-26 人物追加：島村抱月",
+     "in_list": false
+    },
+    {
+     "name": "中村吉蔵",
+     "role": "同人",
+     "from": "1913",
+     "to": "1919",
+     "url": "https://kotobank.jp/word/中村吉蔵-17088",
+     "source_title": "コトバンク ブリタニカ国際大百科事典「中村吉蔵」",
+     "unverified": false,
+     "note": "脚本部の主任として社会劇を書いた",
+     "audit": "2026-12-26 人物追加：島村抱月",
+     "in_list": false
+    },
+    {
+     "name": "楠山正雄",
+     "role": "同人",
+     "from": "1913",
+     "to": "1919",
+     "url": "https://kotobank.jp/word/楠山正雄-55379",
+     "source_title": "コトバンク 20世紀日本人名事典・ブリタニカ国際大百科事典「楠山正雄」",
+     "unverified": false,
+     "note": "脚本部で翻訳と脚色を受け持った",
+     "audit": "2026-12-26 人物追加：島村抱月",
+     "in_list": false
+    },
+    {
+     "name": "秋田雨雀",
+     "role": "同人",
+     "from": "1913",
+     "to": "1914",
+     "url": "https://kotobank.jp/word/秋田雨雀-14485",
+     "source_title": "コトバンク 百科事典マイペディア「秋田雨雀」",
+     "unverified": false,
+     "note": "幹事となり、翌年に退いた",
+     "audit": "2026-12-26 人物追加：島村抱月",
+     "in_list": false
+    },
+    {
+     "name": "秋田雨雀",
+     "role": "同人",
+     "from": "1918",
+     "to": "1919",
+     "url": "https://kotobank.jp/word/秋田雨雀-14485",
+     "source_title": "コトバンク 百科事典マイペディア「秋田雨雀」",
+     "unverified": false,
+     "note": "復帰して脚本研究会を始めた。終わりは劇団の解散の年を置いた",
+     "audit": "2026-12-26 人物追加：島村抱月",
+     "period_assumed": true,
+     "in_list": false
+    },
+    {
+     "name": "水谷竹紫",
+     "role": "同人",
+     "from": "1913",
+     "to": null,
+     "url": "https://kotobank.jp/word/水谷竹紫-16832",
+     "source_title": "コトバンク 20世紀日本人名事典「水谷竹紫」",
+     "unverified": false,
+     "note": "理事となった。終了の記載なし",
+     "audit": "2026-12-26 人物追加：島村抱月",
+     "in_list": false
+    },
+    {
+     "name": "沢田正二郎",
+     "role": "同人",
+     "from": "1913",
+     "to": "1914",
+     "url": "https://kotobank.jp/word/沢田正二郎-18077",
+     "source_title": "コトバンク 日本大百科全書(ニッポニカ)「沢田正二郎」",
+     "unverified": false,
+     "note": "俳優。1914年に退いた。のちに戻り、1917年に再び離れて新国劇を作った",
+     "audit": "2026-12-26 人物追加：島村抱月",
+     "in_list": false
+    }
+   ]
   }
  ],
  "coverage": {
@@ -11395,6 +11596,7 @@
   "徳田秋声": "11件。記念館の記事と館報、鏡花の年譜の補訂、事典を調べた。俳句結社の秋声会（1895年〜）の会員とする記述はない",
   "福沢諭吉": "明六社、三田演説会、交詢社の3件。",
   "河東碧梧桐": "24件（9つの集まり。ほかの会員を含む）。『層雲』の所属は既にある",
-  "仮名垣魯文": "粋狂連、『絵新聞日本地』、『魯文珍報』、いろは連の4件。"
+  "仮名垣魯文": "粋狂連、『絵新聞日本地』、『魯文珍報』、いろは連の4件。",
+  "島村抱月": "4件。龍土会、早稲田詩社、イプセン会は、参加を書いた資料がない"
  }
 }

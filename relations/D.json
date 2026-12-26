@@ -883,6 +883,29 @@
      "unverified": false,
      "note": "高等予科に入る",
      "audit": "2026-12-26 人物追加：種田山頭火"
+    },
+    {
+     "name": "島村抱月",
+     "role": "学生",
+     "from": "1891",
+     "to": "1894",
+     "url": "https://www.eco.nihon-u.ac.jp/center/cgs/pdf/cgs_wp-202102.pdf",
+     "source_title": "「現代文藝百家小伝」（『新潮』1910年1月。日本大学経済学部 CGS Working Paper No.2021-02 に収録）／『早稲田大学百年史』第1巻 コマ955 https://chronicle100-150.waseda.jp/-site_media/media/content/14/1/pageindices/index955.html",
+     "unverified": false,
+     "note": "文学科の第2期の卒業生",
+     "audit": "2026-12-26 人物追加：島村抱月"
+    },
+    {
+     "name": "島村抱月",
+     "role": "教員",
+     "from": "1899-03",
+     "to": "1902-03",
+     "url": "https://chronicle100-150.waseda.jp/-site_media/media/content/14/1/pageindices/index766.html",
+     "source_title": "『早稲田大学百年史』第1巻 コマ766／『早稲田大学百年史』第1巻 コマ954 https://chronicle100-150.waseda.jp/-site_media/media/content/14/1/pageindices/index954.html／神奈川近代文学館「神奈川近代文学年表」明治31年〜45年 https://www.kanabun.or.jp/bungakukan/kanagawabungaku/timeline/m31-45/",
+     "unverified": false,
+     "note": "始まりは、高等予科の講師に名が載る月とした。講師になった月は確かめられない。1902年3月8日に留学生として横浜を発った",
+     "audit": "2026-12-26 人物追加：島村抱月",
+     "period_assumed": true
     }
    ]
   },
@@ -1058,6 +1081,17 @@
      "unverified": false,
      "note": "文学科に入り、中退した",
      "audit": "2026-12-26 人物追加：種田山頭火"
+    },
+    {
+     "name": "島村抱月",
+     "role": "教員",
+     "from": "1905-10",
+     "to": "1913",
+     "url": "https://osaka-shoin.repo.nii.ac.jp/record/1380/files/KJ00000382895.pdf",
+     "source_title": "熊沢美紀「島村抱月文芸評論の研究」（『樟蔭国文学』21、1983年）p.80／『早稲田大学百年史』第1巻 コマ955 https://chronicle100-150.waseda.jp/-site_media/media/content/14/1/pageindices/index955.html／『早稲田大学百年史』第2巻 コマ414 https://chronicle100-150.waseda.jp/-site_media/media/content/15/2/pageindices/index414.html／コトバンク 20世紀日本人名事典「島村抱月」 https://kotobank.jp/word/島村抱月-75181",
+     "unverified": false,
+     "note": "留学から帰って講師となり、のちに英文学科の教務主任と教授を務めた。芸術座を始めた1913年に辞めた。月は確かめられない",
+     "audit": "2026-12-26 人物追加：島村抱月"
     }
    ]
   },
@@ -1509,6 +1543,18 @@
      "unverified": false,
      "note": "客員の記者として復帰した。社告は3月21日。離れた時期は確かめられない",
      "audit": "2026-12-26 人物追加：徳田秋声"
+    },
+    {
+     "name": "島村抱月",
+     "role": "社員",
+     "from": "1899-12",
+     "to": "1902-03",
+     "url": "https://dl.ndl.go.jp/pid/1230321",
+     "source_title": "徳田秋声『思ひ出るまゝ』（文学社、1936年）コマ81／「現代文藝百家小伝」（『新潮』1910年1月。日本大学経済学部 CGS Working Paper No.2021-02 に収録） https://www.eco.nihon-u.ac.jp/center/cgs/pdf/cgs_wp-202102.pdf／コトバンク 日本大百科全書(ニッポニカ)「島村抱月」 https://kotobank.jp/word/島村抱月-75181",
+     "unverified": false,
+     "note": "「月曜付録」を主宰した。秋声が1899年12月に入社したとき、すでに記事を書いていた。始まりは確かめられないためこの月とし、終わりは留学の出発とした",
+     "audit": "2026-12-26 人物追加：島村抱月",
+     "period_assumed": true
     }
    ]
   },
@@ -6893,6 +6939,25 @@
      "audit": "2026-12-26 人物追加：仮名垣魯文"
     }
    ]
+  },
+  {
+   "org": "東京日日新聞社",
+   "org_kind": "新聞社",
+   "note": "1911年に大阪毎日新聞社に合併された",
+   "audit": "2026-12-26 人物追加：島村抱月",
+   "members": [
+    {
+     "name": "島村抱月",
+     "role": "社員",
+     "from": "1905-10",
+     "to": "1906",
+     "url": "https://osaka-shoin.repo.nii.ac.jp/record/1380/files/KJ00000382895.pdf",
+     "source_title": "熊沢美紀「島村抱月文芸評論の研究」（『樟蔭国文学』21、1983年）p.80／正宗白鳥『文壇人物評論』（中央公論社、1932年） コマ37〜38 https://dl.ndl.go.jp/pid/1213952",
+     "unverified": false,
+     "note": "月曜付録を主宰した。白鳥は、満1年を過ぎて社を離れたと書く。終わりの月は確かめられない",
+     "audit": "2026-12-26 人物追加：島村抱月"
+    }
+   ]
   }
  ],
  "coverage": {
@@ -6968,7 +7033,8 @@
   "徳田秋声": "7件",
   "福沢諭吉": "適塾、慶應義塾、時事新報社、江戸幕府の外国方の4件。慶應義塾で森鷗外（1892年に審美学を開講）と時期が重なる",
   "河東碧梧桐": "9件（正岡子規の日本新聞社1件を含む）",
-  "仮名垣魯文": "神奈川県庁、横浜毎日新聞会社、仮名読新聞社、歌舞伎新報社、いろは新聞社、毎夕社（今日新聞）、東京絵入新聞社の7件。学校に通った記述はない。"
+  "仮名垣魯文": "神奈川県庁、横浜毎日新聞会社、仮名読新聞社、歌舞伎新報社、いろは新聞社、毎夕社（今日新聞）、東京絵入新聞社の7件。学校に通った記述はない。",
+  "島村抱月": "8つの学校・新聞社・出版社に9件"
  },
  "moved_to_H": [
   {
