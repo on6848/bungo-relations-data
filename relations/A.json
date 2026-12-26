@@ -1505,6 +1505,18 @@
      "unverified": false,
      "note": "編集同人。同人制は創刊の翌年に解消した。1923年5月号に「蠅」を発表",
      "audit": "2026-12-25 人物追加：横光利一"
+    },
+    {
+     "name": "直木三十五",
+     "role": "常連",
+     "from": "1923-01",
+     "to": "1934-02-24",
+     "url": "https://kotobank.jp/word/直木三十五-107527",
+     "source_title": "コトバンク ブリタニカ国際大百科事典「直木三十五」／横浜市金沢区役所「直木三十五と富岡の家」略年表（2011年） https://web.archive.org/web/20141214004929/http://www.city.yokohama.lg.jp/kanazawa/kusei/kikaku/naoki35/file/naoki-shiryou.pdf／尾形大「モデルとしての『文藝春秋』と、『文藝レビユー』の始動」（文学通信、2020年） https://bungaku-report.com/blog/2020/10/3-926142919119.html",
+     "unverified": false,
+     "note": "創刊に参加し、文壇ゴシップ欄を担当した。社員だった記述は確かめられない。終わりは没した日を置いた",
+     "audit": "2026-12-26 人物追加：直木三十五",
+     "period_assumed": true
     }
    ]
   },
@@ -5929,6 +5941,17 @@
      "unverified": false,
      "note": "",
      "audit": "2026-12-25 人物追加：久米正雄"
+    },
+    {
+     "name": "直木三十五",
+     "role": "発行（人間社の経営）",
+     "from": "1921",
+     "to": "1922",
+     "url": "https://web.archive.org/web/20141214004929/http://www.city.yokohama.lg.jp/kanazawa/kusei/kikaku/naoki35/file/naoki-shiryou.pdf",
+     "source_title": "横浜市金沢区役所「直木三十五と富岡の家」略年表（2011年）／直木三十五「貧乏一期、二期、三期」（青空文庫） https://www.aozora.gr.jp/cards/000216/card3225.html／神田有「こころざし 風雪九十四年―「春秋社」小史」（『春秋』2012年4月号、春秋社） https://haruaki.shunjusha.co.jp/posts/3399",
+     "unverified": false,
+     "note": "同人ではなく、発行元の人間社を経営した。人間社は1922年に倒産した。始まりの年は略年表による",
+     "audit": "2026-12-26 人物追加：直木三十五"
     }
    ]
   },
@@ -6365,6 +6388,17 @@
      "unverified": true,
      "note": "1932-02-05の懇談会に出席した。新聞がこの会を「五日会」と呼ぶ。会員の制度の有無と、2回目以後の会への出席は未確認",
      "audit": "2026-12-25 人物追加：吉川英治"
+    },
+    {
+     "name": "直木三十五",
+     "role": "会員",
+     "from": "1932-02",
+     "to": null,
+     "url": "https://aslp.law.keio.ac.jp/pdf/AN00224504-20250928-0001.pdf",
+     "source_title": "玉井清「「文藝懇話会」をめぐる文人佐藤春夫と新官僚松本学（一）」『法学研究』98巻9号（慶應義塾大学法学研究会, 2025）",
+     "unverified": true,
+     "note": "1932年2月5日の懇談会に出席した。会員の制度の有無と、2回目以後の出席は確かめられない",
+     "audit": "2026-12-26 人物追加：直木三十五"
     }
    ]
   },
@@ -8264,6 +8298,17 @@
      "note": "加入の月は未確認",
      "audit": "2026-12-25 人物追加：江戸川乱歩",
      "period_assumed": true
+    },
+    {
+     "name": "直木三十五",
+     "role": "同人",
+     "from": "1925",
+     "to": null,
+     "url": "https://kotobank.jp/word/大衆文学-91290",
+     "source_title": "コトバンク 改訂新版 世界大百科事典「大衆文学」／コトバンク「白井喬二」 https://kotobank.jp/word/白井喬二-80760",
+     "unverified": false,
+     "note": "直木三十三の名で加わった。加入の月と終わりの時期は確かめられない",
+     "audit": "2026-12-26 人物追加：直木三十五"
     }
    ]
   },
@@ -13399,6 +13444,76 @@
      "period_assumed": true
     }
    ]
+  },
+  {
+   "group": "主潮社・『主潮』",
+   "kind": "会",
+   "from": "1919",
+   "to": null,
+   "url": "https://kotobank.jp/word/矢野橋村-22042",
+   "source_title": "コトバンク「矢野橋村」",
+   "note": "1919年に日本画家の矢野橋村と直木らが大阪で結成した、美術と文芸の団体。雑誌『主潮』を発行した。終わりの時期は確かめられない",
+   "audit": "2026-12-26 人物追加：直木三十五",
+   "members": [
+    {
+     "name": "直木三十五",
+     "role": "同人",
+     "from": "1919",
+     "to": null,
+     "url": "https://web.archive.org/web/20141214004929/http://www.city.yokohama.lg.jp/kanazawa/kusei/kikaku/naoki35/file/naoki-shiryou.pdf",
+     "source_title": "横浜市金沢区役所「直木三十五と富岡の家」略年表（2011年）／コトバンク「矢野橋村」 https://kotobank.jp/word/矢野橋村-22042／直木三十五記念館「直木三十五について」 https://naoki35.jimdofree.com/直木三十五について/",
+     "unverified": false,
+     "note": "『主潮』の毎号に評論を書いた。終わりの時期は確かめられない",
+     "audit": "2026-12-26 人物追加：直木三十五"
+    }
+   ]
+  },
+  {
+   "group": "連合映画芸術家協会",
+   "kind": "会",
+   "from": "1925",
+   "to": "1927",
+   "url": "https://web.archive.org/web/20141214004929/http://www.city.yokohama.lg.jp/kanazawa/kusei/kikaku/naoki35/file/naoki-shiryou.pdf",
+   "source_title": "横浜市金沢区役所「直木三十五と富岡の家」略年表（2011年）",
+   "note": "マキノ省三らと設立した映画製作の団体",
+   "audit": "2026-12-26 人物追加：直木三十五",
+   "members": [
+    {
+     "name": "直木三十五",
+     "role": "主宰",
+     "from": "1925",
+     "to": "1927",
+     "url": "https://web.archive.org/web/20141214004929/http://www.city.yokohama.lg.jp/kanazawa/kusei/kikaku/naoki35/file/naoki-shiryou.pdf",
+     "source_title": "横浜市金沢区役所「直木三十五と富岡の家」略年表（2011年）／コトバンク 20世紀日本人名事典「直木三十五」 https://kotobank.jp/word/直木三十五-107527／直木三十五「著者小傳」（青空文庫） https://www.aozora.gr.jp/cards/000216/card24385.html",
+     "unverified": false,
+     "note": "「第二の接吻」「月形半平太」などを製作した。1927年に解散した",
+     "audit": "2026-12-26 人物追加：直木三十五"
+    }
+   ]
+  },
+  {
+   "group": "文藝首都の会",
+   "kind": "会",
+   "from": "1933",
+   "to": null,
+   "url": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=AN00224504-20210928-0001",
+   "source_title": "玉井清「日本文学報国会結成に関する一考察」『法学研究』94巻9号（慶應義塾大学法学研究会、2021年）",
+   "note": "保高徳蔵が主宰する雑誌『文藝首都』（1933年1月創刊）の同人で結成した会。結成の月は確かめられない",
+   "audit": "2026-12-26 人物追加：直木三十五",
+   "members": [
+    {
+     "name": "直木三十五",
+     "role": "会員",
+     "from": "1933",
+     "to": "1934-02-24",
+     "url": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=AN00224504-20210928-0001",
+     "source_title": "玉井清「日本文学報国会結成に関する一考察」『法学研究』94巻9号（慶應義塾大学法学研究会、2021年）",
+     "unverified": false,
+     "note": "広津和郎、谷崎精二、宇野浩二、細田民樹らとともに参加した。始まりは雑誌の創刊の年、終わりは没した日を置いた",
+     "audit": "2026-12-26 人物追加：直木三十五",
+     "period_assumed": true
+    }
+   ]
   }
  ],
  "coverage": {
@@ -13485,6 +13600,7 @@
   "中村草田男": "5つの雑誌・会に6件。『ホトトギス』、東大俳句会、『楽天』、『萬緑』、松山の『俳句』",
   "岸田國士": "11件。演劇の団体と雑誌、『文芸時代』、『文学界』、雲の会",
   "石川淳": "3件（大正の『現代文学』、『ろまねすく』、日曜会）。雲の会は岸田國士の追加分にある。『作品』と昭和の『文学界』は寄稿のみで、同人の記述はない",
-  "開高健": "7件。新日本文学会は、「パニック」の発表の記録のみで、入会の記述がない。政党と、商業誌『面白半分』の編集長は含めない"
+  "開高健": "7件。新日本文学会は、「パニック」の発表の記録のみで、入会の記述がない。政党と、商業誌『面白半分』の編集長は含めない",
+  "直木三十五": "7件。新鷹会は、長谷川伸を中心とする会で、直木の参加の記述がない（コトバンク「長谷川伸」）"
  }
 }

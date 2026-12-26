@@ -1160,6 +1160,17 @@
      "unverified": false,
      "note": "政経学部のフランス語の非常勤講師。初めての授業は1953年4月22日である",
      "audit": "2026-12-26 人物追加：石川淳"
+    },
+    {
+     "name": "直木三十五",
+     "role": "学生",
+     "from": "1911",
+     "to": "1913",
+     "url": "https://web.archive.org/web/20141214004929/http://www.city.yokohama.lg.jp/kanazawa/kusei/kikaku/naoki35/file/naoki-shiryou.pdf",
+     "source_title": "横浜市金沢区役所「直木三十五と富岡の家」略年表（2011年）／コトバンク 日本大百科全書(ニッポニカ)「直木三十五」 https://kotobank.jp/word/直木三十五-107527／直木三十五「死までを語る」（青空文庫） https://www.aozora.gr.jp/cards/000216/card1725.html",
+     "unverified": false,
+     "note": "英文科の予科に入学し、高等師範部に移った。月謝の未納で除籍になった",
+     "audit": "2026-12-26 人物追加：直木三十五"
     }
    ]
   },
@@ -3864,6 +3875,18 @@
      "unverified": false,
      "note": "2年で陸軍地方幼年学校に移った。始まりは、幼年学校に入った1915年9月と学年から置いた",
      "audit": "2026-12-25 人物追加：三好達治",
+     "period_assumed": true
+    },
+    {
+     "name": "直木三十五",
+     "role": "学生",
+     "from": "1905",
+     "to": "1910",
+     "url": "https://web.archive.org/web/20141214004929/http://www.city.yokohama.lg.jp/kanazawa/kusei/kikaku/naoki35/file/naoki-shiryou.pdf",
+     "source_title": "横浜市金沢区役所「直木三十五と富岡の家」略年表（2011年）／直木三十五「死までを語る」（青空文庫） https://www.aozora.gr.jp/cards/000216/card1725.html",
+     "unverified": false,
+     "note": "1910年に卒業した。始まりは、5年間通学したという本人の記述から置いた",
+     "audit": "2026-12-26 人物追加：直木三十五",
      "period_assumed": true
     }
    ]
@@ -8083,6 +8106,123 @@
      "audit": "2026-12-26 人物追加：開高健"
     }
    ]
+  },
+  {
+   "org": "白銀村の尋常小学校（奈良県吉野郡）",
+   "org_kind": "学校",
+   "note": "",
+   "audit": "2026-12-26 人物追加：直木三十五",
+   "members": [
+    {
+     "name": "直木三十五",
+     "role": "教員",
+     "from": "1910",
+     "to": "1911",
+     "url": "https://web.archive.org/web/20141214004929/http://www.city.yokohama.lg.jp/kanazawa/kusei/kikaku/naoki35/file/naoki-shiryou.pdf",
+     "source_title": "横浜市金沢区役所「直木三十五と富岡の家」略年表（2011年）／直木三十五「死までを語る」（青空文庫） https://www.aozora.gr.jp/cards/000216/card1725.html",
+     "unverified": false,
+     "note": "8か月の間、代用教員を務めた。学校名は、本人が白銀尋常小学校、略年表が奥谷尋常小学校と書く。終わりは、早稲田大学に入学した年を置いた",
+     "audit": "2026-12-26 人物追加：直木三十五",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "新興美術社",
+   "org_kind": "出版社",
+   "note": "",
+   "audit": "2026-12-26 人物追加：直木三十五",
+   "members": [
+    {
+     "name": "直木三十五",
+     "role": "社員",
+     "from": "1917",
+     "to": "1918",
+     "url": "https://web.archive.org/web/20141214004929/http://www.city.yokohama.lg.jp/kanazawa/kusei/kikaku/naoki35/file/naoki-shiryou.pdf",
+     "source_title": "横浜市金沢区役所「直木三十五と富岡の家」略年表（2011年）",
+     "unverified": false,
+     "note": "雑誌『新興美術』に植村宋一の名で書いた。終わりは、春秋社の創業の年を置いた",
+     "audit": "2026-12-26 人物追加：直木三十五",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "春秋社",
+   "org_kind": "出版社",
+   "note": "",
+   "audit": "2026-12-26 人物追加：直木三十五",
+   "members": [
+    {
+     "name": "直木三十五",
+     "role": "経営者",
+     "from": "1918-08-22",
+     "to": "1918",
+     "url": "https://haruaki.shunjusha.co.jp/posts/3399",
+     "source_title": "神田有「こころざし 風雪九十四年―「春秋社」小史」（『春秋』2012年4月号、春秋社）／横浜市金沢区役所「直木三十五と富岡の家」略年表（2011年） https://web.archive.org/web/20141214004929/http://www.city.yokohama.lg.jp/kanazawa/kusei/kikaku/naoki35/file/naoki-shiryou.pdf／直木三十五記念館「直木三十五について」 https://naoki35.jimdofree.com/直木三十五について/",
+     "unverified": false,
+     "note": "神田豊穂、加藤一夫らと創業し、『トルストイ全集』の刊行を提案した。同じ年に離れた（記念館）",
+     "audit": "2026-12-26 人物追加：直木三十五"
+    }
+   ]
+  },
+  {
+   "org": "冬夏社",
+   "org_kind": "出版社",
+   "note": "",
+   "audit": "2026-12-26 人物追加：直木三十五",
+   "members": [
+    {
+     "name": "直木三十五",
+     "role": "経営者",
+     "from": "1918",
+     "to": "1921",
+     "url": "https://web.archive.org/web/20141214004929/http://www.city.yokohama.lg.jp/kanazawa/kusei/kikaku/naoki35/file/naoki-shiryou.pdf",
+     "source_title": "横浜市金沢区役所「直木三十五と富岡の家」略年表（2011年）／神田有「こころざし 風雪九十四年―「春秋社」小史」（『春秋』2012年4月号、春秋社） https://haruaki.shunjusha.co.jp/posts/3399／コトバンク「鷲尾雨工」 https://kotobank.jp/word/鷲尾雨工-665061",
+     "unverified": false,
+     "note": "鷲尾雨工が出資し、直木は専務を務めた。設立は1919年とする事典もある。終わりは、人間社の経営を引き受けた年を置いた",
+     "audit": "2026-12-26 人物追加：直木三十五",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "org": "元泉社",
+   "org_kind": "出版社",
+   "note": "",
+   "audit": "2026-12-26 人物追加：直木三十五",
+   "members": [
+    {
+     "name": "直木三十五",
+     "role": "経営者",
+     "from": "1922",
+     "to": "1923",
+     "url": "https://web.archive.org/web/20141214004929/http://www.city.yokohama.lg.jp/kanazawa/kusei/kikaku/naoki35/file/naoki-shiryou.pdf",
+     "source_title": "横浜市金沢区役所「直木三十五と富岡の家」略年表（2011年）／直木三十五「貧乏一期、二期、三期」（青空文庫） https://www.aozora.gr.jp/cards/000216/card3225.html／コトバンク 20世紀日本人名事典「直木三十五」 https://kotobank.jp/word/直木三十五-107527",
+     "unverified": false,
+     "note": "三上於菟吉の出資で始め、白井喬二の「神変呉越草紙」などを刊行した。1923年の関東大震災の後、大阪へ移った",
+     "audit": "2026-12-26 人物追加：直木三十五"
+    }
+   ]
+  },
+  {
+   "org": "プラトン社",
+   "org_kind": "出版社",
+   "note": "",
+   "audit": "2026-12-26 人物追加：直木三十五",
+   "members": [
+    {
+     "name": "直木三十五",
+     "role": "編集者",
+     "from": "1923",
+     "to": "1925",
+     "url": "https://web.archive.org/web/20141214004929/http://www.city.yokohama.lg.jp/kanazawa/kusei/kikaku/naoki35/file/naoki-shiryou.pdf",
+     "source_title": "横浜市金沢区役所「直木三十五と富岡の家」略年表（2011年）／直木三十五記念館「直木三十五について」 https://naoki35.jimdofree.com/直木三十五について/／コトバンク 20世紀日本人名事典「直木三十五」 https://kotobank.jp/word/直木三十五-107527",
+     "unverified": false,
+     "note": "川口松太郎と雑誌『苦楽』を編集した",
+     "audit": "2026-12-26 人物追加：直木三十五"
+    }
+   ]
   }
  ],
  "coverage": {
@@ -8169,7 +8309,8 @@
   "中村草田男": "5つの学校・大学に5件",
   "岸田國士": "8件。陸軍の学校、東京帝国大学、明治大学、大政翼賛会など",
   "石川淳": "6件。海軍に関わる勤めと、1945年に勤めた厚生省の外郭団体は、名称と期間を確かめられない",
-  "開高健": "9件（組織は7）。小学校は大阪市立東平野小学校（1937年4月入学）"
+  "開高健": "9件（組織は7）。小学校は大阪市立東平野小学校（1937年4月入学）",
+  "直木三十五": "8件。大日本薬剤師会の書記は、本人の文章に年がないため含めない"
  },
  "moved_to_H": [
   {
