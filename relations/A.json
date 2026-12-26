@@ -2092,6 +2092,17 @@
      "unverified": false,
      "note": "誌面では1936年2月の第15号から同人。創刊のころから詩を寄せ、詩27篇を発表した。終わりは没日",
      "audit": "2026-12-25 人物追加：中原中也"
+    },
+    {
+     "name": "立原道造",
+     "role": "同人",
+     "from": "1934-10",
+     "to": "1939-03-29",
+     "url": "https://www.msz.co.jp/book/author/ta/14715/",
+     "source_title": "みすず書房「立原道造」著者紹介／種田元晴・安藤直見「建築家・立原道造の描く外観透視図に表現された田園的建築観」（『日本建築学会計画系論文集』76巻670号、2011年）注1の略歴 https://www.jstage.jst.go.jp/article/aija/76/670/76_670_2281/_article/-char/ja／コトバンク「四季」日本大百科全書(ニッポニカ)・旺文社日本史事典 https://kotobank.jp/word/四季-72528",
+     "unverified": false,
+     "note": "編集同人。終わりは没日",
+     "audit": "2026-12-26 人物追加：立原道造"
     }
    ],
    "audit": "2026-12-21 追加"
@@ -12079,6 +12090,208 @@
      "audit": "2026-12-26 人物追加：島木赤彦"
     }
    ]
+  },
+  {
+   "group": "『詩歌』（白日社）",
+   "kind": "結社",
+   "from": "1911-04",
+   "to": null,
+   "url": "https://kotobank.jp/word/詩歌-515742",
+   "source_title": "コトバンク「詩歌」デジタル大辞泉",
+   "note": "前田夕暮が主宰した短歌の雑誌",
+   "audit": "2026-12-26 人物追加：立原道造",
+   "members": [
+    {
+     "name": "立原道造",
+     "role": "常連",
+     "from": "1931",
+     "to": "1932-06",
+     "url": "https://www.jstage.jst.go.jp/article/aija/76/670/76_670_2281/_article/-char/ja",
+     "source_title": "種田元晴・安藤直見「建築家・立原道造の描く外観透視図に表現された田園的建築観」（『日本建築学会計画系論文集』76巻670号、2011年）注1の略歴／西山春文「立原道造における表現意識―昭和九年まで―」（『明治大学教養論集』242、1991年） https://meiji.repo.nii.ac.jp/record/7756/files/kyouyoronshu_242_187.pdf／コトバンク「立原道造」 https://kotobank.jp/word/立原道造-93506",
+     "unverified": false,
+     "note": "口語自由律の短歌を発表した。終わりは最後に短歌が載った号",
+     "audit": "2026-12-26 人物追加：立原道造",
+     "period_assumed": true
+    },
+    {
+     "name": "前田夕暮",
+     "role": "主宰",
+     "from": "1911-04",
+     "to": null,
+     "url": "https://kotobank.jp/word/詩歌-515742",
+     "source_title": "コトバンク「詩歌」",
+     "unverified": false,
+     "note": "終わりは未確認",
+     "audit": "2026-12-26 人物追加：立原道造",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "一高短歌会",
+   "kind": "会",
+   "from": "1931",
+   "to": null,
+   "url": "https://www.jstage.jst.go.jp/article/aija/76/670/76_670_2281/_article/-char/ja",
+   "source_title": "種田元晴・安藤直見「建築家・立原道造の描く外観透視図に表現された田園的建築観」（『日本建築学会計画系論文集』76巻670号、2011年）注1の略歴",
+   "note": "第一高等学校の短歌の会",
+   "audit": "2026-12-26 人物追加：立原道造",
+   "members": [
+    {
+     "name": "立原道造",
+     "role": "会員",
+     "from": "1931",
+     "to": "1934-03",
+     "url": "https://www.jstage.jst.go.jp/article/aija/76/670/76_670_2281/_article/-char/ja",
+     "source_title": "種田元晴・安藤直見「建築家・立原道造の描く外観透視図に表現された田園的建築観」（『日本建築学会計画系論文集』76巻670号、2011年）注1の略歴／ヒアシンスハウスの会「立原道造」年譜（立原道造記念館の資料による） http://haus-hyazinth.org/page02-tachihara.htm／みすず書房「立原道造」著者紹介 https://www.msz.co.jp/book/author/ta/14715/",
+     "unverified": false,
+     "note": "始まりは入学の年、終わりは卒業の月とした",
+     "audit": "2026-12-26 人物追加：立原道造",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "『こかげ』",
+   "kind": "同人誌",
+   "from": "1932",
+   "to": null,
+   "url": "https://www.jstage.jst.go.jp/article/aija/76/670/76_670_2281/_article/-char/ja",
+   "source_title": "種田元晴・安藤直見「建築家・立原道造の描く外観透視図に表現された田園的建築観」（『日本建築学会計画系論文集』76巻670号、2011年）注1の略歴",
+   "note": "立原が一高の在学中に創刊した雑誌",
+   "audit": "2026-12-26 人物追加：立原道造",
+   "members": [
+    {
+     "name": "立原道造",
+     "role": "同人",
+     "from": "1932",
+     "to": null,
+     "url": "https://www.jstage.jst.go.jp/article/aija/76/670/76_670_2281/_article/-char/ja",
+     "source_title": "種田元晴・安藤直見「建築家・立原道造の描く外観透視図に表現された田園的建築観」（『日本建築学会計画系論文集』76巻670号、2011年）注1の略歴／ヒアシンスハウスの会「立原道造」年譜（立原道造記念館の資料による） http://haus-hyazinth.org/page02-tachihara.htm",
+     "unverified": false,
+     "note": "創刊に加わった。終刊の時期は未確認",
+     "audit": "2026-12-26 人物追加：立原道造"
+    }
+   ]
+  },
+  {
+   "group": "『偽画』",
+   "kind": "同人誌",
+   "from": "1934",
+   "to": null,
+   "url": "https://kotobank.jp/word/立原道造-93506",
+   "source_title": "コトバンク「立原道造」",
+   "note": "",
+   "audit": "2026-12-26 人物追加：立原道造",
+   "members": [
+    {
+     "name": "立原道造",
+     "role": "同人",
+     "from": "1934",
+     "to": "1935",
+     "url": "https://kotobank.jp/word/立原道造-93506",
+     "source_title": "コトバンク「立原道造」／種田元晴・安藤直見「建築家・立原道造の描く外観透視図に表現された田園的建築観」（『日本建築学会計画系論文集』76巻670号、2011年）注1の略歴 https://www.jstage.jst.go.jp/article/aija/76/670/76_670_2281/_article/-char/ja",
+     "unverified": false,
+     "note": "創刊号に「間奏曲」を発表した。終わりは『未成年』の創刊の年とした",
+     "audit": "2026-12-26 人物追加：立原道造",
+     "period_assumed": true
+    },
+    {
+     "name": "江頭彦造",
+     "role": "同人",
+     "from": "1934",
+     "to": null,
+     "url": "https://kotobank.jp/word/江頭彦造-1639970",
+     "source_title": "コトバンク「江頭彦造」",
+     "unverified": false,
+     "note": "創刊に加わった。終わりは未確認",
+     "audit": "2026-12-26 人物追加：立原道造",
+     "in_list": false
+    },
+    {
+     "name": "猪野謙二",
+     "role": "同人",
+     "from": "1934",
+     "to": null,
+     "url": "https://kotobank.jp/word/立原道造-93506",
+     "source_title": "コトバンク「立原道造」",
+     "unverified": false,
+     "note": "創刊に加わった。終わりは未確認",
+     "audit": "2026-12-26 人物追加：立原道造",
+     "in_list": false
+    }
+   ]
+  },
+  {
+   "group": "『未成年』",
+   "kind": "同人誌",
+   "from": "1935-05",
+   "to": null,
+   "url": "https://www.msz.co.jp/book/author/ta/14715/",
+   "source_title": "みすず書房「立原道造」著者紹介",
+   "note": "",
+   "audit": "2026-12-26 人物追加：立原道造",
+   "members": [
+    {
+     "name": "立原道造",
+     "role": "同人",
+     "from": "1935-05",
+     "to": null,
+     "url": "https://www.msz.co.jp/book/author/ta/14715/",
+     "source_title": "みすず書房「立原道造」著者紹介／コトバンク「立原道造」 https://kotobank.jp/word/立原道造-93506",
+     "unverified": false,
+     "note": "創刊に加わった。終刊の時期は未確認",
+     "audit": "2026-12-26 人物追加：立原道造"
+    },
+    {
+     "name": "江頭彦造",
+     "role": "同人",
+     "from": "1935",
+     "to": null,
+     "url": "https://kotobank.jp/word/江頭彦造-1639970",
+     "source_title": "コトバンク「江頭彦造」",
+     "unverified": false,
+     "note": "創刊に加わった。終わりは未確認",
+     "audit": "2026-12-26 人物追加：立原道造",
+     "in_list": false
+    },
+    {
+     "name": "猪野謙二",
+     "role": "同人",
+     "from": "1935",
+     "to": null,
+     "url": "https://kotobank.jp/word/猪野謙二-1056069",
+     "source_title": "コトバンク「猪野謙二」",
+     "unverified": false,
+     "note": "創刊に加わった。終わりは未確認",
+     "audit": "2026-12-26 人物追加：立原道造",
+     "in_list": false
+    },
+    {
+     "name": "杉浦明平",
+     "role": "同人",
+     "from": "1935",
+     "to": null,
+     "url": "https://kotobank.jp/word/杉浦明平-83507",
+     "source_title": "コトバンク「杉浦明平」",
+     "unverified": false,
+     "note": "創刊に加わった。終わりは未確認",
+     "audit": "2026-12-26 人物追加：立原道造",
+     "in_list": false
+    },
+    {
+     "name": "寺田透",
+     "role": "同人",
+     "from": "1935",
+     "to": null,
+     "url": "https://kotobank.jp/word/寺田透-101777",
+     "source_title": "コトバンク「寺田透」",
+     "unverified": false,
+     "note": "創刊に加わった。終わりは未確認",
+     "audit": "2026-12-26 人物追加：立原道造",
+     "in_list": false
+    }
+   ]
   }
  ],
  "coverage": {
@@ -12159,6 +12372,7 @@
   "山村暮鳥": "10件。自伝、いわき総合図書館の略年表、竹本寛秋と飛高隆夫の論文、コトバンクを調べた。",
   "横溝正史": "探偵趣味の会。土曜会は出席の記録がなく加えていない",
   "与謝野晶子": "8件。『明星』、『スバル』、『青鞜』、『冬柏』などの所属を調べた。観潮楼歌会は1910年3月の出席のみのため、交流とした",
-  "島木赤彦": "事典（コトバンク）、宮川康雄の論文9件、桑原隆の論文の略年譜、塩尻市の解説で確認。商業誌への寄稿と投稿は加えていない"
+  "島木赤彦": "事典（コトバンク）、宮川康雄の論文9件、桑原隆の論文の略年譜、塩尻市の解説で確認。商業誌への寄稿と投稿は加えていない",
+  "立原道造": "第2次『四季』の編集同人。在学中に短歌の『詩歌』と一高短歌会に加わり、『こかげ』『偽画』『未成年』を創刊した。『コギト』『文藝汎論』『椎の木』『作品』『日本浪曼派』は、同人とする記述がないため加えていない"
  }
 }

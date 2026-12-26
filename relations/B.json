@@ -1175,15 +1175,15 @@
    "master": "堀辰雄",
    "master_in_list": true,
    "disciple": "立原道造",
-   "disciple_in_list": false,
-   "from": "1933",
+   "disciple_in_list": true,
+   "from": "1931",
    "to": "1939-03-29",
    "end_kind": "記載なし",
    "what": "立原が第一高等学校の在学中から堀に師事し、『四季』に詩を発表した",
-   "url": "https://kotobank.jp/word/立原道造",
+   "url": "https://kotobank.jp/word/立原道造-93506",
    "source_title": "コトバンク「立原道造」日本大百科全書(ニッポニカ)・ブリタニカ国際大百科事典 小項目事典／ネットミュージアム兵庫文学館（兵庫県立美術館）「堀辰雄」略年譜（保存版）（1933年に知る） https://web.archive.org/web/2024/https://www.artm.pref.hyogo.jp/bungaku/jousetsu/authors/a118/",
    "unverified": false,
-   "note": "始まりは知り合った年、終わりは立原の没日とした。",
+   "note": "始まりは知り合った年、終わりは立原の没日とした。 始まりは、立原の年譜が知り合った時期とする1931年秋による。1933年とする資料もある",
    "audit": "2026-12-25 人物追加：堀辰雄"
   },
   {
@@ -2814,6 +2814,37 @@
    "unverified": false,
    "note": "",
    "audit": "2026-12-26 人物追加：島木赤彦"
+  },
+  {
+   "master": "室生犀星",
+   "master_in_list": true,
+   "disciple": "立原道造",
+   "disciple_in_list": true,
+   "from": "1934-07",
+   "to": "1939-03-29",
+   "end_kind": "記載なし",
+   "what": "堀辰雄の紹介で犀星に詩の教えを受け、軽井沢と東京の家をたびたび訪ねた",
+   "url": "https://kotobank.jp/word/立原道造-93506",
+   "source_title": "コトバンク「立原道造」／小野孝尚「立原道造論」（『茨城女子短期大学紀要』46、2019年） https://www.taisei.ac.jp/iwjc/wp-content/uploads/2022/03/46_1_ono_1.pdf／室生犀星『我が愛する詩人の伝記』立原道造の章（青空文庫） https://www.aozora.gr.jp/cards/001579/card55531.html",
+   "unverified": false,
+   "note": "始まりは初めて訪ねた月、終わりは立原の没日とした",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "master": "橘宗利",
+   "master_in_list": false,
+   "disciple": "立原道造",
+   "disciple_in_list": true,
+   "from": "1927",
+   "to": "1931-03",
+   "end_kind": "記載なし",
+   "what": "府立三中の国語漢文の教師である橘に短歌の指導を受けた",
+   "url": "https://www.jstage.jst.go.jp/article/aija/76/670/76_670_2281/_article/-char/ja",
+   "source_title": "種田元晴・安藤直見「建築家・立原道造の描く外観透視図に表現された田園的建築観」（『日本建築学会計画系論文集』76巻670号、2011年）注1の略歴／西山春文「立原道造における表現意識―昭和九年まで―」（『明治大学教養論集』242、1991年） https://meiji.repo.nii.ac.jp/record/7756/files/kyouyoronshu_242_187.pdf",
+   "unverified": false,
+   "note": "始まりは入学の年、終わりは卒業の月とした。卒業後も書簡のやりとりがある",
+   "period_assumed": true,
+   "audit": "2026-12-26 人物追加：立原道造"
   }
  ],
  "coverage": {
@@ -2895,6 +2926,7 @@
   "山村暮鳥": "1件。師事と書いた事典はなく、自伝の言葉のみに基づく",
   "横溝正史": "師事の記述なし。森下雨村・西田政治・江戸川乱歩は編集者・友人・先輩として書かれる（略年譜、コトバンク、立教大学の論文）",
   "与謝野晶子": "弟子6件。師の与謝野鉄幹と弟子の石川啄木は既存の行にある",
-  "島木赤彦": "事典（コトバンク）と宮川康雄の論文で確認。"
+  "島木赤彦": "事典（コトバンク）と宮川康雄の論文で確認。",
+  "立原道造": "堀辰雄、室生犀星、橘宗利を師とする。立原を師とする人物の記述は見つからない"
  }
 }

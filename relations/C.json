@@ -11088,11 +11088,11 @@
    "people": [
     "中原中也",
     "萩原朔太郎",
-    "室生犀星"
+    "室生犀星",
+    "立原道造"
    ],
    "others": [
-    "伊東静雄",
-    "立原道造"
+    "伊東静雄"
    ],
    "from": "1935",
    "to": "1935",
@@ -24345,6 +24345,372 @@
    "unverified": false,
    "note": "茂吉はこの経過を「島木赤彦臨終記」に書いた",
    "audit": "2026-12-26 人物追加：島木赤彦"
+  },
+  {
+   "people": [
+    "立原道造",
+    "北原白秋"
+   ],
+   "others": [],
+   "from": "1927",
+   "to": "1931-03",
+   "kind": "訪問",
+   "in_person": true,
+   "place": null,
+   "detail": "立原が府立三中の在学中に白秋を訪ねる",
+   "url": "https://www.jstage.jst.go.jp/article/aija/76/670/76_670_2281/_article/-char/ja",
+   "source_title": "種田元晴・安藤直見「建築家・立原道造の描く外観透視図に表現された田園的建築観」（『日本建築学会計画系論文集』76巻670号、2011年）注1の略歴／西山春文「立原道造における表現意識―昭和九年まで―」（『明治大学教養論集』242、1991年） https://meiji.repo.nii.ac.jp/record/7756/files/kyouyoronshu_242_187.pdf",
+   "unverified": false,
+   "note": "教師の橘宗利が、白秋の家へ連れて行く約束をしていた。訪ねた年月は未確認。期間は在学の時期を示す",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "堀辰雄"
+   ],
+   "others": [],
+   "from": "1931",
+   "to": "1931",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "立原が秋に堀と知り合い、以後、兄のように慕う",
+   "url": "http://haus-hyazinth.org/page02-tachihara.htm",
+   "source_title": "ヒアシンスハウスの会「立原道造」年譜（立原道造記念館の資料による）／種田元晴・安藤直見「建築家・立原道造の描く外観透視図に表現された田園的建築観」（『日本建築学会計画系論文集』76巻670号、2011年）注1の略歴 https://www.jstage.jst.go.jp/article/aija/76/670/76_670_2281/_article/-char/ja",
+   "unverified": true,
+   "note": "堀の側の年譜は、知り合った年を1933年とする",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "堀辰雄",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1934-07-22",
+   "to": "1934-07-22",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "信濃追分・軽井沢",
+   "detail": "立原が初めて追分へ行き、堀と犀星を訪ねる",
+   "url": "https://www.taisei.ac.jp/iwjc/wp-content/uploads/2022/03/46_1_ono_1.pdf",
+   "source_title": "小野孝尚「立原道造論」（『茨城女子短期大学紀要』46、2019年）／種田元晴・安藤直見「建築家・立原道造の描く外観透視図に表現された田園的建築観」（『日本建築学会計画系論文集』76巻670号、2011年）注1の略歴 https://www.jstage.jst.go.jp/article/aija/76/670/76_670_2281/_article/-char/ja",
+   "unverified": false,
+   "note": "立原は8月20日まで追分に滞在した",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "萩原朔太郎"
+   ],
+   "others": [],
+   "from": "1934",
+   "to": "1934",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "立原が朔太郎と知り合う",
+   "url": "https://www.jstage.jst.go.jp/article/aija/76/670/76_670_2281/_article/-char/ja",
+   "source_title": "種田元晴・安藤直見「建築家・立原道造の描く外観透視図に表現された田園的建築観」（『日本建築学会計画系論文集』76巻670号、2011年）注1の略歴／ヒアシンスハウスの会「立原道造」年譜（立原道造記念館の資料による） http://haus-hyazinth.org/page02-tachihara.htm／堀辰雄「萩原朔太郎」（『四季』67号、1942年。青空文庫） https://www.aozora.gr.jp/cards/001030/card47924.html",
+   "unverified": false,
+   "note": "会った日と場所は未確認",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1934",
+   "to": "1938",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "軽井沢",
+   "detail": "夏の間、立原が追分から軽井沢の犀星の家をたびたび訪ねる",
+   "url": "https://www.aozora.gr.jp/cards/001579/card55531.html",
+   "source_title": "室生犀星『我が愛する詩人の伝記』立原道造の章（青空文庫）",
+   "unverified": false,
+   "note": "期間は、立原が夏に追分へ行った年による",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "堀辰雄"
+   ],
+   "others": [],
+   "from": "1937-02",
+   "to": "1937-02",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "信濃追分",
+   "detail": "追分で冬を過ごす堀を、立原が訪ねる。堀は病気で寝込んでいた",
+   "url": "https://www.aozora.gr.jp/cards/001030/card4807.html",
+   "source_title": "堀辰雄「雪の上の足跡」（『新潮』1946年3月号。青空文庫）",
+   "unverified": false,
+   "note": "堀が初めて追分で冬を越した年の2月とあり、1937年とした",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "萩原朔太郎"
+   ],
+   "others": [],
+   "from": "1937-06-14",
+   "to": "1937-06-14",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "朔太郎が立原の「鮎の歌」を『帝国大学新聞』で高く評価する",
+   "url": "http://human.kanagawa-u.ac.jp/gakkai/publ/pdf/no196/19609.pdf",
+   "source_title": "松本和也「昭和一〇年代における詩的精神のゆくえ」（神奈川大学『人文研究』196）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "堀辰雄"
+   ],
+   "others": [],
+   "from": "1937-06-16",
+   "to": "1937-06-16",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "京都",
+   "detail": "堀が京都から立原にはがきを送る",
+   "url": "https://kanazawa-u.repo.nii.ac.jp/record/40218/files/AN0004423X-33-2-274-233.pdf",
+   "source_title": "上野英雄「堀辰雄管見（その2）」（『金沢大学教養部論集』33-2、1996年）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1937-07",
+   "to": "1937-07",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京・大森",
+   "detail": "立原が3週間ほど犀星の家の留守番をする。その間に犀星が一度帰宅し、立原と会う",
+   "url": "https://www.aozora.gr.jp/cards/001579/card55531.html",
+   "source_title": "室生犀星『我が愛する詩人の伝記』立原道造の章（青空文庫）／堀辰雄「夏の手紙―立原道造に―」（『新潮』1937年9月号。青空文庫） https://www.aozora.gr.jp/cards/001030/card47920.html",
+   "unverified": false,
+   "note": "犀星は年を記さない。堀の1937年7月25日付の手紙に、立原が犀星の留守宅にいるとある",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "堀辰雄"
+   ],
+   "others": [],
+   "from": "1937-07-25",
+   "to": "1937-07-25",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "信濃追分",
+   "detail": "堀が追分から、詩集『萱草に寄す』の礼を述べる手紙を立原に書く",
+   "url": "https://www.aozora.gr.jp/cards/001030/card47920.html",
+   "source_title": "堀辰雄「夏の手紙―立原道造に―」（『新潮』1937年9月号。青空文庫）",
+   "unverified": false,
+   "note": "『新潮』1937年9月号に「夏の手紙」として発表された",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "堀辰雄"
+   ],
+   "others": [
+    "野村英夫"
+   ],
+   "from": "1937-11-19",
+   "to": "1937-11-19",
+   "kind": "会合",
+   "in_person": true,
+   "place": "信濃追分・油屋",
+   "detail": "堀、立原、野村が滞在していた旅館の油屋が昼の火事で焼け、3人とも焼け出される",
+   "url": "https://kanazawa-u.repo.nii.ac.jp/record/40218/files/AN0004423X-33-2-274-233.pdf",
+   "source_title": "上野英雄「堀辰雄管見（その2）」（『金沢大学教養部論集』33-2、1996年）／堀辰雄「七つの手紙」（『新潮』1938年8月号。青空文庫） https://www.aozora.gr.jp/cards/001030/card47875.html／室生犀星『我が愛する詩人の伝記』立原道造の章（青空文庫） https://www.aozora.gr.jp/cards/001579/card55531.html",
+   "unverified": false,
+   "note": "堀は前日に川端康成の別荘に泊まり、この日に追分へ戻った",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1937-11-21",
+   "to": "1937-11-21",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京・大森",
+   "detail": "油屋の火事の2日後、立原が犀星の家を訪ねる",
+   "url": "https://www.aozora.gr.jp/cards/001579/card55531.html",
+   "source_title": "室生犀星『我が愛する詩人の伝記』立原道造の章（青空文庫）／上野英雄「堀辰雄管見（その2）」（『金沢大学教養部論集』33-2、1996年） https://kanazawa-u.repo.nii.ac.jp/record/40218/files/AN0004423X-33-2-274-233.pdf",
+   "unverified": false,
+   "note": "日付は、火事の日の2日後として求めた",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "堀辰雄",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1938-04",
+   "to": "1938-04",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・目黒雅叙園",
+   "detail": "堀の結婚式に立原が出席する。媒酌は犀星夫妻が務める",
+   "url": "https://www.aozora.gr.jp/cards/001579/card55531.html",
+   "source_title": "室生犀星『我が愛する詩人の伝記』立原道造の章（青空文庫）／ネットミュージアム兵庫文学館（兵庫県立美術館）「堀辰雄」（保存版） https://web.archive.org/web/2024/https://www.artm.pref.hyogo.jp/bungaku/jousetsu/authors/a118/",
+   "unverified": false,
+   "note": "日は未確認",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "堀辰雄"
+   ],
+   "others": [],
+   "from": "1938-04",
+   "to": "1938-04",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "立原が堀に結婚を祝う手紙を書き、レコードを贈る",
+   "url": "https://www.town.karuizawa.lg.jp/page/1835.html",
+   "source_title": "軽井沢町「堀辰雄文学記念館だより」令和4年度／堀辰雄「木の十字架」（『知性』1940年7月。青空文庫） https://www.aozora.gr.jp/cards/001030/card4847.html",
+   "unverified": false,
+   "note": "軽井沢町の堀辰雄文学記念館は、4月下旬と推定する",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "堀辰雄"
+   ],
+   "others": [],
+   "from": "1938-07",
+   "to": "1938-08",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "軽井沢",
+   "detail": "立原が夏に堀の山の家を訪ねる",
+   "url": "https://www.aozora.gr.jp/cards/001030/card4847.html",
+   "source_title": "堀辰雄「木の十字架」（『知性』1940年7月。青空文庫）",
+   "unverified": false,
+   "note": "「夏のさなか」とあり、月は未確認",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "室生犀星"
+   ],
+   "others": [],
+   "from": "1938-07",
+   "to": "1938-08",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "軽井沢",
+   "detail": "戸隠へ行く途中の立原が、犀星の家に立ち寄る",
+   "url": "https://www.aozora.gr.jp/cards/001579/card55531.html",
+   "source_title": "室生犀星『我が愛する詩人の伝記』立原道造の章（青空文庫）",
+   "unverified": false,
+   "note": "「夏」とあり、月は未確認",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "堀辰雄"
+   ],
+   "others": [],
+   "from": "1938-09",
+   "to": "1938-10",
+   "kind": "書簡",
+   "in_person": false,
+   "place": "盛岡",
+   "detail": "立原が、滞在先の盛岡から堀に手紙を送る",
+   "url": "https://www.aozora.gr.jp/cards/001030/card4847.html",
+   "source_title": "堀辰雄「木の十字架」（『知性』1940年7月。青空文庫）／ヒアシンスハウスの会「立原道造」年譜（立原道造記念館の資料による） http://haus-hyazinth.org/page02-tachihara.htm",
+   "unverified": false,
+   "note": "「秋」とあり、日は未確認。期間は盛岡に滞在した時期による",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "堀辰雄"
+   ],
+   "others": [],
+   "from": "1938-12",
+   "to": "1939-03",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京市立療養所",
+   "detail": "堀夫妻が、入院中の立原を見舞う",
+   "url": "https://www.town.karuizawa.lg.jp/page/1835.html",
+   "source_title": "軽井沢町「堀辰雄文学記念館だより」令和4年度／みすず書房「立原道造」著者紹介 https://www.msz.co.jp/book/author/ta/14715/",
+   "unverified": false,
+   "note": "見舞った日は未確認。期間は入院の時期による",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "室生犀星"
+   ],
+   "others": [
+    "津村信夫"
+   ],
+   "from": "1939",
+   "to": "1939-03",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京市立療養所",
+   "detail": "雪の降った後、犀星と津村が入院中の立原を見舞う",
+   "url": "https://www.aozora.gr.jp/cards/001579/card55531.html",
+   "source_title": "室生犀星『我が愛する詩人の伝記』立原道造の章（青空文庫）／竹内清己「信濃路にみる〈恋─愛〉のメモリ」（『東洋学研究』57） https://toyo.repo.nii.ac.jp/record/12408/files/toyogakukenkyu_57_107-126.pdf",
+   "unverified": false,
+   "note": "見舞った日は未確認",
+   "audit": "2026-12-26 人物追加：立原道造"
+  },
+  {
+   "people": [
+    "立原道造",
+    "三好達治"
+   ],
+   "others": [],
+   "from": "1939-07",
+   "to": "1939-07",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "三好が立原を悼む詩「暮春嘆息」を『四季』47号に発表する",
+   "url": "https://www.aozora.gr.jp/cards/001749/card55862.html",
+   "source_title": "三好達治「暮春嘆息―立原道造君を憶ふ―」（青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：立原道造"
   }
  ],
  "coverage": {
@@ -24426,6 +24792,7 @@
   "山村暮鳥": "9件。公開されている暮鳥の詩集と自伝、青空文庫、大学の論文を調べた",
   "横溝正史": "江戸川乱歩、谷崎潤一郎、坂口安吾（誌上）。ほかの人物との面会・書簡の記述は確かめられない",
   "与謝野晶子": "15件。このほかに、晶子が加わる既存の行が7件ある",
-  "島木赤彦": "事典（コトバンク）、宮川康雄の論文9件、桑原隆の論文の略年譜、斎藤茂吉と芥川龍之介の回想（青空文庫）で確認。全集の書簡と年譜は未確認"
+  "島木赤彦": "事典（コトバンク）、宮川康雄の論文9件、桑原隆の論文の略年譜、斎藤茂吉と芥川龍之介の回想（青空文庫）で確認。全集の書簡と年譜は未確認",
+  "立原道造": "堀辰雄、室生犀星との面会と書簡を中心とする。北原白秋を訪ねた年月、萩原朔太郎と会った日は未確認"
  }
 }
