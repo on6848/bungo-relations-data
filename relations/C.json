@@ -4678,7 +4678,6 @@
    ],
    "others": [
     "江口渙",
-    "中野重治",
     "貴司山治",
     "片岡鉄兵",
     "大宅壮一"
@@ -4910,11 +4909,11 @@
    "kind": "誌上",
    "in_person": false,
    "place": null,
-   "detail": "坂口が太宰の死（1948年6月13日）を受けて「不良少年とキリスト」を『新潮』1948年7月号に発表。続いて「太宰治情死考」（『オール読物』1948年8月）を発表。6月15日に情死の報を受けて熱海へ逃れ、6月18日頃に田中英光と太宰宛の手紙を書いたが投函しなかった",
+   "detail": "坂口が太宰の死（1948年6月13日）を受けて「不良少年とキリスト」を『新潮』1948年7月号に発表。続いて「太宰治情死考」（『オール読物』1948年8月）を発表",
    "url": "https://www.aozora.gr.jp/cards/001095/card42840.html",
    "source_title": "青空文庫 坂口安吾「不良少年とキリスト」（『新潮』第45巻第7号、1948年7月1日発行）／坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」（公益財団法人新潟市芸術文化振興財団 制作・運営、執筆：七北数人）",
    "unverified": false,
-   "note": "太宰の没後の追悼・批評で、太宰からの応答はない。生前の誌上の言及：「先日太宰治をひやかしたら、彼は…あんたは先輩だから、カンベンしてやる、と仰有った」（「私は誰？」1947年3月）",
+   "note": "太宰の没後の追悼・批評で、太宰からの応答はない。生前の誌上の言及：「先日太宰治をひやかしたら、彼は…あんたは先輩だから、カンベンしてやる、と仰有った」（「私は誰？」1947年3月）。6月15日に情死の報を受けて熱海へ逃れ、6月18日頃に田中英光と太宰宛の手紙を書いたが投函しなかった",
    "audit": "2026-12-25 人物追加：坂口安吾"
   },
   {
@@ -10601,7 +10600,7 @@
    "kind": "会合",
    "in_person": true,
    "place": "東京・田端",
-   "detail": "田端に転居した朔太郎が、犀星を通して堀と中野重治を知る",
+   "detail": "田端に転居した朔太郎が、犀星を通して堀を知る",
    "url": "https://www.maebashibungakukan.jp/sakutaro",
    "source_title": "前橋文学館「萩原朔太郎」年譜",
    "unverified": false,
@@ -11061,10 +11060,10 @@
     "室生犀星",
     "佐藤春夫",
     "三好達治",
-    "石川淳"
+    "石川淳",
+    "中野重治"
    ],
    "others": [
-    "中野重治",
     "丸岡明",
     "青野季吉",
     "折口信夫"
@@ -22659,11 +22658,10 @@
   {
    "people": [
     "徳田秋声",
-    "武者小路実篤"
-   ],
-   "others": [
+    "武者小路実篤",
     "中野重治"
    ],
+   "others": [],
    "from": "1942-06-18",
    "to": "1942-06-18",
    "kind": "会合",
@@ -27004,10 +27002,10 @@
   {
    "people": [
     "石川淳",
-    "三好達治"
+    "三好達治",
+    "中野重治"
    ],
    "others": [
-    "中野重治",
     "吉川幸次郎",
     "桑原武夫"
    ],
@@ -30062,6 +30060,867 @@
    "unverified": false,
    "note": "追悼号の号数は、貞光の論文に第10号と第11号の両方の記載がある",
    "audit": "2026-12-26 人物追加：伊藤左千夫"
+  },
+  {
+   "people": [
+    "太宰治",
+    "田中英光"
+   ],
+   "others": [],
+   "from": "1935",
+   "to": "1935",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "太宰が、まだ会ったことのない英光に手紙を送り、文通が始まる",
+   "url": "https://www.jstage.jst.go.jp/article/nihonbungaku/14/4/14_KJ00010055963/_article/-char/ja/",
+   "source_title": "島田昭男「田中英光論―戦争期の生活と思想―」（『日本文学』14巻4号、1965年）／高知県立文学館「田中英光」 https://www.kochi-bungaku.com/836/",
+   "unverified": false,
+   "note": "最初の便りの月は、1935年4月とする説と、「空吹く風」の発表のあととする説がある",
+   "audit": "2026-12-26 人物追加：田中英光"
+  },
+  {
+   "people": [
+    "太宰治",
+    "田中英光"
+   ],
+   "others": [],
+   "from": "1935-12-01",
+   "to": "1935-12-01",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "太宰が『日本浪曼派』の「もの思う葦」で、『非望』第六号の「空吹く風」を評する",
+   "url": "https://www.aozora.gr.jp/cards/000035/card1587.html",
+   "source_title": "太宰治「もの思う葦」（青空文庫。『日本浪曼派』第1巻第9号）／島田昭男「田中英光論―戦争期の生活と思想―」（『日本文学』14巻4号、1965年） https://www.jstage.jst.go.jp/article/nihonbungaku/14/4/14_KJ00010055963/_article/-char/ja/",
+   "unverified": false,
+   "note": "英光は出方名英光の名で発表した",
+   "audit": "2026-12-26 人物追加：田中英光"
+  },
+  {
+   "people": [
+    "太宰治",
+    "田中英光"
+   ],
+   "others": [],
+   "from": "1939-02",
+   "to": "1939-02",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "中国山西省の戦地にいる英光が、甲府の太宰に小説「鍋鶴」を送る。太宰の紹介で『若草』1939年5月号に載る",
+   "url": "https://hdl.handle.net/11094/102890",
+   "source_title": "松本和也「戦場というモチーフをめぐる媒介/触発」（『太宰治スタディーズ』4、2012年）／田中励儀「〈資料紹介〉田中英光の青年時代―『非望』創刊号と戦中書簡―」（同志社大学学術リポジトリ） https://doshisha.repo.nii.ac.jp/record/27209/files/016000920025.pdf",
+   "unverified": false,
+   "note": "原稿は津島美知子が清書した",
+   "audit": "2026-12-26 人物追加：田中英光"
+  },
+  {
+   "people": [
+    "太宰治",
+    "田中英光"
+   ],
+   "others": [],
+   "from": "1940-01",
+   "to": "1940-01",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "太宰が『知性』の小説「鴎」で、戦地から届いた英光の小説を厳しく評する",
+   "url": "https://www.aozora.gr.jp/cards/000035/card278.html",
+   "source_title": "太宰治「鴎」（青空文庫）／島田昭男「田中英光論―戦争期の生活と思想―」（『日本文学』14巻4号、1965年） https://www.jstage.jst.go.jp/article/nihonbungaku/14/4/14_KJ00010055963/_article/-char/ja/／松本和也「戦場というモチーフをめぐる媒介/触発」（『太宰治スタディーズ』4、2012年） https://hdl.handle.net/11094/102890",
+   "unverified": false,
+   "note": "小説の中に英光の名はない。英光を指すことは二つの論文による",
+   "audit": "2026-12-26 人物追加：田中英光"
+  },
+  {
+   "people": [
+    "太宰治",
+    "田中英光"
+   ],
+   "others": [],
+   "from": "1940-03",
+   "to": "1940-03",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 三鷹 太宰の家",
+   "detail": "京城から上京した英光が、太宰を訪ねて初めて会い、「杏の実」の原稿を見せる。太宰は題を「オリンポスの果実」に改めさせる",
+   "url": "https://www.jstage.jst.go.jp/article/nihonbungaku/14/4/14_KJ00010055963/_article/-char/ja/",
+   "source_title": "島田昭男「田中英光論―戦争期の生活と思想―」（『日本文学』14巻4号、1965年）／太宰治「田中君に就いて」（青空文庫） https://www.aozora.gr.jp/cards/000035/card54182.html／コトバンク ニッポニカ「オリンポスの果実」 https://kotobank.jp/word/おりんぽすの果実-3146707／高知県立文学館「田中英光」 https://www.kochi-bungaku.com/836/",
+   "unverified": false,
+   "note": "論文は3月下旬、全集の年譜は4月の頃とする。日は確かめられない。太宰の言葉で「オリンポスの果実」と改題し、9月の『文学界』に載った。この作品で第7回池谷信三郎賞を受けた",
+   "audit": "2026-12-26 人物追加：田中英光"
+  },
+  {
+   "people": [
+    "太宰治",
+    "田中英光"
+   ],
+   "others": [],
+   "from": "1940-10",
+   "to": "1940-10",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "英光が太宰に手紙を送る",
+   "url": "https://www.jstage.jst.go.jp/article/nihonbungaku/14/4/14_KJ00010055963/_article/-char/ja/",
+   "source_title": "島田昭男「田中英光論―戦争期の生活と思想―」（『日本文学』14巻4号、1965年）",
+   "unverified": false,
+   "note": "手紙は『文芸』1950年10月号に載った。日は確かめられない。この年の英光は東京の本社に勤めており、手紙の発信地は確かめられない",
+   "audit": "2026-12-26 人物追加：田中英光"
+  },
+  {
+   "people": [
+    "太宰治",
+    "田中英光"
+   ],
+   "others": [],
+   "from": "1940-12-15",
+   "to": "1940-12-15",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "太宰が英光の『オリンポスの果実』（高山書院）に序文「田中君に就いて」を書く",
+   "url": "https://www.aozora.gr.jp/cards/000035/card54182.html",
+   "source_title": "太宰治「田中君に就いて」（青空文庫）",
+   "unverified": false,
+   "note": "日付は単行本の発行日である",
+   "audit": "2026-12-26 人物追加：田中英光"
+  },
+  {
+   "people": [
+    "太宰治",
+    "田中英光"
+   ],
+   "others": [
+    "小山清"
+   ],
+   "from": "1945-04-02",
+   "to": "1945-04-02",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京 三鷹 太宰の家",
+   "detail": "太宰、小山清、居合わせた英光の3人が、未明の空襲を防空壕で避ける",
+   "url": "https://www.aozora.gr.jp/cards/001867/card58329.html",
+   "source_title": "小山清「風貌」（青空文庫。『風雪』1950年7月）",
+   "unverified": false,
+   "note": "太宰が疎開する前に、亀井勝一郎を加えた4人で別れの宴を開いた。宴の日は確かめられない",
+   "audit": "2026-12-26 人物追加：田中英光"
+  },
+  {
+   "people": [
+    "坂口安吾",
+    "田中英光"
+   ],
+   "others": [],
+   "from": "1947-10",
+   "to": "1947-10",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "静岡県 熱海",
+   "detail": "熱海で執筆している安吾を英光が訪ね、三日泊まる",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」／坂口安吾「安吾巷談 麻薬・自殺・宗教」（青空文庫） https://www.aozora.gr.jp/cards/001095/card43172.html",
+   "unverified": false,
+   "note": "月は年譜の「10月頃」による。安吾は1950年1月の文章で「二年ほど前」と書く",
+   "audit": "2026-12-26 人物追加：田中英光"
+  },
+  {
+   "people": [
+    "坂口安吾",
+    "田中英光"
+   ],
+   "others": [],
+   "from": "1948-06-16",
+   "to": "1948-06-19",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "静岡県 熱海 旅館「桃李境」",
+   "detail": "太宰の行方が分からない間に、英光が安吾を訪ね、二人で太宰宛の手紙を書く",
+   "url": "https://ango-museum.jp/history/chronology/",
+   "source_title": "坂口安吾デジタルミュージアム「坂口安吾ヒストリ(年譜)」",
+   "unverified": false,
+   "note": "16日から19日までの間の出来事で、日は確かめられない。手紙は投函しなかった",
+   "audit": "2026-12-26 人物追加：田中英光"
+  },
+  {
+   "people": [
+    "太宰治",
+    "田中英光"
+   ],
+   "others": [],
+   "from": "1945-06",
+   "to": "1945-06",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "山梨県 甲府",
+   "detail": "甲府に疎開した太宰を英光が訪ね、数日飲み交わす",
+   "url": "https://dl.ndl.go.jp/pid/1664905",
+   "source_title": "林清司編「田中英光年譜」（『田中英光全集』第11巻、芳賀書店、1965年）",
+   "unverified": false,
+   "note": "6月中旬",
+   "audit": "2026-12-27 全集の年譜を確認"
+  },
+  {
+   "people": [
+    "井伏鱒二",
+    "田中英光"
+   ],
+   "others": [],
+   "from": "1945-06",
+   "to": "1945-06",
+   "kind": "訪問",
+   "in_person": true,
+   "place": null,
+   "detail": "太宰を甲府に訪ねた時に、釣宿にいた井伏を訪ねる",
+   "url": "https://dl.ndl.go.jp/pid/1664905",
+   "source_title": "林清司編「田中英光年譜」（『田中英光全集』第11巻、芳賀書店、1965年）",
+   "unverified": false,
+   "note": "6月中旬",
+   "audit": "2026-12-27 全集の年譜を確認"
+  },
+  {
+   "people": [
+    "太宰治",
+    "田中英光"
+   ],
+   "others": [],
+   "from": "1945-08-04",
+   "to": "1945-08-04",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "青森県 金木",
+   "detail": "生家に疎開した太宰を英光が訪ねる",
+   "url": "https://dl.ndl.go.jp/pid/1664905",
+   "source_title": "林清司編「田中英光年譜」（『田中英光全集』第11巻、芳賀書店、1965年）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-27 全集の年譜を確認"
+  },
+  {
+   "people": [
+    "草野心平",
+    "田中英光"
+   ],
+   "others": [
+    "周化人"
+   ],
+   "from": "1942-11",
+   "to": "1942-11",
+   "kind": "会合",
+   "in_person": true,
+   "place": "朝鮮 京城",
+   "detail": "大東亜文学者大会から帰る草野を英光が釜山で出迎え、京城の歓迎会の後に飲む",
+   "url": "https://dl.ndl.go.jp/pid/1664905",
+   "source_title": "林清司編「田中英光年譜」（『田中英光全集』第11巻、芳賀書店、1965年）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-27 全集の年譜を確認"
+  },
+  {
+   "people": [
+    "田中英光",
+    "菊池寛",
+    "小林秀雄",
+    "井伏鱒二"
+   ],
+   "others": [
+    "河上徹太郎",
+    "亀井勝一郎"
+   ],
+   "from": "1940-12",
+   "to": "1940-12",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "「オリンポスの果実」が受けた池谷信三郎賞の授与式に、『文学界』の同人らが出席する",
+   "url": "https://dl.ndl.go.jp/pid/1664905",
+   "source_title": "林清司編「田中英光年譜」（『田中英光全集』第11巻、芳賀書店、1965年）",
+   "unverified": false,
+   "note": "授与式の日は記載がなく、受賞の月に置いた",
+   "audit": "2026-12-27 全集の年譜を確認",
+   "date_approx": true
+  },
+  {
+   "people": [
+    "室生犀星",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1923-11",
+   "to": "1923-11",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "石川県金沢",
+   "detail": "関東大震災のため金沢に帰っていた犀星を、四高の学生であった中野が訪ねる",
+   "url": "https://lib.city.sakai.fukui.jp/bunko/nakano/ryakunen",
+   "source_title": "坂井市立図書館 中野重治記念文庫「略年譜」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "室生犀星",
+    "中野重治",
+    "堀辰雄"
+   ],
+   "others": [
+    "窪川鶴次郎",
+    "西沢隆二",
+    "宮木喜久雄"
+   ],
+   "from": "1926-04",
+   "to": "1928-05",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・田端 室生犀星宅",
+   "detail": "『驢馬』の同人の中野、堀らが犀星の家に集まり、夕食をともにする。犀星は印刷費の不足を補う",
+   "url": "https://atomi.repo.nii.ac.jp/record/1611/files/atomi-koku-25-4.pdf",
+   "source_title": "菊地弘「雑誌『驢馬』における芥川龍之介と中野重治」『国文学科報』25号、跡見学園女子大学（1997）（室生犀星「『驢馬』の人達」を引用）",
+   "unverified": false,
+   "note": "期間は『驢馬』の刊行の期間とした。集まった日は未確認",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "萩原朔太郎",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1925",
+   "to": "1925",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・田端",
+   "detail": "田端に転居した朔太郎が、犀星を通して中野を知る",
+   "url": "https://www.maebashibungakukan.jp/sakutaro",
+   "source_title": "前橋文学館「萩原朔太郎」年譜／堀辰雄「萩原朔太郎」（青空文庫） https://www.aozora.gr.jp/cards/001030/card47924.html",
+   "unverified": false,
+   "note": "転居は4月である。知り合った月は未確認",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "中野重治"
+   ],
+   "others": [
+    "宮木喜久雄",
+    "窪川鶴次郎",
+    "西沢隆二"
+   ],
+   "from": "1925",
+   "to": "1925",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・田端",
+   "detail": "田端の宮木喜久雄の部屋で雑誌の相談をした夜に、堀と中野が初めて会う",
+   "url": "https://www.aozora.gr.jp/cards/001030/card47930.html",
+   "source_title": "堀辰雄「二人の友」（青空文庫）",
+   "unverified": false,
+   "note": "堀の文章に年の記載はない。年はネットミュージアム兵庫文学館の堀辰雄の略年譜による",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "萩原朔太郎",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1926-10",
+   "to": "1926-10",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "中野が評論「『郷土望景詩』に現れた憤怒について」を『驢馬』第6号に発表し、朔太郎の詩を論じる",
+   "url": "https://atomi.repo.nii.ac.jp/record/1623/files/atomi-koku-26-7.pdf",
+   "source_title": "菊地弘「雑誌『驢馬』における芥川龍之介と中野重治（承前）」同26号（1998）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "久米正雄",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1927-01-01",
+   "to": "1927-01-01",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "中野が詩「万年大学生の作者に」を『驢馬』第8号に発表し、久米の小説「万年大学生」を批判する",
+   "url": "https://atomi.repo.nii.ac.jp/record/1623/files/atomi-koku-26-7.pdf",
+   "source_title": "菊地弘「雑誌『驢馬』における芥川龍之介と中野重治（承前）」同26号（1998）",
+   "unverified": false,
+   "note": "久米の応答は未確認",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "芥川龍之介",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1927",
+   "to": "1927",
+   "kind": "訪問",
+   "in_person": true,
+   "place": "東京・田端 芥川龍之介宅",
+   "detail": "中野が芥川の自宅を訪ねる。芥川は中野の詩を読み、会うことを望んでいた",
+   "url": "https://lib.city.sakai.fukui.jp/bunko/nakano/ryakunen",
+   "source_title": "坂井市立図書館 中野重治記念文庫「略年譜」／菊地弘「雑誌『驢馬』における芥川龍之介と中野重治」『国文学科報』25号、跡見学園女子大学（1997） https://atomi.repo.nii.ac.jp/record/1611/files/atomi-koku-25-4.pdf",
+   "unverified": false,
+   "note": "略年譜は6月頃、菊地弘は1月頃とする",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "芥川龍之介",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1927-04",
+   "to": "1927-08",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "芥川が「文芸的な、余りに文芸的な」で中野の詩を評価する",
+   "url": "https://atomi.repo.nii.ac.jp/record/1611/files/atomi-koku-25-4.pdf",
+   "source_title": "菊地弘「雑誌『驢馬』における芥川龍之介と中野重治」『国文学科報』25号、跡見学園女子大学（1997）",
+   "unverified": false,
+   "note": "期間は『改造』の連載の期間である。中野の詩に触れた回の月は未確認",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "小林多喜二",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1929-02-10",
+   "to": "1929-02-10",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京・浅草 信愛会館",
+   "detail": "日本プロレタリア作家同盟の創立大会で、中野が詩について報告する。多喜二と中野は中央委員に選ばれる",
+   "url": "https://www.marxists.org/chinese/reference-books/xiaolin-bio/09.htm",
+   "source_title": "手塚英孝『小林多喜二』の中国語訳『小林多喜二传』（卞立強訳、1983年）marxists.org 掲載 第9章",
+   "unverified": true,
+   "note": "多喜二が大会に出席したかは未確認",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "小林多喜二",
+    "中野重治"
+   ],
+   "others": [
+    "江口渙",
+    "貴司山治",
+    "片岡鉄兵",
+    "大宅壮一"
+   ],
+   "from": "1930-05",
+   "to": "1930-05",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "京都・大阪・三重県山田・松阪",
+   "detail": "『戦旗』を守るための講演会で関西を回る。5月17日に京都、18日に大阪、20日に山田、21日に松阪で講演会が開かれた",
+   "url": "https://www.marxists.org/chinese/reference-books/xiaolin-bio/10.htm",
+   "source_title": "手塚英孝『小林多喜二』の中国語訳『小林多喜二传』（卞立強訳、1983年）marxists.org 掲載 第10章",
+   "unverified": false,
+   "note": "松阪の講演会の後、中野と江口渙は東京に帰り、多喜二と別れた",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "小林多喜二",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1930-07",
+   "to": "1930-08",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 坂本警察署",
+   "detail": "検挙された多喜二と中野が、警察署で同じ監房に入る",
+   "url": "https://www.marxists.org/chinese/reference-books/xiaolin-bio/10.htm",
+   "source_title": "手塚英孝『小林多喜二』の中国語訳『小林多喜二传』（卞立強訳、1983年）marxists.org 掲載 第10章",
+   "unverified": false,
+   "note": "多喜二は8月21日に豊多摩刑務所へ移った。始まりの月は、多喜二が6月24日の検挙から29日の後に坂本警察署へ移ったことによる",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "小林多喜二",
+    "徳永直",
+    "中野重治"
+   ],
+   "others": [
+    "江口渙",
+    "宮本百合子",
+    "貴司山治",
+    "立野信之",
+    "壺井繁治"
+   ],
+   "from": "1931-07-11",
+   "to": "1931-07-11",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京",
+   "detail": "日本プロレタリア作家同盟の第1回中央委員会で、多喜二が書記長に、中野と徳永が常任中央委員に選ばれる",
+   "url": "https://www.marxists.org/chinese/reference-books/xiaolin-bio/11.htm",
+   "source_title": "手塚英孝『小林多喜二』の中国語訳『小林多喜二传』（卞立強訳、1983年）marxists.org 掲載 第11章",
+   "unverified": true,
+   "note": "3人が席にいたかは未確認",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "小林多喜二",
+    "中野重治"
+   ],
+   "others": [
+    "宮本百合子",
+    "壺井繁治"
+   ],
+   "from": "1931-10-07",
+   "to": "1931-10-07",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京",
+   "detail": "日本プロレタリア文化連盟の準備会で、多喜二と中野が作家同盟から中央協議会員に選ばれる",
+   "url": "https://www.marxists.org/chinese/reference-books/xiaolin-bio/11.htm",
+   "source_title": "手塚英孝『小林多喜二』の中国語訳『小林多喜二传』（卞立強訳、1983年）marxists.org 掲載 第11章",
+   "unverified": true,
+   "note": "2人が席にいたかは未確認",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "堀辰雄",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1935",
+   "to": "1935",
+   "kind": "会合",
+   "in_person": true,
+   "place": "長野県・富士見",
+   "detail": "富士見に滞在していた堀が、見舞いに来た中野とたびたび会い、散歩する",
+   "url": "https://www.aozora.gr.jp/cards/001030/card4846.html",
+   "source_title": "堀辰雄「「美しかれ、悲しかれ」」（青空文庫）",
+   "unverified": false,
+   "note": "堀の文章は「数年前」と書く。年は堀が富士見に滞在した年による",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "小林秀雄",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1936-04",
+   "to": "1937-01",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "小林が「中野重治君へ」を発表。中野の批判に答える",
+   "url": "https://www.shinchosha.co.jp/zenshu/kobayashi/nenpu4.html",
+   "source_title": "新潮社「小林秀雄全集」収録作品年譜／宮本百合子「迷いの末は」（『文芸』1937年2月。青空文庫） https://www.aozora.gr.jp/cards/000311/card2654.html",
+   "unverified": false,
+   "note": "2人は互いの文章を批判した。中野の文章の掲載日は未確認",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "斎藤茂吉",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1941",
+   "to": "1943",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "中野が茂吉の短歌を論じた『斎藤茂吉ノオト』を筑摩書房から刊行する",
+   "url": "https://cir.nii.ac.jp/crid/1971993809707920539",
+   "source_title": "CiNii Research「斎藤茂吉ノオト」（筑摩書房、1941年）・「齋藤茂吉ノオト」（同、1943年） https://cir.nii.ac.jp/crid/1970304959871009442／コトバンク「中野重治」百科事典マイペディア https://kotobank.jp/word/中野重治-107806",
+   "unverified": true,
+   "note": "書誌により刊行の年が異なる。茂吉の応答は未確認",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "三好達治",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1944",
+   "to": "1949",
+   "kind": "会合",
+   "in_person": true,
+   "place": "福井県三国",
+   "detail": "三国に疎開していた三好が、中野と交流する",
+   "url": "https://www.library-archives.pref.fukui.lg.jp/bungaku/category/tenjikoremade/767.html",
+   "source_title": "福井県ふるさと文学館「2017（平成29）年度企画展示」三好達治展の解説（中野重治や森田愛子、伊藤柏翠らとも交流した）",
+   "unverified": false,
+   "note": "会った日は未確認。期間は三好が三国に住んだ年",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "志賀直哉",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1946-03-11",
+   "to": "1946-03-14",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "志賀が中野の文章を読んで不快を感じ、新日本文学会を脱会すると速達で伝える。中野は、脱会を待ってほしいと返信する",
+   "url": "https://meiji.repo.nii.ac.jp/record/5351/files/bungeikenkyu_128_69.pdf",
+   "source_title": "宮越勉「敗戦後の志賀直哉」『文芸研究』128号、明治大学 p.82",
+   "unverified": false,
+   "note": "志賀の速達は3月11日、中野の返信は3月14日である。志賀が読んだのは「安倍さんの『さん』」と「新人会の思い出」である",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "志賀直哉",
+    "徳永直"
+   ],
+   "others": [
+    "中野重治"
+   ],
+   "from": "1946-03-13",
+   "to": "1946-03-16",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "徳永が中野を弁護する速達を志賀に送る。志賀は返信の下書きに、新日本文学会を退会すると書く",
+   "url": "https://meiji.repo.nii.ac.jp/record/5351/files/bungeikenkyu_128_69.pdf",
+   "source_title": "宮越勉「敗戦後の志賀直哉」『文芸研究』128号、明治大学 p.82",
+   "unverified": false,
+   "note": "志賀の書簡は下書きで、送られたかは未確認",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "徳永直",
+    "中野重治"
+   ],
+   "others": [
+    "蔵原惟人"
+   ],
+   "from": "1949-08",
+   "to": "1949-08",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "『新日本文学』の鼎談「当面する諸問題」に出席する",
+   "url": "https://ndlsearch.ndl.go.jp/books/R000000004-I5229980",
+   "source_title": "国立国会図書館サーチ 雑誌記事索引「当面する諸問題(鼎談)」『新日本文学』4巻8号（1949年）pp.34-49",
+   "unverified": false,
+   "note": "時期は掲載号による。月は8号の号数から置いた。語り合った日は未確認",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "三好達治",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1950-08",
+   "to": "1950-08",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "『文学界』の対談「悔恨の名において」で語り合う",
+   "url": "https://ndlsearch.ndl.go.jp/books/R000000004-I5237151",
+   "source_title": "国立国会図書館サーチ 雑誌記事索引「悔恨の名において(対談)」『文學界』4巻8号（1950年8月）pp.78-91",
+   "unverified": false,
+   "note": "時期は掲載号による。語り合った日は未確認",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "三好達治",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1951",
+   "to": "1951",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "三好と中野らが『日本現代詩体系』（河出書房）の編集に参加する",
+   "url": "https://lib.city.sakai.fukui.jp/bunko/nakano/ryakunen",
+   "source_title": "坂井市立図書館 中野重治記念文庫「略年譜」",
+   "unverified": false,
+   "note": "会って相談した日は未確認",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "井上靖",
+    "中野重治"
+   ],
+   "others": [
+    "山本健吉",
+    "堀田善衛",
+    "本多秋五",
+    "多田裕計",
+    "十返肇"
+   ],
+   "from": "1957-10",
+   "to": "1957-11",
+   "kind": "旅行",
+   "in_person": true,
+   "place": "中国（北京・上海・広州）",
+   "detail": "日本の作家の代表団に加わり、中国の各地を訪ねる",
+   "url": "https://nufs-nuas.repo.nii.ac.jp/record/353/files/10.pdf",
+   "source_title": "虞萍「真の「文化交流」とは何か―井上靖と冰心を通して」（名古屋外国語大学リポジトリ。団員の名と訪問地）／坂井市立図書館 中野重治記念文庫「略年譜」 https://lib.city.sakai.fukui.jp/bunko/nakano/ryakunen",
+   "unverified": false,
+   "note": "団長は山本健吉",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "室生犀星",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1962-03",
+   "to": "1962-03",
+   "kind": "葬儀",
+   "in_person": true,
+   "place": "東京",
+   "detail": "犀星が死去し、中野が葬儀委員長を務める",
+   "url": "https://lib.city.sakai.fukui.jp/bunko/nakano/ryakunen",
+   "source_title": "坂井市立図書館 中野重治記念文庫「略年譜」",
+   "unverified": false,
+   "note": "葬儀の日は未確認",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "三好達治",
+    "中野重治"
+   ],
+   "others": [
+    "福永武彦",
+    "奥野健男"
+   ],
+   "from": "1964-04-01",
+   "to": "1964-04-01",
+   "kind": "会合",
+   "in_person": true,
+   "place": null,
+   "detail": "『室生犀星全集』第1巻の刊行を祝う席に出て、編集委員の中野重治らと深夜まで酒を酌み交わす",
+   "url": "https://www.library-archives.pref.fukui.lg.jp/bungaku/category/tokusyu2020/25873.html",
+   "source_title": "福井県ふるさと文学館「三好達治 生誕120年 特集コーナー」（1964年3月31日に「春の落葉」を書き上げ、翌日…祝う席に）",
+   "unverified": false,
+   "note": "三好は4日後の4月5日に没した",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "大江健三郎",
+    "中野重治"
+   ],
+   "others": [
+    "武田泰淳"
+   ],
+   "from": "1970-04",
+   "to": "1970-04",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "『群像』の「政治と文学の季節に」に、中野、武田泰淳、大江が名を連ねる",
+   "url": "https://ndlsearch.ndl.go.jp/books/R000000004-I223958",
+   "source_title": "国立国会図書館サーチ 雑誌記事索引／CiNii Research「政治と文学の季節に」『群像』25巻4号（1970年4月） https://cir.nii.ac.jp/crid/1522825129836824064",
+   "unverified": true,
+   "note": "書誌に記事の形式の記載がない。3人が会って語り合ったかは未確認",
+   "audit": "2026-12-25 人物追加：中野重治"
+  },
+  {
+   "people": [
+    "田中英光",
+    "中野重治"
+   ],
+   "others": [
+    "花田清輝"
+   ],
+   "from": "1947-10-28",
+   "to": "1947-10-29",
+   "kind": "会合",
+   "in_person": true,
+   "place": "東京 渋谷公会堂",
+   "detail": "新日本文学会の第2回大会で、政治と文学の問題をめぐって田中と中野が論争する",
+   "url": "https://dl.ndl.go.jp/pid/1664905",
+   "source_title": "林清司編「田中英光年譜」ほか（『田中英光全集』第11巻、芳賀書店、1965年）",
+   "unverified": false,
+   "note": "論争した日が28日と29日のどちらかは確かめられない",
+   "audit": "2026-12-27 全集の年譜を確認"
+  },
+  {
+   "people": [
+    "岸田國士",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1935-06-05",
+   "to": "1935-06-05",
+   "kind": "誌上",
+   "in_person": false,
+   "place": null,
+   "detail": "岸田が『読売新聞』で、俳優と批評家、日本の演劇の仕組みについての中野の問いに答える",
+   "url": "https://www.aozora.gr.jp/cards/001154/card44530.html",
+   "source_title": "岸田國士「中野重治氏に答ふ」（『読売新聞』1935年6月5日。青空文庫）",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：岸田國士"
+  },
+  {
+   "people": [
+    "石川淳",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1951-04-17",
+   "to": "1951-04-17",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "中野が、田能村竹田と大塩平八郎の交わりについて、石川に手紙で尋ねる",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no01_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉01 石川淳／椎名麟三［上巻］』「石川淳日記 昭和25年1月1日─昭和26年12月31日」",
+   "unverified": false,
+   "note": "中野からの手紙は1953年3月18日にも届いた",
+   "audit": "2026-12-26 人物追加：石川淳"
+  },
+  {
+   "people": [
+    "石川淳",
+    "中野重治"
+   ],
+   "others": [],
+   "from": "1952-06-27",
+   "to": "1952-06-27",
+   "kind": "書簡",
+   "in_person": false,
+   "place": null,
+   "detail": "中野が、著書『鷗外 その側面』を石川に贈る",
+   "url": "https://www.setabun.or.jp/collection/publication_collection/pdf/research_no02_dl03.pdf",
+   "source_title": "世田谷文学館編『収蔵資料〈調査と探究〉02 石川淳／椎名麟三［下巻］』（2025年2月）「石川淳日記 昭和27年1月1日─昭和29年8月25日」",
+   "unverified": false,
+   "note": "",
+   "audit": "2026-12-26 人物追加：石川淳"
   }
  ],
  "coverage": {
@@ -30153,6 +31012,8 @@
   "直木三十五": "5件。青空文庫の公開作品17,436件、李聖傑と掛野剛史の年譜、玉井清の論文を調べた",
   "森茉莉": "15件（森鷗外2、室生犀星8、三島由紀夫4、吉行淳之介1）。永井荷風、与謝野晶子、川端康成との対面と書簡は、使える出典で確かめられない",
   "筒井康隆": "13件（大江健三郎10、江戸川乱歩2、吉行淳之介2、遠藤周作1）。雑誌の目次、雑誌記事索引、本人の回想を調べた",
-  "伊藤左千夫": "51件。貞光威の論文、青空文庫、山武市、宮川康雄の論文で調べた"
+  "伊藤左千夫": "51件。貞光威の論文、青空文庫、山武市、宮川康雄の論文で調べた",
+  "田中英光": "10件（太宰治8、坂口安吾2）。青空文庫の公開作品17,436件を「英光」で調べた。第7回池谷信三郎賞（1940年）を受けた。選考委員との面会の記述はない",
+  "中野重治": "26件。犀星・芥川・朔太郎・久米・堀・多喜二・徳永・小林秀雄・茂吉・志賀・三好・井上靖・大江の13人（うち1件は志賀と徳永の書簡）"
  }
 }

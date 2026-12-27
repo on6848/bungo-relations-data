@@ -2485,18 +2485,6 @@
      "audit": "2026-12-21 追加"
     },
     {
-     "name": "中野重治",
-     "in_list": false,
-     "role": "同人",
-     "from": "1926-04",
-     "to": "1928-05",
-     "url": "https://kotobank.jp/word/驢馬-663858",
-     "source_title": "コトバンク「驢馬」日本大百科全書(ニッポニカ)",
-     "unverified": false,
-     "note": "",
-     "audit": "2026-12-21 追加"
-    },
-    {
      "name": "堀辰雄",
      "role": "同人",
      "from": "1926-04",
@@ -2506,6 +2494,17 @@
      "unverified": false,
      "note": "中野重治、窪川鶴次郎らと創刊した。誌名は堀の案による。",
      "audit": "2026-12-25 人物追加：堀辰雄"
+    },
+    {
+     "name": "中野重治",
+     "role": "同人",
+     "from": "1926-04",
+     "to": "1928-05",
+     "url": "https://kotobank.jp/word/驢馬-663858",
+     "source_title": "コトバンク「驢馬」日本大百科全書(ニッポニカ)／坂井市立図書館 中野重治記念文庫「略年譜」 https://lib.city.sakai.fukui.jp/bunko/nakano/ryakunen／菊地弘「雑誌『驢馬』における芥川龍之介と中野重治（承前）」同26号（1998） https://atomi.repo.nii.ac.jp/record/1623/files/atomi-koku-26-7.pdf",
+     "unverified": false,
+     "note": "堀辰雄、窪川鶴次郎、西沢隆二、宮木喜久雄らと創刊した",
+     "audit": "2026-12-25 人物追加：中野重治"
     }
    ],
    "audit": "2026-12-21 追加"
@@ -2886,6 +2885,17 @@
        "from": "1931-07-12"
       }
      ]
+    },
+    {
+     "name": "中野重治",
+     "role": "会員",
+     "from": "1928-03",
+     "to": "1931-11",
+     "url": "https://kotobank.jp/word/中野重治-107806",
+     "source_title": "コトバンク「中野重治」日本大百科全書(ニッポニカ)・百科事典マイペディア／手塚英孝『小林多喜二』の中国語訳『小林多喜二传』（卞立強訳、1983年）marxists.org 掲載 第8章 https://www.marxists.org/chinese/reference-books/xiaolin-bio/08.htm",
+     "unverified": false,
+     "note": "結成に参加した",
+     "audit": "2026-12-25 人物追加：中野重治"
     }
    ]
   },
@@ -2922,6 +2932,18 @@
      "unverified": false,
      "note": "既存の小林多喜二と同じ扱い（ナップ系の主要な執筆者として事典が挙げる。role は既存の表記に合わせた）。期間は『太陽のない街』の連載で確かめた範囲。1930年以降の『戦旗』への掲載は確かめていない",
      "audit": "2026-12-25 人物追加：徳永直"
+    },
+    {
+     "name": "中野重治",
+     "role": "常連",
+     "from": "1928-05",
+     "to": "1931-12",
+     "url": "https://kotobank.jp/word/戦旗-88076",
+     "source_title": "コトバンク「戦旗」改訂新版 世界大百科事典ほか／手塚英孝『小林多喜二』の中国語訳『小林多喜二传』（卞立強訳、1983年）marxists.org 掲載 第8章 https://www.marxists.org/chinese/reference-books/xiaolin-bio/08.htm",
+     "unverified": false,
+     "note": "創刊号に評論を発表し、1928年には芸術の大衆化をめぐって蔵原惟人と論争した。終わりは雑誌の終刊の月とした",
+     "audit": "2026-12-25 人物追加：中野重治",
+     "period_assumed": true
     }
    ]
   },
@@ -2978,6 +3000,18 @@
        "from": "1931-07-08"
       }
      ]
+    },
+    {
+     "name": "中野重治",
+     "role": "中央委員",
+     "from": "1929-02-10",
+     "to": "1934-02",
+     "url": "https://www.marxists.org/chinese/reference-books/xiaolin-bio/09.htm",
+     "source_title": "手塚英孝『小林多喜二』の中国語訳『小林多喜二传』（卞立強訳、1983年）marxists.org 掲載 第9章／第11章 https://www.marxists.org/chinese/reference-books/xiaolin-bio/11.htm",
+     "unverified": false,
+     "note": "創立の大会で中央委員に選ばれ、1931年7月11日に常任となった。1932年4月から1934年5月までは拘禁されていた。終わりは同盟の解散の月とした",
+     "audit": "2026-12-25 人物追加：中野重治",
+     "period_assumed": true
     }
    ]
   },
@@ -3002,6 +3036,18 @@
      "unverified": false,
      "note": "作家同盟を通じた加盟。文化連盟の成立は1931年10月末前後（手塚 第12章）。to は没日",
      "audit": "2026-12-22 人物追加：小林多喜二"
+    },
+    {
+     "name": "中野重治",
+     "role": "中央協議会員",
+     "from": "1931-11",
+     "to": "1934",
+     "url": "https://www.marxists.org/chinese/reference-books/xiaolin-bio/11.htm",
+     "source_title": "手塚英孝『小林多喜二』の中国語訳『小林多喜二传』（卞立強訳、1983年）marxists.org 掲載 第11章／コトバンク「中野重治」百科事典マイペディア https://kotobank.jp/word/中野重治-107806",
+     "unverified": false,
+     "note": "結成に参加した。1932年4月の弾圧で検挙された。終わりは連盟の解体の年とした",
+     "audit": "2026-12-25 人物追加：中野重治",
+     "period_assumed": true
     }
    ]
   },
@@ -4308,11 +4354,11 @@
      "in_list": true,
      "role": "賛助会員",
      "from": "1945-12",
-     "to": null,
+     "to": "1946-03",
      "url": "https://kotobank.jp/word/%E6%96%B0%E6%97%A5%E6%9C%AC%E6%96%87%E5%AD%A6-82388",
      "source_title": "コトバンク「新日本文学」日本大百科全書(ニッポニカ)「志賀直哉、広津和郎、野上弥生子、正宗白鳥などが賛助会員として名を連ねた」／コトバンク「民主主義文学」日本大百科全書(ニッポニカ) https://kotobank.jp/word/%E6%B0%91%E4%B8%BB%E4%B8%BB%E7%BE%A9%E6%96%87%E5%AD%A6-393188",
      "unverified": false,
-     "note": "from は会の創立の月（置き値）。賛助会員を辞めた時期は確かめていない（終了の記載なし）",
+     "note": "from は会の創立の月（置き値）。賛助会員を辞めた時期は確かめていない（終了の記載なし）。1946年3月11日の速達で脱会を伝えた",
      "audit": "2026-12-25 人物追加：徳永直",
      "period_assumed": true
     },
@@ -4365,6 +4411,35 @@
      "note": "会員あての文書が旧蔵の書簡にある。期間は、会の創立から没するまでとした",
      "audit": "2026-12-25 人物追加：織田作之助",
      "period_assumed": true
+    },
+    {
+     "name": "中野重治",
+     "role": "発起人",
+     "from": "1945-12-30",
+     "to": null,
+     "url": "https://kotobank.jp/word/新日本文学-82388",
+     "source_title": "コトバンク「新日本文学」日本大百科全書(ニッポニカ)／坂井市立図書館 中野重治記念文庫「略年譜」 https://lib.city.sakai.fukui.jp/bunko/nakano/ryakunen／後藤美緒「自伝的小説の記録 中野重治『むらぎも』にみる…」（筑波大学リポジトリ） https://tsukuba.repo.nii.ac.jp/record/27274/files/7.pdf",
+     "unverified": false,
+     "note": "書記長、編集長、事務局長、副議長を務めた。退会の時期は未確認",
+     "audit": "2026-12-25 人物追加：中野重治",
+     "roles": [
+      {
+       "role": "発起人",
+       "from": "1945-12-30"
+      },
+      {
+       "role": "書記長",
+       "from": "1949-01"
+      },
+      {
+       "role": "編集長",
+       "from": "1954-09"
+      },
+      {
+       "role": "事務局長",
+       "from": "1955"
+      }
+     ]
     }
    ]
   },
@@ -10182,6 +10257,17 @@
      "note": "1927年6月に脱退し、労農芸術家連盟を作った。加入の月の記載はなく、始まりは連盟が改組して発足した月とした",
      "audit": "2026-12-26 人物追加：葉山嘉樹",
      "period_assumed": true
+    },
+    {
+     "name": "中野重治",
+     "role": "中央委員",
+     "from": "1926-11",
+     "to": "1928-03-25",
+     "url": "https://kotobank.jp/word/中野重治-107806",
+     "source_title": "コトバンク「中野重治」日本大百科全書(ニッポニカ)／手塚英孝『小林多喜二』の中国語訳『小林多喜二传』（卞立強訳、1983年）marxists.org 掲載 第7章 https://www.marxists.org/chinese/reference-books/xiaolin-bio/07.htm",
+     "unverified": false,
+     "note": "1927年6月の分裂の後も連盟に残り、『プロレタリア芸術』に書いた",
+     "audit": "2026-12-25 人物追加：中野重治"
     }
    ]
   },
@@ -13696,6 +13782,147 @@
      "period_assumed": true
     }
    ]
+  },
+  {
+   "group": "『非望』",
+   "kind": "同人誌",
+   "from": "1935-03-01",
+   "to": "1935",
+   "url": "https://doshisha.repo.nii.ac.jp/record/27209/files/016000920025.pdf",
+   "source_title": "田中励儀「〈資料紹介〉田中英光の青年時代―『非望』創刊号と戦中書簡―」（同志社大学学術リポジトリ）",
+   "note": "英光らが作った同人雑誌。創刊号の同人は10人、編輯兼発行人は岡田幸男。第六号のあと廃刊を決めた。年譜は9月までに6冊を出したと書く",
+   "audit": "2026-12-26 人物追加：田中英光",
+   "members": [
+    {
+     "name": "田中英光",
+     "role": "同人",
+     "from": "1935-03-01",
+     "to": "1935",
+     "url": "https://doshisha.repo.nii.ac.jp/record/27209/files/016000920025.pdf",
+     "source_title": "田中励儀「〈資料紹介〉田中英光の青年時代―『非望』創刊号と戦中書簡―」（同志社大学学術リポジトリ）／コトバンク 20世紀日本人名事典「田中英光」 https://kotobank.jp/word/田中英光-93845",
+     "unverified": false,
+     "note": "出方名英光の名で、創刊号の巻頭に「急行列車」、のちに「空吹く風」を載せた",
+     "audit": "2026-12-26 人物追加：田中英光"
+    }
+   ]
+  },
+  {
+   "group": "四高社会思想研究会",
+   "kind": "会",
+   "from": "1923",
+   "to": null,
+   "url": "https://kanazawa-u.repo.nii.ac.jp/record/31741/files/1sho.pdf",
+   "source_title": "『金沢大学資料館 第四高等学校』第1章（金沢大学リポジトリ）",
+   "note": "第四高等学校の学生の研究会。第1回の集会は1924年1月13日の予定であった。終わりの時期は未確認",
+   "audit": "2026-12-25 人物追加：中野重治",
+   "members": [
+    {
+     "name": "中野重治",
+     "role": "会員",
+     "from": "1923",
+     "to": "1924-03",
+     "url": "https://kanazawa-u.repo.nii.ac.jp/record/31741/files/1sho.pdf",
+     "source_title": "『金沢大学資料館 第四高等学校』第1章（金沢大学リポジトリ）",
+     "unverified": false,
+     "note": "発足の時の会員。窪川鶴次郎、石堂清倫らも加わった。終わりは四高を卒業した月とした",
+     "audit": "2026-12-25 人物追加：中野重治",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "『裸像』",
+   "kind": "同人誌",
+   "from": "1925-01",
+   "to": "1925-05",
+   "url": "https://atomi.repo.nii.ac.jp/record/1540/files/atomi-koku-12-15.pdf",
+   "source_title": "鈴木亨「正直な魂の行方―中野重治の詩について―」『国文学科報』12号、跡見学園女子大学（1984）（大正14年1月創刊、5月までに4冊で廃刊）",
+   "note": "四高の出身者を中心とする詩の同人誌。4冊で終わった",
+   "audit": "2026-12-25 人物追加：中野重治",
+   "members": [
+    {
+     "name": "中野重治",
+     "role": "同人",
+     "from": "1925-01",
+     "to": "1925-05",
+     "url": "https://atomi.repo.nii.ac.jp/record/1540/files/atomi-koku-12-15.pdf",
+     "source_title": "鈴木亨「正直な魂の行方―中野重治の詩について―」『国文学科報』12号、跡見学園女子大学（1984）／コトバンク「中野重治」ニッポニカ・世界大百科 https://kotobank.jp/word/中野重治-107806",
+     "unverified": false,
+     "note": "中平解らと創刊し、詩を発表した",
+     "audit": "2026-12-25 人物追加：中野重治"
+    }
+   ]
+  },
+  {
+   "group": "新人会",
+   "kind": "会",
+   "from": "1918-12-05",
+   "to": "1929-11-22",
+   "url": "https://kotobank.jp/word/新人会-81996",
+   "source_title": "コトバンク「新人会」日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典",
+   "note": "東京帝国大学の学生を中心とする思想運動の団体",
+   "audit": "2026-12-25 人物追加：中野重治",
+   "members": [
+    {
+     "name": "中野重治",
+     "role": "会員",
+     "from": "1925",
+     "to": "1927-03",
+     "url": "https://lib.city.sakai.fukui.jp/bunko/nakano/ryakunen",
+     "source_title": "坂井市立図書館 中野重治記念文庫「略年譜」（1925年夏 入会）／コトバンク「中野重治」 https://kotobank.jp/word/中野重治-107806／同「新人会」 https://kotobank.jp/word/新人会-81996",
+     "unverified": false,
+     "note": "1925年の夏に入会した。終わりは東京帝国大学を卒業した月とした",
+     "audit": "2026-12-25 人物追加：中野重治",
+     "period_assumed": true
+    }
+   ]
+  },
+  {
+   "group": "マルクス主義文芸研究会（マル芸）",
+   "kind": "会",
+   "from": "1926",
+   "to": "1926-11",
+   "url": "https://kotobank.jp/word/中野重治-107806",
+   "source_title": "コトバンク「中野重治」日本大百科全書(ニッポニカ)・改訂新版 世界大百科事典",
+   "note": "東京帝国大学の学生の研究会。会員は1926年11月に日本プロレタリア芸術連盟に加わった",
+   "audit": "2026-12-25 人物追加：中野重治",
+   "members": [
+    {
+     "name": "中野重治",
+     "role": "会員",
+     "from": "1926",
+     "to": "1926-11",
+     "url": "https://kotobank.jp/word/中野重治-107806",
+     "source_title": "コトバンク「中野重治」日本大百科全書(ニッポニカ)",
+     "unverified": false,
+     "note": "結成に加わった。結成の月は未確認",
+     "audit": "2026-12-25 人物追加：中野重治"
+    }
+   ]
+  },
+  {
+   "group": "唯物論研究会",
+   "kind": "会",
+   "from": "1932-10",
+   "to": "1938",
+   "url": "https://kotobank.jp/word/唯物論研究会-144565",
+   "source_title": "コトバンク「唯物論研究会」日本大百科全書(ニッポニカ)・ブリタニカ国際大百科事典 小項目事典",
+   "note": "戸坂潤らが創立した研究団体。機関誌は『唯物論研究』",
+   "audit": "2026-12-25 人物追加：中野重治",
+   "members": [
+    {
+     "name": "中野重治",
+     "role": "会員",
+     "from": "1937",
+     "to": "1938",
+     "url": "https://www.aozora.gr.jp/cards/000281/card55291.html",
+     "source_title": "戸坂潤「『唯研ニュース』」（青空文庫）",
+     "unverified": false,
+     "note": "1937年8月に戸坂潤と富山、高岡で講演した。入会と退会の時期は未確認で、始まりは講演の年、終わりは会の解散の年とした",
+     "audit": "2026-12-25 人物追加：中野重治",
+     "period_assumed": true
+    }
+   ]
   }
  ],
  "coverage": {
@@ -13786,6 +14013,8 @@
   "直木三十五": "7件。新鷹会は、長谷川伸を中心とする会で、直木の参加の記述がない（コトバンク「長谷川伸」）",
   "森茉莉": "1件（『冬柏』）。コトバンクの6事典、高田夏子の論文の略歴、須田喜代次の論文に、ほかの結社・同人誌への参加の記述はない",
   "筒井康隆": "1件（『NULL』）。日本SF作家クラブは団体として H に書いた",
-  "伊藤左千夫": "山会、『ホトトギス』、『比牟呂』、『アカネ』、新仏教同志会、桐の舎の月次歌会の6項。貞光威の論文、山武市、森鷗外「伊藤左千夫年譜稿」で調べた"
+  "伊藤左千夫": "山会、『ホトトギス』、『比牟呂』、『アカネ』、新仏教同志会、桐の舎の月次歌会の6項。貞光威の論文、山武市、森鷗外「伊藤左千夫年譜稿」で調べた",
+  "田中英光": "1件（『非望』）。戦後の新日本文学会への入会は、使える出典で確かめられない。日本共産党は政党のため含めない",
+  "中野重治": "12件。"
  }
 }

@@ -21,7 +21,7 @@ KINDS = [   # 上から順に照合する
     ('その他', r''),
 ]
 NAME = {'mushakoji.org': '調布市武者小路実篤記念館', 'saneatsu.org': '同館 収蔵品データベース', 'ango-museum.jp': '坂口安吾デジタルミュージアム', 'sohoukai.com': '蘇峰会', 'kawabata-kinenkai.org': '川端康成記念会', 'endo-shusaku.com': '遠藤周作学会', 'tokunagasunaonokai.org': '徳永直の会',
-        'dl.ndl.go.jp': '国立国会図書館デジタルコレクション', 'ndlsearch.ndl.go.jp': '国立国会図書館サーチ', 'ndl.go.jp': '近代日本人の肖像ほか', 'crd.ndl.go.jp': 'レファレンス協同データベース', 'aozora.gr.jp': '青空文庫', 'ja.wikisource.org': 'ウィキソース', 'kotobank.jp': 'コトバンク', 'ja.wikipedia.org': 'ウィキペディア日本語版',
+        'proletarian-culture.org': '日本プロレタリア文化アーカイブ', 'dl.ndl.go.jp': '国立国会図書館デジタルコレクション', 'ndlsearch.ndl.go.jp': '国立国会図書館サーチ', 'ndl.go.jp': '近代日本人の肖像ほか', 'crd.ndl.go.jp': 'レファレンス協同データベース', 'aozora.gr.jp': '青空文庫', 'ja.wikisource.org': 'ウィキソース', 'kotobank.jp': 'コトバンク', 'ja.wikipedia.org': 'ウィキペディア日本語版',
         'hyogo-u.repo.nii.ac.jp': '兵庫教育大学', 'hiroshima.repo.nii.ac.jp': '広島大学', 'waseda.repo.nii.ac.jp': '早稲田大学', 'gifu-u.repo.nii.ac.jp': '岐阜大学', 'opac.ll.chiba-u.jp': '千葉大学', 'cir.nii.ac.jp': 'CiNii Research', 'setsunan.repo.nii.ac.jp': '摂南大学',
         'city.bunkyo.lg.jp': '文京区', 'city.shinjuku.lg.jp': '新宿区', 'library.shinjuku.tokyo.jp': '新宿区立図書館', 'city.nagasaki.lg.jp': '長崎市', 'city.hanamaki.iwate.jp': '花巻市', 'artm.pref.hyogo.jp': '兵庫県立美術館', 'library-archives.pref.fukui.lg.jp': '福井県立図書館・文書館', 'suginamigaku.org': 'すぎなみ学倶楽部（杉並区）',
         'kodansha.co.jp': '講談社', 'shinchosha.co.jp': '新潮社', 'colorful.futabanet.jp': '双葉社 COLORFUL', 'bunshun.jp': '文春オンライン', 'books.bunshun.jp': '本の話（文藝春秋）', 'iwanami.co.jp': '岩波書店',

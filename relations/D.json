@@ -508,6 +508,17 @@
      "unverified": false,
      "note": "仏文科の選科で学んだ。離れた年は確かめられない。1919年または1920年にフランスへ渡った",
      "audit": "2026-12-26 人物追加：岸田國士"
+    },
+    {
+     "name": "中野重治",
+     "role": "学生",
+     "from": "1924-04",
+     "to": "1927-03",
+     "url": "https://lib.city.sakai.fukui.jp/bunko/nakano/ryakunen",
+     "source_title": "坂井市立図書館 中野重治記念文庫「略年譜」／コトバンク「中野重治」 https://kotobank.jp/word/中野重治-107806",
+     "unverified": false,
+     "note": "文学部独逸文学科を卒業した",
+     "audit": "2026-12-25 人物追加：中野重治"
     }
    ]
   },
@@ -1171,6 +1182,17 @@
      "unverified": false,
      "note": "英文科の予科に入学し、高等師範部に移った。月謝の未納で除籍になった",
      "audit": "2026-12-26 人物追加：直木三十五"
+    },
+    {
+     "name": "田中英光",
+     "role": "学生",
+     "from": "1932-04",
+     "to": "1935-03",
+     "url": "https://www.kochi-bungaku.com/836/",
+     "source_title": "高知県立文学館「田中英光」／早稲田大学競技スポーツセンター「漕艇部」 https://www.waseda.jp/inst/athletic/club/rowing/／コトバンク 20世紀日本人名事典「田中英光」 https://kotobank.jp/word/田中英光-93845／林清司編「田中英光年譜」（『田中英光全集』第11巻、芳賀書店、1965年） https://dl.ndl.go.jp/pid/1664905",
+     "unverified": false,
+     "note": "漕艇部に所属した。1932年8月、ボート男子エイトの日本代表としてロサンゼルスオリンピックに出場した。学部は、事典により政経学部と経済学部に分かれる",
+     "audit": "2026-12-26 人物追加：田中英光"
     }
    ]
   },
@@ -3695,6 +3717,17 @@
      "unverified": false,
      "note": "入学・卒業の月は、旧制高等学校の学年（4月〜3月）による置き値",
      "audit": "2026-12-25 人物追加：井上靖"
+    },
+    {
+     "name": "中野重治",
+     "role": "学生",
+     "from": "1919-09",
+     "to": "1924-03",
+     "url": "https://lib.city.sakai.fukui.jp/bunko/nakano/ryakunen",
+     "source_title": "坂井市立図書館 中野重治記念文庫「略年譜」／由谷裕哉 発表資料（researchmap） https://researchmap.jp/read0040709/presentations/41329133/attachment_file.pdf",
+     "unverified": false,
+     "note": "2回落第し、4年半在学した",
+     "audit": "2026-12-25 人物追加：中野重治"
     }
    ]
   },
@@ -8329,6 +8362,139 @@
      "audit": "2026-12-26 人物追加：伊藤左千夫"
     }
    ]
+  },
+  {
+   "org": "第二早稲田高等学院",
+   "org_kind": "学校",
+   "note": "",
+   "audit": "2026-12-26 人物追加：田中英光",
+   "members": [
+    {
+     "name": "田中英光",
+     "role": "学生",
+     "from": "1930-04",
+     "to": "1932-03",
+     "url": "https://kotobank.jp/word/田中英光-93845",
+     "source_title": "コトバンク 20世紀日本人名事典「田中英光」／林清司編「田中英光年譜」（『田中英光全集』第11巻、芳賀書店、1965年） https://dl.ndl.go.jp/pid/1664905",
+     "unverified": false,
+     "note": "漕艇部に入った。終わりは、大学に進む前の月を置いた",
+     "audit": "2026-12-26 人物追加：田中英光"
+    }
+   ]
+  },
+  {
+   "org": "横浜護謨製造",
+   "org_kind": "会社",
+   "note": "",
+   "audit": "2026-12-26 人物追加：田中英光",
+   "members": [
+    {
+     "name": "田中英光",
+     "role": "社員",
+     "from": "1935-04",
+     "to": "1945-09",
+     "url": "https://kotobank.jp/word/田中英光-93845",
+     "source_title": "コトバンク 20世紀日本人名事典「田中英光」／高知県立文学館「田中英光」 https://www.kochi-bungaku.com/836/／島田昭男「田中英光論―戦争期の生活と思想―」（『日本文学』14巻4号、1965年） https://www.jstage.jst.go.jp/article/nihonbungaku/14/4/14_KJ00010055963/_article/-char/ja/／林清司編「田中英光年譜」（『田中英光全集』第11巻、芳賀書店、1965年） https://dl.ndl.go.jp/pid/1664905",
+     "unverified": false,
+     "note": "朝鮮の京城の出張所に勤め、1942年12月以降は横浜の本社に勤めた。召集の期間を含む",
+     "audit": "2026-12-26 人物追加：田中英光"
+    }
+   ]
+  },
+  {
+   "org": "陸軍（召集・朝鮮、中国山西省）",
+   "org_kind": "官庁・軍",
+   "note": "",
+   "audit": "2026-12-26 人物追加：田中英光",
+   "members": [
+    {
+     "name": "田中英光",
+     "role": "兵",
+     "from": "1937-07-16",
+     "to": "1937-12-13",
+     "url": "https://doshisha.repo.nii.ac.jp/record/27209/files/016000920025.pdf",
+     "source_title": "田中励儀「〈資料紹介〉田中英光の青年時代―『非望』創刊号と戦中書簡―」（同志社大学学術リポジトリ）",
+     "unverified": false,
+     "note": "京城府竜山の歩兵第七十九聯隊補充隊に入った",
+     "audit": "2026-12-26 人物追加：田中英光"
+    },
+    {
+     "name": "田中英光",
+     "role": "兵",
+     "from": "1938-07-01",
+     "to": "1940-01-05",
+     "url": "https://doshisha.repo.nii.ac.jp/record/27209/files/016000920025.pdf",
+     "source_title": "田中励儀「〈資料紹介〉田中英光の青年時代―『非望』創刊号と戦中書簡―」（同志社大学学術リポジトリ）／島田昭男「田中英光論―戦争期の生活と思想―」（『日本文学』14巻4号、1965年） https://www.jstage.jst.go.jp/article/nihonbungaku/14/4/14_KJ00010055963/_article/-char/ja/",
+     "unverified": false,
+     "note": "平壌で入隊し、中国山西省の戦地に出た",
+     "audit": "2026-12-26 人物追加：田中英光"
+    }
+   ]
+  },
+  {
+   "org": "湘南中学校",
+   "org_kind": "学校",
+   "note": "神奈川県立湘南中学校（現・湘南高等学校）",
+   "audit": "2026-12-27 全集の年譜を確認",
+   "members": [
+    {
+     "name": "田中英光",
+     "role": "学生",
+     "from": "1925-04",
+     "to": "1930-03",
+     "url": "https://dl.ndl.go.jp/pid/1664905",
+     "source_title": "林清司編「田中英光年譜」（『田中英光全集』第11巻、芳賀書店、1965年）",
+     "unverified": false,
+     "note": "卒業は1930年3月。入学の年は、5年制の中学校の修業年数による",
+     "audit": "2026-12-27 全集の年譜を確認"
+    }
+   ]
+  },
+  {
+   "org": "福井中学校",
+   "org_kind": "学校",
+   "from": null,
+   "to": null,
+   "url": "https://lib.city.sakai.fukui.jp/bunko/nakano/ryakunen",
+   "source_title": "坂井市立図書館 中野重治記念文庫「略年譜」",
+   "note": "福井県の旧制中学校",
+   "audit": "2026-12-25 人物追加：中野重治",
+   "members": [
+    {
+     "name": "中野重治",
+     "role": "学生",
+     "from": "1914-04",
+     "to": "1919-03",
+     "url": "https://lib.city.sakai.fukui.jp/bunko/nakano/ryakunen",
+     "source_title": "坂井市立図書館 中野重治記念文庫「略年譜」",
+     "unverified": false,
+     "note": "",
+     "audit": "2026-12-25 人物追加：中野重治"
+    }
+   ]
+  },
+  {
+   "org": "参議院",
+   "org_kind": "官庁・軍",
+   "from": null,
+   "to": null,
+   "url": "https://lib.city.sakai.fukui.jp/bunko/nakano/ryakunen",
+   "source_title": "坂井市立図書館 中野重治記念文庫「略年譜」",
+   "note": "国会の議院。1947年に設けられた",
+   "audit": "2026-12-25 人物追加：中野重治",
+   "members": [
+    {
+     "name": "中野重治",
+     "role": "議員",
+     "from": "1947-04",
+     "to": "1950-05",
+     "url": "https://lib.city.sakai.fukui.jp/bunko/nakano/ryakunen",
+     "source_title": "坂井市立図書館 中野重治記念文庫「略年譜」／由谷裕哉 発表資料（researchmap） https://researchmap.jp/read0040709/presentations/41329133/attachment_file.pdf／茨城大学教育学部教育研究所紀要（国立国会図書館法と中野重治） https://rose-ibadai.repo.nii.ac.jp/record/13676/files/CSI2011_1797.pdf",
+     "unverified": false,
+     "note": "全国区で当選した。日本共産党に属し、第3国会から文部委員を務めた",
+     "audit": "2026-12-25 人物追加：中野重治"
+    }
+   ]
   }
  ],
  "coverage": {
@@ -8419,7 +8585,9 @@
   "直木三十五": "8件。大日本薬剤師会の書記は、本人の文章に年がないため含めない",
   "森茉莉": "3件。勤務先は、使える出典で暮しの手帖社のみを確かめた",
   "筒井康隆": "1件（同志社大学。年月は未確認）。デザイン会社の勤務は、会社の名と期間を確かめられない",
-  "伊藤左千夫": "明治法律学校1件。上京後は牧場で働き、1889年から牛乳搾取業を自営した"
+  "伊藤左千夫": "明治法律学校1件。上京後は牧場で働き、1889年から牛乳搾取業を自営した",
+  "田中英光": "5件。湘南中学校の在学は、使える出典で期間を確かめられない",
+  "中野重治": "4件"
  },
  "moved_to_H": [
   {
