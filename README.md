@@ -65,15 +65,15 @@ flowchart LR
 <!-- 出典サイト：sources.py が書く -->
 | 出典の種類 | 主なサイト（記録の件数、上位5） | サイト数 | 記録の件数 |
 |---|---|---:|---:|
-| 国立国会図書館 | [国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/)（6,082）、[国立国会図書館サーチ](https://ndlsearch.ndl.go.jp/)（3,899）、[近代日本人の肖像ほか](https://www.ndl.go.jp/)（79）、[レファレンス協同データベース](https://crd.ndl.go.jp/)（45） | 4 | 10,031 |
-| 大学・研究論文 | [兵庫教育大学](https://hyogo-u.repo.nii.ac.jp/)（645）、[広島大学](https://hiroshima.repo.nii.ac.jp/)（533）、[早稲田大学](https://waseda.repo.nii.ac.jp/)（480）、[toyo.repo.nii.ac.jp](https://toyo.repo.nii.ac.jp/)（352）、[jstage.jst.go.jp](https://www.jstage.jst.go.jp/)（338） | 214 | 6,807 |
-| 文学館・記念館・顕彰団体 | [調布市武者小路実篤記念館](https://www.mushakoji.org/)（4,113）、[坂口安吾デジタルミュージアム](https://ango-museum.jp/)（188）、[kanazawa-museum.jp](https://www.kanazawa-museum.jp/)（183）、[setabun.or.jp](https://www.setabun.or.jp/)（160）、[kanabun.or.jp](https://www.kanabun.or.jp/)（136） | 29 | 5,361 |
-| 著作の本文 | [青空文庫](https://www.aozora.gr.jp/)（5,152）、[ウィキソース](https://ja.wikisource.org/)（5） | 2 | 5,157 |
-| 事典 | [コトバンク](https://kotobank.jp/)（1,936） | 1 | 1,936 |
-| 自治体・国の機関 | [library.city.hiroshima.jp](https://www.library.city.hiroshima.jp/)（196）、[文京区](https://www.city.bunkyo.lg.jp/)（174）、[兵庫県立美術館](https://www.artm.pref.hyogo.jp/)（162）、[新宿区](https://www.city.shinjuku.lg.jp/)（92）、[新宿区立図書館](https://www.library.shinjuku.tokyo.jp/)（87） | 157 | 1,640 |
-| 新聞・出版社 | [講談社](https://www.kodansha.co.jp/)（193）、[新潮社](https://www.shinchosha.co.jp/)（73）、[文春オンライン](https://bunshun.jp/)（30）、[双葉社 COLORFUL](https://colorful.futabanet.jp/)（24）、[本の話（文藝春秋）](https://books.bunshun.jp/)（17） | 25 | 404 |
+| 国立国会図書館 | [国立国会図書館デジタルコレクション](https://dl.ndl.go.jp/)（6,083）、[国立国会図書館サーチ](https://ndlsearch.ndl.go.jp/)（3,899）、[近代日本人の肖像ほか](https://www.ndl.go.jp/)（79）、[レファレンス協同データベース](https://crd.ndl.go.jp/)（45） | 4 | 10,032 |
+| 大学・研究論文 | [兵庫教育大学](https://hyogo-u.repo.nii.ac.jp/)（645）、[広島大学](https://hiroshima.repo.nii.ac.jp/)（533）、[早稲田大学](https://waseda.repo.nii.ac.jp/)（480）、[toyo.repo.nii.ac.jp](https://toyo.repo.nii.ac.jp/)（352）、[jstage.jst.go.jp](https://www.jstage.jst.go.jp/)（338） | 214 | 6,814 |
+| 文学館・記念館・顕彰団体 | [調布市武者小路実篤記念館](https://www.mushakoji.org/)（4,113）、[坂口安吾デジタルミュージアム](https://ango-museum.jp/)（188）、[kanazawa-museum.jp](https://www.kanazawa-museum.jp/)（183）、[setabun.or.jp](https://www.setabun.or.jp/)（160）、[kanabun.or.jp](https://www.kanabun.or.jp/)（136） | 29 | 5,362 |
+| 著作の本文 | [青空文庫](https://www.aozora.gr.jp/)（5,156）、[ウィキソース](https://ja.wikisource.org/)（5） | 2 | 5,161 |
+| 事典 | [コトバンク](https://kotobank.jp/)（1,938） | 1 | 1,938 |
+| 自治体・国の機関 | [library.city.hiroshima.jp](https://www.library.city.hiroshima.jp/)（196）、[文京区](https://www.city.bunkyo.lg.jp/)（174）、[兵庫県立美術館](https://www.artm.pref.hyogo.jp/)（162）、[新宿区](https://www.city.shinjuku.lg.jp/)（92）、[新宿区立図書館](https://www.library.shinjuku.tokyo.jp/)（87） | 157 | 1,642 |
+| 新聞・出版社 | [講談社](https://www.kodansha.co.jp/)（193）、[新潮社](https://www.shinchosha.co.jp/)（73）、[文春オンライン](https://bunshun.jp/)（30）、[双葉社 COLORFUL](https://colorful.futabanet.jp/)（25）、[本の話（文藝春秋）](https://books.bunshun.jp/)（17） | 25 | 405 |
 | Wikipedia | [ウィキペディア日本語版](https://ja.wikipedia.org/)（303） | 1 | 303 |
-| その他 | [日本プロレタリア文化アーカイブ](https://proletarian-culture.org/)（1,883）、[archive.org](https://archive.org/)（99）、[mokichi.or.jp](https://www.mokichi.or.jp/)（82）、[gutenberg.org](https://www.gutenberg.org/)（81）、[bokusui.jp](https://bokusui.jp/)（68） | 243 | 3,518 |
+| その他 | [日本プロレタリア文化アーカイブ](https://proletarian-culture.org/)（1,883）、[archive.org](https://archive.org/)（99）、[mokichi.or.jp](https://www.mokichi.or.jp/)（82）、[gutenberg.org](https://www.gutenberg.org/)（81）、[bokusui.jp](https://bokusui.jp/)（69） | 243 | 3,521 |
 
 全30,515件の記録のうち、URL がウィキペディアのみの記録は70件（居住地70件）である。URL がなく書誌名のみを書いた記録は14件である。
 <!-- /出典サイト -->
